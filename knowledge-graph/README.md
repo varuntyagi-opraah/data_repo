@@ -8,6 +8,55 @@ This directory connects brands with creators through dated Instagram and YouTube
 | [Disclosed brand posts](disclosed-brand-posts.csv) | 1,351 | One distinct brand, credited creator, post date and public post URL per row |
 | [Creator profiles](creator-profiles.csv) | 1,434 | Public-facing names, available Instagram handles and content categories |
 
+## Sectors in the graph
+
+The 3,203 brands account for 1,351 disclosed creator/post references. The source did not assign a sector to 2,031 brands. The table is ordered by the number of references.
+
+| Sector | Brands | Disclosed references |
+| --- | ---: | ---: |
+| Unclassified | 2,031 | 263 |
+| Skincare | 94 | 166 |
+| Personal care & hygiene | 33 | 116 |
+| Smartphones | 19 | 105 |
+| Haircare | 42 | 71 |
+| Makeup & cosmetics | 84 | 69 |
+| Food & beverage | 159 | 66 |
+| E-commerce & quick commerce | 22 | 60 |
+| Fashion & apparel | 101 | 53 |
+| AI & software | 79 | 52 |
+
+<details>
+<summary>Show the remaining 24 sectors</summary>
+
+| Sector | Brands | Disclosed references |
+| --- | ---: | ---: |
+| Health & supplements | 44 | 47 |
+| Gaming | 43 | 34 |
+| Fintech & insurance | 31 | 31 |
+| Laptops & PC | 10 | 29 |
+| Travel & mobility | 140 | 27 |
+| Home appliances | 18 | 25 |
+| Home & furnishing | 26 | 17 |
+| Education | 33 | 16 |
+| Media & OTT | 15 | 16 |
+| Jewellery & watches | 78 | 14 |
+| Home & cleaning | 7 | 12 |
+| Fragrance | 6 | 11 |
+| Telecom | 7 | 8 |
+| Eyewear | 1 | 8 |
+| Kids & baby | 2 | 7 |
+| Audio & wearables | 8 | 6 |
+| Beauty services | 1 | 6 |
+| Events & services | 43 | 4 |
+| Dating apps | 5 | 4 |
+| Footwear & bags | 9 | 3 |
+| Fitness apps | 3 | 3 |
+| Energy | 3 | 2 |
+| Alcohol | 5 | 0 |
+| Lifestyle | 1 | 0 |
+
+</details>
+
 ## Examples from the graph
 
 | Brand | Sector | Disclosed references | Example |
