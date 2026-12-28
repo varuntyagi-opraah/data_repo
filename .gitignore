@@ -1,6 +1,16 @@
-# The public directory tracks its guide and empty folder markers.
+# Track the published extracts and their documentation.
 *
 !*/
 !/.gitignore
-!/README.md
+!README.md
 !.gitkeep
+!/tools/build_wrapped.py
+!/tools/build_graph_and_post_metrics.py
+!/wrapped/2026/opraah_wrap_2026.xlsx
+!/wrapped/2026/additional-18-creators/18-creators-reviewed.xlsx
+!/wrapped/2026/app-profile-metrics.csv
+!/wrapped/2026/evidence/instagram-reel-metrics.csv
+!/wrapped/2026/evidence/youtube-upload-metrics.csv
+!/knowledge-graph/brands.csv
+!/knowledge-graph/creator-profiles.csv
+!/knowledge-graph/disclosed-brand-posts.csv
