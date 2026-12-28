@@ -36,6 +36,10 @@ For a coordinated run, share a single current IST cutoff with all 20 colleagues 
 
 [Download or search the ownership manifest](assignments.csv) for the batch, assignment ID, source path, account seeds, workbook/app locators and related IDs for every record. Search this file first if a colleague finds an alias. Routing groups keep identical normalized names, shared account seeds and the repo's flagged duplicate candidates together. These are research leads. Preserve distinct roster IDs until the underlying accounts and identity evidence establish a match.
 
+### Account seeds from the December 28 rosters
+
+The exclusive and non-exclusive CSV exports supply the latest Instagram and YouTube profile links. The dossier’s original roster row and vendor code connect the November and December exports. For other records, matched account seeds or corroborated creator details connect profiles. The manifest records the seed source or the reason a link is missing. Use the name for identity research when a source row has no profile link. If the refresh links IDs across batches, the prompt gives the other batch number so colleagues can coordinate shared accounts.
+
 ### What the assignments cover
 
 - The final dossier directories contain 1,951 records. Starting from those files includes EX-210 and three super-exclusive dossiers absent from the master CSV. SE remains a separate tier. An archived or superseded copy of a dossier receives no second assignment.
