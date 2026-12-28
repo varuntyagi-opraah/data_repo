@@ -87,6 +87,8 @@ The folder names below mirror the local `knowledge_graphs/` directory. The top-l
 | Cross-tier knowledge base | [Creator and brand masters, indexes and reference documentation](opraah_knowledge_base/) |
 | Supporting research | [Creator research](creator_research/) · [Older file versions](archive-history/) · [Archive member index](archive-members.csv) |
 
+To find a file cited under an earlier exclusive-roster batch name, look up its old path in the [superseded file index](superseded-files.csv). Each entry gives the retained path, the content check used, and both file checksums. Paths in the index are relative to this folder.
+
 For creator NX-001, compare the [Mister Tikku source profile](nonexclusive_knowledge_graph/source/nonexclusive-nx-001-mistertikku.md) with the [Gurpreet Singh Tikku final dossier](nonexclusive_knowledge_graph/creators_final/creator-nx-001-gurpreet-singh-tikku.md).
 
 Archived members appear in the index with their original names, repository paths and SHA-256 checksums. Identical archived files share a repository path. One scraped video description has a credential-like string redacted in the published copy. Runtime environments, caches, execution logs, and lock files are excluded.

@@ -44,6 +44,7 @@
 !/knowledge-graph/archive-history/**/*.graphml
 !/knowledge-graph/archive-history/**/*.txt
 !/knowledge-graph/archive-members.csv
+!/knowledge-graph/superseded-files.csv
 !/whatsapp/cs-tm/*.json
 !/whatsapp/cs-tm/*.jsonl
 !/whatsapp/cs-tm/search.sqlite
