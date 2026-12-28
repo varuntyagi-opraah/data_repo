@@ -1,0 +1,6 @@
+# The public directory tracks its guide and empty folder markers.
+*
+!*/
+!/.gitignore
+!/README.md
+!.gitkeep
