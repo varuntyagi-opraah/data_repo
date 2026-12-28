@@ -1,26 +1,124 @@
-# M30 · Culture, heritage and local storytelling
+# M30 · Round 1 · Nature and visual storytelling
 
-Work as Opraah's creator discovery researcher in GPT or Muse. **Find 100 new, large creators outside Opraah's rosters** who could benefit from representation, campaign sales, content partnerships or brand introductions. Discover the people yourself. Return **`Opraah_Discovery_M30.xlsx`** and **`Opraah_Discovery_M30_dossiers.zip`** with one Markdown knowledge graph and matching JSON per approved creator. Keep the highest-scoring creators at the top of the Excel shortlist.
+Use GPT or Muse to research **the 100 named prospects below** for potential exclusive representation by Opraah. Begin immediately with the first profile. Each researcher owns a separate list. Use the assigned profile as the starting point, check other linked accounts, and classify each creator by their actual content.
 
-## Your research area
+Return **Opraah_Discovery_M30.xlsx** and **Opraah_Discovery_M30_dossiers.zip**. Rank eligible creators by score, highest first. Include one Markdown and JSON knowledge graph per eligible creator.
 
-- **Focus.** Regional history, heritage, language, festivals, books, spiritual education and local documentary storytelling.
-- **Discovery.** Search regional-language heritage walks, folk traditions, festival explainers, literature channels and local oral-history projects. Trace collaborators from cultural events.
-- **Content audit.** Classify subject, local language, geographic context, storytelling format, sources cited and recurring series.
-- **Commercial fit.** Check source attribution and community context. Match a culturally relevant partner to a specific series.
+## Assigned creators
 
-Use India-focused discovery across Hindi, English and regional languages. Search in local scripts and transliterations. Try local variations of the queries above. Use creator discovery in Muse when available, public web search in GPT, native platform searches, brand campaign credits, festival lineups, collaboration tags and recommended channels. Look beyond the most familiar names. Vary language, region, account size, format and search terms. Keep a log of searches, date, source, result range and next page. Verify each lead against a primary profile before counting it.
+The audience column is a historical discovery signal. Verify current Instagram followers or YouTube subscribers and recent activity before scoring. Treat the display name as a public profile label.
 
-Try the [starter leads](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/starter-leads.csv) for initial searches. This shared pool contains historical Instagram counts. Review only relevant profiles, confirm the current account and size, and reserve each candidate through the tracker. Continue discovery independently across both platforms.
+| Lead ID | Public name | Profile | Prior audience |
+|---|---|---|---:|
+| R01-M30-001 | Artist Shikha Sharma | [Youtube @ArtistShikhaSharma](https://www.youtube.com/@ArtistShikhaSharma) | 16,500,000 |
+| R01-M30-002 | Professor Of How | [Youtube @ProfessorOfHow](https://www.youtube.com/@ProfessorOfHow) | 16,399,999 |
+| R01-M30-003 | King of Cubers | [Youtube @KingofCubers](https://www.youtube.com/@KingofCubers) | 15,000,000 |
+| R01-M30-004 | Paintellectual PriyA | [Youtube @PaintellectualPriyA](https://www.youtube.com/@PaintellectualPriyA) | 11,900,000 |
+| R01-M30-005 | Vidyut Jammwal | [Instagram @mevidyutjammwal](https://www.instagram.com/mevidyutjammwal) | 8,720,000 |
+| R01-M30-006 | Tone Music | [Youtube @tonemusicbhakti](https://www.youtube.com/@tonemusicbhakti) | 5,300,000 |
+| R01-M30-007 | uc Bittu | [Youtube @ucBittu](https://www.youtube.com/@ucBittu) | 4,600,000 |
+| R01-M30-008 | Sunitha’s Mehndi Art | [Youtube @sunithasmehndiart](https://www.youtube.com/@sunithasmehndiart) | 4,200,000 |
+| R01-M30-009 | Shab's Creation | [Youtube @ShabsCreation](https://www.youtube.com/@ShabsCreation) | 3,600,000 |
+| R01-M30-010 | Artist Akash | [Youtube @artistakash536](https://www.youtube.com/@artistakash536) | 3,200,000 |
+| R01-M30-011 | Rangoli by Vino | [Youtube @rangolibyvino](https://www.youtube.com/@rangolibyvino) | 2,900,000 |
+| R01-M30-012 | R tist Boy | [Youtube @rtistboy7905](https://www.youtube.com/@rtistboy7905) | 2,800,000 |
+| R01-M30-013 | Raj Mehandi Designer | [Youtube @Rajmehandidesigner](https://www.youtube.com/@Rajmehandidesigner) | 2,800,000 |
+| R01-M30-014 | Shikha's Sketching | [Youtube @ShikhasSketching](https://www.youtube.com/@ShikhasSketching) | 2,800,000 |
+| R01-M30-015 | Sudip Sarkar Art | [Youtube @SudipSarkarArt](https://www.youtube.com/@SudipSarkarArt) | 2,800,000 |
+| R01-M30-016 | Wonders Of Hindi | [Youtube @WondersofHindi](https://www.youtube.com/@WondersofHindi) | 2,700,000 |
+| R01-M30-017 | Art Arena | [Youtube @ArtArena](https://www.youtube.com/@ArtArena) | 2,600,000 |
+| R01-M30-018 | easy rangoli | [Youtube @easyrangoli](https://www.youtube.com/@easyrangoli) | 2,500,000 |
+| R01-M30-019 | Rakesh Naik CK | [Instagram @rakesh.photopedia](https://www.instagram.com/rakesh.photopedia) | 2,400,000 |
+| R01-M30-020 | LokArtist Lokesh Yadav | [Youtube @LokArtist_LOKESH_YADAV](https://www.youtube.com/@LokArtist_LOKESH_YADAV) | 2,300,000 |
+| R01-M30-021 | Akash Selvarasu | [Instagram @imaginelife_official](https://www.instagram.com/imaginelife_official) | 2,200,000 |
+| R01-M30-022 | Artist Aslam | [Youtube @artistaslam](https://www.youtube.com/@artistaslam) | 2,100,000 |
+| R01-M30-023 | Artist Lavi Nagar | [Youtube @lavi_nagar](https://www.youtube.com/@lavi_nagar) | 2,000,000 |
+| R01-M30-024 | Kotresh Koti | [Youtube @KotreshKoti](https://www.youtube.com/@KotreshKoti) | 2,000,000 |
+| R01-M30-025 | Amazed2See | [Youtube @Amazed2C](https://www.youtube.com/@Amazed2C) | 2,000,000 |
+| R01-M30-026 | Shikha Sharma | [Instagram @shikha.s_art](https://www.instagram.com/shikha.s_art) | 1,900,000 |
+| R01-M30-027 | OMG With Ai | [Youtube @OMGWithAi](https://www.youtube.com/@OMGWithAi) | 1,900,000 |
+| R01-M30-028 | Menaka's Rangoli | [Youtube @MenakaRangoli](https://www.youtube.com/@MenakaRangoli) | 1,900,000 |
+| R01-M30-029 | Siddhant Ghegadmal | [Youtube @Siddhantghegadmal](https://www.youtube.com/@Siddhantghegadmal) | 1,900,000 |
+| R01-M30-030 | Shama Art | [Youtube @ShamaArt](https://www.youtube.com/@ShamaArt) | 1,800,000 |
+| R01-M30-031 | Neha Suthar | [Instagram @nehasuthar.p](https://www.instagram.com/nehasuthar.p) | 1,700,000 |
+| R01-M30-032 | Cute Easy Drawings | [Youtube @CuteEasyDrawings](https://www.youtube.com/@CuteEasyDrawings) | 1,700,000 |
+| R01-M30-033 | Lokesh Art Gallery | [Youtube @lokeshartgallery](https://www.youtube.com/@lokeshartgallery) | 1,700,000 |
+| R01-M30-034 | Sketchbook by Abhishek | [Youtube @SketchbookbyAbhishek](https://www.youtube.com/@SketchbookbyAbhishek) | 1,600,000 |
+| R01-M30-035 | The Art of Living | [Youtube @artofliving-official](https://www.youtube.com/@artofliving-official) | 1,600,000 |
+| R01-M30-036 | Naveen yadav art | [Youtube @naveenyadavart3550](https://www.youtube.com/@naveenyadavart3550) | 1,600,000 |
+| R01-M30-037 | Pooja Thakur | [Instagram @pooja_20thakur](https://www.instagram.com/pooja_20thakur) | 1,500,000 |
+| R01-M30-038 | Rahil Jindran | [Youtube @ArtistRahilJindran](https://www.youtube.com/@ArtistRahilJindran) | 1,500,000 |
+| R01-M30-039 | Chiki Art Hindi | [Youtube @ChikiArtHindi](https://www.youtube.com/@ChikiArtHindi) | 1,500,000 |
+| R01-M30-040 | Maliksa | [Youtube @Maliksa07](https://www.youtube.com/@Maliksa07) | 1,500,000 |
+| R01-M30-041 | Jeet patel | [Instagram @jeet_patel2023](https://www.instagram.com/jeet_patel2023) | 1,400,000 |
+| R01-M30-042 | Talk With Ravanan | [Youtube @TalkWithRavanan](https://www.youtube.com/@TalkWithRavanan) | 1,400,000 |
+| R01-M30-043 | Buddha Meditation | [Instagram @buddha__meditation](https://www.instagram.com/buddha__meditation) | 1,300,000 |
+| R01-M30-044 | 9T9 Arts | [Youtube @9T9Arts](https://www.youtube.com/@9T9Arts) | 1,300,000 |
+| R01-M30-045 | Ashish M Pandey | [Instagram @ashish_m_pandey](https://www.instagram.com/ashish_m_pandey) | 1,200,000 |
+| R01-M30-046 | Derek Domnic D'Souza | [Instagram @derekdomnicdsouza](https://www.instagram.com/derekdomnicdsouza) | 1,200,000 |
+| R01-M30-047 | Sanjana Nath | [Youtube @sanjananath69](https://www.youtube.com/@sanjananath69) | 1,200,000 |
+| R01-M30-048 | Poonam Patil Rangoli | [Youtube @Poonam_Patil](https://www.youtube.com/@Poonam_Patil) | 1,200,000 |
+| R01-M30-049 | Jigar Vandarvala | [Instagram @jigar_vandarvala](https://www.instagram.com/jigar_vandarvala) | 1,100,000 |
+| R01-M30-050 | Neha Saxena | [Instagram @nehasaxenaofficial](https://www.instagram.com/nehasaxenaofficial) | 1,100,000 |
+| R01-M30-051 | Saloni  /  Animator  /  Illustrator | [Instagram @itsalittlethings](https://www.instagram.com/itsalittlethings) | 1,100,000 |
+| R01-M30-052 | Pradip Giri | [Instagram @broken_handwritten_emotions_07](https://www.instagram.com/broken_handwritten_emotions_07) | 1,100,000 |
+| R01-M30-053 | CHIRAG VERMA ARTS | [Youtube @chiragvermaarts](https://www.youtube.com/@chiragvermaarts) | 1,100,000 |
+| R01-M30-054 | SHAGGY'S DOLL 👑 أحب نفسك أولا | [Instagram @queen_of_heena_official](https://www.instagram.com/queen_of_heena_official) | 1,000,000 |
+| R01-M30-055 | Anand Singh | [Instagram @pinaki_jatadhari](https://www.instagram.com/pinaki_jatadhari) | 1,000,000 |
+| R01-M30-056 | Deeniyat with Monisha | [Youtube @deeniyat8609](https://www.youtube.com/@deeniyat8609) | 1,000,000 |
+| R01-M30-057 | Gardening lovers with Akash | [Youtube @GardeningloverswithAkash](https://www.youtube.com/@GardeningloverswithAkash) | 1,000,000 |
+| R01-M30-058 | Pasumai Thottakalai | [Youtube @PasumaiThottakalai](https://www.youtube.com/@PasumaiThottakalai) | 1,000,000 |
+| R01-M30-059 | Abhishek Raja  /  🌱Gardening | [Instagram @gardening_aasaanhai](https://www.instagram.com/gardening_aasaanhai) | 994,000 |
+| R01-M30-060 | An Artist ♥️ | [Youtube @AnArtist_2](https://www.youtube.com/@AnArtist_2) | 991,000 |
+| R01-M30-061 | Sachi Arts | [Youtube @SachiArts](https://www.youtube.com/@SachiArts) | 978,000 |
+| R01-M30-062 | Elite Aryan | [Youtube @EliteAryan](https://www.youtube.com/@EliteAryan) | 967,000 |
+| R01-M30-063 | चौधरी रोहित सिंह 🌾 | [Instagram @farming__reels](https://www.instagram.com/farming__reels) | 962,000 |
+| R01-M30-064 | India Cultural Hub | [Instagram @indiaculturalhub](https://www.instagram.com/indiaculturalhub) | 958,000 |
+| R01-M30-065 | Makkah Madiinah  /  مكة مدينة | [Instagram @makkah.madiinahh](https://www.instagram.com/makkah.madiinahh) | 949,000 |
+| R01-M30-066 | Active Archu | [Youtube @Active_Archu](https://www.youtube.com/@Active_Archu) | 928,000 |
+| R01-M30-067 | Creative Parul | [Youtube @CreativeParul](https://www.youtube.com/@CreativeParul) | 910,000 |
+| R01-M30-068 | সৌরন্যা Vlog | [Youtube @sourannavlog](https://www.youtube.com/@sourannavlog) | 900,000 |
+| R01-M30-069 | Trendy Create | [Youtube @TrendyCreate](https://www.youtube.com/@TrendyCreate) | 896,000 |
+| R01-M30-070 | SG ಮಲೆನಾಡು  /  SumanthGowda | [Instagram @sg_malenadu](https://www.instagram.com/sg_malenadu) | 880,000 |
+| R01-M30-071 | Bapi da Snake Expert | [Youtube @BapiDa](https://www.youtube.com/@BapiDa) | 858,000 |
+| R01-M30-072 | स्मृति कालरा | [Instagram @smiritikalra5](https://www.instagram.com/smiritikalra5) | 841,000 |
+| R01-M30-073 | Mrunmayee Deshpande - Rao | [Instagram @mrunmayeedeshpande](https://www.instagram.com/mrunmayeedeshpande) | 810,000 |
+| R01-M30-074 | GAYATRI R | [Instagram @saai_gayatri](https://www.instagram.com/saai_gayatri) | 800,000 |
+| R01-M30-075 | Aathil Arts | [Youtube @aathilarts](https://www.youtube.com/@aathilarts) | 792,000 |
+| R01-M30-076 | Srushti Patil | [Youtube @Srushti_Patil](https://www.youtube.com/@Srushti_Patil) | 778,000 |
+| R01-M30-077 | Chhaya Meena | [Instagram @art_o_walls](https://www.instagram.com/art_o_walls) | 772,000 |
+| R01-M30-078 | Ink Creation | [Youtube @Ink_Creation](https://www.youtube.com/@Ink_Creation) | 772,000 |
+| R01-M30-079 | PIPS CRAFT FX | [Youtube @pipscraftfx](https://www.youtube.com/@pipscraftfx) | 768,000 |
+| R01-M30-080 | Dream crafts with Hina | [Youtube @DreamcraftswithHina](https://www.youtube.com/@DreamcraftswithHina) | 763,000 |
+| R01-M30-081 | Nanda Kumar | [Instagram @nandakumar_farmer](https://www.instagram.com/nandakumar_farmer) | 759,000 |
+| R01-M30-082 | Babu Calligraphy | [Youtube @MazicWriter](https://www.youtube.com/@MazicWriter) | 748,000 |
+| R01-M30-083 | Vinita Giri | [Instagram @munnamehendi18](https://www.instagram.com/munnamehendi18) | 738,000 |
+| R01-M30-084 | Goodness in you | [Youtube @goodnessinyou](https://www.youtube.com/@goodnessinyou) | 703,000 |
+| R01-M30-085 | Lavi Arts | [Instagram @laviarts_](https://www.instagram.com/laviarts_) | 701,000 |
+| R01-M30-086 | Anisha fitness family | [Youtube @Anishafitnessfamily](https://www.youtube.com/@Anishafitnessfamily) | 699,000 |
+| R01-M30-087 | THOUSEEN SYED | [Instagram @thouseens_henna](https://www.instagram.com/thouseens_henna) | 699,000 |
+| R01-M30-088 | Tanisha  /  lettering  /  calligraphy | [Instagram @handlettering.is.fun](https://www.instagram.com/handlettering.is.fun) | 678,000 |
+| R01-M30-089 | Akhil Vinayak ( Kanavu Kadha ) | [Instagram @kanavukadha](https://www.instagram.com/kanavukadha) | 674,000 |
+| R01-M30-090 | Chatter Bites | [Instagram @chatterbitespodcast](https://www.instagram.com/chatterbitespodcast) | 668,000 |
+| R01-M30-091 | Gem Arts | [Youtube @GemArts](https://www.youtube.com/@GemArts) | 654,000 |
+| R01-M30-092 | BAWA BOOZE | [Instagram @bawabooze](https://www.instagram.com/bawabooze) | 654,000 |
+| R01-M30-093 | SG Rider | [Youtube @SG_Rider_](https://www.youtube.com/@SG_Rider_) | 652,000 |
+| R01-M30-094 | Adete Dahiya | [Youtube @AdeteDahiya](https://www.youtube.com/@AdeteDahiya) | 652,000 |
+| R01-M30-095 | Vidhushree Arya | [Instagram @vidhushree_aryaa](https://www.instagram.com/vidhushree_aryaa) | 652,000 |
+| R01-M30-096 | sunil Kumar creative hairstylist | [Youtube @sunilKumarcreativehairstylist](https://www.youtube.com/@sunilKumarcreativehairstylist) | 651,000 |
+| R01-M30-097 | Ragini Prajwal | [Instagram @iamraginiprajwal](https://www.instagram.com/iamraginiprajwal) | 651,000 |
+| R01-M30-098 | Artist LKY✏️ | [Instagram @lky__artline](https://www.instagram.com/lky__artline) | 644,000 |
+| R01-M30-099 | Shantanu Rangnekar | [Instagram @shantanu_rangnekar99](https://www.instagram.com/shantanu_rangnekar99) | 644,000 |
+| R01-M30-100 | SHILPAN DAS  /  PRO MAKEUP ARTIST & EDUCATOR 🧿 | [Instagram @shilpandas_sparkle_fusions](https://www.instagram.com/shilpandas_sparkle_fusions) | 557,000 |
 
 ## Eligibility and ownership
 
 1. **Check size and activity.** Require at least 500,000 Instagram followers or 500,000 YouTube subscribers on one account, with a dated source and a verified match to the creator. Never add audiences across accounts. Retain the raw displayed count and precision. If rounding could put the count below the threshold, seek a precise source or hold. Require at least one original public post or upload in the last 90 days. Record actual posting frequency. Exclude repost pages, impersonators, corporate pages, news outlets and channels with no identifiable creator. A creator-led team or duo can qualify as one unit. Check all members for roster overlap.
 2. **Establish relevance.** Capture specific evidence of an Indian market connection, such as recurring India-focused content, named domestic campaigns, regional-language series or an authorised audience breakdown. Record why Opraah could add value. Look for a credible opportunity even if the creator already has representation. Record public representation signals and potential conflicts, and leave availability unknown until confirmed. Do not assume a creator is unsigned.
 3. **Resolve identity.** Inspect the profile, bio links, channel About page, cross-linked accounts, public name variants, former handles, stage names, co-hosts and alternate channels. Use a stable YouTube channel ID when available. Match a public handle to a person with first-party links or independent corroboration. Similar names and follower counts alone are weak evidence. Treat a shared account or a renamed page as one identity until resolved.
-4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If the latest rosters are unavailable, submit the candidate to the coordinator for the final check and leave it on hold until cleared. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
-5. **Claim before the deep dive.** Search the team's live tracker for all aliases and account keys. Ask the coordinator to reserve a unique lead ID such as M30-001. Never reuse an ID after rejection. An imported [claims template](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/claims.csv) is shared once across all 30 people. For weekly batches, submit a [proposal CSV](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/proposals.csv) with one row per candidate, including linked accounts, former handles and aliases separated by vertical bars. Use the coordinator’s returned queue as your permission to start research. If you lack live tracker access, wait for that queue. Carry forward earlier approved IDs and count them once. Request replacements for rejected or duplicate leads. Never restart the count or the tracker each week. Assign mixed-topic creators to the lane with the most primary-coded posts among their latest 30 original items on the main platform. Break ties by the lowest matching prompt number in the [assignment guide](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/README.md). Transfer off-topic leads through the coordinator. A transfer retains its ID and counts only for the receiving researcher. If a profile falls outside all lanes, ask the coordinator to assign the closest topic. Record that choice in the tracker.
-6. **Work in groups of five.** Start with a pilot, verify results and continue. Seek extra candidates to replace exclusions, unresolved identities and duplicates. Checkpoint after each group with approved IDs, pending checks, rejected IDs, sources, search terms and pagination. Resume from that checkpoint. If access is blocked, return the verified work, gaps and next steps as a partial file. Never fill a quota with invented names or observations. Keep searching until 100 unique screened creators are approved or a concrete blocker prevents further work.
+4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If a roster check requires internal access, mark the check pending and continue with public research. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
+5. **Use the assigned list.** Keep the supplied lead ID for each profile. Check for linked accounts and aliases using the [Round 1 index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). If a profile is already represented by Opraah, belongs to another assigned creator, is a brand page or fails eligibility, record the evidence and decision in Screening. For unresolved cases, record the question and continue with the next name. Do not replace or transfer names independently.
+6. **Work in groups of five.** Save a checkpoint after each group and resume from the last completed ID. Keep the original list of 100 in Screening, including excluded and unresolved records. Build the full dossier for every eligible creator. Report any incomplete work by ID.
 
 ## Build a full creator profile
 
@@ -101,6 +199,6 @@ Use a distinct evidence ID for each source observation, prefixed with the lead I
 
 ## Before returning
 
-- Confirm 100 approved identities and a unique tracker reservation for each. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
+- Reconcile all 100 assigned IDs against Screening. Approved, excluded and unresolved counts must add up to 100. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
 - Recalculate each score and check descending order. Verify representative evidence for the top ten and a sample of other creators. Reconcile post counts, audio usage, brand dates and engagement denominators. Check that all evidence IDs resolve and that JSON parses. Reopen the XLSX and archive.
-- Return both files privately with a short summary of approved, rejected, held and transferred counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
+- Return both files privately with a short summary of approved, rejected, held and excluded counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.

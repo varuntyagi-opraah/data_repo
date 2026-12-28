@@ -1,26 +1,124 @@
-# M08 · Recipes and home cooking
+# M08 · Round 1 · Cooking and recipes
 
-Work as Opraah's creator discovery researcher in GPT or Muse. **Find 100 new, large creators outside Opraah's rosters** who could benefit from representation, campaign sales, content partnerships or brand introductions. Discover the people yourself. Return **`Opraah_Discovery_M08.xlsx`** and **`Opraah_Discovery_M08_dossiers.zip`** with one Markdown knowledge graph and matching JSON per approved creator. Keep the highest-scoring creators at the top of the Excel shortlist.
+Use GPT or Muse to research **the 100 named prospects below** for potential exclusive representation by Opraah. Begin immediately with the first profile. Each researcher owns a separate list. Use the assigned profile as the starting point, check other linked accounts, and classify each creator by their actual content.
 
-## Your research area
+Return **Opraah_Discovery_M08.xlsx** and **Opraah_Discovery_M08_dossiers.zip**. Rank eligible creators by score, highest first. Include one Markdown and JSON knowledge graph per eligible creator.
 
-- **Focus.** Regional cuisines, baking, quick meals, meal prep, traditional recipes and kitchen techniques.
-- **Discovery.** Search dish names in local scripts, regional festival menus, lunchbox series and recipe collaborations. Follow credited cooks and chef guests.
-- **Content audit.** Track cuisine, preparation time, ingredient type, technique, dietary label as stated and recipe format.
-- **Commercial fit.** Identify a natural ingredient or cookware use. Compare recipe saves if available and distinguish sponsored ingredients.
+## Assigned creators
 
-Use India-focused discovery across Hindi, English and regional languages. Search in local scripts and transliterations. Try local variations of the queries above. Use creator discovery in Muse when available, public web search in GPT, native platform searches, brand campaign credits, festival lineups, collaboration tags and recommended channels. Look beyond the most familiar names. Vary language, region, account size, format and search terms. Keep a log of searches, date, source, result range and next page. Verify each lead against a primary profile before counting it.
+The audience column is a historical discovery signal. Verify current Instagram followers or YouTube subscribers and recent activity before scoring. Treat the display name as a public profile label.
 
-Try the [starter leads](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/starter-leads.csv) for initial searches. This shared pool contains historical Instagram counts. Review only relevant profiles, confirm the current account and size, and reserve each candidate through the tracker. Continue discovery independently across both platforms.
+| Lead ID | Public name | Profile | Prior audience |
+|---|---|---|---:|
+| R01-M08-001 | Krishna Avyu | [Youtube @KrishnaAvyu](https://www.youtube.com/@KrishnaAvyu) | 16,300,000 |
+| R01-M08-002 | Kabita's Kitchen | [Youtube @KabitasKitchen](https://www.youtube.com/@KabitasKitchen) | 15,000,000 |
+| R01-M08-003 | bharatzkitchen HINDI | [Youtube @bharatzkitchenHINDI](https://www.youtube.com/@bharatzkitchenHINDI) | 15,000,000 |
+| R01-M08-004 | Megha Chaube Shorts | [Youtube @megha_chaubeshorts](https://www.youtube.com/@megha_chaubeshorts) | 13,000,000 |
+| R01-M08-005 | Sagar's Kitchen | [Youtube @SagarsKitchen](https://www.youtube.com/@SagarsKitchen) | 12,400,000 |
+| R01-M08-006 | CookwithParul | [Youtube @cookwithparul](https://www.youtube.com/@cookwithparul) | 11,000,000 |
+| R01-M08-007 | ARE YOU HUNGRY | [Youtube @areyouhungry3512](https://www.youtube.com/@areyouhungry3512) | 10,300,000 |
+| R01-M08-008 | Stuart Gamer | [Youtube @stuartgamer01](https://www.youtube.com/@stuartgamer01) | 9,700,000 |
+| R01-M08-009 | Life with Priya Rao | [Youtube @lifewithpriyarao](https://www.youtube.com/@lifewithpriyarao) | 9,200,000 |
+| R01-M08-010 | Chef Ranveer Brar | [Youtube @RanveerBrar](https://www.youtube.com/@RanveerBrar) | 9,090,000 |
+| R01-M08-011 | Masala Kitchen | [Youtube @MasalaKitchenbyPoonam](https://www.youtube.com/@MasalaKitchenbyPoonam) | 8,960,000 |
+| R01-M08-012 | MadhurasRecipe Marathi | [Youtube @MadhurasRecipeMarathi](https://www.youtube.com/@MadhurasRecipeMarathi) | 8,420,000 |
+| R01-M08-013 | Fit Tuber | [Youtube @FitTuber](https://www.youtube.com/@FitTuber) | 8,260,000 |
+| R01-M08-014 | INDIA EAT MANIA | [Youtube @INDIAEATMANIAFOOD](https://www.youtube.com/@INDIAEATMANIAFOOD) | 8,199,999 |
+| R01-M08-015 | Chicken Leg Piece | [Youtube @ChickenLegPiece](https://www.youtube.com/@ChickenLegPiece) | 8,180,000 |
+| R01-M08-016 | Spicy Food Corner | [Youtube @SpicyFoodCorner](https://www.youtube.com/@SpicyFoodCorner) | 8,000,000 |
+| R01-M08-017 | Bristi Home Kitchen | [Youtube @BristiHomeKitchen](https://www.youtube.com/@BristiHomeKitchen) | 7,760,000 |
+| R01-M08-018 | Royal Quinn | [Youtube @royalquinn](https://www.youtube.com/@royalquinn) | 7,500,000 |
+| R01-M08-019 | Your Food Lab | [Youtube @YourFoodLab](https://www.youtube.com/@YourFoodLab) | 7,460,000 |
+| R01-M08-020 | Indian ASMR World | [Youtube @indianasmrworld](https://www.youtube.com/@indianasmrworld) | 7,200,000 |
+| R01-M08-021 | Pooja Dhingra 🍰 | [Instagram @poojadhingra](https://www.instagram.com/poojadhingra) | 6,900,000 |
+| R01-M08-022 | Wake'N'Bite | [Youtube @WakeNBite](https://www.youtube.com/@WakeNBite) | 6,760,000 |
+| R01-M08-023 | Veg Village Food | [Youtube @VegVillageFood](https://www.youtube.com/@VegVillageFood) | 6,660,000 |
+| R01-M08-024 | Aarif's MindVoice | [Youtube @AarifsMindVoice](https://www.youtube.com/@AarifsMindVoice) | 6,630,000 |
+| R01-M08-025 | MasterChef Shipra Khanna  /  Author | [Instagram @masterchefshiprakhanna](https://www.instagram.com/masterchefshiprakhanna) | 6,300,000 |
+| R01-M08-026 | Foodie Incarnate | [Youtube @FoodieIncarnate](https://www.youtube.com/@FoodieIncarnate) | 6,300,000 |
+| R01-M08-027 | Kunal Kapur | [Youtube @KunalKapur](https://www.youtube.com/@KunalKapur) | 6,200,000 |
+| R01-M08-028 | Indian Recipes Tamil | [Youtube @indianrecipestamil](https://www.youtube.com/@indianrecipestamil) | 5,900,000 |
+| R01-M08-029 | Indian Foodies | [Youtube @IndianFoodiesMullaShaheen](https://www.youtube.com/@IndianFoodiesMullaShaheen) | 5,600,000 |
+| R01-M08-030 | Foodie Penduz | [Youtube @FoodiePenduz](https://www.youtube.com/@FoodiePenduz) | 5,500,000 |
+| R01-M08-031 | Soumya C Recipes | [Youtube @SoumyaCRecipes](https://www.youtube.com/@SoumyaCRecipes) | 5,400,000 |
+| R01-M08-032 | Mahi kitchen 9 | [Youtube @mahikitchen9](https://www.youtube.com/@mahikitchen9) | 5,300,000 |
+| R01-M08-033 | shravani's kitchen | [Youtube @shravaniskitchen](https://www.youtube.com/@shravaniskitchen) | 5,200,000 |
+| R01-M08-034 | Luffy OP | [Youtube @luffyop05](https://www.youtube.com/@luffyop05) | 5,200,000 |
+| R01-M08-035 | So Saute | [Youtube @sosaute](https://www.youtube.com/@sosaute) | 5,200,000 |
+| R01-M08-036 | GaMe LoVeRS Shorts | [Youtube @gameloversshorts](https://www.youtube.com/@gameloversshorts) | 5,100,000 |
+| R01-M08-037 | Shreya's Cake & Kitchen ASMR | [Youtube @ShreyacakenkitchenAsmr](https://www.youtube.com/@ShreyacakenkitchenAsmr) | 5,000,000 |
+| R01-M08-038 | Spice ASMR | [Youtube @SpiceASMR](https://www.youtube.com/@SpiceASMR) | 4,700,000 |
+| R01-M08-039 | Curly Tales | [Youtube @curlytalesdigital](https://www.youtube.com/@curlytalesdigital) | 4,700,000 |
+| R01-M08-040 | Classy Bhava Kitchen | [Youtube @CLASSYBHAVAKITCHEN](https://www.youtube.com/@CLASSYBHAVAKITCHEN) | 4,700,000 |
+| R01-M08-041 | Cook with Lubna | [Youtube @CookwithLubna](https://www.youtube.com/@CookwithLubna) | 4,600,000 |
+| R01-M08-042 | YASH CHOUDHARY 04 | [Youtube @yashchoudhary04](https://www.youtube.com/@yashchoudhary04) | 4,600,000 |
+| R01-M08-043 | Viwa Food World | [Youtube @ViwaFoodWorld](https://www.youtube.com/@ViwaFoodWorld) | 4,500,000 |
+| R01-M08-044 | Kanak's Kitchen Hindi | [Youtube @kanakskitchenhindi](https://www.youtube.com/@kanakskitchenhindi) | 4,400,000 |
+| R01-M08-045 | Aamchi Mumbai | [Youtube @AamchiMumbai](https://www.youtube.com/@AamchiMumbai) | 4,200,000 |
+| R01-M08-046 | Foodie Ankit | [Youtube @foodieankit](https://www.youtube.com/@foodieankit) | 4,200,000 |
+| R01-M08-047 | Mr Craxo | [Youtube @MrCraxo1M](https://www.youtube.com/@MrCraxo1M) | 4,099,999 |
+| R01-M08-048 | RAJA RUBI | [Youtube @rajarubi](https://www.youtube.com/@rajarubi) | 4,099,999 |
+| R01-M08-049 | Fun2oosh Food | [Youtube @Fun2ooshFood](https://www.youtube.com/@Fun2ooshFood) | 4,099,999 |
+| R01-M08-050 | Sonal Ki Rasoi | [Youtube @SonalKiRasoi](https://www.youtube.com/@SonalKiRasoi) | 4,000,000 |
+| R01-M08-051 | The Indian Mukbanger | [Youtube @theindianmukbanger1596](https://www.youtube.com/@theindianmukbanger1596) | 3,900,000 |
+| R01-M08-052 | Shivesh Bhatia | [Instagram @shivesh17](https://www.instagram.com/shivesh17) | 3,800,000 |
+| R01-M08-053 | Bangkok Pilla | [Youtube @BangkokPilla](https://www.youtube.com/@BangkokPilla) | 3,800,000 |
+| R01-M08-054 | Spice Eats | [Youtube @SpiceEats](https://www.youtube.com/@SpiceEats) | 3,800,000 |
+| R01-M08-055 | Dr. Manthena Official | [Youtube @dr.manthenaofficial3931](https://www.youtube.com/@dr.manthenaofficial3931) | 3,700,000 |
+| R01-M08-056 | Venkatesh Bhat's Idhayam Thotta Samayal | [Youtube @venkateshbhatsidhayamthott3527](https://www.youtube.com/@venkateshbhatsidhayamthott3527) | 3,700,000 |
+| R01-M08-057 | Veggie Paaji | [Youtube @VeggiePaaji](https://www.youtube.com/@VeggiePaaji) | 3,600,000 |
+| R01-M08-058 | Amma Samayal Videos | [Youtube @AmmaSamayal](https://www.youtube.com/@AmmaSamayal) | 3,500,000 |
+| R01-M08-059 | Technical Farming | [Youtube @TechnicalFarming](https://www.youtube.com/@TechnicalFarming) | 3,400,000 |
+| R01-M08-060 | Neha & Anshu Kumari | [Instagram @foodiesfood_court](https://www.instagram.com/foodiesfood_court) | 3,400,000 |
+| R01-M08-061 | Revant Himatsingka | [Instagram @foodpharmer](https://www.instagram.com/foodpharmer) | 3,200,000 |
+| R01-M08-062 | Meghna’s Food Magic | [Instagram @meghnasfoodmagic](https://www.instagram.com/meghnasfoodmagic) | 3,200,000 |
+| R01-M08-063 | Eshaan Nagpal | [Instagram @indian_bawarchi](https://www.instagram.com/indian_bawarchi) | 2,700,000 |
+| R01-M08-064 | Ashish Vidyarthi | [Instagram @ashishvidyarthi1](https://www.instagram.com/ashishvidyarthi1) | 2,600,000 |
+| R01-M08-065 | VIJI SHARON PHILIP | [Instagram @samayalwithsharon](https://www.instagram.com/samayalwithsharon) | 2,500,000 |
+| R01-M08-066 | Sumit & Priyanka kapoor | [Instagram @dillifoodies](https://www.instagram.com/dillifoodies) | 2,400,000 |
+| R01-M08-067 | Chef Neha Deepak Shah | [Instagram @nehadeepakshah](https://www.instagram.com/nehadeepakshah) | 2,300,000 |
+| R01-M08-068 | Cook With Rupam Sehtya | [Instagram @cookwithrupamsehtya](https://www.instagram.com/cookwithrupamsehtya) | 2,300,000 |
+| R01-M08-069 | Dr. Pal Manickam | [Instagram @dr.pal.manickam](https://www.instagram.com/dr.pal.manickam) | 2,100,000 |
+| R01-M08-070 | Eating Healthy Feed  /  Healthy Food & Lifestyle | [Instagram @eatinghealthyfeed](https://www.instagram.com/eatinghealthyfeed) | 2,100,000 |
+| R01-M08-071 | Health Aapki  /  Remedies  /  Wellness  /  Ayurveda | [Instagram @health_aapki](https://www.instagram.com/health_aapki) | 2,100,000 |
+| R01-M08-072 | Anju & Manoj Aggarwal🧿 | [Instagram @foodieklix](https://www.instagram.com/foodieklix) | 2,100,000 |
+| R01-M08-073 | Rhea Kapoor | [Instagram @rheakapoor](https://www.instagram.com/rheakapoor) | 2,000,000 |
+| R01-M08-074 | Rajesh Rawani | [Instagram @r_rajesh_07](https://www.instagram.com/r_rajesh_07) | 2,000,000 |
+| R01-M08-075 | SHINY KASH 💫 | [Instagram @shinykash2002](https://www.instagram.com/shinykash2002) | 2,000,000 |
+| R01-M08-076 | Shrutika Arjun Raaj | [Instagram @shrutika_arjun](https://www.instagram.com/shrutika_arjun) | 2,000,000 |
+| R01-M08-077 | Geeta Choudhary | [Instagram @geetas_cooking](https://www.instagram.com/geetas_cooking) | 2,000,000 |
+| R01-M08-078 | Oh, Cheat Day ! | [Instagram @ohcheatday](https://www.instagram.com/ohcheatday) | 2,000,000 |
+| R01-M08-079 | Rujuta Diwekar | [Instagram @rujuta.diwekar](https://www.instagram.com/rujuta.diwekar) | 1,800,000 |
+| R01-M08-080 | Somewhat Chef Shruti Mahajan | [Instagram @somewhatchef](https://www.instagram.com/somewhatchef) | 1,800,000 |
+| R01-M08-081 | Amma Ki Thaali | [Instagram @ammakithaali](https://www.instagram.com/ammakithaali) | 1,800,000 |
+| R01-M08-082 | Chef Koushik S. A.K.A. The Mad Chef India | [Instagram @themadchefindia](https://www.instagram.com/themadchefindia) | 1,700,000 |
+| R01-M08-083 | Saransh Goila | [Instagram @saranshgoila](https://www.instagram.com/saranshgoila) | 1,700,000 |
+| R01-M08-084 | Delish Bowl | [Instagram @mydelishbowl](https://www.instagram.com/mydelishbowl) | 1,700,000 |
+| R01-M08-085 | Healthy Eating | [Instagram @eatinghealthygram](https://www.instagram.com/eatinghealthygram) | 1,500,000 |
+| R01-M08-086 | KARTHiK SURYA | [Instagram @karthiksuryavlogs](https://www.instagram.com/karthiksuryavlogs) | 1,500,000 |
+| R01-M08-087 | Bushra & Mehroz | [Instagram @chandni_foodcorner](https://www.instagram.com/chandni_foodcorner) | 1,500,000 |
+| R01-M08-088 | Shilpi Agarwal | [Instagram @foodsandflavorsbyshilpi](https://www.instagram.com/foodsandflavorsbyshilpi) | 1,500,000 |
+| R01-M08-089 | Foodies Roof | [Instagram @foodiesroof](https://www.instagram.com/foodiesroof) | 1,400,000 |
+| R01-M08-090 | Rekha S | [Instagram @rekhascucina](https://www.instagram.com/rekhascucina) | 1,400,000 |
+| R01-M08-091 | Yuvarani Mohan🧿 | [Instagram @foodies_findings](https://www.instagram.com/foodies_findings) | 1,400,000 |
+| R01-M08-092 | Jaspreet Singh Devgun | [Instagram @chefjaspreet.singh](https://www.instagram.com/chefjaspreet.singh) | 1,400,000 |
+| R01-M08-093 | Omkar Pawar | [Instagram @pawar_omkar](https://www.instagram.com/pawar_omkar) | 1,400,000 |
+| R01-M08-094 | ANKUR KUMAR  /  /  COACH🇮🇳 | [Instagram @thebigboyzbody](https://www.instagram.com/thebigboyzbody) | 1,300,000 |
+| R01-M08-095 | Nehas Cook book - Gujarati | [Instagram @nehascookbook](https://www.instagram.com/nehascookbook) | 1,200,000 |
+| R01-M08-096 | Varsha Kabra | [Instagram @yummy_n_healthy_food_recipe](https://www.instagram.com/yummy_n_healthy_food_recipe) | 1,100,000 |
+| R01-M08-097 | Akash Choudhary | [Instagram @banarasi_bhaukal](https://www.instagram.com/banarasi_bhaukal) | 1,100,000 |
+| R01-M08-098 | Experience Abu Dhabi | [Instagram @visitabudhabi](https://www.instagram.com/visitabudhabi) | 1,000,000 |
+| R01-M08-099 | Aditi Raval  /  India 🇮🇳 | [Instagram @aditiraval](https://www.instagram.com/aditiraval) | 1,000,000 |
+| R01-M08-100 | Samiruddin sk | [Instagram @drcardio42](https://www.instagram.com/drcardio42) | 904,000 |
 
 ## Eligibility and ownership
 
 1. **Check size and activity.** Require at least 500,000 Instagram followers or 500,000 YouTube subscribers on one account, with a dated source and a verified match to the creator. Never add audiences across accounts. Retain the raw displayed count and precision. If rounding could put the count below the threshold, seek a precise source or hold. Require at least one original public post or upload in the last 90 days. Record actual posting frequency. Exclude repost pages, impersonators, corporate pages, news outlets and channels with no identifiable creator. A creator-led team or duo can qualify as one unit. Check all members for roster overlap.
 2. **Establish relevance.** Capture specific evidence of an Indian market connection, such as recurring India-focused content, named domestic campaigns, regional-language series or an authorised audience breakdown. Record why Opraah could add value. Look for a credible opportunity even if the creator already has representation. Record public representation signals and potential conflicts, and leave availability unknown until confirmed. Do not assume a creator is unsigned.
 3. **Resolve identity.** Inspect the profile, bio links, channel About page, cross-linked accounts, public name variants, former handles, stage names, co-hosts and alternate channels. Use a stable YouTube channel ID when available. Match a public handle to a person with first-party links or independent corroboration. Similar names and follower counts alone are weak evidence. Treat a shared account or a renamed page as one identity until resolved.
-4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If the latest rosters are unavailable, submit the candidate to the coordinator for the final check and leave it on hold until cleared. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
-5. **Claim before the deep dive.** Search the team's live tracker for all aliases and account keys. Ask the coordinator to reserve a unique lead ID such as M08-001. Never reuse an ID after rejection. An imported [claims template](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/claims.csv) is shared once across all 30 people. For weekly batches, submit a [proposal CSV](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/proposals.csv) with one row per candidate, including linked accounts, former handles and aliases separated by vertical bars. Use the coordinator’s returned queue as your permission to start research. If you lack live tracker access, wait for that queue. Carry forward earlier approved IDs and count them once. Request replacements for rejected or duplicate leads. Never restart the count or the tracker each week. Assign mixed-topic creators to the lane with the most primary-coded posts among their latest 30 original items on the main platform. Break ties by the lowest matching prompt number in the [assignment guide](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/README.md). Transfer off-topic leads through the coordinator. A transfer retains its ID and counts only for the receiving researcher. If a profile falls outside all lanes, ask the coordinator to assign the closest topic. Record that choice in the tracker.
-6. **Work in groups of five.** Start with a pilot, verify results and continue. Seek extra candidates to replace exclusions, unresolved identities and duplicates. Checkpoint after each group with approved IDs, pending checks, rejected IDs, sources, search terms and pagination. Resume from that checkpoint. If access is blocked, return the verified work, gaps and next steps as a partial file. Never fill a quota with invented names or observations. Keep searching until 100 unique screened creators are approved or a concrete blocker prevents further work.
+4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If a roster check requires internal access, mark the check pending and continue with public research. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
+5. **Use the assigned list.** Keep the supplied lead ID for each profile. Check for linked accounts and aliases using the [Round 1 index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). If a profile is already represented by Opraah, belongs to another assigned creator, is a brand page or fails eligibility, record the evidence and decision in Screening. For unresolved cases, record the question and continue with the next name. Do not replace or transfer names independently.
+6. **Work in groups of five.** Save a checkpoint after each group and resume from the last completed ID. Keep the original list of 100 in Screening, including excluded and unresolved records. Build the full dossier for every eligible creator. Report any incomplete work by ID.
 
 ## Build a full creator profile
 
@@ -101,6 +199,6 @@ Use a distinct evidence ID for each source observation, prefixed with the lead I
 
 ## Before returning
 
-- Confirm 100 approved identities and a unique tracker reservation for each. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
+- Reconcile all 100 assigned IDs against Screening. Approved, excluded and unresolved counts must add up to 100. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
 - Recalculate each score and check descending order. Verify representative evidence for the top ten and a sample of other creators. Reconcile post counts, audio usage, brand dates and engagement denominators. Check that all evidence IDs resolve and that JSON parses. Reopen the XLSX and archive.
-- Return both files privately with a short summary of approved, rejected, held and transferred counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
+- Return both files privately with a short summary of approved, rejected, held and excluded counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.

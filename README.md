@@ -2,9 +2,9 @@
 
 ## Discover new creators with GPT or Muse
 
-Start with the [30 discovery prompts](muse-research/README.md). Each researcher finds **100 new creators outside Opraah’s existing rosters**. The team targets 3,000 distinct prospects across India. Each prompt covers a different content area and asks for a ranked Excel shortlist plus a Markdown and JSON knowledge graph for each creator.
+The [30 discovery prompts](muse-research/README.md) each contain 100 named Indian creator prospects for potential exclusive representation. Give one prompt to each researcher so all 30 can work in parallel. Each returns a ranked Excel shortlist and Markdown and JSON dossiers for eligible creators.
 
-Use the [starter leads](muse-research/starter-leads.csv) for initial searches and the [account screening index](muse-research/screening-accounts.csv) with the latest internal rosters to check eligibility. Use the [weekly reservation workflow](muse-research/README.md#weekly-reservations-with-python) or one shared claims sheet to keep ownership across weeks. Count verified, approved identities once across all batches.
+The [Round 1 index](muse-research/round-01.csv) identifies all 3,000 assignments. Use the [account screening index](muse-research/screening-accounts.csv) and current internal rosters to verify identities and eligibility.
 
 The existing dossiers illustrate the profile depth, including career history, public background, content audits, highlights, brand work and dated sources. The data collections below support identity checks and give researchers examples of how to document evidence.
 

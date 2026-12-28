@@ -1,26 +1,124 @@
-# M11 · Fitness and sports training
+# M11 · Round 1 · Fitness and wellness
 
-Work as Opraah's creator discovery researcher in GPT or Muse. **Find 100 new, large creators outside Opraah's rosters** who could benefit from representation, campaign sales, content partnerships or brand introductions. Discover the people yourself. Return **`Opraah_Discovery_M11.xlsx`** and **`Opraah_Discovery_M11_dossiers.zip`** with one Markdown knowledge graph and matching JSON per approved creator. Keep the highest-scoring creators at the top of the Excel shortlist.
+Use GPT or Muse to research **the 100 named prospects below** for potential exclusive representation by Opraah. Begin immediately with the first profile. Each researcher owns a separate list. Use the assigned profile as the starting point, check other linked accounts, and classify each creator by their actual content.
 
-## Your research area
+Return **Opraah_Discovery_M11.xlsx** and **Opraah_Discovery_M11_dossiers.zip**. Rank eligible creators by score, highest first. Include one Markdown and JSON knowledge graph per eligible creator.
 
-- **Focus.** Gym instruction, running, yoga, strength training, mobility, sports coaching and nutrition routines.
-- **Discovery.** Find public race collaborations, training series, fitness challenges and coach-led tutorials. Search “home workout India”, “5K training” and “strength progression”.
-- **Content audit.** Record discipline, skill level, workout length, equipment, instruction style and creator-stated expertise.
-- **Commercial fit.** Check evidence for results and supplement claims. Identify a repeat training format suitable for a product demonstration.
+## Assigned creators
 
-Use India-focused discovery across Hindi, English and regional languages. Search in local scripts and transliterations. Try local variations of the queries above. Use creator discovery in Muse when available, public web search in GPT, native platform searches, brand campaign credits, festival lineups, collaboration tags and recommended channels. Look beyond the most familiar names. Vary language, region, account size, format and search terms. Keep a log of searches, date, source, result range and next page. Verify each lead against a primary profile before counting it.
+The audience column is a historical discovery signal. Verify current Instagram followers or YouTube subscribers and recent activity before scoring. Treat the display name as a public profile label.
 
-Try the [starter leads](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/starter-leads.csv) for initial searches. This shared pool contains historical Instagram counts. Review only relevant profiles, confirm the current account and size, and reserve each candidate through the tracker. Continue discovery independently across both platforms.
+| Lead ID | Public name | Profile | Prior audience |
+|---|---|---|---:|
+| R01-M11-001 | Shilpa Shetty Kundra | [Instagram @theshilpashetty](https://www.instagram.com/theshilpashetty) | 34,000,000 |
+| R01-M11-002 | Surya Kumar Yadav (SKY) | [Instagram @surya_14kumar](https://www.instagram.com/surya_14kumar) | 20,000,000 |
+| R01-M11-003 | Upasana Kamineni Konidela | [Instagram @upasanakaminenikonidela](https://www.instagram.com/upasanakaminenikonidela) | 12,000,000 |
+| R01-M11-004 | Hakim Suleman Khan | [Youtube @atiyaherbs](https://www.youtube.com/@atiyaherbs) | 8,630,000 |
+| R01-M11-005 | Dr. Harish Grover | [Youtube @HarishGroverchiropractor](https://www.youtube.com/@HarishGroverchiropractor) | 8,189,999 |
+| R01-M11-006 | SHADAN FAROOQUI | [Instagram @saddu07dz](https://www.instagram.com/saddu07dz) | 6,600,000 |
+| R01-M11-007 | Dr Neha Mehta | [Youtube @DrNehaMehta](https://www.youtube.com/@DrNehaMehta) | 6,370,000 |
+| R01-M11-008 | Esha Mehra Hacks & Tips | [Youtube @eshamehratips](https://www.youtube.com/@eshamehratips) | 5,700,000 |
+| R01-M11-009 | Arif Shaikh | [Instagram @arifprince7](https://www.instagram.com/arifprince7) | 5,500,000 |
+| R01-M11-010 | Mister Proton | [Youtube @MisterProton](https://www.youtube.com/@MisterProton) | 4,800,000 |
+| R01-M11-011 | SHAMITA SHETTY | [Instagram @shamitashetty_official](https://www.instagram.com/shamitashetty_official) | 4,700,000 |
+| R01-M11-012 | Juned Fitness | [Youtube @junedfitness](https://www.youtube.com/@junedfitness) | 4,500,000 |
+| R01-M11-013 | Dr Sonia Mann | [Instagram @soniamann01](https://www.instagram.com/soniamann01) | 3,800,000 |
+| R01-M11-014 | SumanTV Health | [Youtube @SumanTVHealth](https://www.youtube.com/@SumanTVHealth) | 3,500,000 |
+| R01-M11-015 | Umang Katyal Lifestyle | [Youtube @umangkatyalvlogs](https://www.youtube.com/@umangkatyalvlogs) | 3,400,000 |
+| R01-M11-016 | 🇮🇳DHARMENDRA RAJBHAR 1 | [Youtube @RajbharVeer](https://www.youtube.com/@RajbharVeer) | 3,400,000 |
+| R01-M11-017 | Dharm Gyan | [Youtube @DharmGyan](https://www.youtube.com/@DharmGyan) | 3,200,000 |
+| R01-M11-018 | Life Care | [Youtube @LifeCareChannel](https://www.youtube.com/@LifeCareChannel) | 3,200,000 |
+| R01-M11-019 | Himanshu Bhatt | [Youtube @HimanshuBhatt](https://www.youtube.com/@HimanshuBhatt) | 3,100,000 |
+| R01-M11-020 | Dr. Shikha Singh | [Youtube @DrShikhaSingh](https://www.youtube.com/@DrShikhaSingh) | 3,000,000 |
+| R01-M11-021 | Saurabh Bothra | [Youtube @saurabhbothra](https://www.youtube.com/@saurabhbothra) | 3,000,000 |
+| R01-M11-022 | ᴀʀᴊᴜ ᴠᴇʀᴍᴀ | [Instagram @khushi_verma__53](https://www.instagram.com/khushi_verma__53) | 3,000,000 |
+| R01-M11-023 | Sheru Aangrish | [Instagram @sheruaangrishofficial](https://www.instagram.com/sheruaangrishofficial) | 3,000,000 |
+| R01-M11-024 | Healthy zone | [Youtube @Healthy_zone](https://www.youtube.com/@Healthy_zone) | 2,900,000 |
+| R01-M11-025 | Divvya Dhawan | [Youtube @DivvyaDhawan](https://www.youtube.com/@DivvyaDhawan) | 2,900,000 |
+| R01-M11-026 | Dr Santhosh Jacob MBBS,DNB,MCh,DABRM,PhD | [Instagram @drsanthoshjacob](https://www.instagram.com/drsanthoshjacob) | 2,700,000 |
+| R01-M11-027 | Dr.Priyanka Yadav | [Youtube @DrPriyankaYadav](https://www.youtube.com/@DrPriyankaYadav) | 2,700,000 |
+| R01-M11-028 | Dr Neeraj Pahlajani | [Youtube @DrNeerajPahlajani](https://www.youtube.com/@DrNeerajPahlajani) | 2,700,000 |
+| R01-M11-029 | Jeet Selal (Himalayan Stallion) | [Instagram @jeet_selal](https://www.instagram.com/jeet_selal) | 2,700,000 |
+| R01-M11-030 | Saket Gokhale | [Instagram @saketgokhale](https://www.instagram.com/saketgokhale) | 2,700,000 |
+| R01-M11-031 | Sriya Reddy | [Instagram @sriya_reddy](https://www.instagram.com/sriya_reddy) | 2,700,000 |
+| R01-M11-032 | Gulfishan Gour | [Youtube @gulfishan_gour.5](https://www.youtube.com/@gulfishan_gour.5) | 2,700,000 |
+| R01-M11-033 | Nazir Shaikh | [Youtube @Naziralishaikh786](https://www.youtube.com/@Naziralishaikh786) | 2,700,000 |
+| R01-M11-034 | Dr Varun Chiropractor | [Youtube @drvarunduggal3301](https://www.youtube.com/@drvarunduggal3301) | 2,600,000 |
+| R01-M11-035 | English Speaking | [Instagram @english.initiative.hub](https://www.instagram.com/english.initiative.hub) | 2,600,000 |
+| R01-M11-036 | Nityanandam Shree | [Youtube @NityanandamShree](https://www.youtube.com/@NityanandamShree) | 2,500,000 |
+| R01-M11-037 | Dr. Imran Khan | [Youtube @DrImranKhan](https://www.youtube.com/@DrImranKhan) | 2,500,000 |
+| R01-M11-038 | Dr Vijayant Govinda Gupta | [Youtube @Drvijayantgovinda](https://www.youtube.com/@Drvijayantgovinda) | 2,500,000 |
+| R01-M11-039 | Zeel Patel | [Instagram @thecyberzeel](https://www.instagram.com/thecyberzeel) | 2,500,000 |
+| R01-M11-040 | ESHA DHARMENDRA DEOL | [Instagram @imeshadeol](https://www.instagram.com/imeshadeol) | 2,500,000 |
+| R01-M11-041 | Dr Supriya Puranik IVF, Pune | [Youtube @DrSupriyaPuranikIVF](https://www.youtube.com/@DrSupriyaPuranikIVF) | 2,400,000 |
+| R01-M11-042 | Samay Kataria fitness | [Youtube @samaykatariafitness8907](https://www.youtube.com/@samaykatariafitness8907) | 2,400,000 |
+| R01-M11-043 | Dr Shalini Mohan's Treatment | [Youtube @RecipeWithShaliniMohan](https://www.youtube.com/@RecipeWithShaliniMohan) | 2,300,000 |
+| R01-M11-044 | ABHINAV MAHAJAN | [Youtube @ABHINAVMAHAJAN](https://www.youtube.com/@ABHINAVMAHAJAN) | 2,300,000 |
+| R01-M11-045 | Fit Minds | [Youtube @FitMindsvlogs](https://www.youtube.com/@FitMindsvlogs) | 2,300,000 |
+| R01-M11-046 | wearecult | [Youtube @cult.official](https://www.youtube.com/@cult.official) | 2,300,000 |
+| R01-M11-047 | Desi Nuskhe | [Youtube @desinuskhe3597](https://www.youtube.com/@desinuskhe3597) | 2,300,000 |
+| R01-M11-048 | Sehat Rahat | [Youtube @sehatrahat](https://www.youtube.com/@sehatrahat) | 2,300,000 |
+| R01-M11-049 | Fit Bharat | [Youtube @coachshivangidesai](https://www.youtube.com/@coachshivangidesai) | 2,200,000 |
+| R01-M11-050 | Manasi Naik | [Instagram @manasinaik0302](https://www.instagram.com/manasinaik0302) | 2,200,000 |
+| R01-M11-051 | Indian Medical Lecture💉 | [Youtube @IndianMedicalLecture](https://www.youtube.com/@IndianMedicalLecture) | 2,200,000 |
+| R01-M11-052 | माझे आरोग्य - Maze arogya | [Youtube @mazearogya](https://www.youtube.com/@mazearogya) | 2,200,000 |
+| R01-M11-053 | Fit Tak | [Youtube @fittak](https://www.youtube.com/@fittak) | 2,100,000 |
+| R01-M11-054 | Dr Bhushan Research Lab | [Youtube @DrBhushanResearchLab](https://www.youtube.com/@DrBhushanResearchLab) | 2,100,000 |
+| R01-M11-055 | Vikramjeet Virk ਵਿਕਰਮਜੀਤ ਵਿਰਕ | [Instagram @vikramjeetvirk](https://www.instagram.com/vikramjeetvirk) | 2,100,000 |
+| R01-M11-056 | Eye7 Chaudhary Eye Centre | [Youtube @Eye7ChaudharyEyeCentre-Delhi](https://www.youtube.com/@Eye7ChaudharyEyeCentre-Delhi) | 2,100,000 |
+| R01-M11-057 | Health City | [Youtube @sumanhealthcity](https://www.youtube.com/@sumanhealthcity) | 2,000,000 |
+| R01-M11-058 | Damini | [Instagram @yoga_mini13](https://www.instagram.com/yoga_mini13) | 2,000,000 |
+| R01-M11-059 | BENGAL FUSION | [Youtube @BENGALFUSION](https://www.youtube.com/@BENGALFUSION) | 2,000,000 |
+| R01-M11-060 | Sara Ganesh Pandy | [Youtube @SaraGaneshPandy](https://www.youtube.com/@SaraGaneshPandy) | 2,000,000 |
+| R01-M11-061 | Ram Avatar Sharma Neurotherapy,Chiropractic Expert | [Youtube @RamAvatarSharma](https://www.youtube.com/@RamAvatarSharma) | 2,000,000 |
+| R01-M11-062 | Karate and Fitness Tutorial | [Youtube @Karatefitnesstutorial](https://www.youtube.com/@Karatefitnesstutorial) | 1,900,000 |
+| R01-M11-063 | Ryan Fernando | [Instagram @ryan_nutrition_coach](https://www.instagram.com/ryan_nutrition_coach) | 1,900,000 |
+| R01-M11-064 | Ayurveda for Everyone | [Youtube @AyurvedaforEveryoneOfficial](https://www.youtube.com/@AyurvedaforEveryoneOfficial) | 1,900,000 |
+| R01-M11-065 | Sukoon physical therapy | [Youtube @Sukoonphysicaltherapy](https://www.youtube.com/@Sukoonphysicaltherapy) | 1,900,000 |
+| R01-M11-066 | Money Trigger | [Youtube @moneytriggertamil](https://www.youtube.com/@moneytriggertamil) | 1,900,000 |
+| R01-M11-067 | Durga kataria | [Youtube @durgakataria694](https://www.youtube.com/@durgakataria694) | 1,800,000 |
+| R01-M11-068 | SAT KARTAR | [Youtube @skinrange](https://www.youtube.com/@skinrange) | 1,800,000 |
+| R01-M11-069 | Cine Life | [Youtube @cinelifetv](https://www.youtube.com/@cinelifetv) | 1,800,000 |
+| R01-M11-070 | Genesis Yoga | [Youtube @GenesisYoga](https://www.youtube.com/@GenesisYoga) | 1,700,000 |
+| R01-M11-071 | Let's Nurture Our Minds | [Youtube @LetsNurtureOurMinds](https://www.youtube.com/@LetsNurtureOurMinds) | 1,700,000 |
+| R01-M11-072 | Yoga Station | [Youtube @YogaStationHindi](https://www.youtube.com/@YogaStationHindi) | 1,700,000 |
+| R01-M11-073 | Dr Harish Grover  / Chiropractor | [Instagram @drharishgroverchiropractor](https://www.instagram.com/drharishgroverchiropractor) | 1,700,000 |
+| R01-M11-074 | Amit health & Fitness | [Youtube @amithealthfitness](https://www.youtube.com/@amithealthfitness) | 1,700,000 |
+| R01-M11-075 | Leeza Mangaldas | [Youtube @Leezamangaldas1](https://www.youtube.com/@Leezamangaldas1) | 1,700,000 |
+| R01-M11-076 | Ram Verma | [Youtube @ramvermanlp](https://www.youtube.com/@ramvermanlp) | 1,700,000 |
+| R01-M11-077 | RD Fitness Unlimited | [Youtube @rdfitnessunlimited](https://www.youtube.com/@rdfitnessunlimited) | 1,600,000 |
+| R01-M11-078 | ZUMBA Fitness With Unique Beats | [Youtube @zumbafitnesswithuniquebeat1024](https://www.youtube.com/@zumbafitnesswithuniquebeat1024) | 1,600,000 |
+| R01-M11-079 | Kartik Rathi | [Instagram @kartik_rathi_rathi](https://www.instagram.com/kartik_rathi_rathi) | 1,600,000 |
+| R01-M11-080 | Hi it's Melvin | [Youtube @hiitsmelvin3710](https://www.youtube.com/@hiitsmelvin3710) | 1,600,000 |
+| R01-M11-081 | Yog Journey | [Youtube @YogJourney](https://www.youtube.com/@YogJourney) | 1,600,000 |
+| R01-M11-082 | Neurotherapy With Acharya Ram Gopal Dixit | [Youtube @ramgopaldixit](https://www.youtube.com/@ramgopaldixit) | 1,600,000 |
+| R01-M11-083 | Sanatan Hatha Yoga | [Youtube @sanatanhathayoga](https://www.youtube.com/@sanatanhathayoga) | 1,500,000 |
+| R01-M11-084 | Peepal Baba | [Instagram @peepalbaba](https://www.instagram.com/peepalbaba) | 1,500,000 |
+| R01-M11-085 | SK Shorts | [Youtube @SKSHORT_VIDEOS](https://www.youtube.com/@SKSHORT_VIDEOS) | 1,300,000 |
+| R01-M11-086 | Royal Shakti Fitness | [Youtube @royalshaktifitness4156](https://www.youtube.com/@royalshaktifitness4156) | 1,300,000 |
+| R01-M11-087 | Dr. Kiran Bedi | [Instagram @kiranbediofficial](https://www.instagram.com/kiranbediofficial) | 1,200,000 |
+| R01-M11-088 | Dr. santosh medical awareness campaign | [Youtube @drsantoshmedicalawareness](https://www.youtube.com/@drsantoshmedicalawareness) | 1,100,000 |
+| R01-M11-089 | Dr Mitali  /  Obstetrician & Gynaecologist | [Instagram @dr.uterus](https://www.instagram.com/dr.uterus) | 1,100,000 |
+| R01-M11-090 | Gaurav Jha Fitness | [Youtube @gauravjhafitness](https://www.youtube.com/@gauravjhafitness) | 1,100,000 |
+| R01-M11-091 | Prataykash Bhardwaj | [Instagram @shreeslimming](https://www.instagram.com/shreeslimming) | 1,000,000 |
+| R01-M11-092 | Dr. Vegaas Singh | [Instagram @vegaas.23](https://www.instagram.com/vegaas.23) | 1,000,000 |
+| R01-M11-093 | Rashmi Rai !Mom!Fitness!Travel | [Instagram @rashmiraiofficial](https://www.instagram.com/rashmiraiofficial) | 1,000,000 |
+| R01-M11-094 | Parwej Fitness 78 | [Youtube @ParwejFitness78](https://www.youtube.com/@ParwejFitness78) | 1,000,000 |
+| R01-M11-095 | Fitness Master Deepak | [Youtube @FitnessMasterDeepak](https://www.youtube.com/@FitnessMasterDeepak) | 976,000 |
+| R01-M11-096 | Patwari Fitness | [Youtube @PatwariFitness](https://www.youtube.com/@PatwariFitness) | 962,000 |
+| R01-M11-097 | Fitness anurag | [Youtube @fitnessanurag3009](https://www.youtube.com/@fitnessanurag3009) | 886,000 |
+| R01-M11-098 | Rohit Soniya Vlogs | [Youtube @RohitSoniyaVlogs](https://www.youtube.com/@RohitSoniyaVlogs) | 859,000 |
+| R01-M11-099 | Dr. Shriram Nene | [Instagram @drneneofficial](https://www.instagram.com/drneneofficial) | 765,000 |
+| R01-M11-100 | Dr Akhila Pampannanaik Joshi | [Instagram @dr.akhila_joshi](https://www.instagram.com/dr.akhila_joshi) | 702,000 |
 
 ## Eligibility and ownership
 
 1. **Check size and activity.** Require at least 500,000 Instagram followers or 500,000 YouTube subscribers on one account, with a dated source and a verified match to the creator. Never add audiences across accounts. Retain the raw displayed count and precision. If rounding could put the count below the threshold, seek a precise source or hold. Require at least one original public post or upload in the last 90 days. Record actual posting frequency. Exclude repost pages, impersonators, corporate pages, news outlets and channels with no identifiable creator. A creator-led team or duo can qualify as one unit. Check all members for roster overlap.
 2. **Establish relevance.** Capture specific evidence of an Indian market connection, such as recurring India-focused content, named domestic campaigns, regional-language series or an authorised audience breakdown. Record why Opraah could add value. Look for a credible opportunity even if the creator already has representation. Record public representation signals and potential conflicts, and leave availability unknown until confirmed. Do not assume a creator is unsigned.
 3. **Resolve identity.** Inspect the profile, bio links, channel About page, cross-linked accounts, public name variants, former handles, stage names, co-hosts and alternate channels. Use a stable YouTube channel ID when available. Match a public handle to a person with first-party links or independent corroboration. Similar names and follower counts alone are weak evidence. Treat a shared account or a renamed page as one identity until resolved.
-4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If the latest rosters are unavailable, submit the candidate to the coordinator for the final check and leave it on hold until cleared. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
-5. **Claim before the deep dive.** Search the team's live tracker for all aliases and account keys. Ask the coordinator to reserve a unique lead ID such as M11-001. Never reuse an ID after rejection. An imported [claims template](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/claims.csv) is shared once across all 30 people. For weekly batches, submit a [proposal CSV](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/proposals.csv) with one row per candidate, including linked accounts, former handles and aliases separated by vertical bars. Use the coordinator’s returned queue as your permission to start research. If you lack live tracker access, wait for that queue. Carry forward earlier approved IDs and count them once. Request replacements for rejected or duplicate leads. Never restart the count or the tracker each week. Assign mixed-topic creators to the lane with the most primary-coded posts among their latest 30 original items on the main platform. Break ties by the lowest matching prompt number in the [assignment guide](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/README.md). Transfer off-topic leads through the coordinator. A transfer retains its ID and counts only for the receiving researcher. If a profile falls outside all lanes, ask the coordinator to assign the closest topic. Record that choice in the tracker.
-6. **Work in groups of five.** Start with a pilot, verify results and continue. Seek extra candidates to replace exclusions, unresolved identities and duplicates. Checkpoint after each group with approved IDs, pending checks, rejected IDs, sources, search terms and pagination. Resume from that checkpoint. If access is blocked, return the verified work, gaps and next steps as a partial file. Never fill a quota with invented names or observations. Keep searching until 100 unique screened creators are approved or a concrete blocker prevents further work.
+4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If a roster check requires internal access, mark the check pending and continue with public research. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
+5. **Use the assigned list.** Keep the supplied lead ID for each profile. Check for linked accounts and aliases using the [Round 1 index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). If a profile is already represented by Opraah, belongs to another assigned creator, is a brand page or fails eligibility, record the evidence and decision in Screening. For unresolved cases, record the question and continue with the next name. Do not replace or transfer names independently.
+6. **Work in groups of five.** Save a checkpoint after each group and resume from the last completed ID. Keep the original list of 100 in Screening, including excluded and unresolved records. Build the full dossier for every eligible creator. Report any incomplete work by ID.
 
 ## Build a full creator profile
 
@@ -101,6 +199,6 @@ Use a distinct evidence ID for each source observation, prefixed with the lead I
 
 ## Before returning
 
-- Confirm 100 approved identities and a unique tracker reservation for each. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
+- Reconcile all 100 assigned IDs against Screening. Approved, excluded and unresolved counts must add up to 100. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
 - Recalculate each score and check descending order. Verify representative evidence for the top ten and a sample of other creators. Reconcile post counts, audio usage, brand dates and engagement denominators. Check that all evidence IDs resolve and that JSON parses. Reopen the XLSX and archive.
-- Return both files privately with a short summary of approved, rejected, held and transferred counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
+- Return both files privately with a short summary of approved, rejected, held and excluded counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.

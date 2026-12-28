@@ -1,26 +1,124 @@
-# M15 · Consumer technology and gadgets
+# M15 · Round 1 · Technology and gadgets
 
-Work as Opraah's creator discovery researcher in GPT or Muse. **Find 100 new, large creators outside Opraah's rosters** who could benefit from representation, campaign sales, content partnerships or brand introductions. Discover the people yourself. Return **`Opraah_Discovery_M15.xlsx`** and **`Opraah_Discovery_M15_dossiers.zip`** with one Markdown knowledge graph and matching JSON per approved creator. Keep the highest-scoring creators at the top of the Excel shortlist.
+Use GPT or Muse to research **the 100 named prospects below** for potential exclusive representation by Opraah. Begin immediately with the first profile. Each researcher owns a separate list. Use the assigned profile as the starting point, check other linked accounts, and classify each creator by their actual content.
 
-## Your research area
+Return **Opraah_Discovery_M15.xlsx** and **Opraah_Discovery_M15_dossiers.zip**. Rank eligible creators by score, highest first. Include one Markdown and JSON knowledge graph per eligible creator.
 
-- **Focus.** Phones, laptops, wearables, cameras, audio devices and electronics buying guides.
-- **Discovery.** Look at launch events, comparison videos, unboxings, camera tests and regional buying guides. Search model name plus “after 30 days” or “comparison India”.
-- **Content audit.** Record device class, price tier, tests performed, verdict format, affiliate offers and review-unit disclosure.
-- **Commercial fit.** Check competing device sponsors and review independence. Propose a benchmark or use-case test.
+## Assigned creators
 
-Use India-focused discovery across Hindi, English and regional languages. Search in local scripts and transliterations. Try local variations of the queries above. Use creator discovery in Muse when available, public web search in GPT, native platform searches, brand campaign credits, festival lineups, collaboration tags and recommended channels. Look beyond the most familiar names. Vary language, region, account size, format and search terms. Keep a log of searches, date, source, result range and next page. Verify each lead against a primary profile before counting it.
+The audience column is a historical discovery signal. Verify current Instagram followers or YouTube subscribers and recent activity before scoring. Treat the display name as a public profile label.
 
-Try the [starter leads](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/starter-leads.csv) for initial searches. This shared pool contains historical Instagram counts. Review only relevant profiles, confirm the current account and size, and reserve each candidate through the tracker. Continue discovery independently across both platforms.
+| Lead ID | Public name | Profile | Prior audience |
+|---|---|---|---:|
+| R01-M15-001 | Shreemani Tripathi | [Youtube @shreemanitripathi](https://www.youtube.com/@shreemanitripathi) | 28,100,000 |
+| R01-M15-002 | Tech Master Shorts | [Youtube @techmastershort](https://www.youtube.com/@techmastershort) | 27,000,000 |
+| R01-M15-003 | Technical Guruji | [Youtube @TechnicalGuruji](https://www.youtube.com/@TechnicalGuruji) | 24,000,000 |
+| R01-M15-004 | Technology Gyan | [Youtube @TechnologyGyan](https://www.youtube.com/@TechnologyGyan) | 16,000,000 |
+| R01-M15-005 | Trakin Tech | [Youtube @TrakinTech](https://www.youtube.com/@TrakinTech) | 16,000,000 |
+| R01-M15-006 | JJ Communication | [Youtube @JJCommunication](https://www.youtube.com/@JJCommunication) | 13,000,000 |
+| R01-M15-007 | Rj Mobile 01 | [Youtube @rjmobile01](https://www.youtube.com/@rjmobile01) | 13,000,000 |
+| R01-M15-008 | TECH-iELA Shorts | [Youtube @techielashorts](https://www.youtube.com/@techielashorts) | 11,200,000 |
+| R01-M15-009 | GetsetflySCIENCE by Gaurav Thakur | [Youtube @GetSetFly](https://www.youtube.com/@GetSetFly) | 9,700,000 |
+| R01-M15-010 | Manoj Saru | [Youtube @ManojSaruu](https://www.youtube.com/@ManojSaruu) | 9,660,000 |
+| R01-M15-011 | BLUE BOX | [Youtube @BLUEBOXSHORTS](https://www.youtube.com/@BLUEBOXSHORTS) | 8,700,000 |
+| R01-M15-012 | Munish Kumar | [Instagram @jj_manishjain644_](https://www.instagram.com/jj_manishjain644_) | 7,900,000 |
+| R01-M15-013 | SimpleGhar Hindi | [Youtube @SimpleGhar](https://www.youtube.com/@SimpleGhar) | 6,900,000 |
+| R01-M15-014 | phantomblazegame | [Youtube @PhantomBlazeHQ](https://www.youtube.com/@PhantomBlazeHQ) | 6,200,000 |
+| R01-M15-015 | ISHAN LLB | [Youtube @ishanllb](https://www.youtube.com/@ishanllb) | 5,700,000 |
+| R01-M15-016 | Next Univerz | [Youtube @NextUniverz](https://www.youtube.com/@NextUniverz) | 5,300,000 |
+| R01-M15-017 | Hindi Tutorials | [Youtube @HindiTutorialsofficial](https://www.youtube.com/@HindiTutorialsofficial) | 5,300,000 |
+| R01-M15-018 | Naman Deshmukh | [Instagram @techplusgadgets](https://www.instagram.com/techplusgadgets) | 5,180,000 |
+| R01-M15-019 | Tech Boss | [Youtube @TechBossIndia](https://www.youtube.com/@TechBossIndia) | 5,000,000 |
+| R01-M15-020 | iT Creators | [Youtube @iTCreators](https://www.youtube.com/@iTCreators) | 4,900,000 |
+| R01-M15-021 | Romita Tiwari | [Instagram @romita_tiwari_17](https://www.instagram.com/romita_tiwari_17) | 4,830,000 |
+| R01-M15-022 | Tiya & Advik Chathamkulam NimishaRajeesh Vlogs | [Youtube @Tiyakutty](https://www.youtube.com/@Tiyakutty) | 4,600,000 |
+| R01-M15-023 | Tech Ronax | [Youtube @TechRonax](https://www.youtube.com/@TechRonax) | 4,600,000 |
+| R01-M15-024 | Vigyan Recharge | [Youtube @VigyanRecharge](https://www.youtube.com/@VigyanRecharge) | 4,400,000 |
+| R01-M15-025 | Tamil Tech - MrTT | [Youtube @TamilTechOfficial](https://www.youtube.com/@TamilTechOfficial) | 4,400,000 |
+| R01-M15-026 | Vedant Sir | [Youtube @Vedantsir_](https://www.youtube.com/@Vedantsir_) | 4,300,000 |
+| R01-M15-027 | Gyan Therapy | [Youtube @GyanTherapy](https://www.youtube.com/@GyanTherapy) | 4,099,999 |
+| R01-M15-028 | UNBOXINg dude | [Youtube @UNBOXINgdude](https://www.youtube.com/@UNBOXINgdude) | 4,099,999 |
+| R01-M15-029 | Bonex4 FF | [Youtube @bonex4_ff](https://www.youtube.com/@bonex4_ff) | 4,000,000 |
+| R01-M15-030 | Fun in Pathshala | [Youtube @funinpathshala](https://www.youtube.com/@funinpathshala) | 3,500,000 |
+| R01-M15-031 | Mr. RK Prajapati | [Youtube @MrRKPrajapati](https://www.youtube.com/@MrRKPrajapati) | 3,400,000 |
+| R01-M15-032 | Harish Shorts | [Youtube @HarishShorts](https://www.youtube.com/@HarishShorts) | 3,100,000 |
+| R01-M15-033 | AK Tech Shorts | [Youtube @AKTechShorts](https://www.youtube.com/@AKTechShorts) | 3,000,000 |
+| R01-M15-034 | Crazy Saaquib | [Youtube @crazysaaquib](https://www.youtube.com/@crazysaaquib) | 3,000,000 |
+| R01-M15-035 | Trakin Shorts | [Youtube @TrakinShorts](https://www.youtube.com/@TrakinShorts) | 2,900,000 |
+| R01-M15-036 | Youtube Wale Baba | [Youtube @YoutubeWaleBaba86](https://www.youtube.com/@YoutubeWaleBaba86) | 2,900,000 |
+| R01-M15-037 | Robiul Experiment | [Youtube @RobiulExperiment](https://www.youtube.com/@RobiulExperiment) | 2,800,000 |
+| R01-M15-038 | Tamil Tech Central | [Youtube @TamilTechCentral](https://www.youtube.com/@TamilTechCentral) | 2,800,000 |
+| R01-M15-039 | K Facto | [Youtube @KFacto330](https://www.youtube.com/@KFacto330) | 2,800,000 |
+| R01-M15-040 | VMK Technical Power | [Youtube @vmktechnicalpower4956](https://www.youtube.com/@vmktechnicalpower4956) | 2,700,000 |
+| R01-M15-041 | GRB world | [Youtube @grbworlds](https://www.youtube.com/@grbworlds) | 2,700,000 |
+| R01-M15-042 | Mukesh Jain | [Instagram @mahaveer_mobile_aau](https://www.instagram.com/mahaveer_mobile_aau) | 2,700,000 |
+| R01-M15-043 | VAPE_RINGGAR_ SMOKE | [Youtube @vape_ringgar_smoke](https://www.youtube.com/@vape_ringgar_smoke) | 2,600,000 |
+| R01-M15-044 | Technical Sokil | [Youtube @TechnicalSokil](https://www.youtube.com/@TechnicalSokil) | 2,600,000 |
+| R01-M15-045 | Technical Dost | [Youtube @TechnicalDost](https://www.youtube.com/@TechnicalDost) | 2,600,000 |
+| R01-M15-046 | EVA RONY | [Youtube @EVARONY](https://www.youtube.com/@EVARONY) | 2,600,000 |
+| R01-M15-047 | Facto Try | [Youtube @Factotry-Official](https://www.youtube.com/@Factotry-Official) | 2,600,000 |
+| R01-M15-048 | FJ KING 👑 | [Youtube @fjking](https://www.youtube.com/@fjking) | 2,600,000 |
+| R01-M15-049 | CallMeShazzam Vines | [Youtube @CallMeShazzamTECH](https://www.youtube.com/@CallMeShazzamTECH) | 2,400,000 |
+| R01-M15-050 | Anshu Maurya | [Instagram @techchampion123](https://www.instagram.com/techchampion123) | 2,400,000 |
+| R01-M15-051 | AMI GAMERZ | [Youtube @amigamerz](https://www.youtube.com/@amigamerz) | 2,400,000 |
+| R01-M15-052 | Neha Sinha | [Youtube @nehasinha8732](https://www.youtube.com/@nehasinha8732) | 2,300,000 |
+| R01-M15-053 | Tech way | [Instagram @techway1](https://www.instagram.com/techway1) | 2,200,000 |
+| R01-M15-054 | Nishant Tiwari | [Instagram @yournishaant](https://www.instagram.com/yournishaant) | 2,200,000 |
+| R01-M15-055 | The Villager Bishal | [Youtube @Thevillagerbishal](https://www.youtube.com/@Thevillagerbishal) | 2,200,000 |
+| R01-M15-056 | Naulakha Ji | [Youtube @Naulakha_Ji](https://www.youtube.com/@Naulakha_Ji) | 2,200,000 |
+| R01-M15-057 | nptelhrd | [Youtube @iit](https://www.youtube.com/@iit) | 2,200,000 |
+| R01-M15-058 | Ishan Sharma | [Youtube @IshanSharma7390](https://www.youtube.com/@IshanSharma7390) | 2,100,000 |
+| R01-M15-059 | Gs k shorts | [Youtube @Gskshorts-m7x](https://www.youtube.com/@Gskshorts-m7x) | 2,100,000 |
+| R01-M15-060 | Rajiv Makhni  /  Gadget Guru | [Instagram @therajivmakhni](https://www.instagram.com/therajivmakhni) | 2,100,000 |
+| R01-M15-061 | Loud Oli Tech | [Youtube @LoudOliTech](https://www.youtube.com/@LoudOliTech) | 2,100,000 |
+| R01-M15-062 | Nabeel Nawab | [Youtube @nabeelnawab](https://www.youtube.com/@nabeelnawab) | 2,100,000 |
+| R01-M15-063 | Prateek Kumar | [Youtube @prateekkumarofficial](https://www.youtube.com/@prateekkumarofficial) | 2,100,000 |
+| R01-M15-064 | Saar Samachar | [Youtube @saarsamachar](https://www.youtube.com/@saarsamachar) | 2,100,000 |
+| R01-M15-065 | Jenny's Lectures CS IT | [Youtube @JennyslecturesCSIT](https://www.youtube.com/@JennyslecturesCSIT) | 2,000,000 |
+| R01-M15-066 | NISAR VLOGS | [Youtube @NisarVlogs03](https://www.youtube.com/@NisarVlogs03) | 1,900,000 |
+| R01-M15-067 | Krishna Goswami | [Instagram @techcm_](https://www.instagram.com/techcm_) | 1,900,000 |
+| R01-M15-068 | Rkp the loser | [Youtube @Rkptheloser](https://www.youtube.com/@Rkptheloser) | 1,900,000 |
+| R01-M15-069 | INSPIRED BY PRK | [Youtube @INSPIREDBYPRK](https://www.youtube.com/@INSPIREDBYPRK) | 1,900,000 |
+| R01-M15-070 | Technical Invinson | [Youtube @Technicainvinson](https://www.youtube.com/@Technicainvinson) | 1,900,000 |
+| R01-M15-071 | Nikita Thakur | [Youtube @nikitaksthakur](https://www.youtube.com/@nikitaksthakur) | 1,900,000 |
+| R01-M15-072 | Reaction Duniya | [Youtube @himanshuwalia649](https://www.youtube.com/@himanshuwalia649) | 1,900,000 |
+| R01-M15-073 | Rajat Rai | [Instagram @trickblower](https://www.instagram.com/trickblower) | 1,800,000 |
+| R01-M15-074 | TechSci Guy | [Youtube @TechSciGuy](https://www.youtube.com/@TechSciGuy) | 1,800,000 |
+| R01-M15-075 | Kaash Plays | [Youtube @KaashPlays](https://www.youtube.com/@KaashPlays) | 1,800,000 |
+| R01-M15-076 | Dinesh Boyss | [Youtube @DineshBoyss](https://www.youtube.com/@DineshBoyss) | 1,800,000 |
+| R01-M15-077 | Hiten Lulla | [Instagram @hiten.codes](https://www.instagram.com/hiten.codes) | 1,700,000 |
+| R01-M15-078 | Akshay Jadhav - Tech | [Instagram @jarvis_9594](https://www.instagram.com/jarvis_9594) | 1,600,000 |
+| R01-M15-079 | ADITYARAM P | [Instagram @adityaram_chairman](https://www.instagram.com/adityaram_chairman) | 1,500,000 |
+| R01-M15-080 | Sidhartha Rai | [Instagram @trickpilot](https://www.instagram.com/trickpilot) | 1,500,000 |
+| R01-M15-081 | Ujjwal D Gadhvi | [Instagram @finspire_ujjwal](https://www.instagram.com/finspire_ujjwal) | 1,400,000 |
+| R01-M15-082 | Rahul Maurya | [Instagram @rahul_bhaiyt_](https://www.instagram.com/rahul_bhaiyt_) | 1,400,000 |
+| R01-M15-083 | Akash Pal | [Instagram @technicalskyco](https://www.instagram.com/technicalskyco) | 1,300,000 |
+| R01-M15-084 | Unseen Agendas  /  Hidden Truths | [Instagram @unseenagendas](https://www.instagram.com/unseenagendas) | 1,300,000 |
+| R01-M15-085 | Ashutosh Pratap Singh | [Instagram @technical_sapien](https://www.instagram.com/technical_sapien) | 1,300,000 |
+| R01-M15-086 | Hamza Hussaini | [Instagram @sameerbro9903](https://www.instagram.com/sameerbro9903) | 1,200,000 |
+| R01-M15-087 | Sudharsan Sundarrajan  /  Tech SuperStar | [Instagram @techsuperstarofficial](https://www.instagram.com/techsuperstarofficial) | 1,200,000 |
+| R01-M15-088 | NITIN MOOLCHANDANI | [Instagram @mobilewala09](https://www.instagram.com/mobilewala09) | 1,200,000 |
+| R01-M15-089 | S.K MOBILE HUB | [Instagram @sk_mobile_hub_sitarganj](https://www.instagram.com/sk_mobile_hub_sitarganj) | 1,200,000 |
+| R01-M15-090 | STP Computer Education | [Instagram @stp_computer_education](https://www.instagram.com/stp_computer_education) | 1,100,000 |
+| R01-M15-091 | Discover Agriculture | [Instagram @discoveragriculture](https://www.instagram.com/discoveragriculture) | 1,100,000 |
+| R01-M15-092 | Asif Muhammed N | [Instagram @techiewizardofficial](https://www.instagram.com/techiewizardofficial) | 1,100,000 |
+| R01-M15-093 | Ram kumar | [Instagram @sombu_thirudan_](https://www.instagram.com/sombu_thirudan_) | 1,100,000 |
+| R01-M15-094 | Vaibhav Dhone | [Instagram @technovaibhav](https://www.instagram.com/technovaibhav) | 1,100,000 |
+| R01-M15-095 | Karthick Rofl | [Instagram @karthickrofl](https://www.instagram.com/karthickrofl) | 1,100,000 |
+| R01-M15-096 | Mani Sandhu  /  Tech | [Instagram @mrtechinside](https://www.instagram.com/mrtechinside) | 1,100,000 |
+| R01-M15-097 | Raj Choudhary | [Instagram @rajgotgadget](https://www.instagram.com/rajgotgadget) | 1,100,000 |
+| R01-M15-098 | Science & Engineering | [Instagram @science_engineering_new](https://www.instagram.com/science_engineering_new) | 1,000,000 |
+| R01-M15-099 | Ashik aseem  /  India | [Instagram @ashikaseem](https://www.instagram.com/ashikaseem) | 919,000 |
+| R01-M15-100 | Tech  /  Art  /  Satisfying | [Instagram @tech.glad](https://www.instagram.com/tech.glad) | 845,000 |
 
 ## Eligibility and ownership
 
 1. **Check size and activity.** Require at least 500,000 Instagram followers or 500,000 YouTube subscribers on one account, with a dated source and a verified match to the creator. Never add audiences across accounts. Retain the raw displayed count and precision. If rounding could put the count below the threshold, seek a precise source or hold. Require at least one original public post or upload in the last 90 days. Record actual posting frequency. Exclude repost pages, impersonators, corporate pages, news outlets and channels with no identifiable creator. A creator-led team or duo can qualify as one unit. Check all members for roster overlap.
 2. **Establish relevance.** Capture specific evidence of an Indian market connection, such as recurring India-focused content, named domestic campaigns, regional-language series or an authorised audience breakdown. Record why Opraah could add value. Look for a credible opportunity even if the creator already has representation. Record public representation signals and potential conflicts, and leave availability unknown until confirmed. Do not assume a creator is unsigned.
 3. **Resolve identity.** Inspect the profile, bio links, channel About page, cross-linked accounts, public name variants, former handles, stage names, co-hosts and alternate channels. Use a stable YouTube channel ID when available. Match a public handle to a person with first-party links or independent corroboration. Similar names and follower counts alone are weak evidence. Treat a shared account or a renamed page as one identity until resolved.
-4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If the latest rosters are unavailable, submit the candidate to the coordinator for the final check and leave it on hold until cleared. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
-5. **Claim before the deep dive.** Search the team's live tracker for all aliases and account keys. Ask the coordinator to reserve a unique lead ID such as M15-001. Never reuse an ID after rejection. An imported [claims template](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/claims.csv) is shared once across all 30 people. For weekly batches, submit a [proposal CSV](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/proposals.csv) with one row per candidate, including linked accounts, former handles and aliases separated by vertical bars. Use the coordinator’s returned queue as your permission to start research. If you lack live tracker access, wait for that queue. Carry forward earlier approved IDs and count them once. Request replacements for rejected or duplicate leads. Never restart the count or the tracker each week. Assign mixed-topic creators to the lane with the most primary-coded posts among their latest 30 original items on the main platform. Break ties by the lowest matching prompt number in the [assignment guide](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/README.md). Transfer off-topic leads through the coordinator. A transfer retains its ID and counts only for the receiving researcher. If a profile falls outside all lanes, ask the coordinator to assign the closest topic. Record that choice in the tracker.
-6. **Work in groups of five.** Start with a pilot, verify results and continue. Seek extra candidates to replace exclusions, unresolved identities and duplicates. Checkpoint after each group with approved IDs, pending checks, rejected IDs, sources, search terms and pagination. Resume from that checkpoint. If access is blocked, return the verified work, gaps and next steps as a partial file. Never fill a quota with invented names or observations. Keep searching until 100 unique screened creators are approved or a concrete blocker prevents further work.
+4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If a roster check requires internal access, mark the check pending and continue with public research. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
+5. **Use the assigned list.** Keep the supplied lead ID for each profile. Check for linked accounts and aliases using the [Round 1 index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). If a profile is already represented by Opraah, belongs to another assigned creator, is a brand page or fails eligibility, record the evidence and decision in Screening. For unresolved cases, record the question and continue with the next name. Do not replace or transfer names independently.
+6. **Work in groups of five.** Save a checkpoint after each group and resume from the last completed ID. Keep the original list of 100 in Screening, including excluded and unresolved records. Build the full dossier for every eligible creator. Report any incomplete work by ID.
 
 ## Build a full creator profile
 
@@ -101,6 +199,6 @@ Use a distinct evidence ID for each source observation, prefixed with the lead I
 
 ## Before returning
 
-- Confirm 100 approved identities and a unique tracker reservation for each. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
+- Reconcile all 100 assigned IDs against Screening. Approved, excluded and unresolved counts must add up to 100. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
 - Recalculate each score and check descending order. Verify representative evidence for the top ten and a sample of other creators. Reconcile post counts, audio usage, brand dates and engagement denominators. Check that all evidence IDs resolve and that JSON parses. Reopen the XLSX and archive.
-- Return both files privately with a short summary of approved, rejected, held and transferred counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
+- Return both files privately with a short summary of approved, rejected, held and excluded counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.

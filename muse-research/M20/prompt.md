@@ -1,26 +1,124 @@
-# M20 · Education and exam preparation
+# M20 · Round 1 · Education and self-development
 
-Work as Opraah's creator discovery researcher in GPT or Muse. **Find 100 new, large creators outside Opraah's rosters** who could benefit from representation, campaign sales, content partnerships or brand introductions. Discover the people yourself. Return **`Opraah_Discovery_M20.xlsx`** and **`Opraah_Discovery_M20_dossiers.zip`** with one Markdown knowledge graph and matching JSON per approved creator. Keep the highest-scoring creators at the top of the Excel shortlist.
+Use GPT or Muse to research **the 100 named prospects below** for potential exclusive representation by Opraah. Begin immediately with the first profile. Each researcher owns a separate list. Use the assigned profile as the starting point, check other linked accounts, and classify each creator by their actual content.
 
-## Your research area
+Return **Opraah_Discovery_M20.xlsx** and **Opraah_Discovery_M20_dossiers.zip**. Rank eligible creators by score, highest first. Include one Markdown and JSON knowledge graph per eligible creator.
 
-- **Focus.** School and college learning, competitive exams, language instruction, study skills and academic guidance.
-- **Discovery.** Search subject lessons, exam-specific tutorials, regional learning channels and study livestreams. Follow educator collaborations and course previews.
-- **Content audit.** Record subject, learner level, exam, language, lesson type, practice questions and stated educational background.
-- **Commercial fit.** Distinguish own courses from external deals. Check outcome claims and student-facing brand fit.
+## Assigned creators
 
-Use India-focused discovery across Hindi, English and regional languages. Search in local scripts and transliterations. Try local variations of the queries above. Use creator discovery in Muse when available, public web search in GPT, native platform searches, brand campaign credits, festival lineups, collaboration tags and recommended channels. Look beyond the most familiar names. Vary language, region, account size, format and search terms. Keep a log of searches, date, source, result range and next page. Verify each lead against a primary profile before counting it.
+The audience column is a historical discovery signal. Verify current Instagram followers or YouTube subscribers and recent activity before scoring. Treat the display name as a public profile label.
 
-Try the [starter leads](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/starter-leads.csv) for initial searches. This shared pool contains historical Instagram counts. Review only relevant profiles, confirm the current account and size, and reserve each candidate through the tracker. Continue discovery independently across both platforms.
+| Lead ID | Public name | Profile | Prior audience |
+|---|---|---|---:|
+| R01-M20-001 | Sandeep Maheshwari | [Youtube @SandeepSeminars](https://www.youtube.com/@SandeepSeminars) | 28,200,000 |
+| R01-M20-002 | Dear Sir | [Youtube @DearSir](https://www.youtube.com/@DearSir) | 22,000,000 |
+| R01-M20-003 | English Connection | [Youtube @EnglishConnectionByKanchan](https://www.youtube.com/@EnglishConnectionByKanchan) | 17,100,000 |
+| R01-M20-004 | ExpHub - Prashant Kirad | [Youtube @ExpHub](https://www.youtube.com/@ExpHub) | 12,600,000 |
+| R01-M20-005 | DSL English | [Youtube @dsl_english](https://www.youtube.com/@dsl_english) | 11,000,000 |
+| R01-M20-006 | Madan Gowri | [Youtube @madangowri](https://www.youtube.com/@madangowri) | 9,280,000 |
+| R01-M20-007 | Spoken English Guru | [Youtube @SpokenEnglishGuru](https://www.youtube.com/@SpokenEnglishGuru) | 8,240,000 |
+| R01-M20-008 | Crazy GkTrick | [Youtube @CrazyGkTrick](https://www.youtube.com/@CrazyGkTrick) | 7,500,000 |
+| R01-M20-009 | Quick Support | [Youtube @QuickSupport](https://www.youtube.com/@QuickSupport) | 7,300,000 |
+| R01-M20-010 | GREAT IDEAS GREAT LIFE | [Youtube @GreatIdeasGreatLifeIndia](https://www.youtube.com/@GreatIdeasGreatLifeIndia) | 7,200,000 |
+| R01-M20-011 | warikoo | [Youtube @warikoo](https://www.youtube.com/@warikoo) | 7,200,000 |
+| R01-M20-012 | Vaibhav Kadnar | [Youtube @VaibhavKadnar](https://www.youtube.com/@VaibhavKadnar) | 7,000,000 |
+| R01-M20-013 | JeetFix | [Youtube @JeetFixOfficial](https://www.youtube.com/@JeetFixOfficial) | 6,800,000 |
+| R01-M20-014 | maths masti | [Youtube @mathsmasti](https://www.youtube.com/@mathsmasti) | 6,000,000 |
+| R01-M20-015 | VIKRAMJEET CHAUDHARY | [Youtube @VIKRAMJEETSIR](https://www.youtube.com/@VIKRAMJEETSIR) | 5,900,000 |
+| R01-M20-016 | Learnex - English lessons through Hindi | [Youtube @learnexhindi](https://www.youtube.com/@learnexhindi) | 5,900,000 |
+| R01-M20-017 | Maxx Chandu | [Youtube @MaxxChandu](https://www.youtube.com/@MaxxChandu) | 5,800,000 |
+| R01-M20-018 | English Lovers | [Youtube @englishlovers_official](https://www.youtube.com/@englishlovers_official) | 5,100,000 |
+| R01-M20-019 | Star Guru | [Youtube @stargurubeswa](https://www.youtube.com/@stargurubeswa) | 4,500,000 |
+| R01-M20-020 | Competition Wallah | [Youtube @PW-NEETWallah](https://www.youtube.com/@PW-NEETWallah) | 4,500,000 |
+| R01-M20-021 | Mr. Sujay | [Youtube @MrSujay](https://www.youtube.com/@MrSujay) | 4,300,000 |
+| R01-M20-022 | Rambaan Aushadhi | [Youtube @rambaanaushadhi](https://www.youtube.com/@rambaanaushadhi) | 4,200,000 |
+| R01-M20-023 | BADMASH icON | [Youtube @BADMASH_icON](https://www.youtube.com/@BADMASH_icON) | 4,099,999 |
+| R01-M20-024 | ChetChat | [Youtube @ChetChat101](https://www.youtube.com/@ChetChat101) | 4,000,000 |
+| R01-M20-025 | Facto Sujay | [Youtube @factosujay](https://www.youtube.com/@factosujay) | 3,600,000 |
+| R01-M20-026 | Nilesh Soni | [Instagram @nilesh_sonii01](https://www.instagram.com/nilesh_sonii01) | 3,300,000 |
+| R01-M20-027 | Abhinay Maths | [Youtube @ABHINAYMATHS](https://www.youtube.com/@ABHINAYMATHS) | 3,300,000 |
+| R01-M20-028 | Love Gems | [Youtube @LoveGems](https://www.youtube.com/@LoveGems) | 3,300,000 |
+| R01-M20-029 | Mukesh sir | [Instagram @excelwalesir](https://www.instagram.com/excelwalesir) | 3,200,000 |
+| R01-M20-030 | M.S SSC NOTES for all | [Youtube @MSSSCNOTESforall](https://www.youtube.com/@MSSSCNOTESforall) | 3,200,000 |
+| R01-M20-031 | LearnoHub - Class 11, 12 | [Youtube @LearnoHubClass1112](https://www.youtube.com/@LearnoHubClass1112) | 3,200,000 |
+| R01-M20-032 | Learn Essay Speech | [Youtube @LearnEssaySpeech](https://www.youtube.com/@LearnEssaySpeech) | 3,100,000 |
+| R01-M20-033 | Shahnaz Shah | [Youtube @Shahnaz_Arts](https://www.youtube.com/@Shahnaz_Arts) | 3,100,000 |
+| R01-M20-034 | Facto Joy | [Youtube @Facto_Joy1](https://www.youtube.com/@Facto_Joy1) | 3,000,000 |
+| R01-M20-035 | Explain 4U - Hemant Patil | [Youtube @Explain4U](https://www.youtube.com/@Explain4U) | 3,000,000 |
+| R01-M20-036 | Santwinder | [Instagram @santwinder_singh_waraich](https://www.instagram.com/santwinder_singh_waraich) | 2,900,000 |
+| R01-M20-037 | Clapp | [Youtube @Clappeducation](https://www.youtube.com/@Clappeducation) | 2,800,000 |
+| R01-M20-038 | GURUJI WORLD 2.0 | [Youtube @gurujiworld2.083](https://www.youtube.com/@gurujiworld2.083) | 2,800,000 |
+| R01-M20-039 | Educational Bhaiya | [Youtube @EducationalBhaiya](https://www.youtube.com/@EducationalBhaiya) | 2,600,000 |
+| R01-M20-040 | NCERT Wallah | [Youtube @NCERTWallahClass12PW](https://www.youtube.com/@NCERTWallahClass12PW) | 2,600,000 |
+| R01-M20-041 | Sumit Patil | [Youtube @MrSumitPatil](https://www.youtube.com/@MrSumitPatil) | 2,600,000 |
+| R01-M20-042 | Neeraj Joshi Talks | [Youtube @NEERAJJOSHITALKS](https://www.youtube.com/@NEERAJJOSHITALKS) | 2,500,000 |
+| R01-M20-043 | Maths WIZARD Aditya Ranjan | [Youtube @MathsWizardAdityaRanjan](https://www.youtube.com/@MathsWizardAdityaRanjan) | 2,500,000 |
+| R01-M20-044 | CIVIL BEINGS | [Youtube @civilbeings](https://www.youtube.com/@civilbeings) | 2,400,000 |
+| R01-M20-045 | World of Biology | [Instagram @world_of_biology_wob](https://www.instagram.com/world_of_biology_wob) | 2,400,000 |
+| R01-M20-046 | Prafful Garg | [Instagram @praffulgarg](https://www.instagram.com/praffulgarg) | 2,400,000 |
+| R01-M20-047 | TARGET with alok | [Youtube @targetwithalokofficiall](https://www.youtube.com/@targetwithalokofficiall) | 2,400,000 |
+| R01-M20-048 | Janhavi Panwar | [Youtube @WonderGirlJanhavi](https://www.youtube.com/@WonderGirlJanhavi) | 2,400,000 |
+| R01-M20-049 | Tips For IELTS | [Instagram @tips4ielts](https://www.instagram.com/tips4ielts) | 2,400,000 |
+| R01-M20-050 | Shivam Pandit | [Instagram @_theshivampandit](https://www.instagram.com/_theshivampandit) | 2,300,000 |
+| R01-M20-051 | RK Guru | [Youtube @CreatorRKguru](https://www.youtube.com/@CreatorRKguru) | 2,300,000 |
+| R01-M20-052 | Indian Muslims | [Youtube @IndianMuslimsOfficial](https://www.youtube.com/@IndianMuslimsOfficial) | 2,300,000 |
+| R01-M20-053 | Aditya Ranjan | [Instagram @aditya___ranjan](https://www.instagram.com/aditya___ranjan) | 2,200,000 |
+| R01-M20-054 | JS TOPIC STUDY | [Youtube @JSTOPICSTUDY](https://www.youtube.com/@JSTOPICSTUDY) | 2,200,000 |
+| R01-M20-055 | Mr Mysteries | [Youtube @mrmysteriesofficial](https://www.youtube.com/@mrmysteriesofficial) | 2,100,000 |
+| R01-M20-056 | You Want Some | [Youtube @YouWantSome_Food](https://www.youtube.com/@YouWantSome_Food) | 2,100,000 |
+| R01-M20-057 | Surbhi Surbhi | [Instagram @englishwithllbwali](https://www.instagram.com/englishwithllbwali) | 2,100,000 |
+| R01-M20-058 | Astro Science | [Instagram @astroosciencee](https://www.instagram.com/astroosciencee) | 2,100,000 |
+| R01-M20-059 | Mohit Tyagi | [Youtube @MohitTyagi](https://www.youtube.com/@MohitTyagi) | 2,100,000 |
+| R01-M20-060 | Kratika Agarwal 😎Feminine Yoga Expert🧘♀️ /  Yoga Model♥️ | [Instagram @digitalyogawith_krati](https://www.instagram.com/digitalyogawith_krati) | 2,000,000 |
+| R01-M20-061 | JAGDISH CHOUHAN | [Instagram @jd_dance_tutorial](https://www.instagram.com/jd_dance_tutorial) | 1,900,000 |
+| R01-M20-062 | SIGMA RULES (you can) | [Youtube @SIGMA__RULES](https://www.youtube.com/@SIGMA__RULES) | 1,900,000 |
+| R01-M20-063 | Sakchi Jain  /  Finance | [Instagram @ca.sakchijain](https://www.instagram.com/ca.sakchijain) | 1,800,000 |
+| R01-M20-064 | Anubhav Jain | [Youtube @AnubhavJain](https://www.youtube.com/@AnubhavJain) | 1,800,000 |
+| R01-M20-065 | Sharma Deepak  /  ChatGPT Prompts & AI Tips | [Instagram @yourchatgptguide](https://www.instagram.com/yourchatgptguide) | 1,700,000 |
+| R01-M20-066 | Azhar khan  /  Teacher | [Instagram @khantrickster](https://www.instagram.com/khantrickster) | 1,600,000 |
+| R01-M20-067 | Baadshah Bhai | [Instagram @baadshahbhai.in](https://www.instagram.com/baadshahbhai.in) | 1,600,000 |
+| R01-M20-068 | Manisha Saini | [Instagram @englishwithmanisha_](https://www.instagram.com/englishwithmanisha_) | 1,600,000 |
+| R01-M20-069 | Sakshi Tiwari | [Instagram @train_the_teacher](https://www.instagram.com/train_the_teacher) | 1,600,000 |
+| R01-M20-070 | Learn Phrasal English | [Instagram @phrasalidiomatic](https://www.instagram.com/phrasalidiomatic) | 1,600,000 |
+| R01-M20-071 | Rouble Nagi - रूबल नागी | [Instagram @roublenagi](https://www.instagram.com/roublenagi) | 1,500,000 |
+| R01-M20-072 | Pawan Reley | [Instagram @pawan_reley](https://www.instagram.com/pawan_reley) | 1,400,000 |
+| R01-M20-073 | Krish Ashok | [Instagram @_masalalab](https://www.instagram.com/_masalalab) | 1,400,000 |
+| R01-M20-074 | Impressive English by Sameer Sir | [Instagram @impsenglish](https://www.instagram.com/impsenglish) | 1,400,000 |
+| R01-M20-075 | Kritika Arora | [Instagram @englishwithkritika](https://www.instagram.com/englishwithkritika) | 1,400,000 |
+| R01-M20-076 | Rabia Taj | [Instagram @english_solution_course](https://www.instagram.com/english_solution_course) | 1,400,000 |
+| R01-M20-077 | Shivam ahlawat | [Instagram @vedicyogawithshivam](https://www.instagram.com/vedicyogawithshivam) | 1,300,000 |
+| R01-M20-078 | Imtiyaz Ansari | [Instagram @all_round_knowledge](https://www.instagram.com/all_round_knowledge) | 1,300,000 |
+| R01-M20-079 | TheWordMeanings  /  English Vocabulary | [Instagram @thewordmeanings](https://www.instagram.com/thewordmeanings) | 1,300,000 |
+| R01-M20-080 | Education Masala | [Instagram @education.masala](https://www.instagram.com/education.masala) | 1,200,000 |
+| R01-M20-081 | Lost Civilizations 👁️ | [Instagram @lostcivilizations_](https://www.instagram.com/lostcivilizations_) | 1,200,000 |
+| R01-M20-082 | Grammar  /  /  English  /  /  Vocab | [Instagram @grammar.english.tips](https://www.instagram.com/grammar.english.tips) | 1,200,000 |
+| R01-M20-083 | Dear sir kashif | [Instagram @dearsirkashif](https://www.instagram.com/dearsirkashif) | 1,200,000 |
+| R01-M20-084 | Nikhil Gumber | [Instagram @coachnikhilgambhir](https://www.instagram.com/coachnikhilgambhir) | 1,100,000 |
+| R01-M20-085 | Skillspowers  /  Rupa Ram | [Instagram @skillspowers](https://www.instagram.com/skillspowers) | 1,100,000 |
+| R01-M20-086 | Chandralekha Mittemari Ravikumar | [Instagram @financewizardcl](https://www.instagram.com/financewizardcl) | 1,100,000 |
+| R01-M20-087 | Greesha Dhingra | [Instagram @gree_yogabhyasi](https://www.instagram.com/gree_yogabhyasi) | 1,100,000 |
+| R01-M20-088 | Pranay Gaikwad | [Instagram @pranav_.pg](https://www.instagram.com/pranav_.pg) | 1,100,000 |
+| R01-M20-089 | Dr Robin Radhakrishnan | [Instagram @dr.robin_radhakrishnan](https://www.instagram.com/dr.robin_radhakrishnan) | 1,100,000 |
+| R01-M20-090 | Discipline l Mindset l Motivation | [Instagram @wealthyadults](https://www.instagram.com/wealthyadults) | 1,100,000 |
+| R01-M20-091 | English Buzz | [Instagram @_englishbuzz](https://www.instagram.com/_englishbuzz) | 1,100,000 |
+| R01-M20-092 | SHEENA J KAUR 👳♀️🧿 | [Instagram @sheenakaurmakeovers](https://www.instagram.com/sheenakaurmakeovers) | 1,000,000 |
+| R01-M20-093 | सुपर टेन मुसेहरी | [Instagram @super10computer](https://www.instagram.com/super10computer) | 1,000,000 |
+| R01-M20-094 | Dhiraj Takri | [Instagram @dhirajtakri](https://www.instagram.com/dhirajtakri) | 1,000,000 |
+| R01-M20-095 | SSC Preparations (CGL+CHSL+CPO) and Railways Exams | [Instagram @sscpreparations](https://www.instagram.com/sscpreparations) | 1,000,000 |
+| R01-M20-096 | RAJ KUMAR | [Instagram @artistraj.k](https://www.instagram.com/artistraj.k) | 887,000 |
+| R01-M20-097 | Ravikant Sharma  /  Business Content Creator | [Instagram @businesswithravikant](https://www.instagram.com/businesswithravikant) | 801,000 |
+| R01-M20-098 | Nikhil Pawar  /  Motion Designer & AI Creator | [Instagram @dope.motions](https://www.instagram.com/dope.motions) | 757,000 |
+| R01-M20-099 | Sudhakaran Soundarraj | [Instagram @iam.sudhakaran](https://www.instagram.com/iam.sudhakaran) | 722,000 |
+| R01-M20-100 | Jeet Singh | [Youtube @jeetvibe05](https://www.youtube.com/@jeetvibe05) | 507,000 |
 
 ## Eligibility and ownership
 
 1. **Check size and activity.** Require at least 500,000 Instagram followers or 500,000 YouTube subscribers on one account, with a dated source and a verified match to the creator. Never add audiences across accounts. Retain the raw displayed count and precision. If rounding could put the count below the threshold, seek a precise source or hold. Require at least one original public post or upload in the last 90 days. Record actual posting frequency. Exclude repost pages, impersonators, corporate pages, news outlets and channels with no identifiable creator. A creator-led team or duo can qualify as one unit. Check all members for roster overlap.
 2. **Establish relevance.** Capture specific evidence of an Indian market connection, such as recurring India-focused content, named domestic campaigns, regional-language series or an authorised audience breakdown. Record why Opraah could add value. Look for a credible opportunity even if the creator already has representation. Record public representation signals and potential conflicts, and leave availability unknown until confirmed. Do not assume a creator is unsigned.
 3. **Resolve identity.** Inspect the profile, bio links, channel About page, cross-linked accounts, public name variants, former handles, stage names, co-hosts and alternate channels. Use a stable YouTube channel ID when available. Match a public handle to a person with first-party links or independent corroboration. Similar names and follower counts alone are weak evidence. Treat a shared account or a renamed page as one identity until resolved.
-4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If the latest rosters are unavailable, submit the candidate to the coordinator for the final check and leave it on hold until cleared. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
-5. **Claim before the deep dive.** Search the team's live tracker for all aliases and account keys. Ask the coordinator to reserve a unique lead ID such as M20-001. Never reuse an ID after rejection. An imported [claims template](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/claims.csv) is shared once across all 30 people. For weekly batches, submit a [proposal CSV](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/proposals.csv) with one row per candidate, including linked accounts, former handles and aliases separated by vertical bars. Use the coordinator’s returned queue as your permission to start research. If you lack live tracker access, wait for that queue. Carry forward earlier approved IDs and count them once. Request replacements for rejected or duplicate leads. Never restart the count or the tracker each week. Assign mixed-topic creators to the lane with the most primary-coded posts among their latest 30 original items on the main platform. Break ties by the lowest matching prompt number in the [assignment guide](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/README.md). Transfer off-topic leads through the coordinator. A transfer retains its ID and counts only for the receiving researcher. If a profile falls outside all lanes, ask the coordinator to assign the closest topic. Record that choice in the tracker.
-6. **Work in groups of five.** Start with a pilot, verify results and continue. Seek extra candidates to replace exclusions, unresolved identities and duplicates. Checkpoint after each group with approved IDs, pending checks, rejected IDs, sources, search terms and pagination. Resume from that checkpoint. If access is blocked, return the verified work, gaps and next steps as a partial file. Never fill a quota with invented names or observations. Keep searching until 100 unique screened creators are approved or a concrete blocker prevents further work.
+4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If a roster check requires internal access, mark the check pending and continue with public research. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
+5. **Use the assigned list.** Keep the supplied lead ID for each profile. Check for linked accounts and aliases using the [Round 1 index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). If a profile is already represented by Opraah, belongs to another assigned creator, is a brand page or fails eligibility, record the evidence and decision in Screening. For unresolved cases, record the question and continue with the next name. Do not replace or transfer names independently.
+6. **Work in groups of five.** Save a checkpoint after each group and resume from the last completed ID. Keep the original list of 100 in Screening, including excluded and unresolved records. Build the full dossier for every eligible creator. Report any incomplete work by ID.
 
 ## Build a full creator profile
 
@@ -101,6 +199,6 @@ Use a distinct evidence ID for each source observation, prefixed with the lead I
 
 ## Before returning
 
-- Confirm 100 approved identities and a unique tracker reservation for each. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
+- Reconcile all 100 assigned IDs against Screening. Approved, excluded and unresolved counts must add up to 100. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
 - Recalculate each score and check descending order. Verify representative evidence for the top ten and a sample of other creators. Reconcile post counts, audio usage, brand dates and engagement denominators. Check that all evidence IDs resolve and that JSON parses. Reopen the XLSX and archive.
-- Return both files privately with a short summary of approved, rejected, held and transferred counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
+- Return both files privately with a short summary of approved, rejected, held and excluded counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.

@@ -1,26 +1,124 @@
-# M13 · Mobile gaming and esports
+# M13 · Round 1 · Gaming and esports
 
-Work as Opraah's creator discovery researcher in GPT or Muse. **Find 100 new, large creators outside Opraah's rosters** who could benefit from representation, campaign sales, content partnerships or brand introductions. Discover the people yourself. Return **`Opraah_Discovery_M13.xlsx`** and **`Opraah_Discovery_M13_dossiers.zip`** with one Markdown knowledge graph and matching JSON per approved creator. Keep the highest-scoring creators at the top of the Excel shortlist.
+Use GPT or Muse to research **the 100 named prospects below** for potential exclusive representation by Opraah. Begin immediately with the first profile. Each researcher owns a separate list. Use the assigned profile as the starting point, check other linked accounts, and classify each creator by their actual content.
 
-## Your research area
+Return **Opraah_Discovery_M13.xlsx** and **Opraah_Discovery_M13_dossiers.zip**. Rank eligible creators by score, highest first. Include one Markdown and JSON knowledge graph per eligible creator.
 
-- **Focus.** Mobile gameplay, tournaments, competitive analysis, shoutcasting and gaming tutorials.
-- **Discovery.** Search BGMI, Free Fire, mobile esports, tournament commentary and device tests. Follow credited players, streamers and casters from events.
-- **Content audit.** Record game, role, competitive versus casual play, stream format, highlights and tutorial depth.
-- **Commercial fit.** Check real-money gaming exposure separately from esports. Suggest a gaming device or tournament integration based on a real series.
+## Assigned creators
 
-Use India-focused discovery across Hindi, English and regional languages. Search in local scripts and transliterations. Try local variations of the queries above. Use creator discovery in Muse when available, public web search in GPT, native platform searches, brand campaign credits, festival lineups, collaboration tags and recommended channels. Look beyond the most familiar names. Vary language, region, account size, format and search terms. Keep a log of searches, date, source, result range and next page. Verify each lead against a primary profile before counting it.
+The audience column is a historical discovery signal. Verify current Instagram followers or YouTube subscribers and recent activity before scoring. Treat the display name as a public profile label.
 
-Try the [starter leads](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/starter-leads.csv) for initial searches. This shared pool contains historical Instagram counts. Review only relevant profiles, confirm the current account and size, and reserve each candidate through the tracker. Continue discovery independently across both platforms.
+| Lead ID | Public name | Profile | Prior audience |
+|---|---|---|---:|
+| R01-M13-001 | Gyan Gamingᅠ | [Youtube @GyanGaming](https://www.youtube.com/@GyanGaming) | 19,700,000 |
+| R01-M13-002 | NITIN FREE FIRE | [Youtube @NITINFREEFIRE](https://www.youtube.com/@NITINFREEFIRE) | 19,000,000 |
+| R01-M13-003 | Hakson Pro Gaming | [Youtube @HaksonProGaming](https://www.youtube.com/@HaksonProGaming) | 14,400,000 |
+| R01-M13-004 | SATVIK | [Youtube @satvik](https://www.youtube.com/@satvik) | 14,200,000 |
+| R01-M13-005 | TWO SIDE GAMER | [Youtube @TwoSideGamersYT](https://www.youtube.com/@TwoSideGamersYT) | 13,000,000 |
+| R01-M13-006 | IM YT GAMER | [Youtube @imytgamer](https://www.youtube.com/@imytgamer) | 13,000,000 |
+| R01-M13-007 | DecoR Gaming | [Youtube @DecoRGaming](https://www.youtube.com/@DecoRGaming) | 12,400,000 |
+| R01-M13-008 | Starline Raj | [Youtube @Starline-Raj](https://www.youtube.com/@Starline-Raj) | 12,400,000 |
+| R01-M13-009 | Badge 99 | [Youtube @Badge99ff](https://www.youtube.com/@Badge99ff) | 12,100,000 |
+| R01-M13-010 | UnGraduate Gamer | [Youtube @UnGraduateGamer](https://www.youtube.com/@UnGraduateGamer) | 12,000,000 |
+| R01-M13-011 | রহস্যময় 10 | [Youtube @Rahasyamay10](https://www.youtube.com/@Rahasyamay10) | 12,000,000 |
+| R01-M13-012 | FINEVERSE | [Youtube @fineverse](https://www.youtube.com/@fineverse) | 11,000,000 |
+| R01-M13-013 | Messy Talk | [Youtube @MessyTalk](https://www.youtube.com/@MessyTalk) | 9,200,000 |
+| R01-M13-014 | sc0ut | [Instagram @scoutop](https://www.instagram.com/scoutop) | 9,140,000 |
+| R01-M13-015 | DDG GAMERS | [Youtube @ddggamers](https://www.youtube.com/@ddggamers) | 9,050,000 |
+| R01-M13-016 | Flight Gamer | [Youtube @FlightGamerReal](https://www.youtube.com/@FlightGamerReal) | 8,920,000 |
+| R01-M13-017 | Faltu Gamer | [Youtube @OfficialFaltuGamer](https://www.youtube.com/@OfficialFaltuGamer) | 8,400,000 |
+| R01-M13-018 | Manoj Dey | [Youtube @manojdey](https://www.youtube.com/@manojdey) | 8,029,999 |
+| R01-M13-019 | Raveena Tandon | [Instagram @officialraveenatandon](https://www.instagram.com/officialraveenatandon) | 8,020,000 |
+| R01-M13-020 | Jr NTR | [Instagram @jrntr](https://www.instagram.com/jrntr) | 8,020,000 |
+| R01-M13-021 | Reshmi Jaiswal | [Youtube @reshmi_jaiswal](https://www.youtube.com/@reshmi_jaiswal) | 8,020,000 |
+| R01-M13-022 | Raai Laxmi | [Instagram @iamraailaxmi](https://www.instagram.com/iamraailaxmi) | 8,010,000 |
+| R01-M13-023 | Sadim Khan | [Youtube @sadimkhan03](https://www.youtube.com/@sadimkhan03) | 8,010,000 |
+| R01-M13-024 | Arjun Bijlani | [Instagram @arjunbijlani](https://www.instagram.com/arjunbijlani) | 7,980,000 |
+| R01-M13-025 | Mampi Roy | [Youtube @mampiroy856](https://www.youtube.com/@mampiroy856) | 7,980,000 |
+| R01-M13-026 | Twinkle Khanna | [Instagram @twinklerkhanna](https://www.instagram.com/twinklerkhanna) | 7,950,000 |
+| R01-M13-027 | Maithili Thakur | [Instagram @maithilithakur](https://www.instagram.com/maithilithakur) | 7,910,000 |
+| R01-M13-028 | Ubaid K | [Instagram @____ubaid_____](https://www.instagram.com/____ubaid_____) | 7,910,000 |
+| R01-M13-029 | Himanshi Pilania | [Youtube @himanshipilania](https://www.youtube.com/@himanshipilania) | 7,910,000 |
+| R01-M13-030 | Kriti Kharbanda | [Instagram @kriti.kharbanda](https://www.instagram.com/kriti.kharbanda) | 7,900,000 |
+| R01-M13-031 | Mobile Gamer YT | [Youtube @mobile__gamer](https://www.youtube.com/@mobile__gamer) | 7,880,000 |
+| R01-M13-032 | Fiza khan Spn | [Youtube @fizakhanspn](https://www.youtube.com/@fizakhanspn) | 7,810,000 |
+| R01-M13-033 | Akshay Rana | [Youtube @asarmyakshay](https://www.youtube.com/@asarmyakshay) | 7,700,000 |
+| R01-M13-034 | Graduate ff | [Youtube @Graduateff](https://www.youtube.com/@Graduateff) | 7,600,000 |
+| R01-M13-035 | Sudip sarkar | [Youtube @SUDIP.SARKAR1](https://www.youtube.com/@SUDIP.SARKAR1) | 7,270,000 |
+| R01-M13-036 | BeastBoyShub | [Youtube @BeastBoyShub](https://www.youtube.com/@BeastBoyShub) | 7,270,000 |
+| R01-M13-037 | Wait For It | [Youtube @WaitForIt_Official](https://www.youtube.com/@WaitForIt_Official) | 7,000,000 |
+| R01-M13-038 | Happy Prince Gaming | [Youtube @HappyPrinceGaming](https://www.youtube.com/@HappyPrinceGaming) | 6,870,000 |
+| R01-M13-039 | Tacaz Gaming | [Youtube @Tacaz](https://www.youtube.com/@Tacaz) | 6,800,000 |
+| R01-M13-040 | gattu | [Youtube @gattu](https://www.youtube.com/@gattu) | 6,800,000 |
+| R01-M13-041 | ROFANI | [Youtube @ROFENI](https://www.youtube.com/@ROFENI) | 6,600,000 |
+| R01-M13-042 | ziya gaming | [Youtube @ziyagaming](https://www.youtube.com/@ziyagaming) | 6,370,000 |
+| R01-M13-043 | Rox yt | [Youtube @_Roxyt](https://www.youtube.com/@_Roxyt) | 6,300,000 |
+| R01-M13-044 | DecoR Bhai | [Youtube @DecoRBhai](https://www.youtube.com/@DecoRBhai) | 6,200,000 |
+| R01-M13-045 | Ayush More | [Youtube @AyushMore](https://www.youtube.com/@AyushMore) | 6,100,000 |
+| R01-M13-046 | SCR Family | [Youtube @SCRFamily96](https://www.youtube.com/@SCRFamily96) | 6,000,000 |
+| R01-M13-047 | GOLDEN FIGHTER 2.0 | [Youtube @GOLDENFIGHTER20](https://www.youtube.com/@GOLDENFIGHTER20) | 5,900,000 |
+| R01-M13-048 | HEMANT MAHTO | [Instagram @hemantmahto._](https://www.instagram.com/hemantmahto._) | 5,700,000 |
+| R01-M13-049 | HIS GARAGE | [Youtube @Garagegamer0001](https://www.youtube.com/@Garagegamer0001) | 5,700,000 |
+| R01-M13-050 | Geeky Playz | [Youtube @GeekyPlayz534](https://www.youtube.com/@GeekyPlayz534) | 5,700,000 |
+| R01-M13-051 | VIO Toons | [Youtube @VIOToons](https://www.youtube.com/@VIOToons) | 5,500,000 |
+| R01-M13-052 | 2B Gamer | [Youtube @2B_Gamer5](https://www.youtube.com/@2B_Gamer5) | 5,500,000 |
+| R01-M13-053 | FireEyes Gaming | [Youtube @FireEyesGaming](https://www.youtube.com/@FireEyesGaming) | 5,400,000 |
+| R01-M13-054 | Payal Dhare | [Instagram @payalgamingg](https://www.instagram.com/payalgamingg) | 5,300,000 |
+| R01-M13-055 | Yash Suthar 2.0 | [Youtube @YashSuthar2.0](https://www.youtube.com/@YashSuthar2.0) | 5,200,000 |
+| R01-M13-056 | GW KARAN | [Youtube @gwShivkaran](https://www.youtube.com/@gwShivkaran) | 5,100,000 |
+| R01-M13-057 | Naman Mathur | [Instagram @ig_mortal](https://www.instagram.com/ig_mortal) | 5,000,000 |
+| R01-M13-058 | GW MANISH | [Youtube @GW_MANISH](https://www.youtube.com/@GW_MANISH) | 4,800,000 |
+| R01-M13-059 | STAR GAMERS | [Youtube @STARGAMERSfreefire](https://www.youtube.com/@STARGAMERSfreefire) | 4,800,000 |
+| R01-M13-060 | RON GAMING | [Youtube @RONGAMING72](https://www.youtube.com/@RONGAMING72) | 4,600,000 |
+| R01-M13-061 | JSC GAMING | [Youtube @Jscgaming](https://www.youtube.com/@Jscgaming) | 4,500,000 |
+| R01-M13-062 | Mehdix FF | [Youtube @Mehdix_FF](https://www.youtube.com/@Mehdix_FF) | 4,400,000 |
+| R01-M13-063 | Official Vinu Raj | [Youtube @OfficialVinu09](https://www.youtube.com/@OfficialVinu09) | 4,300,000 |
+| R01-M13-064 | Technical MasterMinds | [Youtube @TechnicalMasterMinds](https://www.youtube.com/@TechnicalMasterMinds) | 4,099,999 |
+| R01-M13-065 | Gaming Tamizhan | [Youtube @gamingtamizhan29](https://www.youtube.com/@gamingtamizhan29) | 4,099,999 |
+| R01-M13-066 | Gwt Kainat | [Youtube @gwtkainat2251](https://www.youtube.com/@gwtkainat2251) | 4,099,999 |
+| R01-M13-067 | CAP-8 FF | [Youtube @cap-8ff](https://www.youtube.com/@cap-8ff) | 4,099,999 |
+| R01-M13-068 | Munna bhai gaming | [Youtube @Munnabhaigaming](https://www.youtube.com/@Munnabhaigaming) | 4,000,000 |
+| R01-M13-069 | Game Definition | [Youtube @GameDefinition](https://www.youtube.com/@GameDefinition) | 4,000,000 |
+| R01-M13-070 | Gw Shooter Live | [Youtube @GwShooterLive](https://www.youtube.com/@GwShooterLive) | 4,000,000 |
+| R01-M13-071 | GTK GAMING | [Youtube @gtk111ff](https://www.youtube.com/@gtk111ff) | 3,800,000 |
+| R01-M13-072 | Maheshwar Gamerz (2.O) | [Youtube @MaheshwarGamerz](https://www.youtube.com/@MaheshwarGamerz) | 3,800,000 |
+| R01-M13-073 | DESI HUNTER NINJA | [Youtube @DESIHUNTERNINJA](https://www.youtube.com/@DESIHUNTERNINJA) | 3,800,000 |
+| R01-M13-074 | Nonstop Gaming | [Youtube @NonstopGaming_](https://www.youtube.com/@NonstopGaming_) | 3,700,000 |
+| R01-M13-075 | Onespot Gaming | [Youtube @OnespotGaming](https://www.youtube.com/@OnespotGaming) | 3,600,000 |
+| R01-M13-076 | Endless Gamerz | [Youtube @endlessgamerz995](https://www.youtube.com/@endlessgamerz995) | 3,500,000 |
+| R01-M13-077 | Froppy Craft | [Youtube @froppycraft](https://www.youtube.com/@froppycraft) | 3,400,000 |
+| R01-M13-078 | Sanskari Gaming | [Youtube @OfficialSanskariGaming](https://www.youtube.com/@OfficialSanskariGaming) | 3,400,000 |
+| R01-M13-079 | Own Gaming | [Youtube @Own_Gaming](https://www.youtube.com/@Own_Gaming) | 3,300,000 |
+| R01-M13-080 | MDs Games Station | [Youtube @MDsGamesStation](https://www.youtube.com/@MDsGamesStation) | 3,100,000 |
+| R01-M13-081 | DARK CREW OFFICIAL | [Youtube @darkcrewofficial8647](https://www.youtube.com/@darkcrewofficial8647) | 3,100,000 |
+| R01-M13-082 | ANSHU CHOUDHARY | [Instagram @anshu_choudhary174](https://www.instagram.com/anshu_choudhary174) | 2,600,000 |
+| R01-M13-083 | Dr.Sanket Bhosale | [Instagram @drrrsanket](https://www.instagram.com/drrrsanket) | 2,500,000 |
+| R01-M13-084 | Kaashvi Hiranandani | [Instagram @kaaashvi](https://www.instagram.com/kaaashvi) | 2,300,000 |
+| R01-M13-085 | Parvati Nair | [Instagram @paro_nair](https://www.instagram.com/paro_nair) | 2,000,000 |
+| R01-M13-086 | Parchis (Parchisi) STAR | [Instagram @playparchisstar](https://www.instagram.com/playparchisstar) | 1,600,000 |
+| R01-M13-087 | Loot Lover | [Instagram @loot_lovers_01](https://www.instagram.com/loot_lovers_01) | 1,400,000 |
+| R01-M13-088 | Prakash Chand | [Instagram @aatank__ff](https://www.instagram.com/aatank__ff) | 1,300,000 |
+| R01-M13-089 | Nadipathy Cows | [Instagram @nadipathycattle](https://www.instagram.com/nadipathycattle) | 1,200,000 |
+| R01-M13-090 | Thechennaicomputers Chennai | [Instagram @thechennaicomputers_chennai](https://www.instagram.com/thechennaicomputers_chennai) | 910,000 |
+| R01-M13-091 | LIFEOFBAACKBENCHER (LOB) 🙅💁♀️ | [Instagram @life.of.baackbenchers](https://www.instagram.com/life.of.baackbenchers) | 894,000 |
+| R01-M13-092 | Muskaan Varshney | [Instagram @muskaan_varshney](https://www.instagram.com/muskaan_varshney) | 882,000 |
+| R01-M13-093 | PTS CAD Expert | [Instagram @pts_cad_expert](https://www.instagram.com/pts_cad_expert) | 797,000 |
+| R01-M13-094 | Geetu Royal | [Instagram @geeturoyal_](https://www.instagram.com/geeturoyal_) | 757,000 |
+| R01-M13-095 | GYM & FITNESS | [Instagram @gymfame.ig](https://www.instagram.com/gymfame.ig) | 741,000 |
+| R01-M13-096 | Imran Choudhury | [Instagram @imran_choudhury007](https://www.instagram.com/imran_choudhury007) | 738,000 |
+| R01-M13-097 | Shiva Rajput | [Instagram @shiva_official_879](https://www.instagram.com/shiva_official_879) | 708,000 |
+| R01-M13-098 | 69fever 🥵 | [Instagram @69fever](https://www.instagram.com/69fever) | 690,000 |
+| R01-M13-099 | PC Gaming | [Instagram @pcgaming1998](https://www.instagram.com/pcgaming1998) | 685,000 |
+| R01-M13-100 | Omi sharma | [Instagram @omirichie](https://www.instagram.com/omirichie) | 678,000 |
 
 ## Eligibility and ownership
 
 1. **Check size and activity.** Require at least 500,000 Instagram followers or 500,000 YouTube subscribers on one account, with a dated source and a verified match to the creator. Never add audiences across accounts. Retain the raw displayed count and precision. If rounding could put the count below the threshold, seek a precise source or hold. Require at least one original public post or upload in the last 90 days. Record actual posting frequency. Exclude repost pages, impersonators, corporate pages, news outlets and channels with no identifiable creator. A creator-led team or duo can qualify as one unit. Check all members for roster overlap.
 2. **Establish relevance.** Capture specific evidence of an Indian market connection, such as recurring India-focused content, named domestic campaigns, regional-language series or an authorised audience breakdown. Record why Opraah could add value. Look for a credible opportunity even if the creator already has representation. Record public representation signals and potential conflicts, and leave availability unknown until confirmed. Do not assume a creator is unsigned.
 3. **Resolve identity.** Inspect the profile, bio links, channel About page, cross-linked accounts, public name variants, former handles, stage names, co-hosts and alternate channels. Use a stable YouTube channel ID when available. Match a public handle to a person with first-party links or independent corroboration. Similar names and follower counts alone are weak evidence. Treat a shared account or a renamed page as one identity until resolved.
-4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If the latest rosters are unavailable, submit the candidate to the coordinator for the final check and leave it on hold until cleared. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
-5. **Claim before the deep dive.** Search the team's live tracker for all aliases and account keys. Ask the coordinator to reserve a unique lead ID such as M13-001. Never reuse an ID after rejection. An imported [claims template](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/claims.csv) is shared once across all 30 people. For weekly batches, submit a [proposal CSV](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/proposals.csv) with one row per candidate, including linked accounts, former handles and aliases separated by vertical bars. Use the coordinator’s returned queue as your permission to start research. If you lack live tracker access, wait for that queue. Carry forward earlier approved IDs and count them once. Request replacements for rejected or duplicate leads. Never restart the count or the tracker each week. Assign mixed-topic creators to the lane with the most primary-coded posts among their latest 30 original items on the main platform. Break ties by the lowest matching prompt number in the [assignment guide](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/README.md). Transfer off-topic leads through the coordinator. A transfer retains its ID and counts only for the receiving researcher. If a profile falls outside all lanes, ask the coordinator to assign the closest topic. Record that choice in the tracker.
-6. **Work in groups of five.** Start with a pilot, verify results and continue. Seek extra candidates to replace exclusions, unresolved identities and duplicates. Checkpoint after each group with approved IDs, pending checks, rejected IDs, sources, search terms and pagination. Resume from that checkpoint. If access is blocked, return the verified work, gaps and next steps as a partial file. Never fill a quota with invented names or observations. Keep searching until 100 unique screened creators are approved or a concrete blocker prevents further work.
+4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If a roster check requires internal access, mark the check pending and continue with public research. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
+5. **Use the assigned list.** Keep the supplied lead ID for each profile. Check for linked accounts and aliases using the [Round 1 index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). If a profile is already represented by Opraah, belongs to another assigned creator, is a brand page or fails eligibility, record the evidence and decision in Screening. For unresolved cases, record the question and continue with the next name. Do not replace or transfer names independently.
+6. **Work in groups of five.** Save a checkpoint after each group and resume from the last completed ID. Keep the original list of 100 in Screening, including excluded and unresolved records. Build the full dossier for every eligible creator. Report any incomplete work by ID.
 
 ## Build a full creator profile
 
@@ -101,6 +199,6 @@ Use a distinct evidence ID for each source observation, prefixed with the lead I
 
 ## Before returning
 
-- Confirm 100 approved identities and a unique tracker reservation for each. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
+- Reconcile all 100 assigned IDs against Screening. Approved, excluded and unresolved counts must add up to 100. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
 - Recalculate each score and check descending order. Verify representative evidence for the top ten and a sample of other creators. Reconcile post counts, audio usage, brand dates and engagement denominators. Check that all evidence IDs resolve and that JSON parses. Reopen the XLSX and archive.
-- Return both files privately with a short summary of approved, rejected, held and transferred counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
+- Return both files privately with a short summary of approved, rejected, held and excluded counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.

@@ -4,6 +4,7 @@
 !/.gitignore
 !README.md
 !/muse-research/screening-accounts.csv
+!/muse-research/round-01.csv
 !/muse-research/claims.csv
 !/muse-research/proposals.csv
 !/muse-research/reserve.py

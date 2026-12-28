@@ -1,26 +1,124 @@
-# M01 · Women’s fashion and styling
+# M01 · Round 1 · Fashion and occasion wear
 
-Work as Opraah's creator discovery researcher in GPT or Muse. **Find 100 new, large creators outside Opraah's rosters** who could benefit from representation, campaign sales, content partnerships or brand introductions. Discover the people yourself. Return **`Opraah_Discovery_M01.xlsx`** and **`Opraah_Discovery_M01_dossiers.zip`** with one Markdown knowledge graph and matching JSON per approved creator. Keep the highest-scoring creators at the top of the Excel shortlist.
+Use GPT or Muse to research **the 100 named prospects below** for potential exclusive representation by Opraah. Begin immediately with the first profile. Each researcher owns a separate list. Use the assigned profile as the starting point, check other linked accounts, and classify each creator by their actual content.
 
-## Your research area
+Return **Opraah_Discovery_M01.xlsx** and **Opraah_Discovery_M01_dossiers.zip**. Rank eligible creators by score, highest first. Include one Markdown and JSON knowledge graph per eligible creator.
 
-- **Focus.** Indian ethnic wear, street style, office wardrobes, occasion looks and affordable hauls.
-- **Discovery.** Search “saree draping”, “one kurta five ways”, “college outfit ideas” and “wedding guest looks” in English, Hindi and regional languages. Follow designer credits and recurring brand lookbooks to independent creators.
-- **Content audit.** Distinguish wardrobe advice, personal styling, outfit transitions, retail hauls and tailoring. Record price band, fit advice and whether items were bought, gifted or sponsored.
-- **Commercial fit.** Compare a repeat styling series with a labelled fashion integration. Pitch a specific wardrobe use case.
+## Assigned creators
 
-Use India-focused discovery across Hindi, English and regional languages. Search in local scripts and transliterations. Try local variations of the queries above. Use creator discovery in Muse when available, public web search in GPT, native platform searches, brand campaign credits, festival lineups, collaboration tags and recommended channels. Look beyond the most familiar names. Vary language, region, account size, format and search terms. Keep a log of searches, date, source, result range and next page. Verify each lead against a primary profile before counting it.
+The audience column is a historical discovery signal. Verify current Instagram followers or YouTube subscribers and recent activity before scoring. Treat the display name as a public profile label.
 
-Try the [starter leads](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/starter-leads.csv) for initial searches. This shared pool contains historical Instagram counts. Review only relevant profiles, confirm the current account and size, and reserve each candidate through the tracker. Continue discovery independently across both platforms.
+| Lead ID | Public name | Profile | Prior audience |
+|---|---|---|---:|
+| R01-M01-001 | Jacqueline Fernandez | [Instagram @jacquelienefernandez](https://www.instagram.com/jacquelienefernandez) | 70,000,000 |
+| R01-M01-002 | Jannat Zubair Rahmani | [Instagram @jannatzubair29](https://www.instagram.com/jannatzubair29) | 52,000,000 |
+| R01-M01-003 | Dimpi Sanghvi | [Instagram @dimpisanghvi_ws](https://www.instagram.com/dimpisanghvi_ws) | 50,000,000 |
+| R01-M01-004 | Tamannaah Bhatia | [Instagram @tamannaahspeaks](https://www.instagram.com/tamannaahspeaks) | 29,000,000 |
+| R01-M01-005 | Taapsee Pannu | [Instagram @taapsee](https://www.instagram.com/taapsee) | 20,000,000 |
+| R01-M01-006 | Arjun Kapoor | [Instagram @arjunkapoor](https://www.instagram.com/arjunkapoor) | 16,000,000 |
+| R01-M01-007 | Real Aman | [Youtube @amandancerreal](https://www.youtube.com/@amandancerreal) | 15,000,000 |
+| R01-M01-008 | Huma Qureshi | [Instagram @iamhumaq](https://www.instagram.com/iamhumaq) | 9,630,000 |
+| R01-M01-009 | Manish Malhotra | [Instagram @manishmalhotra05](https://www.instagram.com/manishmalhotra05) | 8,820,000 |
+| R01-M01-010 | MUNMUN DUTTA 🧚🏻♀️🦋 | [Instagram @mmoonstar](https://www.instagram.com/mmoonstar) | 8,600,000 |
+| R01-M01-011 | Manav Manglani | [Instagram @manav.manglani](https://www.instagram.com/manav.manglani) | 8,199,999 |
+| R01-M01-012 | Varinder Chawla | [Instagram @varindertchawla](https://www.instagram.com/varindertchawla) | 8,090,000 |
+| R01-M01-013 | Sabyasachi | [Instagram @sabyasachiofficial](https://www.instagram.com/sabyasachiofficial) | 7,500,000 |
+| R01-M01-014 | Hansika Motwanni | [Instagram @ihansika](https://www.instagram.com/ihansika) | 6,900,000 |
+| R01-M01-015 | Viidhi | [Instagram @officialvidhiyadav](https://www.instagram.com/officialvidhiyadav) | 6,100,000 |
+| R01-M01-016 | Mishikka Chaurasia | [Instagram @mishikkachaurasia](https://www.instagram.com/mishikkachaurasia) | 6,000,000 |
+| R01-M01-017 | SAMEER MARK | [Instagram @sameer_mark](https://www.instagram.com/sameer_mark) | 5,900,000 |
+| R01-M01-018 | Ajaz Khan | [Instagram @imajazkhan](https://www.instagram.com/imajazkhan) | 5,860,000 |
+| R01-M01-019 | Suvir Saran he/him/his | [Instagram @suvirsaran](https://www.instagram.com/suvirsaran) | 5,600,000 |
+| R01-M01-020 | Sayyed sajjad ali | [Instagram @sajju_ali27](https://www.instagram.com/sajju_ali27) | 5,300,000 |
+| R01-M01-021 | Warda Khan S Nadiadwala 🧚 | [Instagram @wardakhannadiadwala](https://www.instagram.com/wardakhannadiadwala) | 5,300,000 |
+| R01-M01-022 | Poonam P Bisht | [Youtube @poonampbisht](https://www.youtube.com/@poonampbisht) | 5,200,000 |
+| R01-M01-023 | Allen Choudhary | [Youtube @allenchoudhary](https://www.youtube.com/@allenchoudhary) | 4,800,000 |
+| R01-M01-024 | Malavika Mohanan | [Instagram @malavikamohanan_](https://www.instagram.com/malavikamohanan_) | 4,700,000 |
+| R01-M01-025 | Tanya Mittal | [Instagram @tanyamittalofficial](https://www.instagram.com/tanyamittalofficial) | 4,650,000 |
+| R01-M01-026 | Rehaan Roy | [Youtube @rehaanroyofficial](https://www.youtube.com/@rehaanroyofficial) | 4,500,000 |
+| R01-M01-027 | Erica J Fernandes | [Instagram @iam_ejf](https://www.instagram.com/iam_ejf) | 4,400,000 |
+| R01-M01-028 | Aye Jude | [Youtube @Ayejude](https://www.youtube.com/@Ayejude) | 4,300,000 |
+| R01-M01-029 | Shifa Memon | [Instagram @shiffa_27](https://www.instagram.com/shiffa_27) | 4,000,000 |
+| R01-M01-030 | Srabanti Gintu Chatterjee | [Instagram @srabanti.smile](https://www.instagram.com/srabanti.smile) | 3,700,000 |
+| R01-M01-031 | Rhea Chakraborty | [Instagram @rhea_chakraborty](https://www.instagram.com/rhea_chakraborty) | 3,700,000 |
+| R01-M01-032 | Subhashree Ganguly | [Instagram @subhashreeganguly_real](https://www.instagram.com/subhashreeganguly_real) | 3,500,000 |
+| R01-M01-033 | Nikita Kumawat (Bullet Rani) | [Instagram @iamnikitakumawat](https://www.instagram.com/iamnikitakumawat) | 3,400,000 |
+| R01-M01-034 | BL Fabric | [Youtube @BLFabric](https://www.youtube.com/@BLFabric) | 3,400,000 |
+| R01-M01-035 | Mihir Gupta | [Instagram @mihir_g](https://www.instagram.com/mihir_g) | 3,200,000 |
+| R01-M01-036 | Nancy Tyagi | [Instagram @nancytyagi___](https://www.instagram.com/nancytyagi___) | 3,100,000 |
+| R01-M01-037 | Sharvari 🐯 | [Instagram @sharvari](https://www.instagram.com/sharvari) | 2,900,000 |
+| R01-M01-038 | Saloni Mittal | [Instagram @salonimittalofficial](https://www.instagram.com/salonimittalofficial) | 2,800,000 |
+| R01-M01-039 | Prachi Tehlan | [Instagram @prachitehlan](https://www.instagram.com/prachitehlan) | 2,700,000 |
+| R01-M01-040 | Vijay Singh Mahar | [Instagram @vijaymahar](https://www.instagram.com/vijaymahar) | 2,600,000 |
+| R01-M01-041 | Sahiba Metange | [Instagram @saiba__19](https://www.instagram.com/saiba__19) | 2,600,000 |
+| R01-M01-042 | HEMANTZONE VLOGS | [Youtube @HEMANTZONE](https://www.youtube.com/@HEMANTZONE) | 2,500,000 |
+| R01-M01-043 | ANAH MOHAMMEDALI | [Instagram @_hadha.ana_](https://www.instagram.com/_hadha.ana_) | 2,500,000 |
+| R01-M01-044 | Pakkhi Hegde | [Instagram @pakkhihegde](https://www.instagram.com/pakkhihegde) | 2,500,000 |
+| R01-M01-045 | Falguni Shane Peacock India | [Instagram @falgunishanepeacockindia](https://www.instagram.com/falgunishanepeacockindia) | 2,500,000 |
+| R01-M01-046 | Abu Jani Sandeep Khosla | [Instagram @abujanisandeepkhosla](https://www.instagram.com/abujanisandeepkhosla) | 2,300,000 |
+| R01-M01-047 | Dolly Jain 🇮🇳 | [Instagram @dolly.jain](https://www.instagram.com/dolly.jain) | 2,300,000 |
+| R01-M01-048 | Shashikant Pedwal | [Instagram @shashikant_pedwal](https://www.instagram.com/shashikant_pedwal) | 2,300,000 |
+| R01-M01-049 | Shravan Kummar | [Instagram @shravankummar](https://www.instagram.com/shravankummar) | 2,300,000 |
+| R01-M01-050 | Bhim Kumar | [Instagram @act_amit_](https://www.instagram.com/act_amit_) | 2,300,000 |
+| R01-M01-051 | Talented Ritu Insan | [Youtube @talentedrituinsan](https://www.youtube.com/@talentedrituinsan) | 2,300,000 |
+| R01-M01-052 | Delhi Ncr Ranjeet | [Youtube @delhincrranjeet](https://www.youtube.com/@delhincrranjeet) | 2,300,000 |
+| R01-M01-053 | craft 2315 | [Youtube @craft2315](https://www.youtube.com/@craft2315) | 2,200,000 |
+| R01-M01-054 | Karan Oberoi | [Instagram @thekaranoberoi](https://www.instagram.com/thekaranoberoi) | 2,200,000 |
+| R01-M01-055 | Shoumita Biswas | [Youtube @shoumita](https://www.youtube.com/@shoumita) | 2,200,000 |
+| R01-M01-056 | Ankit Hirekhan | [Youtube @ankithirekhan](https://www.youtube.com/@ankithirekhan) | 2,200,000 |
+| R01-M01-057 | Flora Saini | [Instagram @florasaini](https://www.instagram.com/florasaini) | 2,100,000 |
+| R01-M01-058 | Siddharth Kumar | [Instagram @thesidlife_](https://www.instagram.com/thesidlife_) | 2,100,000 |
+| R01-M01-059 | Zayn Søhêl | [Instagram @zaynsohel__](https://www.instagram.com/zaynsohel__) | 2,000,000 |
+| R01-M01-060 | Karai Visual Photography | [Youtube @KaraiVisualPhotography](https://www.youtube.com/@KaraiVisualPhotography) | 2,000,000 |
+| R01-M01-061 | Bhumi sachin kashid | [Instagram @__bhumi770](https://www.instagram.com/__bhumi770) | 2,000,000 |
+| R01-M01-062 | Sameera Reddy | [Instagram @reddysameera](https://www.instagram.com/reddysameera) | 2,000,000 |
+| R01-M01-063 | Urban Hill | [Youtube @UrbanHill](https://www.youtube.com/@UrbanHill) | 2,000,000 |
+| R01-M01-064 | Sp Karodiya | [Youtube @SpKarodiya](https://www.youtube.com/@SpKarodiya) | 2,000,000 |
+| R01-M01-065 | Aza | [Instagram @azafashions](https://www.instagram.com/azafashions) | 1,900,000 |
+| R01-M01-066 | Sunny Chopra | [Instagram @ssunnychoppra](https://www.instagram.com/ssunnychoppra) | 1,900,000 |
+| R01-M01-067 | Deepak Singh | [Instagram @btwitsdev.05](https://www.instagram.com/btwitsdev.05) | 1,900,000 |
+| R01-M01-068 | Raj Dasireddy | [Instagram @rajdasireddy](https://www.instagram.com/rajdasireddy) | 1,900,000 |
+| R01-M01-069 | Subhash Nekko | [Instagram @wholesale999](https://www.instagram.com/wholesale999) | 1,900,000 |
+| R01-M01-070 | Epic ladka | [Youtube @EPICLADKA](https://www.youtube.com/@EPICLADKA) | 1,800,000 |
+| R01-M01-071 | Dr Yamini Malhotra | [Instagram @yamini.malhotra](https://www.instagram.com/yamini.malhotra) | 1,800,000 |
+| R01-M01-072 | Leena pal | [Instagram @leena_pal_](https://www.instagram.com/leena_pal_) | 1,800,000 |
+| R01-M01-073 | Student Yard | [Youtube @StudentYard](https://www.youtube.com/@StudentYard) | 1,800,000 |
+| R01-M01-074 | Aman Khurana Vlogs | [Youtube @Amankhuranavlogs](https://www.youtube.com/@Amankhuranavlogs) | 1,700,000 |
+| R01-M01-075 | Sarabjit Kaur Saini | [Youtube @SarabjitKaurSaini](https://www.youtube.com/@SarabjitKaurSaini) | 1,700,000 |
+| R01-M01-076 | Abhinav Mishra | [Instagram @abhinavmishra_](https://www.instagram.com/abhinavmishra_) | 1,700,000 |
+| R01-M01-077 | Actor Brajesh | [Youtube @actorbrijesh4247](https://www.youtube.com/@actorbrijesh4247) | 1,700,000 |
+| R01-M01-078 | Tailor Bro | [Youtube @TailorBro](https://www.youtube.com/@TailorBro) | 1,600,000 |
+| R01-M01-079 | Niharika Jain | [Youtube @niharikajain](https://www.youtube.com/@niharikajain) | 1,600,000 |
+| R01-M01-080 | Sarah Sarosh | [Youtube @sarahsarosh](https://www.youtube.com/@sarahsarosh) | 1,600,000 |
+| R01-M01-081 | Classic Collections | [Youtube @classiccollections4779](https://www.youtube.com/@classiccollections4779) | 1,500,000 |
+| R01-M01-082 | Get Fit with SiGo | [Youtube @getfitwithsiva](https://www.youtube.com/@getfitwithsiva) | 1,500,000 |
+| R01-M01-083 | Monalisha Mahapatra | [Youtube @monalishamahapatra](https://www.youtube.com/@monalishamahapatra) | 1,500,000 |
+| R01-M01-084 | Sejal Kumar | [Youtube @sejalkumarofficial](https://www.youtube.com/@sejalkumarofficial) | 1,500,000 |
+| R01-M01-085 | CHUDI GARH | [Youtube @Chudigarh](https://www.youtube.com/@Chudigarh) | 1,400,000 |
+| R01-M01-086 | Vlogs Blasters | [Youtube @VlogsBlasters](https://www.youtube.com/@VlogsBlasters) | 1,400,000 |
+| R01-M01-087 | Saini Sahab Vlogs | [Youtube @SainiSahabVlogs](https://www.youtube.com/@SainiSahabVlogs) | 1,400,000 |
+| R01-M01-088 | Geetannjli Singh | [Youtube @ChillWithGeet](https://www.youtube.com/@ChillWithGeet) | 1,400,000 |
+| R01-M01-089 | Yashita Rai | [Youtube @yashitarai](https://www.youtube.com/@yashitarai) | 1,400,000 |
+| R01-M01-090 | Style Saiyan | [Youtube @StyleSaiyan](https://www.youtube.com/@StyleSaiyan) | 1,300,000 |
+| R01-M01-091 | Swati Bhambra | [Youtube @swatibhambra](https://www.youtube.com/@swatibhambra) | 1,300,000 |
+| R01-M01-092 | Priyanka's Time story | [Youtube @priyankastimestory393](https://www.youtube.com/@priyankastimestory393) | 1,300,000 |
+| R01-M01-093 | kiran bishnoi jyani | [Youtube @kiranbishnoijyani2461](https://www.youtube.com/@kiranbishnoijyani2461) | 1,300,000 |
+| R01-M01-094 | Men's Fashion Tamil | [Youtube @MensFashionTamil-Official](https://www.youtube.com/@MensFashionTamil-Official) | 1,200,000 |
+| R01-M01-095 | Gadget Bus | [Youtube @Gadgetbus](https://www.youtube.com/@Gadgetbus) | 1,200,000 |
+| R01-M01-096 | Vithika Sheru | [Instagram @vithikasheru](https://www.instagram.com/vithikasheru) | 1,200,000 |
+| R01-M01-097 | The Pink Almirah | [Instagram @thepinkalmirah](https://www.instagram.com/thepinkalmirah) | 1,200,000 |
+| R01-M01-098 | MAYUR Designer | [Youtube @mayur_designer_nadiad](https://www.youtube.com/@mayur_designer_nadiad) | 1,100,000 |
+| R01-M01-099 | Kian vlogs | [Youtube @KIANVLOGS](https://www.youtube.com/@KIANVLOGS) | 1,100,000 |
+| R01-M01-100 | Savi92 Vlogs | [Youtube @Savi92vlogs](https://www.youtube.com/@Savi92vlogs) | 555,000 |
 
 ## Eligibility and ownership
 
 1. **Check size and activity.** Require at least 500,000 Instagram followers or 500,000 YouTube subscribers on one account, with a dated source and a verified match to the creator. Never add audiences across accounts. Retain the raw displayed count and precision. If rounding could put the count below the threshold, seek a precise source or hold. Require at least one original public post or upload in the last 90 days. Record actual posting frequency. Exclude repost pages, impersonators, corporate pages, news outlets and channels with no identifiable creator. A creator-led team or duo can qualify as one unit. Check all members for roster overlap.
 2. **Establish relevance.** Capture specific evidence of an Indian market connection, such as recurring India-focused content, named domestic campaigns, regional-language series or an authorised audience breakdown. Record why Opraah could add value. Look for a credible opportunity even if the creator already has representation. Record public representation signals and potential conflicts, and leave availability unknown until confirmed. Do not assume a creator is unsigned.
 3. **Resolve identity.** Inspect the profile, bio links, channel About page, cross-linked accounts, public name variants, former handles, stage names, co-hosts and alternate channels. Use a stable YouTube channel ID when available. Match a public handle to a person with first-party links or independent corroboration. Similar names and follower counts alone are weak evidence. Treat a shared account or a renamed page as one identity until resolved.
-4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If the latest rosters are unavailable, submit the candidate to the coordinator for the final check and leave it on hold until cleared. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
-5. **Claim before the deep dive.** Search the team's live tracker for all aliases and account keys. Ask the coordinator to reserve a unique lead ID such as M01-001. Never reuse an ID after rejection. An imported [claims template](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/claims.csv) is shared once across all 30 people. For weekly batches, submit a [proposal CSV](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/proposals.csv) with one row per candidate, including linked accounts, former handles and aliases separated by vertical bars. Use the coordinator’s returned queue as your permission to start research. If you lack live tracker access, wait for that queue. Carry forward earlier approved IDs and count them once. Request replacements for rejected or duplicate leads. Never restart the count or the tracker each week. Assign mixed-topic creators to the lane with the most primary-coded posts among their latest 30 original items on the main platform. Break ties by the lowest matching prompt number in the [assignment guide](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/README.md). Transfer off-topic leads through the coordinator. A transfer retains its ID and counts only for the receiving researcher. If a profile falls outside all lanes, ask the coordinator to assign the closest topic. Record that choice in the tracker.
-6. **Work in groups of five.** Start with a pilot, verify results and continue. Seek extra candidates to replace exclusions, unresolved identities and duplicates. Checkpoint after each group with approved IDs, pending checks, rejected IDs, sources, search terms and pagination. Resume from that checkpoint. If access is blocked, return the verified work, gaps and next steps as a partial file. Never fill a quota with invented names or observations. Keep searching until 100 unique screened creators are approved or a concrete blocker prevents further work.
+4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If a roster check requires internal access, mark the check pending and continue with public research. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
+5. **Use the assigned list.** Keep the supplied lead ID for each profile. Check for linked accounts and aliases using the [Round 1 index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). If a profile is already represented by Opraah, belongs to another assigned creator, is a brand page or fails eligibility, record the evidence and decision in Screening. For unresolved cases, record the question and continue with the next name. Do not replace or transfer names independently.
+6. **Work in groups of five.** Save a checkpoint after each group and resume from the last completed ID. Keep the original list of 100 in Screening, including excluded and unresolved records. Build the full dossier for every eligible creator. Report any incomplete work by ID.
 
 ## Build a full creator profile
 
@@ -101,6 +199,6 @@ Use a distinct evidence ID for each source observation, prefixed with the lead I
 
 ## Before returning
 
-- Confirm 100 approved identities and a unique tracker reservation for each. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
+- Reconcile all 100 assigned IDs against Screening. Approved, excluded and unresolved counts must add up to 100. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
 - Recalculate each score and check descending order. Verify representative evidence for the top ten and a sample of other creators. Reconcile post counts, audio usage, brand dates and engagement denominators. Check that all evidence IDs resolve and that JSON parses. Reopen the XLSX and archive.
-- Return both files privately with a short summary of approved, rejected, held and transferred counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
+- Return both files privately with a short summary of approved, rejected, held and excluded counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
