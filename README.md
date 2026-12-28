@@ -4,7 +4,7 @@
 
 Start with the [30 discovery prompts](muse-research/README.md). Each researcher finds **100 new creators outside Opraah’s existing rosters**. The team targets 3,000 distinct prospects across India. Each prompt covers a different content area and asks for a ranked Excel shortlist plus a Markdown and JSON knowledge graph for each creator.
 
-Use the [starter leads](muse-research/starter-leads.csv) for initial searches and the [account screening index](muse-research/screening-accounts.csv) with the latest internal rosters to check eligibility. Import the [claims template](muse-research/claims.csv) once into a shared sheet so colleagues can reserve profiles and resolve duplicate identities before research.
+Use the [starter leads](muse-research/starter-leads.csv) for initial searches and the [account screening index](muse-research/screening-accounts.csv) with the latest internal rosters to check eligibility. Use the [weekly reservation workflow](muse-research/README.md#weekly-reservations-with-python) or one shared claims sheet to keep ownership across weeks. Count verified, approved identities once across all batches.
 
 The existing dossiers illustrate the profile depth, including career history, public background, content audits, highlights, brand work and dated sources. The data collections below support identity checks and give researchers examples of how to document evidence.
 

@@ -2,11 +2,29 @@
 
 Give each researcher **one prompt**. Each assignment targets **100 distinct new creators** across India, for **3,000 total**. The research begins with discovery in GPT or Muse. The existing Opraah profiles are examples of the depth to aim for and a way to screen out current talent.
 
-## Set up the team
+## Keep the prompts fixed across weeks
+
+**3,000 is the target.** Different topics can lead to the same person. Count a creator once only after checking the identity, roster status and ownership across all batches and prior weeks. Keep the prompts fixed and update the private ledger. A lead ID tracks one reservation. It does not prove two profiles belong to different people.
+
+### Weekly reservations with Python
+
+1. Download the handoff ZIP and keep a single private working folder. Place the internal name check CSV beside the extracted `muse-research` folder. Use the latest Opraah rosters for final clearance.
+2. Each researcher proposes candidates in [proposals.csv](proposals.csv), one row per person or creator-led team. Include the batch ID, public name, primary profile link, all known Instagram handles, YouTube channel IDs and handles, and aliases. Use a vertical bar between multiple values. Include former handles and linked accounts. Save each submission as a distinct CSV in `private/inbox/`.
+3. Run the following command from the folder containing `muse-research` and the private name check. Use the **same private folder every week** and one coordinator at a time.
+
+```sh
+python3 muse-research/reserve.py private --names Opraah-Internal-Name-Check.csv
+```
+
+4. The tool checks the screening index, internal names and the persistent ledger. It processes files alphabetically and rows in order. The first eligible proposal reserves the account. Later matches go to `private/review.csv` with the existing owner or source. Check same-name cases manually. For a distinct person with a matching name, the coordinator can enter a reviewed reservation directly into the ledger with a fresh ID and all verified keys. Resolve transfers by changing the owner on the original ledger row. Run again to regenerate queues. The script checks recorded keys and names, so a new alias with no known link requires human review.
+5. Send each person their `private/queues/M01.csv` through `M30.csv` file after review. These contain open reservations, including earlier unfinished work. Only research those creators. Before setting a row to `approved`, check all linked accounts, the latest rosters, the returned dossier and the other batches. Mark exclusions `rejected` and retain the row. Count approved identities once, request replacements for shortfalls, and keep all history in `ledger.csv`. Archive processed submissions and the review file outside the inbox before the next run. Keep the ledger and name check private.
+6. Use the shared sheet workflow below if you prefer manual coordination. Choose one authoritative tracker. Never start a fresh ledger for a new week.
+
+## Shared sheet workflow
 
 1. Import [claims.csv](claims.csv) once into a shared sheet. Give all 30 researchers access to the same live sheet. Keep one coordinator responsible for reservations. If a tool cannot update the sheet, the researcher sends a proposed list to the coordinator and waits for confirmation before deep research. A static CSV download cannot coordinate concurrent work. Reserve each lead once and use the statuses proposed, reserved, hold, rejected, transferred or approved. Use the same ID on transfer and keep the receiving batch as the current owner.
 2. Share [screening-accounts.csv](screening-accounts.csv) with each prompt. It contains account keys from both December 28, 2026 roster exports, including agency talent, and additional signals from the creator knowledge graph and Wrapped. Refresh the check against the team's latest roster before approving a candidate. Use the internal name check or the original rosters for people without links. Keep internal files within the team. The coordinator can use the separate internal name check to look up normalized display names. Treat a name hit as a review signal. Confirm aliases and identity against the current source records.
-3. Open a numbered prompt below, download the raw Markdown and attach it to GPT or Muse. Give the tool the screening file and current claims, or have the colleague do the checks directly. Ask it to execute the prompt, start with five candidates and continue in batches until 100 pass. Each prompt contains the full workflow and the same output contract.
+3. Open a numbered prompt below, download the raw Markdown and attach it to GPT or Muse. Give the tool the screening file and current claims, or have the colleague do the checks directly. Ask it to propose candidates, then research only approved reservations in groups of five until 100 pass. Each prompt contains the full workflow and the same output contract.
 4. Resolve overlap by the creator's dominant subject. For a tie, use the lower matching assignment number. The coordinator approves only one owner across all aliases, channels and joint accounts. A handoff keeps the original lead ID and updates the owner. Replacements come from the same research area. A candidate on hold counts only after clearance.
 5. Collect each batch's XLSX and dossier archive privately. Check the 100 approved IDs against the tracker, then combine like-named tabs by header. Review duplicates across batches by account ID, channel ID, former handles and co-hosts. Count distinct approved creator identities, including a duo only once. Sort by opportunity score descending. Keep evidence and observation dates attached.
 
