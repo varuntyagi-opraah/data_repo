@@ -22,11 +22,6 @@ The supplemental workbook preserves Instagram identity holds and partial-coverag
 
 Keep corrected files at the same path and record the source and observation date in the commit. Create a year folder for a new Wrapped edition. Keep supplemental cohorts under their year. Update graph joins and evidence links together.
 
-The workbook builder uses Python 3 and openpyxl. It takes the local Opraah workspace and Downloads directory as arguments. It reads the internal source workbooks, soundtrack metadata, confirmed YouTube collection, and the local Wrapped app checkout. It writes the published workbooks and app CSV in this repository. These workbook exports omit signed media links, agreements and private contact fields. The separate CS-TM directory contains the original merged chat files.
-
-```sh
-python3 tools/build_wrapped.py /path/to/Opraah /path/to/Downloads
-python3 tools/build_graph_and_post_metrics.py --workspace /path/to/Opraah
-```
+Prepare refreshed exports in the source workspace, then commit the data files here.
 
 The [Wrapped application](https://github.com/Opraah/internal-fe/tree/main/apps/op-wrapped-2026) maintains its own release process.
