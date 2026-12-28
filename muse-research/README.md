@@ -2,6 +2,12 @@
 
 Give each of the 20 colleagues **one numbered prompt** from the table below. Each file can travel on its own. It contains a named roster, links to the source dossiers, exact workbook row references, collection rules, the Excel schema, and a checklist for returning one workbook. A colleague can open their link on GitHub, download the raw Markdown and attach it in Muse with the instruction **“Execute this assignment and return the named XLSX.”** The prompt links point to the source snapshot used to allocate the work.
 
+## Collection dates
+
+**All 20 prompts collect from December 1, 2026 at 00:00 IST through the current run time.** This includes Instagram and YouTube posts, metrics, audio, Story Highlights, creator profile changes, taxonomy, career milestones, campaigns and knowledge-graph relationships. Use the existing data through November as the baseline. Reuse December records already captured in Wrapped or the graph and collect missing evidence. Keep the original reporting period on any historical aggregate.
+
+For a coordinated run, share a single current IST cutoff with all 20 colleagues and keep it on retries. On subsequent runs, give each colleague their last accepted workbook. Extend each account and research area from its last verified coverage, revisit open gaps and deduplicate overlaps. Report separate calendar months and label the current month month-to-date through the cutoff. Record the check time for current profile attributes or undated Highlights and leave unknown event dates blank.
+
 ## Distribution
 
 | Prompt | Exclusive | Non-exclusive | Super-exclusive | Wrapped leads | Assigned IDs | Expected return |
@@ -35,7 +41,6 @@ Give each of the 20 colleagues **one numbered prompt** from the table below. Eac
 - The final dossier directories contain 1,951 records. Starting from those files includes EX-210 and three super-exclusive dossiers absent from the master CSV. SE remains a separate tier. An archived or superseded copy of a dossier receives no second assignment.
 - The main Wrapped roster has 176 Instagram and 71 YouTube rows, the supplemental creators sheet has 18, and the app extract has 265 rows. Every one of these **530 source locators** has a research owner. Names or account seeds route rows to colleagues for verification. Where routing found no suitable existing assignment, a WR ID preserves the lead without guessing a tier. The 34 WR IDs can include aliases and unresolved identities.
 - Each person has 97–102 assignment IDs. Allocation balances estimated effort using dossier size, missing account seeds and available Wrapped upload/reel counts, while keeping possible identities together. Actual research time depends on account size, accessibility and how many identities need disambiguation.
-- Use Jan 1–Dec 11, 2026 for the original Wrapped publication window and Dec 12–27 for the extension. A saved Story Highlight is observed on the check date. Older career milestones and brand history can have dates outside both windows. Record publication date, source snapshot and latest retrieval separately.
 
 ### Which source answers which question?
 
@@ -53,4 +58,4 @@ Give each of the 20 colleagues **one numbered prompt** from the table below. Eac
 2. Open each file and compare its Creators IDs with the manifest. Keep partial returns labelled partial. Require a Coverage disposition for every assigned ID, including a hold. Count the 1,985 source assignments separately from verified unique people. A colleague can finish a documented identity check while the underlying identity remains unresolved.
 3. Append sheets by matching tab name and header. Preserve the batch and assignment columns as text. Check uniqueness of (batch_id, assignment_id) in Creators, validate child references, and resolve every evidence ID within its batch. A Content key can recur across batches on a collaboration. Keep the separate creator credits and reconcile the post and its same-source observations by platform key, metric, source and timestamp before calculating portfolio totals. Never add several snapshots of the same counter.
 4. Route a new cross-batch identity collision to the existing owner in the manifest. Record confirmed alias mappings in canonical_owner_id and preserve both source rows. Keep name-only or disputed matches on hold. Keep the source figures alongside refreshed ones when observations differ.
-5. Reconcile the returned SourceFields locators to 176 I, 71 Y, 18 S and 265 A distinct rows. Check that baseline summaries exclude the later extension, deduplicate shared content, and retain missing counter values as blanks. Where all eligible posts lack a metric, the aggregate stays unavailable. Review each batch's Issues before reporting unique people, view totals, brand partnerships or song rankings.
+5. Reconcile the returned SourceFields locators to 176 I, 71 Y, 18 S and 265 A distinct rows. Check that the new monthly summaries start in December 2026, match the recorded cutoff, deduplicate shared content, and retain missing counter values as blanks. When cutoffs differ by batch, disclose those cutoffs before comparing month-to-date figures. Where all eligible posts lack a metric, the aggregate stays unavailable. Review each batch's Issues before reporting unique people, view totals, brand partnerships or song rankings.

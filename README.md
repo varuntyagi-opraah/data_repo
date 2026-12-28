@@ -2,7 +2,9 @@
 
 ## Creator research in Muse
 
-For the December 2026 collection, give each researcher one of the [20 numbered Muse prompts](muse-research/README.md). Each prompt includes its assigned creators, links to their dossiers, workbook row references, research instructions and the required Excel sheets. Use the [ownership manifest](muse-research/assignments.csv) to find who handles a particular roster ID, creator name or account.
+For each collection run, give each researcher one of the [20 numbered Muse prompts](muse-research/README.md). Each prompt includes its assigned creators, links to their dossiers, workbook row references, research instructions and the required Excel sheets. Use the [ownership manifest](muse-research/assignments.csv) to find who handles a particular roster ID, creator name or account.
+
+New Muse research runs **from December 1, 2026 at 00:00 IST through the time of the run**. The same window applies to Wrapped metrics and updates to the creator knowledge graph. Use the existing data through November as the baseline, reconcile any December overlap, and extend each creator’s last verified coverage on subsequent runs. Report each calendar month separately, with the open month labelled month-to-date.
 
 Start with a creator's final Markdown dossier for their pitch card, category, language, source-linked account history and brand relationships. Use the Wrapped workbook for the original platform numbers and soundtrack selection. Use the post-level tables for the reel or upload behind a count. For example, a lifestyle creator's dossier can suggest a skincare focus. The Muse assignment checks recent posts for that theme, records how often it occurs, and links the posts supporting the classification.
 
