@@ -1,5 +1,15 @@
 # Opraah data
 
+## Creator research in Muse
+
+For the December 2026 collection, give each researcher one of the [20 numbered Muse prompts](muse-research/README.md). Each prompt includes its assigned creators, links to their dossiers, workbook row references, research instructions and the required Excel sheets. Use the [ownership manifest](muse-research/assignments.csv) to find who handles a particular roster ID, creator name or account.
+
+Start with a creator's final Markdown dossier for their pitch card, category, language, source-linked account history and brand relationships. Use the Wrapped workbook for the original platform numbers and soundtrack selection. Use the post-level tables for the reel or upload behind a count. For example, a lifestyle creator's dossier can suggest a skincare focus. The Muse assignment checks recent posts for that theme, records how often it occurs, and links the posts supporting the classification.
+
+The handoff covers 1,951 final dossiers across three tiers and assigns 34 additional Wrapped leads for identity checks. All 20 workbooks use the same evidence keys, publication windows and sheet headers so the coordinator can combine the returns and trace a summary back to a post or source cell.
+
+## Data collections
+
 | Dataset | Contents |
 | --- | --- |
 | [Wrapped 2026 master workbook](wrapped/2026/opraah_wrap_2026.xlsx) | 176 Instagram and 71 YouTube roster entries with soundtrack, artist, selection basis, platform metrics, and reported brand activity |
