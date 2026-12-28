@@ -3,7 +3,9 @@
 !*/
 !/.gitignore
 !README.md
-!/muse-research/assignments.csv
+!/muse-research/screening-accounts.csv
+!/muse-research/claims.csv
+!/muse-research/starter-leads.csv
 !/muse-research/M[0-9][0-9]/prompt.md
 !/wrapped/2026/opraah_wrap_2026.xlsx
 !/wrapped/2026/additional-18-creators/18-creators-reviewed.xlsx

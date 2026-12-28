@@ -1,14 +1,12 @@
 # Opraah data
 
-## Creator research in Muse
+## Discover new creators with GPT or Muse
 
-For each collection run, give each researcher one of the [20 numbered Muse prompts](muse-research/README.md). Each prompt includes its assigned creators, links to their dossiers, workbook row references, research instructions and the required Excel sheets. Use the [ownership manifest](muse-research/assignments.csv) to find who handles a particular roster ID, creator name or account.
+Start with the [30 discovery prompts](muse-research/README.md). Each researcher finds **100 new creators outside Opraah’s existing rosters**. The team targets 3,000 distinct prospects across India. Each prompt covers a different content area and asks for a ranked Excel shortlist plus a Markdown and JSON knowledge graph for each creator.
 
-New Muse research runs **from December 1, 2026 at 00:00 IST through the time of the run**. The same window applies to Wrapped metrics and updates to the creator knowledge graph. Use the existing data through November as the baseline, reconcile any December overlap, and extend each creator’s last verified coverage on subsequent runs. Report each calendar month separately, with the open month labelled month-to-date.
+Use the [starter leads](muse-research/starter-leads.csv) for initial searches and the [account screening index](muse-research/screening-accounts.csv) with the latest internal rosters to check eligibility. Import the [claims template](muse-research/claims.csv) once into a shared sheet so colleagues can reserve profiles and resolve duplicate identities before research.
 
-Start with a creator's final Markdown dossier for their pitch card, category, language, source-linked account history and brand relationships. Use the Wrapped workbook for the original platform numbers and soundtrack selection. Use the post-level tables for the reel or upload behind a count. For example, a lifestyle creator's dossier can suggest a skincare focus. The Muse assignment checks recent posts for that theme, records how often it occurs, and links the posts supporting the classification.
-
-The handoff covers 1,951 final dossiers across three tiers and assigns 34 additional Wrapped leads for identity checks. All 20 workbooks use the same evidence keys, publication windows and sheet headers so the coordinator can combine the returns and trace a summary back to a post or source cell.
+The existing dossiers illustrate the profile depth, including career history, public background, content audits, highlights, brand work and dated sources. The data collections below support identity checks and give researchers examples of how to document evidence.
 
 ## Data collections
 
