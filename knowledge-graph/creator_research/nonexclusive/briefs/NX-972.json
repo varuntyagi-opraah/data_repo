@@ -1,0 +1,29 @@
+{
+ "id": "NX-972",
+ "name": "SHUBH PINJANI",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "shubhpinjani",
+  "followers": 16858,
+  "bio": "Long term game with long term people. \nFootball | Lifestyle"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-26",
+    "text": "Barcelona had won all nine league games. They were one victory away from making La Liga history. Then José Mourinho returned to the Camp Nou",
+    "url": "https://www.instagram.com/p/De9PXKaoTZE/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shubhpinjani/",
+  "instagram_followers": 16921,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

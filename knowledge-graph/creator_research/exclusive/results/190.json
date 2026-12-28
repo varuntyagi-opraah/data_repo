@@ -1,0 +1,19 @@
+{
+ "id": "190", "name": "Rahul", "reported_minor": false,
+ "identity_note": "Handle roxycheeni.007 and YouTube channel Review Reloaded come from the brief (Instagram bio says YouTube 2M, pet videos). Press coverage was not found; only directory listings matched the handle.",
+ "summary": "Rahul runs the pet-video YouTube channel Review Reloaded (about 2.05M subscribers) and the Instagram account roxycheeni.007 (about 512K followers), featuring a Rottweiler, huskies, a cat and a bully breed. The channel received a YouTube Silver Play Button in 2020 per its own video title. No press coverage, brand deals or controversies were found. A directory lists the account owner as Rahul Sharma, which is unconfirmed.",
+ "achievements": [
+  {"date":"2020-06-23","detail":"Channel video titled as receiving a Silver Play Button (100K subscribers milestone).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Kgozh1zx5RQ"}
+ ],
+ "background": [
+  {"date":"-","detail":"Directory listing names the account owner as Rahul Sharma, Delhi, tagged animals and pets; site-reported, not confirmed.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/roxycheeni.007"},
+  {"date":"-","detail":"Modash lists the handle as a pet comedy creator in India with a ~2M subscriber YouTube channel.","confidence":"Unverified","checked":"search summary","url":"https://www.modash.io/find-influencers/india/pet"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Review Reloaded, about 2.05M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@reviewreloaded"},
+  {"date":"-","detail":"Instagram roxycheeni.007; bio mentions a second project account @rahullab2026.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/roxycheeni.007/"}
+ ],
+ "not_found": ["No news articles, brand deal reports, awards beyond the play button, or controversies found for Review Reloaded / roxycheeni.007.","YouTube pages could not be fetched (header overflow error); not retried.","The 2023 'Oye Police aa gayi' short appears to be content, not verified as a real incident."],
+ "searches_run": 3
+}

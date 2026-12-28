@@ -1,0 +1,54 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Hyderabad, India.",
+   "confidence": "Verified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/glowwith_lokesh/"
+  },
+  {
+   "date": "-",
+   "detail": "Specializes in skincare, grooming, and lifestyle content.",
+   "confidence": "Verified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/glowwith_lokesh/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @glowwith_lokesh with 229,634 followers.",
+   "confidence": "Verified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/glowwith_lokesh/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is @glowwithlokesh with 42,500 subscribers.",
+   "confidence": "Verified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@glowwithlokesh"
+  }
+ ],
+ "not_found": [
+  "Times of India result refers to Lokesh Kanagaraj (film director), not the creator.",
+  "Specific age or birth date not found.",
+  "Net worth or income not found.",
+  "Family details not found.",
+  "Vehicle details not found.",
+  "Specific brand partnerships or ambassador roles not explicitly named in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-1048",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

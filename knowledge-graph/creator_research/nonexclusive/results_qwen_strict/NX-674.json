@@ -1,0 +1,44 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The creator is based in Kolkata and Assam.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/yor_tani/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator focuses on fashion, beauty, and lifestyle content.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/yor_tani/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "The Instagram handle @yor_tani has 415,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/yor_tani/"
+  }
+ ],
+ "not_found": [
+  "The Instagram profile for @yor_tani displays the name 'Nibedita Roy', which conflicts with the roster name 'Tanya Roy'.",
+  "No specific achievements, brand partnerships, or controversies were found in the provided digest.",
+  "The account @tanyaroyy is a different creator (artist, Delhi/Mumbai) and was excluded to avoid namesake confusion."
+ ],
+ "reported_minor": false,
+ "id": "NX-674",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

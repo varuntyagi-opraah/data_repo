@@ -1,0 +1,26 @@
+{
+ "id": "NX-626",
+ "name": "KD",
+ "reported_minor": false,
+ "identity_note": "Instagram @kd._.ff_ bio matches the roster; the YouTube channel @kd_ff names Instagram kd._.ff_ and the same business contact. Age not reported, so only professional details are recorded.",
+ "summary": "KD (KD FF) is a Free Fire esports athlete and content creator with about 62K Instagram followers. His bio lists titles at FFMIC Spring 2026 and FFMIC Fall 2026 plus the FFMIC Fall FMVP award, and says he plays for @team.apexgaming. He also runs a YouTube channel @kd_ff.",
+ "achievements": [
+  {"date": "2026", "detail": "Instagram bio lists FFMIC Spring 2026 with a trophy.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kd._.ff_/reels/"},
+  {"date": "2026", "detail": "Instagram bio lists FFMIC Fall 2026 with a trophy and an FFMIC Fall FMVP award.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kd._.ff_/reels/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Describes himself as a Free Fire esports athlete for @team.apexgaming and content creator.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kd._.ff_/reels/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @kd._.ff_ (KD FF), about 62K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kd._.ff_/reels/"},
+  {"date": "-", "detail": "YouTube channel KD FF (@kd_ff), which describes him as a Free Fire esports athlete and links Instagram kd._.ff_.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@kd_ff"}
+ ],
+ "not_found": ["Age not reported; personal and location details omitted under the possible-minor rule.", "No independent tournament or press coverage of the FFMIC results found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

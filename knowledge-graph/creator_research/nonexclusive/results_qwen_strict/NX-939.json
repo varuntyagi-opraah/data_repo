@@ -1,0 +1,82 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Built and sold India's largest D2C Ayurveda brand, Dr. Vaidyas.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abvaidya/"
+  },
+  {
+   "date": "-",
+   "detail": "Currently operates as a consumer venture capitalist at V3 Ventures.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abvaidya/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Likely",
+   "checked": "News article; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.ndtv.com/india-news/why-mumbai-entrepreneur-gets-triggered-by-nris-praising-indias-quality-of-life-12364657"
+  },
+  {
+   "date": "-",
+   "detail": "Writes for ET Entrepreneur, providing views and updates on the Indian entrepreneur industry.",
+   "confidence": "Likely",
+   "checked": "ET Entrepreneur author page; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://entrepreneur.economictimes.indiatimes.com/author/479280080/arjun-vaidya"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {
+   "date": "2026-11-23",
+   "detail": "A post highlighting pollution in India sparked a debate online regarding NRIs praising India's quality of life.",
+   "confidence": "Likely",
+   "checked": "NDTV; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.ndtv.com/india-news/why-mumbai-entrepreneur-gets-triggered-by-nris-praising-indias-quality-of-life-12364657"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-08-01",
+   "detail": "Posted a Mother's Day tribute to his wife Tri on Threads, mentioning their daughters Aisha and Lyla.",
+   "confidence": "Likely",
+   "checked": "Threads; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@abvaidya"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @abvaidya with approximately 421K followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abvaidya/"
+  },
+  {
+   "date": "-",
+   "detail": "Active on Threads under the handle @abvaidya.",
+   "confidence": "Likely",
+   "checked": "Threads profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@abvaidya"
+  }
+ ],
+ "not_found": [
+  "Instagram account @arjun__vaidya (7,385 followers) is a namesake and not the creator in question.",
+  "Specific details on the sale price or date of Dr. Vaidyas were not provided in the digest.",
+  "Specific details on V3 Ventures portfolio or investment size were not provided in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-939",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

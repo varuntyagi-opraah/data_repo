@@ -1,0 +1,12 @@
+{
+ "id": "042", "name": "Nittin Maurya", "reported_minor": false,
+ "identity_note": "Matched only through the Instagram handle toxic_takku and the YouTube channel @toxictakku named in the brief; no outside page clearly referring to this creator was found.",
+ "summary": "Nittin Maurya runs the Instagram account toxic_takku (about 133k followers) and a small YouTube channel, Toxic_takku (about 1,040 subscribers). His bio describes VFX, AI, CGI and comedy content and says the account is managed by Opraah. No press coverage, brand deals, awards or controversies about him were found; the controversy-titled videos on his channel are commentary on other creators' disputes.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Toxic_takku (@toxictakku) with about 1,040 subscribers; posts comedy and commentary videos on other creators' controversies.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@toxictakku"},
+  {"date":"-","detail":"Instagram toxic_takku; bio says VFX, AI, CGI, comedy, managed by opraah.in.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/toxic_takku/"}
+ ],
+ "not_found": ["Two searches on name and handle returned nothing about this creator (only unrelated channels and a differently spelled 'Nitin Maurya' fitness influencer, not attributed).","YouTube channel page fetch failed with a parse error; not retried.","No brand deals, awards, interviews or other accounts found in the press."],
+ "searches_run": 3
+}

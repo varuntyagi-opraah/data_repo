@@ -1,0 +1,45 @@
+{
+ "id": "NX-585",
+ "name": "Mishti Mehta",
+ "reported_minor": false,
+ "identity_note": "Instagram @mishti.mehtaa and Threads @mishti.mehtaa match the roster handle. The Prabhat Khabar topic page had no relevant content.",
+ "summary": "Mishti Mehta (@mishti.mehtaa) is a Mumbai creator with about 443K Instagram followers. Her bio uses the tag #ISHqinDHAIR, links a review page @mishanddhai and says she has 200K+ on YouTube. No press coverage, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Mumbai and says she has 200K+ on YouTube.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/mishti.mehtaa/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @mishti.mehtaa, about 443K followers and 755 posts; bio links review page @mishanddhai.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/mishti.mehtaa/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads profile @mishti.mehtaa.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@mishti.mehtaa"
+  }
+ ],
+ "not_found": [
+  "Prabhat Khabar topic page contained no article about her.",
+  "YouTube channel URL not in the digest.",
+  "No awards, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

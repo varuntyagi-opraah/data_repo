@@ -1,0 +1,50 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Unverified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "roster"
+  },
+  {
+   "date": "-",
+   "detail": "Content focuses on gaming, lifestyle, and travel.",
+   "confidence": "Unverified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "roster"
+  },
+  {
+   "date": "-",
+   "detail": "Affiliated with Team Apex Gaming.",
+   "confidence": "Unverified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "roster"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @zgodofficiaal with 351,877 followers.",
+   "confidence": "Unverified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "roster"
+  }
+ ],
+ "not_found": [
+  "No external news, articles, or social media posts were found in the search results to verify or expand upon the roster data.",
+  "No YouTube channel details were provided in the roster or search results."
+ ],
+ "reported_minor": false,
+ "id": "NX-655",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,54 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Creator is based in Surat.",
+   "confidence": "Likely",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "-"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @mr_broosh with 300,341 followers.",
+   "confidence": "Likely",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "-"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is https://www.youtube.com/@mr_broosh with 92,700 subscribers.",
+   "confidence": "Verified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@mr_broosh"
+  },
+  {
+   "date": "-",
+   "detail": "Management is handled by @jenish_7711.",
+   "confidence": "Likely",
+   "checked": "bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "-"
+  }
+ ],
+ "not_found": [
+  "Specific professional background or career history",
+  "Family details",
+  "Vehicle ownership",
+  "Brand partnerships or sponsored campaigns",
+  "Controversies",
+  "Specific news events"
+ ],
+ "reported_minor": false,
+ "id": "NX-543",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "NX-S-158",
+ "name": "Micro tech",
+ "team": "UNKNOWN",
+ "city_on_roster": "Indore",
+ "instagram": {
+  "handle": "",
+  "followers": 1100000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@microotech007",
+  "title": "MicrooTech",
+  "subscribers": 804000,
+  "description": "MicroTech is India's trusted source for smartphone reviews, gadget unboxings, EV updates, and emerging tech news in Hindi.\" Then elaborate on what viewers can expect, upload schedule, and a CTA to subscribe. Include keywords naturally: smartphone review, best budget phone, electric vehicle India, tech news Hindi, gadget comparison, etc.\n\nFollow us on Instagram - https://www.instagram.com/microotech007?obrf=MTU4MnF6Yno3bGIyOQ==\n\nFor partnership & Brand Query - Shivam@microotech007.com"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-05-05",
+    "text": "I Attended Flipkart Smartphone Awards 😱 Motorola Phones Review & Experience",
+    "url": "https://www.youtube.com/watch?v=Oj38zKhfUVE"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-06-03",
+    "text": "police se बचने का naya Jugaad 🔥#fyp #licence",
+    "url": "https://www.youtube.com/watch?v=PUVFDDtNsVg"
+   },
+   {
+    "date": "2026-01-17",
+    "text": "I Try Most Controversial Phone Tecno Spark Go 3 🔥 The Most CONTROVERSIAL Phone is Finally Here! 🤯.",
+    "url": "https://www.youtube.com/watch?v=Be7aTPlCrJI"
+   },
+   {
+    "date": "2026-01-12",
+    "text": "I Tried EXTREME VIRAL PRODUCTS... ARE THEY A SCAM?!",
+    "url": "https://www.youtube.com/watch?v=O18E9oR6ycU"
+   },
+   {
+    "date": "2026-01-08",
+    "text": "I Try Most Controversial Phone Oneplus 15r 🔥 The Most CONTROVERSIAL Phone is Finally Here! 🤯",
+    "url": "https://www.youtube.com/watch?v=MxlTq2xjud4"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 1100000,
+  "youtube_url": "https://youtube.com/@microotech007",
+  "youtube_subscribers": 808000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-100",
+   "name": "Shivam Mishra",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

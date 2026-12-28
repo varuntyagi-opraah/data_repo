@@ -1,0 +1,75 @@
+{
+ "id": "NX-648",
+ "name": "AS gaming",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-12-09",
+   "detail": "Headline (Indian Television Dot Com): GTA VI cuts into Thanksgiving NFL viewing as gaming takes over US homes - Indian Television Dot Com",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHhDNG5meU9yQjZQcEZDNzJuZGJFU3FPZTVHc3BBT1lnMFFkLVJjY29vbWNpTV9BUWJySWoxRFp2ZnlrdlNkdW82VmU0UGdXVFhSTW9OdHRrYmlKQnBFeWpiRmhaenpSLWVHX0FQQW12OEd2QzVReVJmcW9BNXByOWp3T3RBNU9ncE1nbEZ4ejZJU2tDZjhRWGw2QWlRaTd5ZmEzY3Z0UXZVVDVM?oc=5"
+  },
+  {
+   "date": "2026-12-09",
+   "detail": "Headline (kalkine.co.uk): Nexteq (LSE:NXQ) Cuts 2026 Revenue Outlook as Gaming and Densitron Orders Slip Into 2027 - kalkine.co.uk",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaU11RFY5QjNyQWVJTXZYYkk4Q0tmQUdNNE13SVlzZ0Z5cmNiYmxHUTNpSkVVUFJoTWdHWVNaWllPVDNHalhJbWVUUUJiUmR1a2R3N19ETmhjeWE4ZFAyR25Ec1RpRGdUSG1INUVkRGs2YzdyZVQxN3NkMGVSYUtGZHF3OWtHTjd1Y0E0Z2hLcDMzWXViRGtoMVg0Q3ZIMlhjUUhRYS1RMnZaMU1rNFhLQ3k0c3BxTlpTdEJ2b0hjeUI?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "Headline (Retail Dive): Best Buy beats Q3 expectations as gaming boosts computer hardware sales - Retail Dive",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXRqRldZZEZ3NzBpRk0zQW9kdk1WbkszeE1IUC00SUk1d0FzdktJa1pNRGx3X1FvcUllSEdTR2VCMW9BMEs2MEY4U3hKNVZNWUJjNi1pZUpGTHdUTUFCTGhPYllKWTdOQXBwVlFfZnlwZm5jM2dtZzZpR3RRWWpWRXpDYWlreWdSOXc?oc=5"
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "Headline (NEXT.io): Pack ripping surges as gaming giants enter market, EKG finds - NEXT.io",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcEhHVmJSMHBQcExkU1RCZmxaa0haREtyRDItcThyVU9Hdi15alVybVI4bUoyZlNYTFFJNXRfV0dWTmZ2WDdKVF9QdTJITjRwR2FYdU1NbGdRS25KdVF4NTJEbVp2MXc5UEdLalhtMFJYUFVTUHc5MnhLQ1FhZHZ1aXRPWFl3dTg?oc=5"
+  },
+  {
+   "date": "2026-12-02",
+   "detail": "Headline (InsiderPH): DigiPlus confident of staying No. 1 as gaming rivals expand - InsiderPH",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUE1xeE5mM1Y1WUpGR3RTU2hFOGJZNnVaVnRhcWZFdjFXYWRCY0FYR3ZYRk0yOUJqTlViNElaX1JLbThQNDlMbHZRYndNNHVkeG9CQnJ2dmlRRHlnMlM3eWl2eFBtYktQTUVpNVN5eGxYZEdrWC1wbk9nNGhkV3hucDl1QUlsdlU?oc=5"
+  },
+  {
+   "date": "2026-11-19",
+   "detail": "Headline (TradingView): NetEase: Higher gross profit and operating profit offset softer revenue as gaming engagement endured - TradingView",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPYS03Y1BKMy1GT21ZUFltMklScktPVENQQVdzazZPNVlabmY0YVhnc0UyR3NWQnFTbmdOT0tIbm52bE8tdmQzQ0Q5RmRQYW9fVHQxNVZWaVdybzh0T1FSSmxpaHZBSGljU05CcnUzOVVnTW5ySFV4N3VaU3pKUy1oTzM2QjhYamVXY3h6RW83NW4wZlREZWJCR2dBWkZmSksybFh0T3lGT09BbENtSDE2Y0N6NjRnNk92Y2tyWHVqeng5eDNRRVRYZmlUc3FMOVM3NmxGRkg4NDFnOFZVVFF0Mkc1bkN3SGVuYVp1V3NWX3Q2RlJodldvQ2RiVmpwZU1fbFItU1VLVnNRYmFoT2NJ?oc=5"
+  },
+  {
+   "date": "2026-11-19",
+   "detail": "Headline (finance.biggo.com): NetEase's Q3 revenue slips to 27.9 billion yuan as gaming income posts first decline in two years - finance.biggo.com",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBUV9HVlpuV0FldDRGU0U2UHhYM1MwLWhMTkU2MV9tTTJEMGp0M3FJa0xNMmxoaWpQdDVwaVFJcUV3YXJIUUhjZ1dEUjAyWVBXUDZ1U2IyNFNGb0lQM0RqNU52SXU4akFYNFFPTDBibXNSbDluZlE?oc=5"
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "Headline (PC Guide): Nvidia reportedly cuts GeForce GPU supply by 20-30% as gaming brands struggle to secure chips - PC Guide",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWjYtVEd6bjlrVGxWd3RMSnlrRHR4QmFpZ3pxZ00tYjc4VVpaMGQ1NHcwSHItWlZJRjZkaUptTEpRVkZkeHliYnhBTXBsWW1ycEFyWDd0TGFuZmFVMlBLSHkxOWNhXzB4QnI4X3J4bW5oQmJvaWhYUFJWaGlFV3FyUHBMbEZIek81dmhFWFZkNEJEelk4aldIcWNJemNfT29hcXlEUjJLUXljeC1aZXpXaGlPUmVmV1ZXR1NDYU5oVQ?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

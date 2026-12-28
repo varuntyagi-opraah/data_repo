@@ -1,0 +1,25 @@
+{
+ "id": "NX-016", "name": "TANYA SHARMA", "reported_minor": false,
+ "identity_note": "Brief lists Instagram tanyasharma27 (Mumbai, YouTube channel #sharmasisters). Qoruz lists the same handle with the Sharma Sisters YouTube channel. No evidence of minor status; she is a long-running creator with a 3.4M following.",
+ "summary": "Tanya Sharma is a Mumbai-based creator on Instagram (about 3.4M followers) who runs or co-runs the Sharma Sisters YouTube channel. Third-party tracker data lists beauty sponsors on the channel. No awards, controversies or press-reported campaigns were found; coverage is thin and mostly from aggregator sites.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio gives Mumbai as base and links the Sharma Sisters YouTube channel; Qoruz profile says the same.","confidence":"Likely","checked":"search summary","url":"https://qoruz.com/2795_tani/instagram"}
+ ],
+ "family": [
+  {"date":"-","detail":"Channel is shared with a sister; Qoruz lists Krittika (Kreetika) Sharma, who has her own YouTube channel and says she continues from the first channel, Sharma Sisters. Relationship not confirmed on an opened page.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/kreetika04/instagram"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"SponsorRadar lists sponsors detected on the Sharma Sisters channel, including L'Oreal Paris (3 videos), Nykaa and Maybelline India; inferred from video content, not confirmed by brands.","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/sharmasisters"},
+  {"date":"2026-10-19","detail":"Own Instagram post tagged #ad, a hair-oiling themed paid promotion; brand not stated in the post excerpt.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DerQyaKNVj5/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @tanyasharma27.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/tanyasharma27/"},
+  {"date":"-","detail":"YouTube channel Sharma Sisters (SponsorRadar lists about 4.1M subscribers).","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/sharmasisters"}
+ ],
+ "not_found": ["No awards, controversies or interviews found in 3 searches.","An article about two Meerut sisters who moved to Mumbai did not name them, so it was not attributed; the page returned 403 and was not fetched another way.","Very common name; namesake results were ignored."],
+ "searches_run": 3
+}

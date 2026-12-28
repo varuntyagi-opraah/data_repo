@@ -1,0 +1,41 @@
+{
+ "id": "NX-112",
+ "name": "Rohit Mavle",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "foodie_actor_engineer",
+  "followers": 1023708,
+  "bio": "Travel, Food & Lifestyle  ❤️\n15/195 🌍\n📍Mumbai | Pune"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-31",
+    "text": "WOW, I’ve been nominated for the Global Digital Creator Awards at the Asian Film Festival of Dubai! 🏆✨ 20 categories, a public vote and a ju",
+    "url": "https://www.instagram.com/p/DfKp7zBz200/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-09",
+    "text": "Looking for an affordable banquet hall in Panvel? Here’s one worth checking out! 🎉 P.K. Unicorn Hotel & Banquet is a great venue for hosting",
+    "url": "https://www.instagram.com/p/Dfha_evNwqJ/"
+   },
+   {
+    "date": "2026-10-30",
+    "text": "✨ Wedding Glam meets Diwali Sparkle! ✨ If you have wedding shopping AND Diwali shopping on your list, you definitely need to check out Kastu",
+    "url": "https://www.instagram.com/p/DfHlqZpToYy/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/foodie_actor_engineer/",
+  "instagram_followers": 1100000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,23 @@
+{
+ "id": "NX-S-161",
+ "name": "Tech knight",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @tech_knight (Tech Knight); channel description says the creator's name is Khusro. No roster Instagram handle; no independent page found linking an Instagram account, so none recorded.",
+ "summary": "Tech Knight is a Hindi tech YouTube channel (@tech_knight, about 54K subscribers per brief) run by a creator who introduces himself as Khusro. The channel covers gadgets, smartphones and everyday technology explained in simple words, along with scam-awareness content (WhatsApp hacks, fake offers). Recent shorts in June 2026 featured the CP Plus F34 dashcam. The roster lists the city as Aligarh; no press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Channel description says the creator is Khusro and the channel aims to explain the latest technology and smart gadgets in simple words.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@tech_knight"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-06-29","detail":"Posted shorts about fake accident scams that feature the CP Plus F34 dashcam (#cpplus); no press coverage of the tie-up was found.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Vfr8bmQJWPs"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Tech Knight (@tech_knight), on the roster.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@tech_knight"}
+ ],
+ "not_found": ["Web search for 'Tech Knight' Khusro Aligarh returned no press, interviews or awards for this creator","The 143K Instagram account on the roster could not be identified; no candidate recorded","The YouTube About page fetch returned no links or join date","No controversies found"],
+ "searches_run": 1
+}

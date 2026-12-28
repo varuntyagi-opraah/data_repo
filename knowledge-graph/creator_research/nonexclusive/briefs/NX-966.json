@@ -1,0 +1,88 @@
+{
+ "id": "NX-966",
+ "name": "Simran",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "_simran__mahi_",
+  "followers": 378973,
+  "bio": "Bangalore \nFashion • Beauty • Lifestyle\nCreating smiles & real moments \nReels | Vlogs | Daily Life\nManaged by @socialbloom.in"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@simranmahi04",
+  "title": "Simran Mahi",
+  "subscribers": 218000,
+  "description": "Bangalore \nFashion • Beauty • Lifestyle\nCreating smiles & real moments \nVlogs | Daily Life\nManaged by @socialbloom.in\n\nBusiness : Simran@socialbloom.agency"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-01-11",
+    "text": "YouTube Income Revealed 😳 | Shopping for SMR’s Mumbai Award Show✨",
+    "url": "https://www.youtube.com/watch?v=bUzLiOcHxbM"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-20",
+    "text": "#Ad Wedding prep, shopping and a long day out? My skin needs a little refresh! 💜 My go-to is the @niveaindia’s Luminous Bubble Foam Facewash",
+    "url": "https://www.instagram.com/p/Df9cmb0hfLf/"
+   },
+   {
+    "date": "2026-11-02",
+    "text": "Ignoring my sister at a wedding went TERRIBLY WRONG! 😭",
+    "url": "https://www.youtube.com/watch?v=8_bNQ_J_Emg"
+   },
+   {
+    "date": "2026-09-30",
+    "text": "My Mother Got Married Again But…💔",
+    "url": "https://www.youtube.com/watch?v=8y84pgcnfBk"
+   },
+   {
+    "date": "2026-05-01",
+    "text": "I Got Engaged 😭😔",
+    "url": "https://www.youtube.com/watch?v=dK8YPl-C1LU"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2026-10-20",
+    "text": "Finally Bought My Dream Car ❤",
+    "url": "https://www.youtube.com/watch?v=tyaVpE8fp2w"
+   },
+   {
+    "date": "2026-08-27",
+    "text": "Namma New Car yavdu anta decide aytu nodi 🫣",
+    "url": "https://www.youtube.com/watch?v=Q2_Po17oiXc"
+   },
+   {
+    "date": "2025-11-29",
+    "text": "New Car ತಗೋಳಕ್ಕೆ Heavy Confusion 😭 | Vlog ಯಾಕೆ ಮಾಡಿಲ್ಲ ಇಷ್ಟು Days🤔",
+    "url": "https://www.youtube.com/watch?v=5ynvI2dDX44"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/_simran__mahi_?igsh=MTUzd3h2YjRwYmF3dg==",
+  "instagram_followers": 302000,
+  "youtube_url": "https://www.youtube.com/@SimranMahi04",
+  "youtube_subscribers": 155000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-471",
+   "name": "SIMRAN",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-764",
+   "name": "Simran",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

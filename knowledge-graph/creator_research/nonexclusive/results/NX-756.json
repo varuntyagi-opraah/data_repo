@@ -1,0 +1,36 @@
+{
+ "id": "NX-756",
+ "name": "VAARISH SADH",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads results for @ivaarishsadh match the roster bio. Roster flags NX-S-111 'Vaaris' (Delhi, 123K) as a probable duplicate; not merged.",
+ "summary": "Vaarish Sadh (@ivaarishsadh) is a Delhi-based Instagram creator with about 126K followers and around 560 posts. He also has a Threads account under the same handle. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @ivaarishsadh (VAARISH SADH), about 126K followers, 559 posts.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/ivaarishsadh/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @ivaarishsadh.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.threads.com/@ivaarishsadh"
+  }
+ ],
+ "not_found": [
+  "No news, awards, interviews or brand campaigns found.",
+  "Possible duplicate roster row NX-S-111 'Vaaris' not merged."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

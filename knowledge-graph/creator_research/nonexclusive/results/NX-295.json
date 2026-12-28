@@ -1,0 +1,23 @@
+{
+ "id": "NX-295", "name": "Siddesh Pawar", "reported_minor": false,
+ "identity_note": "Instagram and Threads accounts @siddh1939 match the roster handle and bio, and a TikTok stats page for @siddh1939 shows the same bio. The siddeshpawar.github.io research site is a namesake and was left out.",
+ "summary": "Siddesh Pawar (@siddh1939) is a Mumbai-based model, actor and influencer with about 43K Instagram followers and about 1,675 posts. His bio lists pageant titles: Mr South Asia 2020, Mr Tourism Globe 2019, Mr North India 2018 and Mr World Ambassador 2025. These titles are self-reported; the digest has no press coverage confirming them.",
+ "achievements": [
+  {"date": "2018", "detail": "His Instagram bio lists the title 'Mr North India 2018'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/siddh1939/"},
+  {"date": "2019", "detail": "His Instagram bio lists the title 'Mr Tourism Globe 2019'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/siddh1939/"},
+  {"date": "2020", "detail": "His Instagram bio lists the title 'Mr South Asia 2020' for India.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/siddh1939/"},
+  {"date": "2025", "detail": "His Instagram bio lists 'Mr World Ambassador 2025' for India.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/siddh1939/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as 'MODEL | ACTOR | INFLUENCER'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/siddh1939/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @siddh1939 with about 43K followers and about 1,675 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/siddh1939/"},
+  {"date": "2026-09-25", "detail": "Threads account @siddh1939, with a September 2026 post tagged #visarjan.", "confidence": "Verified", "checked": "search summary", "url": "https://www.threads.com/@siddh1939"},
+  {"date": "2023-06-16", "detail": "A creator stats site lists a TikTok profile @siddh1939 with about 11.9K followers and the same bio (data dated June 2023).", "confidence": "Unverified", "checked": "biography site", "url": "https://crevideo.com/tiktok/siddh1939"}
+ ],
+ "not_found": ["No press coverage of the pageant titles was found; they are recorded only as stated in his bio.", "siddeshpawar.github.io (network security research) is a namesake."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

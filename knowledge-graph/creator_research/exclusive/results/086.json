@@ -1,0 +1,18 @@
+{
+ "id": "086", "name": "Luis Rai", "reported_minor": false,
+ "identity_note": "Qoruz profile matches the handles @LuisRai1111 (YouTube) and @luisrai_1111 (Instagram) and Mumbai from the brief. Own posts from the brief used for the play button.",
+ "summary": "Luis Rai is a Mumbai-based comedy and lifestyle creator with about 1.38M YouTube subscribers and about 369K Instagram followers. He posted about receiving a YouTube Silver Play Button in October 2021. No press coverage, reported brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2021-10","detail":"Posted about receiving his YouTube Silver Play Button (100K subscribers milestone).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Q-H-fC60PBA"}
+ ],
+ "background": [
+  {"date":"-","detail":"Third-party directory lists him as a comedy and lifestyle creator based in Mumbai.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/luisrai/youtube"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Luis Rai, about 1.38M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@luisrai1111"},
+  {"date":"-","detail":"Instagram luisrai_1111, about 369K followers; bio also cites Facebook with 200k+ followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/luisrai_1111/"}
+ ],
+ "not_found": ["Two searches plus one page read found no press, brand deals, awards or controversies; results were other people and ignored.","Skit titles about scams, a wife in Bangkok or weddings are comedy content, not confirmed real events; no family recorded.","Qoruz brand collaboration data is behind a paywall."],
+ "searches_run": 2
+}

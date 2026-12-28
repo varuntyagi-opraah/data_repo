@@ -1,0 +1,39 @@
+{
+ "id": "NX-102",
+ "name": "Khana Khajana Nagpu",
+ "team": "UNKNOWN",
+ "city_on_roster": "Nagpur",
+ "instagram": {
+  "handle": "khana_khajana_nagpur",
+  "followers": 29359,
+  "bio": "🏆 Nagpur’s First Marathi Food Page\n🍽️ Exploring Nagpur One Bite At A Time\n🎥 Marathi Food Reviews & Hidden Gems\n📩 DM For Collaboration"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-27",
+    "text": "5 Years of Elegance, Tradition & Trust! ✨ Celebrating five wonderful years of timeless ethnic fashion! ❤️ Rochaldas & Sons proudly celebrate",
+    "url": "https://www.instagram.com/p/DgQFZS4tLJn/"
+   },
+   {
+    "date": "2026-10-20",
+    "text": "✨ Nagpur Ka Khas – Your Royal Look Starts Here! 👑 From premium suiting and luxurious shirting to exclusive ethnic fabrics, discover a world ",
+    "url": "https://www.instagram.com/p/Detw5KXsTUV/"
+   },
+   {
+    "date": "2026-08-10",
+    "text": "🎉🍗 PAESAUTE TURNS 1! 🍗🎉 Nagpur, get ready for 1 YEAR OF CRISPY HAPPINESS! ❤️‍🔥 Our Anniversary Week is packed with crazy offers, new launche",
+    "url": "https://www.instagram.com/p/Db29wnSMx3h/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/khana_khajana_nagpur/",
+  "instagram_followers": 30000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,36 @@
+{
+ "id": "NX-1172",
+ "name": "shikha",
+ "team": "Glam",
+ "city_on_roster": "Greater Noida",
+ "instagram": {
+  "handle": "studioshikhaa",
+  "followers": 67272,
+  "bio": "Beauty problem? I probably tested it 😉\nSkincare & Wellness Expert \nBeauty • Skincare • Lifestyle\n📩 studioshikhaa@gmail.com\n⁠"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-20",
+    "text": "You only need 10 makeup essentials to create any look—add these to your wedding makeup kit. Comment YES for the complete product, brand and ",
+    "url": "https://www.instagram.com/p/Det94NrJ8Lf/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-18",
+    "text": "What went WRONG with Mahira Khan’s makeup in Mitti De Baway? 👀💄 One makeup mishap, one close-up camera shot and suddenly the internet can’t ",
+    "url": "https://www.instagram.com/p/Df4m9P0PooI/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/studioshikhaa?igsh=MXR4NmxrcXAxZTR5dQ==",
+  "instagram_followers": 67673,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

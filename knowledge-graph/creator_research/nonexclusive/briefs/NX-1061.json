@@ -1,0 +1,21 @@
+{
+ "id": "NX-1061",
+ "name": "DEV TYAGI",
+ "team": "UNKNOWN",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "dev.building",
+  "followers": 2500,
+  "bio": "MBBS student documenting the real work\nSystems > motivation | 365 days challenge \nOne reel every day. Follow the build."
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/dev.building?stkn=cWQ1Y282cWxlNmNr",
+  "instagram_followers": 2567,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

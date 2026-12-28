@@ -1,0 +1,33 @@
+{
+ "id": "NX-658", "name": "Manya Gaming", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @manya_bgmii, whose bio reads 'YT - Manya Gaming / Esports athlete - @godlike.in'. Press items about the BGMI player 'Manya' of GodLike Esports (and formerly Global Esports, Blind Esports and Soul) match the bio and his own trophy posts.",
+ "summary": "Manya is a professional BGMI (Battlegrounds Mobile India) esports player and in-game leader, currently with GodLike Esports, who also runs the YouTube channel Manya Gaming. GodLike, with Manya in the five-man roster, won BMPS 2026 in Jaipur on 21 June 2026, the organisation's first official BGMI title, earning INR 1 crore and a place at the Esports World Cup 2026. Earlier he played for Global Esports, Blind Esports (which won BMPS 2023) and iQOO Soul, according to esports press. No controversies were found.",
+ "achievements": [
+  {"date":"2026-06-21","detail":"Won BMPS 2026 with GodLike Esports in Jaipur (roster: Manya, Spower, Admino, Saumay, GodZ); INR 1 crore prize and India's spot at EWC 2026.","confidence":"Likely","checked":"article read","url":"https://respawn.outlookindia.com/gaming/gaming-news/bmps-2026-sets-record-as-godlike-wins-first-bgmi-title"},
+  {"date":"2026-06-21","detail":"Posted celebrating GodLike's championship win.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DZ2lZAesJyQ/"},
+  {"date":"2023-11-05","detail":"Posted a trophy celebration with Blind Esports after a LAN win (#skyesports).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/CzRf6CShkyS/"},
+  {"date":"-","detail":"Headline reports 'Soul Manya' after winning BGMS Season 3 with iQOO Soul.","confidence":"Unverified","checked":"headline only","url":"https://sportskeeda.com/bgmi/news-i-really-want-play-bgms-season-4-banner-soul-manya-winning-bgms-season-3"}
+ ],
+ "background": [
+  {"date":"-","detail":"Was in-game leader of Global Esports' BGMI roster, per esports press.","confidence":"Unverified","checked":"headline only","url":"https://sportskeeda.com/bgmi/news-manya-in-game-leader-bgmi-roster-global-esports-discussed-upcoming-asian-games"},
+  {"date":"2023","detail":"Joined Blind Esports in 2023 with former Global Esports players Rony, Jokerr and Nakul.","confidence":"Unverified","checked":"search summary","url":"https://afkgaming.com/mobileesports/news/blind-esports-announces-bgmi-roster-featuring-former-global-esports-players"},
+  {"date":"-","detail":"Later played for iQOO Soul as IGL, then signed with GodLike Esports along with Spower.","confidence":"Unverified","checked":"search summary","url":"https://www.talkesport.com/news/manya-and-spower-officially-join-godlike-esports-bgmi-roster/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2026-06-21","detail":"The BMPS 2026 grand finals that GodLike won peaked at 729K concurrent viewers, reported as an Indian esports record.","confidence":"Likely","checked":"article read","url":"https://respawn.outlookindia.com/gaming/gaming-news/bmps-2026-sets-record-as-godlike-wins-first-bgmi-title"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Manya Gaming' named in his Instagram bio (URL not confirmed).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/manya_bgmii/"}
+ ],
+ "not_found": [
+  "Sportskeeda signing article and TalkEsport player wiki returned 403; not retrieved another way.",
+  "Real name appears in one player wiki (search summary only); not recorded.",
+  "No personal brand deals, individual awards (MVP/Best IGL) or controversies confirmed for Manya.",
+  "Exact dates of transfers to Soul and GodLike not confirmed from an opened page."
+ ],
+ "searches_run": 2
+}

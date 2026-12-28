@@ -1,0 +1,83 @@
+{
+ "id": "NX-948",
+ "name": "Adhvithi Shetty",
+ "reported_minor": false,
+ "identity_note": "Instagram @adhvithi_shetty_official and Threads match the roster handle; her bio lists the film Mr&MrsRamachari, which matches the actress described on nettv4u and Times of India. Possible duplicate NX-947 (Ashvithi Shetty) shares the roster YouTube channel; facts not merged.",
+ "summary": "Adhvithi Shetty (@adhvithi_shetty_official) is a Mangalore/Bangalore actress and creator with about 409K Instagram followers. She is known for the Kannada film Mr. and Mrs. Ramachari (2014), which also featured her twin sister Ashvithi Shetty, and her bio lists Jai, Fan and Sugarfactory. Times of India included her among Kannada celebrities reacting to the 2020 TikTok ban. No brand deals or controversies were found.",
+ "achievements": [
+  {
+   "date": "2014",
+   "detail": "Appeared in the film Mr. and Mrs. Ramachari (2014); her bio lists it with Jai, Fan and Sugarfactory.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/adhvithi_shetty_official/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio lists Mangalore / Bangalore.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/adhvithi_shetty_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site describes her as an Indian actress and model popular with regional audiences.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/movie-actress/adhvithi-shetty"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Her twin sister is actress Ashvithi Shetty, who also appeared in Mr. and Mrs. Ramachari; the roster YouTube channel carries both names.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/movie-actress/adhvithi-shetty"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2020-07-02",
+   "detail": "Times of India listed her among Kannada celebrities reacting to India's TikTok ban.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://timesofindia.indiatimes.com/topic/Adhvithi-Shetty"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @adhvithi_shetty_official, about 409K followers and 4,190 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/adhvithi_shetty_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads profile @adhvithi_shetty_official.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@adhvithi_shetty_official"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @adhvithiashvithishetty listed on the roster with about 16K subscribers.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@adhvithiashvithishetty"
+  }
+ ],
+ "not_found": [
+  "Birth year conflicts (1996 on nettv4u, 1990 on Times of India topic page); not recorded.",
+  "Possible duplicate roster row NX-947 (Ashvithi Shetty) shares the YouTube channel; not merged.",
+  "No brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "NX-592",
+ "name": "Mohak Narang",
+ "reported_minor": false,
+ "identity_note": "Instagram handle mohak.narang with about 3.16M followers (per brief); the ELLE page and award posts name Mohak Narang as a fashion/lifestyle creator. Adult: no indication of minor status.",
+ "summary": "Mohak Narang is a fashion and lifestyle creator with about 3.16M Instagram followers. He received the ELLE Modern Luxury Trendsetter award in the ELLE List 2026 and posted in Nov 2026 about winning Luxury Creator of the Year, his second award of the year. He attended the Filmfare Glamour and Style Awards in Oct 2025. His bio mentions a pet account, @lifeof_fein. No brand-deal press or controversies were found.",
+ "achievements": [
+  {"date":"2026-01-21","detail":"Named ELLE Modern Luxury Trendsetter in the ELLE List 2026, for content blending fashion, lifestyle and personal narrative.","confidence":"Likely","checked":"article read","url":"https://elle.in/elle-events/the-elle-list-2026-winners-11014527"},
+  {"date":"2026-11-01","detail":"Posted that he won Luxury Creator of the Year, his second award of the year; awarding body not stated in the post excerpt.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfOtEGbOHuu/"},
+  {"date":"2025-10-24","detail":"Posted about attending the Filmfare Glamour and Style Awards.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DQMXGu6CA5L/"},
+  {"date":"2023","detail":"Listed among InfluenceX 2023 winners in the Stunner (Male) category.","confidence":"Unverified","checked":"search summary","url":"https://www.exhibit.tech/creators/mohak-narang-stunner-of-the-year-male"},
+  {"date":"2024","detail":"Reported as honoured at the Impact Digital Influencer Awards 2024.","confidence":"Unverified","checked":"headline only","url":"https://www.exchange4media.com/digital-news/mohak-narangs-growth-as-trendsetter-and-role-model-in-the-influencer-space-141731.html"}
+ ],
+ "background": [
+  {"date":"-","detail":"Described in press as a lifestyle influencer and digital content creator/actor with a following on Instagram and YouTube.","confidence":"Unverified","checked":"search summary","url":"https://www.exchange4media.com/digital-news/mohak-narangs-growth-as-trendsetter-and-role-model-in-the-influencer-space-141731.html"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2026-10-29","detail":"Posted behind-the-scenes content from 'Into the Wild '26' with designer Abhinav Mishra.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfEiVDrFMXJ/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram bio links @lifeof_fein (pet account).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/mohak.narang/"}
+ ],
+ "not_found": [
+  "No brand-deal press or controversies found (a controversy search returned only unrelated people, e.g. Mohak Mangal, not attributed).",
+  "exchange4media article returned 403 and fibre2fashion interview returned 405; not retried.",
+  "Hometown, education and YouTube channel not confirmed."
+ ],
+ "searches_run": 3
+}

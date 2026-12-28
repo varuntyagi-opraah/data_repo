@@ -1,0 +1,29 @@
+{
+ "id": "NX-635",
+ "name": "Smoker",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "ig_smoker46",
+  "followers": 2096,
+  "bio": "changes."
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-27",
+    "text": "Doubting the sun won’t stop it, when the time comes, it will rise eventually✌🏼",
+    "url": "https://www.instagram.com/p/DgP0FPuI3jY/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ig_smoker46?igsh=dXoyc2F6cXd4YnRn",
+  "instagram_followers": 2077,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

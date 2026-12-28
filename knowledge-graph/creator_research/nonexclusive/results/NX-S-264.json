@@ -1,0 +1,31 @@
+{
+ "id": "NX-S-264",
+ "name": "Shiromani Kant",
+ "reported_minor": false,
+ "identity_note": "The roster has no Instagram handle and lists YouTube channel @shiromanikant. Facts are anchored on that channel name. The Instagram @shiromanikant and X @ShiromaniKant_ accounts match the name and channel handle, and the X bio describes a YouTube creator, but the roster does not confirm them, so they are recorded only as candidates.",
+ "summary": "Shiromani Kant runs the YouTube channel @shiromanikant (108K subscribers on the roster). A sponsorship-analytics site describes the channel as covering gadgets, money and everyday tools, with a technology and lifestyle focus. An X account under his name describes him as a YouTube creator covering movies, shows and practical tech across several channels, reaching 1.5m+ people.",
+ "achievements": [
+  {"date": "-", "detail": "The analytics site ThoughtLeaders says the channel published nearly 190 videos in the last two years.", "confidence": "Unverified", "checked": "search summary", "url": "https://app.thoughtleaders.io/youtube/shiromani-kant"}
+ ],
+ "background": [
+  {"date": "-", "detail": "ThoughtLeaders describes the Shiromani Kant YouTube channel as focused on gadgets, money and everyday tools, with an emphasis on technology and lifestyle.", "confidence": "Unverified", "checked": "search summary", "url": "https://app.thoughtleaders.io/youtube/shiromani-kant"},
+  {"date": "2024-05-28", "detail": "The X bio for @ShiromaniKant_ says he is a creator on YouTube covering movies, shows and practical tech across multiple channels, serving 1.5m+ people.", "confidence": "Unverified", "checked": "search summary", "url": "https://x.com/shiromanikant_"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Candidate Instagram @shiromanikant (51K followers, 25 posts, bio \"all featured products:\"); the handle matches the YouTube channel, but the roster does not confirm it.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/shiromanikant/"},
+  {"date": "-", "detail": "Candidate X account @ShiromaniKant_, whose bio describes a YouTube creator; the roster does not confirm it.", "confidence": "Unverified", "checked": "search summary", "url": "https://x.com/shiromanikant_"}
+ ],
+ "not_found": [
+  "A Substack 'Sundays with Shiromani' (@readerpreneur, 1.1K+ subscribers, notes from non-fiction books) uses the same name, but nothing in the digest links it to the YouTube channel, so it was not recorded.",
+  "The Unsplash photographer account @shiromanikant was not recorded because nothing links it to the channel.",
+  "The digest shows no awards, brand campaigns, controversies, or press coverage.",
+  "The 1.5m+ reach claim in the X bio does not name the other channels, and the digest does not identify them."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

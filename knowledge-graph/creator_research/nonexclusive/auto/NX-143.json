@@ -1,0 +1,26 @@
+{
+ "id": "NX-143",
+ "name": "Sunskriti",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2024-10-01",
+   "detail": "Headline (thecitizen.co.tz): Sunskriti Jain: A 17-year-old champion for juvenile justice reform in Tanzania - thecitizen.co.tz",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNUpFdEdpX2RsU2tiT2l2ZHpJcmJhdlpDRlBCX21IRkhRakxPSVZKS3BMQ1JuVnZoWHp1ekRQRDB0WnVGbGo4NXlLb1ZfWmIxNjhJT0xoNHRjRjA5VmdQczUxSmt3TkpoYjVBdS1LcTluWEd1SkpRem45NmRHRzNQVUJQd0pqSEplM0ZfX1VIdFZydHczSndINDRkMnhudmxmbndhR295MmhpcmtrWlI0ZHY1WXp5QWVmUXk0VGQ1Wnh5NExsSmFfdjZsejBxdE1xVzI2Wlp1T0c?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

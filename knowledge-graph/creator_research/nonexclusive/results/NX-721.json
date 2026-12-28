@@ -1,0 +1,23 @@
+{
+ "id": "NX-721", "name": "Rohit Swain", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @rohitswain matches the roster bio (Hyderabad, stand-up shows). Two automated headlines describe a comedian named Rohit Swain, which matches his niche; they are marked Likely at most.",
+ "summary": "Rohit Swain (@rohitswain) is a Hyderabad-based comedian with about 222K Instagram followers and 1,886 posts. His bio says his special 'UP SE HUN' is streaming on YouTube and promotes a new show tour, 'Voices in my head', with dates in Gurgaon, Lucknow, Mumbai and Hyderabad. Headlines from IndulgExpress (2023) and The Times of India (2021) cover his comedy, including an online improv show with Rajasekhar Mamidanna.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio says his show 'UP SE HUN' is streaming on YouTube.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rohitswain/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists Hyderabad as his base.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rohitswain/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date": "-", "detail": "His Instagram bio promotes a new show tour, 'Voices in my head', with dates listed for Gurgaon, Lucknow, Mumbai and Hyderabad.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rohitswain/"},
+  {"date": "2023-07-13", "detail": "IndulgExpress headline: 'Comedy of Rohit Swain: A side-splitting performance'.", "confidence": "Likely", "checked": "headline only", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdktMUXcyOUx5ek1ZcHk0MERfQUE4VjVDNjlrSXE3cDNjNDJRQjRudGhsMVI1YnRHREZQdVVaLUdSdFNrM1ZaYjMya3lBeEFMSHpjYTRtYndpVzd1TUlKSmMzOUZuVkE1a2NNMDdmRkRQVGRKRXhsMGFUOEFzM1Fza1lYVm1ZNDRWM0NQRXQ4ZVNlbmM4LTZUQUJlNlhmazhXcmQxc3IwSG9BVGVOeV9ER3UtNERQeVpvbnfSAccBQVVfeXFMTklrZkpWTnNMcThPNEZjTTU0SHpQdERWaUVjVi1GcFIxRGdqaUlSbXpVTUQxUWRPTlRoSFZOeU1jUEdYaTBuNEJjaVkyRXQ1cWlxYkNJZnB5ZWVCbl96cWxoTmUyY05GYmx6QlFSWUwzMzI4UnlKR3Q5ZE45VXFqX0t1OExGSlRDNmU0YzdpNnhnUzFFeWQwZDI2aWtQY0QySElGTC16UnJWVU9NcDRtVXVzWUM1U3l6S2owWFVFWnQtemdzU2V6cw?oc=5"},
+  {"date": "2021-06-21", "detail": "Times of India headline says Rajasekhar Mamidanna and Rohit Swain perform in an online improv comedy show.", "confidence": "Likely", "checked": "headline only", "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObUtMSUJSMGc4MHNpcWVGNVdmY1BIaTBDT1puMG1JazhiLTBUSnU1Q0M3U1dGOTBXaU9fVnB3ZFVUV0tlZGxRMlhvY3pIcmFWcFNuMTVPblNjdy1oLTBHcGttUjlIaVZ2Vlo4VVNPSzNUYTF1MDFtamhjYzQ2OEYyVmVlOHJOODNhRENmQjBzeVJ4cHJXY2dhV0VzWm5ETmt4RWtKa2VvOGhLQnExVGlMdnpzZURLTXRjQmRJQjJRenV1NzdHVlZ4S05HRUp4cHRiV3hUc3BBeVR0ZzAzSGFYMzRsN2pBUVh5a2UtS2VaZlB2eExlYVB2cC12MU91elJqUEl3TG5ZTmbSAY4CQVVfeXFMTmw4cDZhZUFMdVRFUldsWWhXZWpKcmljaXY2R0F0dDFHWVdObjlsWlFOTXBOUjlJemZJSnU0ODl1LURFclhMRzRRY2JFQjRDb3F2OGNRUTM3d21sdE5uZHduMmlOQy05bHlOX0hNYnZLYnFyZGRjamFSX2JFR2hVVUpReTM3UFB2ODQ1T3htOW1tRk9yQjcyTENlXzlldEE0OFhWMXl0VHJLMFJqUTZkanRJZFA1M1lwbDRmQUwzRXNuUW9JY2daTFlrTUZ5NzVGOEIyOW01RG12VkNtRTlhbEJfUTFHUU9JRExOZkgzMDJNZ2hJQ1duZWZFQUlEZHhyOUtrTl9SajRuS2NoTXR3?oc=5"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @rohitswain with about 222K followers and 1,886 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rohitswain/"}
+ ],
+ "not_found": ["A Mumbai Mirror topic page lists 3 stories on a Rohit Swain, but their content is not in the digest, so they were not used.", "No YouTube channel URL, brand press or controversies in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

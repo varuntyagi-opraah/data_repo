@@ -1,0 +1,59 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Featured on Sony TV’s Wheel of Fortune.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bushman_nikh_india/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bushman_nikh_india/"
+  },
+  {
+   "date": "-",
+   "detail": "Creates content focused on pranks, games, and challenges.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bushman_nikh_india/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Accepts DMs for brand promotions and event collaborations.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bushman_nikh_india/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @bushman_nikh_india with 363,000 followers and 423 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bushman_nikh_india/"
+  }
+ ],
+ "not_found": [
+  "WSJ result for Nikhil Lalwani refers to the CEO of ANI Pharmaceuticals, a namesake, not the social media creator.",
+  "YouTube channel details and subscriber count were not provided in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-431",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

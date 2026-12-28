@@ -1,0 +1,28 @@
+{
+ "id": "NX-1146",
+ "name": "Mehak Bodh",
+ "reported_minor": false,
+ "identity_note": "Instagram results for @alt.mehak match the roster handle and bio.",
+ "summary": "Mehak Bodh (@alt.mehak) is an Instagram creator with about 302-306K followers posting relatable short videos.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @alt.mehak, about 306K followers and 375 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/alt.mehak/reels/"
+  }
+ ],
+ "not_found": [
+  "No news, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

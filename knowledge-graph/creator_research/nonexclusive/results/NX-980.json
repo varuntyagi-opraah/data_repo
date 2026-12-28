@@ -1,0 +1,20 @@
+{
+ "id": "NX-980", "name": "TALK FOOTBALL HD", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @_talkfootballhd_ matches the roster bio. The website talkfootballhd.com uses the same brand name but is not confirmed as linked from the Instagram account.",
+ "summary": "Talk Football HD (@_talkfootballhd_) is a football page with about 215K Instagram followers and 1,340 posts, posting insights, reviews and fun content. Its bio claims more than 600K YouTube subscribers. It also lists merchandise via @deadbeat.in and a backup account, @zeeshan_tfhd. A website, talkfootballhd.com, carries the same name and offers football reviews, tactics and transfer talk.",
+ "achievements": [
+  {"date": "-", "detail": "The Instagram bio claims more than 600K YouTube subscribers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_talkfootballhd_/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Instagram bio describes the page as football insights, reviews and fun content, open to collaborations by DM.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_talkfootballhd_/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @_talkfootballhd_ with about 215K followers and 1,340 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_talkfootballhd_/"},
+  {"date": "-", "detail": "The Instagram bio lists merchandise via @deadbeat.in and a backup account, @zeeshan_tfhd.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_talkfootballhd_/"},
+  {"date": "-", "detail": "Website talkfootballhd.com, a same-name football reviews, tactics and transfer-talk site; its forum has been discontinued.", "confidence": "Unverified", "checked": "article read", "url": "https://www.talkfootballhd.com/"}
+ ],
+ "not_found": ["No YouTube channel URL in the digest.", "The person behind the page is not named, apart from the handle @zeeshan_tfhd.", "No news, brand press or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

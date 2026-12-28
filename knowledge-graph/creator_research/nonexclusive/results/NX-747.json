@@ -1,0 +1,52 @@
+{
+ "id": "NX-747",
+ "name": "Geet",
+ "reported_minor": false,
+ "identity_note": "Instagram @theofficialgeet (Geet, about 1.1M followers) matches the roster; the @therealgeet account says it is run by @theofficialgeet.",
+ "summary": "Geet (@theofficialgeet, about 1.15M followers) makes relationship-focused short films and tips, and describes herself as 'India's 1st Wheelchair Actress'. She runs other accounts for fun videos (@thegeetshow, @therealgeet) and English content (@deargeet, @englishwithgeet). The roster lists USA/Delhi as location. No press coverage was found in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Her Instagram bio describes her as 'India's 1st Wheelchair Actress' (self-description).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/theofficialgeet/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio says she makes relatable short films and tips to help people build stronger relationships.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/theofficialgeet/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @theofficialgeet, about 1M followers and about 4,800 posts; bio lists @thegeetshow, @deargeet and @englishwithgeet.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/theofficialgeet/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @therealgeet (about 7K followers), baby/family fun videos, 'Page run by @theofficialgeet'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/therealgeet/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, brand campaigns, awards or controversies found in the digest.",
+  "Family members shown on @therealgeet not recorded (private)."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "NX-1152",
+  "name": "Mayur",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @mayursanap_. Rediff articles refer to a writer with the same name but do not mention the roster handle.",
+  "summary": "Mayur Sanap describes his account as skincare, lifestyle and luxury content and identifies as a fashion designer. No named campaign was supported.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio identifies Mayur Sanap as a fashion designer and lists Bangalore and Mumbai.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/mayursanap_/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded Rediff writer Mayur Sanap and athlete @mayursanap as unconfirmed namesakes."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

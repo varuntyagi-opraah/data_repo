@@ -1,0 +1,16 @@
+{
+ "id": "NX-079", "name": "Tarini Gharat", "reported_minor": false,
+ "identity_note": "Facts come from the roster Instagram account @taarinigharat (bio in the brief). The only web hits by name were a promotional rate-card page (idiotic.media), which was not used. Age is not reported.",
+ "summary": "Tarini Gharat (@taarinigharat) is a Mumbai-based Instagram creator with about 199K followers. Her bio describes a comedic 'drama queen' persona and names a manager. The bio also promotes two linked accounts, @still.not.dating and @taarinigharat_. No press coverage, awards, brand-deal reports or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio gives Mumbai as her base and says she is managed by @govinddwivediii.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/taarinigharat/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Her Instagram bio promotes a linked account, @still.not.dating.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/still.not.dating/"},
+  {"date":"-","detail":"Her Instagram bio promotes a second account, @taarinigharat_.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/taarinigharat_/"}
+ ],
+ "not_found": ["2 searches (name with handle; name with dancer/creator/news): no press articles, interviews, awards or controversies.","idiotic.media has a promotional page with sponsored-post rate estimates, so it was excluded as a content farm and income estimate.","Namesakes Tarini Shah, Tarini Kalingarayar and Tarini Peshawaria are different people."],
+ "searches_run": 2
+}

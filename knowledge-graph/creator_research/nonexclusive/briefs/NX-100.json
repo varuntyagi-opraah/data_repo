@@ -1,0 +1,29 @@
+{
+ "id": "NX-100",
+ "name": "Vahida",
+ "team": "UNKNOWN",
+ "city_on_roster": "Vapi/Mumbai",
+ "instagram": {
+  "handle": "vahida.rerouting",
+  "followers": 27877,
+  "bio": "✈️ Travel Stories • Food • Hidden Gems\n✨ Finding the whimsical side\n📍 Vapi | Mumbai | Beyond\n💌 DM 4 Collab\n🚢 Currently sharing: Cordelia Cruise Diaries"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-28",
+    "text": "WIN a stay at the beautiful Avron Beach resort,Daman😍 Yes, you heard that right! ❤️ Here’s how to participate: ✨ Follow @vahida.rerouting @a",
+    "url": "https://www.instagram.com/p/DfDGYxAPumW/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/vahida.rerouting/",
+  "instagram_followers": 24000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

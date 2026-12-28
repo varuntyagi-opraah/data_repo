@@ -1,0 +1,37 @@
+{
+ "id": "NX-221",
+ "name": "Yash",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "yashvibesonly_",
+  "followers": 34538,
+  "bio": "Welcome To “YASH” Universe  \nPositive Vibes🧿 ✨\n📩 DM For Collab \n📍Mumbai"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-09-08",
+    "text": "Best friend se shaadi karli… ab life mein privacy naam ki koi cheez nahi 😂💀 . . . . . [when you marry your best friend, married life comedy,",
+    "url": "https://www.instagram.com/p/DdB3E9Zo882/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/yashvibesonly_/",
+  "instagram_followers": 17000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-142",
+   "name": "Yash",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

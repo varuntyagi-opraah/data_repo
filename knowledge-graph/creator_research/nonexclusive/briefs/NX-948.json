@@ -1,0 +1,49 @@
+{
+ "id": "NX-948",
+ "name": "Adhvithi Shetty",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "adhvithi_shetty_official",
+  "followers": 409111,
+  "bio": "11:11\nMangalore / Bangalore \nIam human just like you😌\n🫶🏻KORAGAJJA ❤️\nMr&MrsRamachari, Jai, Fan,Sugarfactory \nHumanity Matters❤️‍🩹"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@adhvithiashvithishetty",
+  "title": "Adhvithi Ashvithi Shetty",
+  "subscribers": 16000,
+  "description": ""
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-07-30",
+    "text": "A Special Day Taking mom to our new house | Adhvithi & Ashvithi Shetty #vlog #newhouse",
+    "url": "https://www.youtube.com/watch?v=th69Bl5Pcz4"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-28",
+    "text": "Please watch video till the end . I am a girl from Karnataka. This is my soil, my language, my flag, my pride. I was there for an event and ",
+    "url": "https://www.instagram.com/p/DgSeDX9Tlir/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/adhvithi_shetty_official?igsh=MXBhZ2pxOHpwYmE4bQ==",
+  "instagram_followers": 413000,
+  "youtube_url": "http://www.youtube.com/@AdhvithiAshvithiShetty",
+  "youtube_subscribers": 14700
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-947",
+   "name": "Ashvithi Shetty",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

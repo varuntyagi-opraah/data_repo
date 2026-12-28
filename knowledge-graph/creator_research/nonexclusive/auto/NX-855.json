@@ -1,0 +1,26 @@
+{
+ "id": "NX-855",
+ "name": "Mehak Mir",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-04-01",
+   "detail": "Headline (Kashmir Age): Mehak Mir determined to expand family business, ‘Herb Heaven’ - Kashmir Age",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa25kZkZGZGFXcy1ZRjZYYU5wcnJmc01WbHd2a1dEOW5rOTFjWWpVbWc0cDY3LURsOGtFZFFRN1NGckQxbDhteXRlUnJ0ZVpqVHFtYnE1dkczYUlhdG1zQURNeGxib1ZaQzRRNzBvd1VfVlFPdnJSVkhmNUJudVk3ajV2YTlYQk1ISERua1NWX01nQmJYUjlMZw?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

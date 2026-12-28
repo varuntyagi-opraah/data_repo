@@ -1,0 +1,21 @@
+{
+ "id": "NX-508",
+ "name": "KIMBERLY",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "kimm.b.early",
+  "followers": 32340,
+  "bio": "Mumbai📍\nArt | Makeup | Fashion | Lifestyle | Cosplay\nMgmt : @akimbomedia.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/kimm.b.early?igsh=MXU4ZWpvdTBja21tYg==",
+  "instagram_followers": 30500,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

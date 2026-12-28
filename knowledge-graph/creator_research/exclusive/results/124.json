@@ -1,0 +1,20 @@
+{
+ "id": "124", "name": "Rajat Tirkey", "reported_minor": false,
+ "identity_note": "Channel name Liars FC matched the YouTube NextUp 2019 list; the brief's Instagram bio also states 'Winner Of YouTube Nextup For Gamers 2019'. The creator's personal name is not stated in any page I opened.",
+ "summary": "Liars FC is a football-game (PES / eFootball) channel on YouTube with about 369K subscribers and about 100K Instagram followers. It was one of the channels in Google's first India NextUp for Gamers class of 2019. The channel posts pack openings, player guides and campaign news for eFootball. No press brand deals, controversies or awards beyond NextUp were found.",
+ "achievements": [
+  {"date":"2019","detail":"Liars FC was listed in Google's first India YouTube NextUp for Gamers class, described as a channel giving tips and tricks for PES.","confidence":"Likely","checked":"article read","url":"https://blog.google/intl/en-in/products/platforms/introducing-indias-first-ever-nextup/"},
+  {"date":"2026-08-19","detail":"Creator posted thanks for 100K Instagram followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DcORHXCMBBr/"}
+ ],
+ "background": [], "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Instagram bio tags @samsungindia and #teamgalaxy; no press report of a paid deal was found.","confidence":"Unverified","checked":"own post","url":"https://www.instagram.com/liars__fc_/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel LIARS FC Soccerworld, about 369K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@liarsfc"},
+  {"date":"-","detail":"Instagram @liars__fc_, about 100.7K followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/liars__fc_/"}
+ ],
+ "not_found": ["No page found naming Rajat Tirkey or confirming Siliguri; no press on brand deals, controversies, interviews; YouTube about page fetch failed (header error); the 'scam' video titles are in-game pack-opening content, not controversies."],
+ "searches_run": 3
+}

@@ -1,0 +1,26 @@
+{
+ "id": "NX-730",
+ "name": "Neha Kulkarni",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2024-11-13",
+   "detail": "Headline (Mid-Day): Neha Kulkarni Leads Performance Testing Efforts, Boosting Appliance Reliability Through Advanced Solutions - Mid-Day",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2ZOa1NIX0ZjT2hkd1o0dGRzdTA4OTduWHBzbmRvaEVBZ3hRVUdOUGxDUGstNV9QWm1QYlo2bFo4aGZjRU5zVW9BeFZodV8xMVN2SjJ4WFdDNExoanRIR0pDNTY1Rk1WX1R4THQwcDJWTlh4a3ZKaWlLeW5Xb2tVd1RRY1d4UkRTZXQyUkJJVGRreWdhRmF2RVJaUzhKQkZoMUVndkQxZWZJdGFKOWQ1VFk4MGFscXZZWGoyM3VTbDRHc2RyYlNCOFg4YW13WVM1QXo2M2FIbGM4Q0NXN0tyRw?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-070",
+ "name": "Pankaj Joshi",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "pj_3132",
+  "followers": 2403305,
+  "bio": "RJ | MP | GJ\nArtist | Content Creator | Director \nYouTube- 11 Millions\nGujrati Family - @aapdijodi"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2024-01-21",
+    "text": "I promise ❤️ #pjdivyakishadi #pjdivyakishaadi #pjdivya",
+    "url": "https://www.instagram.com/p/C2XTOpTII6E/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/pj_3132/",
+  "instagram_followers": 2400000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

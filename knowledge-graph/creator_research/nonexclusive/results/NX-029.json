@@ -1,0 +1,33 @@
+{
+ "id": "NX-029", "name": "Shaheer Sheikh", "reported_minor": false,
+ "identity_note": "Instagram handle shaheernsheikh, bio 'Khanabadosh', 5M followers; matches the TV and film actor Shaheer Sheikh (Mahabharat, Do Patti) in the sources.",
+ "summary": "Shaheer Sheikh (born 1984) is an Indian television and film actor known for Mahabharat (Arjuna), Kuch Rang Pyar Ke Aise Bhi and Yeh Rishtey Hain Pyaar Ke. He made his Hindi film debut in Do Patti (Netflix, 2024). He has appeared in brand films for Godrej No.1 and an Indriya bridal campaign. No controversies were found.",
+ "achievements": [
+  {"date":"2023","detail":"Won an Indian Telly Award for Best Television Personality of the Year, per Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shaheer_Sheikh"},
+  {"date":"2025","detail":"Won an Iconic Gold Award for Best Debut Actor - OTT for Do Patti, per Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shaheer_Sheikh"},
+  {"date":"2011","detail":"Won ITA Award for GR8! Performer of the Year, per Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shaheer_Sheikh"}
+ ],
+ "background": [
+  {"date":"1984","detail":"Born 1984 in Bhaderwah, Jammu and Kashmir; schooled in Jammu; holds an LL.B. from Bharati Vidyapeeth University, Pune; worked at a law firm, as a photographer and model before acting.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shaheer_Sheikh"},
+  {"date":"2015","detail":"Worked mainly in Indonesian television and films from 2015, then returned to Indian TV in 2016.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shaheer_Sheikh"}
+ ],
+ "family": [
+  {"date":"2020","detail":"Married actress and Netflix India film director Ruchikaa Kapoor in 2020; Wikipedia lists two daughters.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shaheer_Sheikh"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2022-07-12","detail":"Godrej No.1 released a 'Tum Hi Ho No.1' TVC for its Sandal and Turmeric soap featuring him.","confidence":"Likely","checked":"article read","url":"https://www.afaqs.com/news/advertising/godrej-no1-reveals-new-tvc-with-actor-shaheer-sheikh"},
+  {"date":"2025-01-20","detail":"Appeared in an Indriya bridal collection campaign (with Aditi Rao Hydari), conceptualised by Ogilvy India, per search summary of Exchange4media.","confidence":"Unverified","checked":"search summary","url":"https://www.exchange4media.com/tags/shaheer-sheikh.html"},
+  {"date":"-","detail":"Wikipedia lists endorsements of Godrej No.1 and TVS Motor; TVS not confirmed elsewhere.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shaheer_Sheikh"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2024","detail":"Hindi film debut in Do Patti (Netflix) with Kriti Sanon.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shaheer_Sheikh"},
+  {"date":"-","detail":"Told Free Press Journal that false rumours and nasty comments affect him (headline only).","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/entertainment/just-for-few-clicks-it-is-sad-shaheer-sheikh-admits-false-rumours-nasty-comments-affect-him-deeply-exclusive"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @shaheernsheikh, bio 'Khanabadosh'.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/shaheernsheikh/"}
+ ],
+ "not_found": ["Exchange4media tag page refused (403), not retried.","No controversies found in searches.","Brief's Sept 2026 'award' post is a Sri Lanka hotel stay, not an award.","TVS Motor deal not confirmed in press."],
+ "searches_run": 2
+}

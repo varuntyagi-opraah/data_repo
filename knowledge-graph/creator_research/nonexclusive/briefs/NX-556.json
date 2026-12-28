@@ -1,0 +1,34 @@
+{
+ "id": "NX-556",
+ "name": "Trilolgy",
+ "team": "UNKNOWN",
+ "city_on_roster": "Ahmbdabad",
+ "instagram": {
+  "handle": "trilol.gy",
+  "followers": 77667,
+  "bio": "Oscar nominated reel artists 🎭\nAmdaaaad city📍\nManaged by @jenish_7711"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@trilolgy",
+  "title": "triLOLgy",
+  "subscribers": 121,
+  "description": ""
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-26",
+    "text": "Faatine dhumaade gai che aa chokri - [Gujju, Gujarati, Married, Marriage, Love marriage, Big boss, Scout, Kashvi, Gujjucomedy, Gujaratinews,",
+    "url": "https://www.instagram.com/p/De9w7e6tMdl/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/trilol.gy?igsh=OHVsbWQxZzVsaWxw",
+  "instagram_followers": 76522,
+  "youtube_url": "https://youtube.com/@trilolgy?si=FeQ9ZAqd6pvZhldU",
+  "youtube_subscribers": 117
+ },
+ "possible_duplicate_roster_rows": []
+}

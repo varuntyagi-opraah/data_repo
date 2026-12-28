@@ -1,0 +1,16 @@
+{
+ "id": "NX-1191", "name": "Surbhi", "reported_minor": false,
+ "identity_note": "Instagram result for @surbhi_galthaliya matches the roster handle and bio (Meerut). Other Surbhi results (actress Surbhi Jyoti, a murder case victim Surbhi Raj) are namesakes. Roster lists a weak possible duplicate NX-201 (Surbhi); not merged.",
+ "summary": "Surbhi (@surbhi_galthaliya) is a Meerut-based Instagram creator with about 91K followers and over 1,000 posts. No press coverage clearly about her was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio lists Meerut (UP15).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/surbhi_galthaliya/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @surbhi_galthaliya, about 91K followers and roughly 1,090 posts at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/surbhi_galthaliya/"}
+ ],
+ "not_found": ["Results on actress Surbhi Jyoti and on Surbhi Raj are namesakes; left out.", "No interviews, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

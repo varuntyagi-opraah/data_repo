@@ -1,0 +1,20 @@
+{
+ "id": "NX-S-412", "name": "TAHA SHAH BADUSSHA", "reported_minor": false,
+ "identity_note": "Roster has only a name and 1.7M Instagram followers, no handle. Assumed to be the Hindi actor of that name (Heeramandi); not confirmed by any roster link. No Instagram account recorded because no two independent signals were found.",
+ "summary": "Taha Shah Badussha (born 1987, Abu Dhabi) is an Indian actor working mainly in Hindi films since 2011. He is known for Luv Ka The End, Baar Baar Dekho, Kabzaa and the web series Heeramandi. He was nominated at the 2024 Filmfare OTT Awards for Heeramandi and was reported to have won a Best Youth Icon Actor award at the 2025 Perfect Style Icon Awards. No controversies or press-reported brand deals were found.",
+ "achievements": [
+  {"date":"2025","detail":"Reported to have won Best Youth Icon Actor for Heeramandi at the Perfect Style Icon Awards 2025 in Mumbai (promotional-style article).","confidence":"Unverified","checked":"article read","url":"https://filmibeat.com/bollywood/news/2025/taha-shah-badussha-wins-best-youth-icon-actor-award-for-heeramandi-at-perfect-style-icon-awards-495006.html"},
+  {"date":"2024","detail":"Nominated for Best Actor in a Series (Male): Drama at the Filmfare OTT Awards for Heeramandi; no win listed.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Taha_Shah_Badussha"}
+ ],
+ "background": [
+  {"date":"1987","detail":"Born in Abu Dhabi, UAE, to Indian parents; attended schools including Kodaikanal International School, left a business degree at the American University of Sharjah and studied six months at New York Film Academy Abu Dhabi.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Taha_Shah_Badussha"},
+  {"date":"2011","detail":"Acting career began in 2011 with Luv Ka The End; later films include Gippi, Baar Baar Dekho, Kabzaa (Kannada, 2023); series include Taj: Divided by Blood and Heeramandi (2024).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Taha_Shah_Badussha"},
+  {"date":"2022","detail":"Released a single, Vande Mataram, as a singing debut.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Taha_Shah_Badussha"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"X account taahashah and website tahashah.com are listed on his Wikipedia page.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Taha_Shah_Badussha"}
+ ],
+ "not_found": ["Brand deals and controversies: search returned nothing about him (results were about an unrelated endorsement row)","Official Instagram handle not confirmed","Family and relationships not found"],
+ "searches_run": 1
+}

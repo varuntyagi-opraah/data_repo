@@ -1,0 +1,12 @@
+{"id": "NX-S-259", "name": "Praveena", "reported_minor": false,
+"identity_note": "The roster has the YouTube channel @meepraveenavlogs (Hyderabad). The digest shows that channel's page, and an Instagram account @mee_praveena_vlogs (Praveena Bolla) whose handle matches the channel name and whose bio gives a collaboration email named after the channel. The Instagram account is recorded as a candidate.",
+"summary": "Praveena runs the YouTube channel Mee Praveena Vlogs (@meepraveenavlogs), listed in Hyderabad with about 40K subscribers. The channel posts budget fashion hauls and honest reviews of products from AJIO, Myntra, Meesho and Amazon. A matching Instagram account, @mee_praveena_vlogs under the name Praveena Bolla, has about 64-69K followers and also focuses on budget-friendly fashion. ThoughtLeaders lists the channel at over 16 million total views.",
+"achievements": [],
+"background": [{"date": "-", "detail": "Her YouTube channel describes budget-friendly fashion hauls and honest reviews from AJIO, Myntra, Meesho, Amazon and other sites.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@meepraveenavlogs/featured"}],
+"family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+"accounts": [{"date": "-", "detail": "YouTube channel Mee Praveena Vlogs (@meepraveenavlogs).", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@meepraveenavlogs/featured"},
+{"date": "-", "detail": "Instagram account @mee_praveena_vlogs (Praveena Bolla) with about 69K followers and 1,721 posts, bio on budget-friendly fashion; candidate, not confirmed by the roster.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/mee_praveena_vlogs/"},
+{"date": "-", "detail": "Threads account @mee_praveena_vlogs with about 1.8K followers.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.threads.com/@mee_praveena_vlogs"},
+{"date": "-", "detail": "ThoughtLeaders lists Mee Praveena Vlogs as a fashion and lifestyle channel with over 36,000 subscribers and more than 16 million total views.", "confidence": "Unverified", "checked": "biography site", "url": "https://app.thoughtleaders.io/youtube/mee-praveena-vlogs"}],
+"not_found": ["No press, brand campaigns, awards or controversies found.", "The collaboration email in the Instagram bio was not recorded."],
+"searches_run": 0, "method": "digest (script-collected search results and page extracts)"}

@@ -1,0 +1,23 @@
+{
+ "id": "NX-S-347", "name": "Karan Kundrra", "reported_minor": false,
+ "identity_note": "Roster has only the name, Mumbai and a 4.8M Instagram count. Name matches the well-known TV actor and host Karan Kundrra (born 1984 per Wikipedia); the match rests on the unusual spelling and follower scale, not a handle. No duplicate roster rows.",
+ "summary": "Karan Kundrra (born 1984) is an Indian TV and film actor and host. He won MTV Roadies season 13 as gang leader, was second runner-up on Bigg Boss 15, won Laughter Chefs season 2 (2024) and hosted MTV Splitsvilla 16 in 2026. He has been in a public relationship with actress Tejasswi Prakash since 2021. No press-reported brand deals or controversies were found in the pages checked.",
+ "achievements": [
+  {"date":"2021-2022","detail":"Second runner-up on Bigg Boss 15.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Karan_Kundrra"},
+  {"date":"2024","detail":"Won Laughter Chefs season 2 with Arjun Bijlani.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Karan_Kundrra"},
+  {"date":"2023","detail":"Won Iconic Gold Award for Most Popular TV Actor and Bollywood Hungama Style Icons Most Stylish TV Actor; 2025 Indian Telly Awards Most Versatile Performer, Male.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Karan_Kundrra"},
+  {"date":"2018-2019","detail":"Listed in the Forbes India Celebrity 100 (84th in 2018, 92nd in 2019), per Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Karan_Kundrra"}
+ ],
+ "background": [
+  {"date":"2009-2026","detail":"TV debut in Kitani Mohabbat Hai (2009); MTV Roadies gang leader (won season 13); hosted LockUpp jailor role, Temptation Island India (2023), India's Ultimate Motostar (2024) and MTV Splitsvilla 16 (2026); competed in The Traitors India (2025) and joined Naagin 7; films include Mubarakan (2017) and 1921 (2018).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Karan_Kundrra"}
+ ],
+ "family": [
+  {"date":"2021","detail":"In a relationship with actress Tejasswi Prakash since Bigg Boss 15; Wikipedia describes them as engaged.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Karan_Kundrra"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Wikipedia's external links list Instagram, X and YouTube profiles for him; handles not seen, so no Instagram candidate recorded.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Karan_Kundrra"}
+ ],
+ "not_found": ["No press-reported brand deals found in two searches (results were generic endorsement news).","No controversies found; search results were low-quality blogs with no named incidents, and a 2021 mix-up with Raj Kundra images concerned a different person.","Relies on Wikipedia only; no second source fetched."],
+ "searches_run": 2
+}

@@ -1,0 +1,36 @@
+{
+ "id": "NX-099",
+ "name": "Sakshi",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "love_foodie_life",
+  "followers": 19011,
+  "bio": "Food | Travel | Lifestyle ✨\nExploring flavors, places & experiences ✈️\nDM for collaborations 📩"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-09-26",
+    "text": "Festive shopping at prices you won’t expect! 🛍️✨ Fresh & branded products, premium brands and up to 80% OFF. 📍 The Zone Mall, Borivali West ",
+    "url": "https://www.instagram.com/p/Ddv-Np2SPt8/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-18",
+    "text": "A spacious AC banquet hall near Panvel Station with hourly booking options! Pay only for the hours you need. Perfect for birthdays, weddings",
+    "url": "https://www.instagram.com/p/Df4mA2iNEOX/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/love_foodie_life/",
+  "instagram_followers": 20000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": "219",
+ "name": "Deepak Kumar",
+ "team": "Gaming",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "epicdipic",
+  "followers": 32016,
+  "bio": "Traveller 🚞 , Content Creator🤳, Gamer 🎮                              Managed by @opraah.in\nSelenophile 👀🫰🎑"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@epicdipic",
+  "title": "EpicDipic",
+  "subscribers": 3180000,
+  "description": "P E R O \n\n\nP L A Y E R\n\n\n\nBusiness Enquiry -  epicdipicofficial@gmail.com \n\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2020-10-30",
+    "text": "I MET MY SUBSCRIBER IN MINECRAFT UHC AND WON IT (*Gone Insane)",
+    "url": "https://www.youtube.com/watch?v=eph6Xg9MFww"
+   },
+   {
+    "date": "2020-09-24",
+    "text": "Unboxing My Silver Play Button 🤩🤩",
+    "url": "https://www.youtube.com/watch?v=XJvf8cyF2GM"
+   }
+  ],
+  "family": [
+   {
+    "date": "2019-10-04",
+    "text": "My Horse Got Married In Minecraft And I Found A Epic Location | Minecraft #20",
+    "url": "https://www.youtube.com/watch?v=qDi1g74Yojk"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2025-11-01",
+    "text": "i installed MINECRAFT From DARK-WEB (My PC Got HACKED!)",
+    "url": "https://www.youtube.com/watch?v=co0H5NqWRiU"
+   },
+   {
+    "date": "2022-01-13",
+    "text": "Police Trapped Me In A IMPOSSIBLE Bedrock Prison For This.....",
+    "url": "https://www.youtube.com/watch?v=E11ZNPyAKJ4"
+   },
+   {
+    "date": "2019-10-17",
+    "text": "Mr Meat Got Arrested By POLICE (Halloween Update 1.7) | Mr Meat",
+    "url": "https://www.youtube.com/watch?v=v7Q-edQ4GCY"
+   }
+  ]
+ }
+}

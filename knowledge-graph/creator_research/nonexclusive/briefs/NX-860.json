@@ -1,0 +1,21 @@
+{
+ "id": "NX-860",
+ "name": "Max",
+ "team": "UNKNOWN",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "manivek.ai",
+  "followers": 84966,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/manivek.ai?stkn=b3NhYzc0OWluejRv&utm_source=qr",
+  "instagram_followers": 84966,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

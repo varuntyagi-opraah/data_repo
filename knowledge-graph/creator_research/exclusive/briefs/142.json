@@ -1,0 +1,43 @@
+{
+ "id": "142",
+ "name": "Yash",
+ "team": "OpenAI",
+ "city_on_roster": "Agra",
+ "instagram": {
+  "handle": "mercy.igl",
+  "followers": 34361,
+  "bio": "Hardwork Is > Talent\n\"The Toxic IGL\"\nMail For Brand / Collab  - businessxmercy@gmail.com"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@mercyigl",
+  "title": "MERCYigl",
+  "subscribers": 6680,
+  "description": "Welcome to Mercy ki duniya yha milegi erangel ki or Miramar ki zone rotation ya fir shanok or vikendi ki zone prediction 💪🏻😁"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-03-28",
+    "text": "🔴 BGIS 2026 FINALS PREDICTION WHO WILL LIFT TROPHY🏆 | MERCY IS LIVE | VALORANT LATER",
+    "url": "https://www.youtube.com/watch?v=DCRvtCdqA1o"
+   },
+   {
+    "date": "2026-03-17",
+    "text": "Built for speed. Built for winners. 🎮⚡ POCO X8 Pro Max Starting at : 39999 #X8ProSeries #AllPowerNoBS #PocoIndia #NewLaunch",
+    "url": "https://www.instagram.com/p/DV_UAeOAesZ/"
+   },
+   {
+    "date": "2025-12-14",
+    "text": "🔴 PMGC ( HINDI ) COMMENTRY n WATCHPARTY | WHO WILL LIFT THE TROPHY ?",
+    "url": "https://www.youtube.com/watch?v=O3vdlgSsggQ"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2025-07-13",
+    "text": "DEFEAT CAMPERS IN YASNAYA POLICE STATION 🤫✅",
+    "url": "https://www.youtube.com/watch?v=MRGP_MS0KMM"
+   }
+  ]
+ }
+}

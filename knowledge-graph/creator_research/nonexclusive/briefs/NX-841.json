@@ -1,0 +1,29 @@
+{
+ "id": "NX-841",
+ "name": "Ayushi Malviya",
+ "team": "OpenAI",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "ayushidecodes.ai",
+  "followers": 16211,
+  "bio": "I make AI and Tech interesting ☕️"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-03-11",
+    "text": "Ai Gossip pt.1 💅🏻 #ChatGPT #OpenAl #Claude #Anthropic #AlEthics Pentagon DefenseContract AlControversy UserTrust AppStore TechDrama Uninstal",
+    "url": "https://www.instagram.com/p/DVvyC-1DCzo/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/ayushidecodes.ai?stkn=MTI0cjZ5dG5xY2J0aA%3D%3D&utm_source=qr",
+  "instagram_followers": 16207,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

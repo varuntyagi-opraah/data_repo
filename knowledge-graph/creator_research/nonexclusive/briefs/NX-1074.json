@@ -1,0 +1,34 @@
+{
+ "id": "NX-1074",
+ "name": "Riddhijoshisocial",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "riddhijoshiiiii",
+  "followers": 4064,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@riddhijoshi777",
+  "title": "Riddhi Joshi",
+  "subscribers": 42,
+  "description": "Makeup Fashion and everything Dramatic. \nInstagram: @riddhijoshi777"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-04-27",
+    "text": "Get ready With me to go to my Cousins wedding Luncheon.",
+    "url": "https://www.youtube.com/watch?v=0zNdDwdsAUw"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://Instagram.com/riddhijoshiiiii",
+  "instagram_followers": 4064,
+  "youtube_url": "https://youtube.com/@riddhijoshi777?si=E7cbL-CFK8xgDWA_",
+  "youtube_subscribers": 42
+ },
+ "possible_duplicate_roster_rows": []
+}

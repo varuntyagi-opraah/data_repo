@@ -1,0 +1,52 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@TechSingh"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel serves as a forum for tech-related content including detailed reviews and unboxings.",
+   "confidence": "Verified",
+   "checked": "YouTube Channel Description; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@TechSingh"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel handle is @TechSingh with 243,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster/YouTube; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@TechSingh"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram handle is @techsingh with 32,500 followers.",
+   "confidence": "Verified",
+   "checked": "Roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@TechSingh"
+  }
+ ],
+ "not_found": [
+  "Full name",
+  "Age",
+  "Specific brand partnerships or campaigns",
+  "Confirmation that the Mumbai-based creator is the same entity as the iPhone repair business at techsinghs.com or the AI/Game Design channel UC7juPVZsHLOIbh_POMhVsMQ"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-181",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

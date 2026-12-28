@@ -1,0 +1,44 @@
+{
+ "id": "NX-1080",
+ "name": "Taranveer Jaura",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads results for @techknowbee match the roster handle and bio.",
+ "summary": "Taranveer Jaura (@techknowbee) is a tech creator on Instagram with about 247K followers who calls himself a 'Certified Gadget Stalker'. He is managed by @creatortubemedia.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes him as a 'Certified Gadget Stalker' managed by @creatortubemedia.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/techknowbee/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @techknowbee, about 247K followers and 271 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/techknowbee/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @techknowbee.",
+   "confidence": "Verified",
+   "checked": "search result",
+   "url": "https://www.threads.com/@techknowbee"
+  }
+ ],
+ "not_found": [
+  "@techknowbee__ (14 followers) not attributed.",
+  "No news, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

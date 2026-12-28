@@ -1,0 +1,25 @@
+{
+ "id": "NX-1018", "name": "Mithra Chandhini", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @mithrachandhini.s and YouTube @mithrasmakeoverartistry (Chennai). A WeddingWire vendor listing named 'Mithra Chandhini Makeup Artist', Chennai, matches name, city and profession but does not link her accounts, so it is marked Likely.",
+ "summary": "Mithra Chandhini is a Chennai-based model turned bridal makeup artist with about 171K Instagram followers and an 18.6K-subscriber YouTube channel showing bridal, engagement and reception looks. Her Instagram bio describes her as model, makeup artist and animal activist, managed by @grathentertainment, with separate makeup and stray-animal accounts. She posted about a 'Realistic award 2024' on her channel. No press coverage, brand-deal reporting or controversies were found.",
+ "achievements": [
+  {"date":"2024-02-26","detail":"Own YouTube short titled 'Realistic award 2024'; the awarding body and category are not stated in sources found.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=kRJpVkAnN_0"}
+ ],
+ "background": [
+  {"date":"-","detail":"YouTube channel describes her as a model turned makeup artist and celebrity pro makeup artist from Chennai.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mithrasmakeoverartistry"},
+  {"date":"-","detail":"WeddingWire lists 'Mithra Chandhini Makeup Artist' as a Chennai bridal makeup artist offering HD and airbrush makeup, hair styling and draping, travelling within and outside the city.","confidence":"Likely","checked":"article read","url":"https://www.weddingwire.in/bridal-makeup-artists/mithra-bridal-makeup-artist-chennai--e226347"}
+ ],
+ "family": [
+  {"date":"2024-06-01","detail":"Posted wedding-anniversary videos ('Happy anniversary to us', 'ours is the most beautiful wedding'), indicating she is married; spouse not named in sources.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ODgl8_RHiTY"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Mithrachandhini Makeup Artist' (@mithrasmakeoverartistry), about 18.6K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mithrasmakeoverartistry"},
+  {"date":"-","detail":"Instagram bio lists second accounts @mithrachandhini_makeupartist and @voice_for_strayanimals, and management by @grathentertainment.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/mithrachandhini.s"}
+ ],
+ "not_found": ["Searched name with model/makeup/Chennai and with animal activist/award: no news articles, interviews, brand deals or controversies found. Animal-welfare results were about other people (e.g. Chandani Grover, Mini Vasudevan) - namesakes/unrelated, not used.", "A separate 'Mithra Bridal Artistry, M2 Bridal Studio' listing exists in Chennai; not linked to her, not used.", "Details of the 'Realistic award 2024' not found."],
+ "searches_run": 2
+}

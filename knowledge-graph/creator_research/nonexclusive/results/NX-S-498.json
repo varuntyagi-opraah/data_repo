@@ -1,0 +1,81 @@
+{
+ "id": "NX-S-498",
+ "name": "Mohit Malik",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and 1.2M IG followers, no handle or niche. The results describe Mohit Malik, the Hindi TV actor, which fits the follower count, but the match is inferred, so rows are Unverified.",
+ "summary": "The most likely match is Mohit Malik, a Hindi TV and film actor known for Doli Armaano Ki and Kullfi Kumarr Bajewala. He started on TV in 2005 with Miilee and played Lord Shiva in Ganesh Kartikey (2025). He is married to actress Aditi Shirwaikar (Addite Malik). Identity against the roster is not confirmed.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "1983",
+   "detail": "Born in 1983 per Wikipedia; another profile says 1984, so year is uncertain.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Mohit_Malik"
+  },
+  {
+   "date": "2005",
+   "detail": "Began acting with the Star Plus show Miilee.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.filmibeat.com/celebs/mohit-malik/biography.html"
+  },
+  {
+   "date": "-",
+   "detail": "Best known for playing Samrat Singh Rathore in Doli Armaano Ki and Sikandar Singh Gill in Kullfi Kumarr Bajewala.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Mohit_Malik"
+  }
+ ],
+ "family": [
+  {
+   "date": "2016",
+   "detail": "Married to actress Aditi Shirwaikar (Addite Malik).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://indianexpress.com/about/mohit-malik/"
+  },
+  {
+   "date": "2021-04",
+   "detail": "He and Addite Malik welcomed a son in April 2021.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://indianexpress.com/about/mohit-malik/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-04-03",
+   "detail": "Said it took him almost two decades to gain the confidence to do a film.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://indianexpress.com/about/mohit-malik/"
+  },
+  {
+   "date": "2025-09-28",
+   "detail": "Plays Lord Shiva in the mythological series Ganesh Kartikey and trained two months for the Tandav sequence.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/topic/Mohit-Malik/news"
+  },
+  {
+   "date": "2020",
+   "detail": "Starred in the TV show Lockdown Ki Love Story.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://indianexpress.com/about/mohit-malik/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "No Instagram handle in roster or digest to confirm identity.",
+  "No brand deals or controversies found.",
+  "A 'Mohit Malik - Blogger and affiliate marketer' LinkedIn appeared in a snippet; namesake, excluded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

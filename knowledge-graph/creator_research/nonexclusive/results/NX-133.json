@@ -1,0 +1,16 @@
+{
+ "id": "NX-133", "name": "Ubi Jaiswal", "reported_minor": false,
+ "identity_note": "Instagram account @ubilovesyou matches the roster handle and bio.",
+ "summary": "Ubi Jaiswal (@ubilovesyou) describes herself as a 'Full time creator, part time influencer' with about 45-46K Instagram followers and about 51 posts. Her bio lists Mumbai, Ahmedabad and Indore and invites PR and collaboration messages. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio reads 'Full time creator ,part time influencer', invites PR/collab DMs and lists Mumbai, Ahmd and Indore.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ubilovesyou/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @ubilovesyou with about 46K followers and 51 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ubilovesyou/"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "NX-177",
+  "name": "Rahul Sharma",
+  "reported_minor": false,
+  "identity_note": "Instagram result matches roster handle @rahhsharma. Rahul Sharma press results refer to cricketers, an executive or other namesakes.",
+  "summary": "The roster-matched profile describes Rahul Sharma as an actor associated with Delhi and Mumbai. No matching press or campaign evidence was found.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio describes Rahul Sharma as an actor and lists Delhi and Mumbai.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/rahhsharma/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded cricket, business and Asin-family results for other people named Rahul Sharma."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

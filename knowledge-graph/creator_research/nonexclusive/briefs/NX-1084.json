@@ -1,0 +1,41 @@
+{
+ "id": "NX-1084",
+ "name": "Harpreet Suri",
+ "team": "OpenAI",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "momwearsprada",
+  "followers": 395110,
+  "bio": "Impact Creator| TEDx Speaker\nNDTV Mom Influencer | TOI Parent Voice\nCo-Founder @racksretail, @leagueofchampions_sv \nMentor Mrs India"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-07",
+    "text": "I have always believed that the energy with which a home is built eventually becomes the energy with which it is lived in. And I want every ",
+    "url": "https://www.instagram.com/p/DfcpC6ETUjk/"
+   },
+   {
+    "date": "2026-11-03",
+    "text": "Festivities are in the air, wedding celebrations are around the corner, and I’m already excited for all the sparkle! From everyday elegance ",
+    "url": "https://www.instagram.com/p/DfSO3F8psPx/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-30",
+    "text": "There was a part of me that was unsure about celebrating this time. I kept asking myself, Why? Does it really matter? Should I? Life, age, c",
+    "url": "https://www.instagram.com/p/DfIHEyBE7o6/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/momwearsprada/",
+  "instagram_followers": 396061,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": "NX-447",
+ "name": "Koushal Monga",
+ "team": "Samsung",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "koushal_monga",
+  "followers": 474742,
+  "bio": "Never give up💀\n19M+on youtube\nVlog Account:- @koushalmongavlogs"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-10-21",
+    "text": "Kanjak Scam Gone Wrong🥲😂 . . . . . #funny #comedy",
+    "url": "https://www.instagram.com/p/Dev-nHUusaw/"
+   },
+   {
+    "date": "2026-09-14",
+    "text": "The Smartest Sugar Scam Ever💀😂 . . . . . #funny #sugar",
+    "url": "https://www.instagram.com/p/DdRYyGiCk-_/"
+   },
+   {
+    "date": "2026-08-29",
+    "text": "Biggest Rakhi Scam on my sister💀😂 . . . . . #rakshabandhan #rakhi #funny",
+    "url": "https://www.instagram.com/p/DcnhbdJCBfu/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/koushal_monga?srtk=cnBrajRsNmh6N2Fr",
+  "instagram_followers": 475380,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-153",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-329",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

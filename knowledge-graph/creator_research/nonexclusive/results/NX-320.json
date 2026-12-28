@@ -1,0 +1,24 @@
+{
+ "id": "NX-320",
+ "name": "Kapil Jain",
+ "reported_minor": false,
+ "identity_note": "Only the Instagram results for @kapiljain010 are attributed. All news headline leads (eClerx CEO, Macquarie executive, urologist Dr Kapil Jain, India Book of Records achiever) are namesakes or not clearly this creator.",
+ "summary": "Kapil Jain posts as @kapiljain010 (about 62-65K Instagram followers, 225-230 posts) and is based in Mumbai. His bio reads 'No Noise. Just Work.' and states he has 26K followers on YouTube. No press coverage of the creator was found.",
+ "achievements": [
+  {"date": "-", "detail": "Instagram bio states he has 26K on YouTube.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kapiljain010/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists Mumbai as his location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kapiljain010/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @kapiljain010 (K A P I L J A I N), about 62-65K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kapiljain010/"}
+ ],
+ "not_found": ["News leads excluded as namesakes: eClerx CEO Kapil Jain, Macquarie's Kapil Jain, urologist Dr Kapil Jain (Hindustan Times), India Book of Records 'IBR Achiever' Kapil Jain (no link to the creator).", "YouTube channel URL not present in the digest.", "No brand campaigns, awards or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

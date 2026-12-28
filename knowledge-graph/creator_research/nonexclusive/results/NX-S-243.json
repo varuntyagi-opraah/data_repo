@@ -1,0 +1,58 @@
+{
+ "id": "NX-S-243",
+ "name": "Vikhyat Shivhare",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @vikhyatshivhare (1.2M subs, Delhi). Instagram @vikhyatshivhare uses the same handle and name, and his LinkedIn describes a 20L+ YouTube community. A 'Vikhyat Shivhare Vlogs' channel calls itself his official second account.",
+ "summary": "Vikhyat Shivhare is a Gwalior-linked comedy creator making sketches, vines and relatable entertainment content, with about 1.2M YouTube subscribers and about 800K Instagram followers. He runs a second vlog channel and lists a foundation account, @vikhyatshivharefoundation. His LinkedIn shows he hires remote video editors for his reels and YouTube videos.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Gwalior and links a foundation account @vikhyatshivharefoundation.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/vikhyatshivhare/"
+  },
+  {
+   "date": "-",
+   "detail": "LinkedIn describes him as a creator with a 20 lakh+ YouTube community, hiring editors for comedy sketches and vines.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/in/vikhyat-shivhare-1208641b6"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @vikhyatshivhare, about 801K followers and 918 posts; same handle as the roster channel, candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/vikhyatshivhare/"
+  },
+  {
+   "date": "-",
+   "detail": "Second YouTube channel 'Vikhyat Shivhare Vlogs', described as his official second account.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://yt.openinapp.co/Vikhyatvlogs"
+  },
+  {
+   "date": "-",
+   "detail": "Snapchat 'Vikhyats1' listed in his Instagram bio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/vikhyatshivhare/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, awards, brand deals or controversies found.",
+  "Roster city is Delhi while his Instagram lists Gwalior; not resolved."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "NX-293",
+ "name": "Mitali Patil",
+ "reported_minor": false,
+ "identity_note": "Instagram search result for @mitaliipatil_ matches the roster handle and bio exactly. A separate account @mitalipatil_ (single i) and a The Better India tag page for 'Mitali Patil' could not be tied to this creator.",
+ "summary": "Mitali Patil posts comedy content on Instagram as @mitaliipatil_ (about 109K followers, 93 posts per the search snippet). Her bio reads 'making people laugh is kinda my thing' and invites collaboration requests by DM. The digest had no press coverage, brand reports or interviews.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @mitaliipatil_ (Mitali Patil) with about 109K followers and 93 posts, bio 'making people laugh is kinda my thing'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mitaliipatil_/"}
+ ],
+ "not_found": ["The Better India tag page 'Mitali Patil' had only a generic snippet and could not be confirmed as this creator; left out.", "Instagram account @mitalipatil_ is a different, similar-name handle; left out as a possible namesake.", "No news, interviews, awards, brand press or controversies found in the digest.", "Age not reported, so no personal details are recorded; the email in the bio was not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

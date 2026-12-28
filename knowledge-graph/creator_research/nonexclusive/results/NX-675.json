@@ -1,0 +1,30 @@
+{
+ "id": "NX-675",
+ "name": "Vishwas Kaushik",
+ "reported_minor": false,
+ "identity_note": "Instagram account @kaushik.vishwas matches the roster handle and bio. The account @vishwaskaushikvlogs points to @kaushik.vishwas in its own bio. The nettv4u page describes a YouTuber with a self-titled 'Vishwas Kaushik' channel, which fits his bio.",
+ "summary": "Vishwas Kaushik (@kaushik.vishwas) is a YouTuber with about 60K Instagram followers. His Instagram bio claims more than 550K YouTube subscribers and gives his location as HR-DL. He also has a vlog Instagram account, @vishwaskaushikvlogs, which links back to his main account. A biography site gives his birth year as 1998 and his birthplace as Punjab; this is unconfirmed.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio describes him as a YouTuber with more than 550K subscribers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kaushik.vishwas/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio gives his location as HR-DL (Haryana and Delhi).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kaushik.vishwas/"},
+  {"date": "1998", "detail": "A biography site says he runs a self-titled YouTube channel and was born in 1998 in Punjab.", "confidence": "Unverified", "checked": "biography site", "url": "https://nettv4u.com/celebrity/hindi/youtuber/vishwas-kaushik"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @kaushik.vishwas with about 60K followers and 131 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kaushik.vishwas/"},
+  {"date": "-", "detail": "The vlog Instagram account @vishwaskaushikvlogs (about 24K followers) points to @kaushik.vishwas in its bio.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/vishwaskaushikvlogs/"}
+ ],
+ "not_found": [
+  "The YouTube channel URL was not in the digest.",
+  "No press, brand campaigns, awards or controversies were found.",
+  "The business email in his bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

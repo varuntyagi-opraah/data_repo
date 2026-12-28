@@ -1,0 +1,29 @@
+{
+ "id": "NX-824",
+ "name": "Collab Anshsharma",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "anshsharmaa.__",
+  "followers": 50010,
+  "bio": "Stories woven in threads of style and travels. \n•Fashion•Travel•Lifestyle\n📍Jaipur\nManaged by: @opraahfx"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/anshsharmaa.__?exln=Zjk2YjJiZzVwNTVx&utm_source=qr",
+  "instagram_followers": 50518,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-068",
+   "name": "Ansh Sharma",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

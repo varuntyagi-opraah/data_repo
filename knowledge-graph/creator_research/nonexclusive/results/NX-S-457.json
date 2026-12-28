@@ -1,0 +1,81 @@
+{
+ "id": "NX-S-457",
+ "name": "IQLIPSE NOVA",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name, about 902K followers and Mumbai. 'Iqlipse Nova' is a unique stage name; Economic Times, IndulgeExpress and other pages describe the same Mumbai-based singer-songwriter and creator (real name Deepanshu Raj), and his YouTube channel matches. No official Instagram URL appeared in the digest.",
+ "summary": "Iqlipse Nova (Deepanshu Raj) is an IIT Delhi graduate from Bihar who turned down a 2021 campus placement to become a singer-songwriter and content creator, now based in Mumbai. His YouTube channel carries music videos, short films and vlogs, including his debut EP 'Letters To My Ex'. In 2026 he gave interviews on his latest release and, per a blog, posted a video about declining streams and deciding not to quit music.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His YouTube channel features his debut EP 'Letters To My Ex', including 'Socha Tum Alag Ho' featuring Panther.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/channel/UCFCE0d-A690QLhnOh8L-YVA"
+  }
+ ],
+ "background": [
+  {
+   "date": "2026-09-03",
+   "detail": "Economic Times reported the IIT Delhi graduate from Bihar rejected a campus placement in 2021 to pursue music and content creation.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://economictimes.indiatimes.com/magazines/panache/if-i-said-yes-why-a-delhi-iit-graduate-from-bihar-left-a-campus-job-to-turn-singer-songwriter-who-is-deepanshu-raj-iqlipse-nova/articleshow/133727503.cms"
+  },
+  {
+   "date": "-",
+   "detail": "His Spotify bio (via Viberate) calls him an IITian turned singer-songwriter based in Mumbai working across indie, hip-hop, soul and pop.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.viberate.com/artist/iqlipse-nova/"
+  },
+  {
+   "date": "1999",
+   "detail": "Famous Birthdays reports birth year 1999.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/iqlipse-nova.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-08-01",
+   "detail": "IndulgeExpress interview on the six-month journey, songwriting and authenticity behind his latest release.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.indulgexpress.com/culture/music/2026/Aug/01/iqlipse-nova-talks-commitment-vulnerability-and-the-six-month-journey-behind-his-latest-release"
+  },
+  {
+   "date": "2026-08-24",
+   "detail": "A blog reported he addressed self-doubt and declining streaming numbers in a YouTube video and decided against quitting music.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://sigmastory.in/indie-musician-iqlipse-nova-addresses-slumping-streams-decides-against-quitting-music/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel Iqlipse Nova: music videos, short films and vlogs.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/channel/UCFCE0d-A690QLhnOh8L-YVA"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page Iqlipse Nova, about 231K followers.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/IQLIPSE/"
+  }
+ ],
+ "not_found": [
+  "Official Instagram URL not in digest; only a team account @teamiqlipsenova was named in a snippet.",
+  "No brand campaigns or controversies found; full birth date not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "195", "name": "Lakshay Gaur", "reported_minor": false,
+ "identity_note": "starsunfolded.com lists the Instagram handle lakshay_gaurr on its Lakshay Gaur profile, so it is linked to this creator, though it is a biography site. Born 2001 as reported, so adult. The YouTube channel @lakshaygaurvlogs is from the brief and was not on that page.",
+ "summary": "Lakshay Gaur (lakshay_gaurr, about 249K Instagram followers) also runs a vlog channel with about 65K YouTube subscribers. A biography site reports he appeared on MTV Splitsvilla X5 (2024) and started two marketing agencies, Limeless Media and Limeless Studios. His own posts show wedding content for his brother in November 2026 and a 50,000 rupee win in a Mumbai vlog. No press brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2024","detail":"Reported to have appeared on MTV Splitsvilla X5.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/lakshay-gaur/"},
+  {"date":"2025-01-02","detail":"Own vlog titled about winning 50,000 rupees in Mumbai.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=gCnurJyppBY"}],
+ "background": [
+  {"date":"2001","detail":"Birth year 2001 and Delhi hometown reported.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/lakshay-gaur/"},
+  {"date":"-","detail":"Reported to have started marketing agencies Limeless Media and Limeless Studios; bio says he turns life into a business model.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/lakshay-gaur/"}],
+ "family": [{"date":"2026-11-17","detail":"Posted about his brother's wedding (brother is not a public figure; not named).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Df2RNbUI4WM/"}],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [{"date":"-","detail":"YouTube channel Lakshay Gaur, about 64.7K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@lakshaygaurvlogs"}],
+ "not_found": ["No press brand deals, controversies or news found","Handle search returned only other people named Lakshay; excluded","Splitsvilla and agency claims rest on one biography site"],
+ "searches_run": 2
+}

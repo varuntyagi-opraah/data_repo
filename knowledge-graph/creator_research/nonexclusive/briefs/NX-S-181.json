@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-181",
+ "name": "Tech Singh",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "",
+  "followers": 32500,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@techsingh",
+  "title": "Tech Singh",
+  "subscribers": 243000,
+  "description": "This channel is a forum for all things tech related. Detailed reviews, unboxing and more \n\n\n"
+ },
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 32500,
+  "youtube_url": "https://youtube.com/@techsingh?si=LF0YV44-kfV39A-0",
+  "youtube_subscribers": 240000
+ },
+ "possible_duplicate_roster_rows": []
+}

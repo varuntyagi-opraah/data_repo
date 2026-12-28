@@ -1,0 +1,37 @@
+{
+ "id": "NX-876",
+ "name": "Tina Sharma",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads @tinasharmaofficial match the roster handle. tinasharma.com belongs to a British actor of the same name and is not linked to this handle; excluded.",
+ "summary": "Tina Sharma (@tinasharmaofficial) is a Punjab-listed glam creator with about 436K Instagram followers. Her bio is limited to a collaborations contact. No press coverage, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @tinasharmaofficial, about 436K followers and 1,279 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/tinasharmaofficial/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads profile @tinasharmaofficial.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@tinasharmaofficial"
+  }
+ ],
+ "not_found": [
+  "British actor Tina Sharma (tinasharma.com, films 'Screem', 'Never Had A Chance') is a namesake; excluded.",
+  "No press, awards, brand deals or controversies found.",
+  "Email not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

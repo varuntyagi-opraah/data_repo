@@ -1,0 +1,18 @@
+{
+ "id": "NX-1183", "name": "Vinayak Jaiswal", "reported_minor": false,
+ "identity_note": "Instagram, a reel and Threads results for @gonda_streets (display 'Vinayak Jaiswal | Gonda') match the roster handle and bio.",
+ "summary": "Vinayak Jaiswal runs @gonda_streets, a city page for Gonda, Uttar Pradesh, with about 92K Instagram followers and over 1,400 posts. The page covers local places, culture and memes and takes promotions and advertising. His bio lists @digital_gonard as manager and links @creative_.vinayak.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "The @gonda_streets Instagram bio describes it as a Gonda city page covering place, culture and advertising, and lists @digital_gonard as manager.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/gonda_streets/"},
+  {"date": "2026-04-16", "detail": "An influencer-listing site records @gonda_streets as an Instagram-verified profile based in Gonda.", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/gonda_streets"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @gonda_streets (Vinayak | Gonda), about 92K followers and 1,413 posts at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/gonda_streets/"},
+  {"date": "-", "detail": "Threads account @gonda_streets (Vinayak Jaiswal | Gonda), about 9.9K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@gonda_streets"}
+ ],
+ "not_found": ["Phone number in bio omitted per rules.", "No news articles, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

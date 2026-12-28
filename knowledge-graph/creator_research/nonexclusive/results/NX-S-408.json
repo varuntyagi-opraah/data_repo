@@ -1,0 +1,33 @@
+{
+ "id": "NX-S-408",
+ "name": "SUMA KANAKALA",
+ "reported_minor": false,
+ "identity_note": "Roster has only a name and 3.2M Instagram followers, no handle. Matched to the Telugu TV anchor and actress Suma Kanakala by name and follower scale; not confirmed by any roster link.",
+ "summary": "Suma Kanakala (born 1975, grew up in Secunderabad) is a Telugu TV anchor, actress and producer, best known for hosting the long-running ETV game show Star Mahila and the current show Suma Adda. She has won a Nandi Award for Best TV Anchor (2010) among other honours. She is married to actor Rajeev Kanakala. Reported issues: a 2023 apology to media over an event remark, and 2024 reports of criticism linked to her appearing in Raki Avenues ads.",
+ "achievements": [
+  {"date":"2010","detail":"Nandi Award for Best TV Anchor (Panchavataram); also reported Cinegoer and Local TV Media best-anchor awards for Star Mahila. Some entries are marked citation needed on the page.","confidence":"Unverified","checked":"article read (wiki)","url":"https://en.wikipedia.org/wiki/Suma_Kanakala"},
+  {"date":"2018","detail":"Apsara Awards Entertainer of the Year.","confidence":"Unverified","checked":"article read (wiki)","url":"https://en.wikipedia.org/wiki/Suma_Kanakala"},
+  {"date":"-","detail":"Listed in the Limca Book of Records for completing 2,000 episodes of Star Mahila (ETV, 2007-2021).","confidence":"Unverified","checked":"article read (wiki)","url":"https://en.wikipedia.org/wiki/Suma_Kanakala"}
+ ],
+ "background": [
+  {"date":"1975","detail":"Born in Palakkad, Kerala (birth year 1975 on the page, categories say 1974); family moved to Secunderabad when she was an infant.","confidence":"Unverified","checked":"article read (wiki)","url":"https://en.wikipedia.org/wiki/Suma_Kanakala"},
+  {"date":"2012","detail":"Founded production house K. Suma Rajeev Creations; acting since 1996 and also hosts film events and shows such as Suma Adda (ETV, 2023 onward).","confidence":"Unverified","checked":"article read (wiki)","url":"https://en.wikipedia.org/wiki/Suma_Kanakala"}
+ ],
+ "family": [
+  {"date":"1999","detail":"Married to Telugu actor Rajeev Kanakala (public figure).","confidence":"Unverified","checked":"article read (wiki)","url":"https://en.wikipedia.org/wiki/Suma_Kanakala"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2024","detail":"Search summary reports families claimed they invested in the Raki Avenues project after ads featuring her and her husband; she publicly clarified her limited association. Page not opened (fetch failed); outcome unknown.","confidence":"Unverified","checked":"search summary","url":"https://m.hyderabadmail.com/article/anchor-suma-kanakala-responds-on-raki-avenue/8662"}
+ ],
+ "controversies": [
+  {"date":"2023-10-25","detail":"After hosting a song launch event for the film Adikesava, a light remark about media people eating snacks upset some journalists; she posted a video apology saying it was a joke, and media reacted positively.","confidence":"Likely","checked":"article read","url":"https://telanganatoday.com/anchor-suma-apologizes-to-media-for-controversial-remarks"},
+  {"date":"2024","detail":"Raki Avenues ad association: allegations come from unnamed families per a headline/search summary; she responded that her association was limited. Unverified, outcome not found.","confidence":"Unverified","checked":"search summary","url":"https://m.hyderabadmail.com/article/anchor-suma-kanakala-responds-on-raki-avenue/8662"}
+ ],
+ "news": [
+  {"date":"-","detail":"Her interview of a political leader before the GHMC polls drew criticism online (headline only; not opened).","confidence":"Unverified","checked":"headline only","url":"https://www.gulte.com/political-news/36927/anchor-sumas-interview-with-ktr-gets-trolled"}
+ ],
+ "accounts": [],
+ "not_found": ["No Instagram handle confirmed; none opened.","Raki Avenues page could not be fetched (host not found), so details are unverified.","A search result about a 2023 'arrest' appeared to be a film promotional stunt (summary only), not recorded.","No other press-reported brand deals found."],
+ "searches_run": 1
+}

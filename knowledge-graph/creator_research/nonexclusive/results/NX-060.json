@@ -1,0 +1,28 @@
+{
+  "id": "NX-060",
+  "name": "Roshan Gupta",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @roshgupta_. Search hits for a journalist and film-profile namesake do not establish this creator’s identity.",
+  "summary": "Rosh Gupta describes the roster-matched account as fashion and lifestyle content. No attributable press or campaign was found.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio describes the account as fashion and lifestyle content.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/roshgupta_/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded the journalist, film-profile and unrelated Facebook results."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

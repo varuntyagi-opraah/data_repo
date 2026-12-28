@@ -1,0 +1,18 @@
+{
+ "id": "102",
+ "name": "Riddhi Dutta",
+ "team": "CAP",
+ "city_on_roster": "bangalore",
+ "instagram": {
+  "handle": "code.blooded.voyager",
+  "followers": 66882,
+  "bio": "💻 | Software Engineer @google, ex- @amazon \n❤️ | 25+ Countries and Counting!\n🌟 | 100K+ on YouTube! 140k+ on Linkedin"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@rite2riddhi",
+  "title": "Riddhi Dutta",
+  "subscribers": 105000,
+  "description": "Software Engineer\nPassionate about tech, teaching and travelling.\n"
+ },
+ "mined_from_own_posts": {}
+}

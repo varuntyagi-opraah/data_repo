@@ -1,0 +1,27 @@
+{
+ "id": "NX-S-262",
+ "name": "Beema",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @beingbeema (Being Beema). The channel description introduces her as Beema ('Pathu') and links Instagram @being_beema.",
+ "summary": "Beema (also called Pathu) runs the Malayalam family and lifestyle vlog channel Being Beema (@beingbeema, about 195K subscribers per brief). She shares home life, everyday moments, get-ready-with-me videos and family wedding vlogs. She announced a YouTube Silver Play Button in August 2025. Her vlogs indicate she married around December 2023, and her husband is not named in public sources. No press coverage was found.",
+ "achievements": [
+  {"date":"2025-08-26","detail":"Posted a video announcing the channel received the YouTube Silver Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ftPq2Unm1Aw"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel description says she is Beema, called Pathu, and the channel shares small joys, home news and everyday life in Malayalam.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@beingbeema"}
+ ],
+ "family": [
+  {"date":"2023-12-30","detail":"Posted her own wedding reception vlog as part of a 'wedding series'; she later posted a first wedding anniversary video on 2024-12-26.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Q2PQkmHprkc"},
+  {"date":"2025-09-24","detail":"Posted a two-part 'My Wedding Story' series about a difficult period before her wedding.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=VnOCLIZI5qs"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Being Beema (@beingbeema), on the roster.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@beingbeema"},
+  {"date":"-","detail":"Instagram @being_beema: candidate, not confirmed by the roster. The roster YouTube channel's description links to it, but its follower count was not checked.","confidence":"Likely","checked":"own post","url":"https://www.instagram.com/being_beema/"}
+ ],
+ "not_found": ["Web search for 'Being Beema' returned only unrelated titles (Beeda, Bheemante Vazhi); no press, interviews, awards or brand deals found","The November 2025 wedding vlogs appear to be about a family wedding, not hers, so they are not recorded as her wedding","Hometown below state level not found","No controversies found"],
+ "searches_run": 1
+}

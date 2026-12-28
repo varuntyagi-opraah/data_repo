@@ -1,0 +1,39 @@
+{
+ "id": "NX-567",
+ "name": "pooja Mistry",
+ "reported_minor": false,
+ "identity_note": "Roster handle @pooja_mistry30; own Instagram profile matched. Roster YouTube @poojamistry30.",
+ "summary": "Pooja Mistry (@pooja_mistry30) is a Gujarat-based content creator and artist with about 411K Instagram followers and about 162K YouTube subscribers. Her bio says she is founder of @urbanglimmer_ and lists @jenish_7711 as management.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes her as a content creator and artist from Gujarat and founder of @urbanglimmer_, managed by @jenish_7711.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/pooja_mistry30/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @poojamistry30 (roster).",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@poojamistry30"
+  }
+ ],
+ "not_found": [
+  "Forbes journalist Pooja Mistry/Pooja Shah is a namesake; left out.",
+  "Instagram @poo30__ not linked to this creator; left out.",
+  "Details of @urbanglimmer_ not found beyond the bio mention.",
+  "No news, brand deals or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "NX-814",
+ "name": "Preet Kaur",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram handle @_iampreetkxur_ (about 1.1-1.25M followers). No web source found referring to this handle. Possible duplicate roster row EX-036 (same Instagram handle); facts not merged.",
+ "summary": "Preet Kaur (@_iampreetkxur_) is a Delhi-listed Instagram actress and content creator with about 1.25 million followers, managed by Opraah per her bio. She writes and appears in relatable comedy sketches, often on marriage and in-law themes, shot with collaborators credited in captions (e.g. @therawatvines). Her bio also links a YouTube channel and a Snapchat account. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio describes her as 'Actress | Content Creator' and says she is open to shoots and paid collaborations.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_iampreetkxur_/"},
+  {"date": "2026-11-10", "detail": "Captions credit her with script writing for her comedy reels, with @therawatvines credited for camera.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/DfkGf2pTxUj/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @_iampreetkxur_ (roster account); bio lists management by @opraah.in.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_iampreetkxur_/"}
+ ],
+ "not_found": [
+  "Searched handle, name + Delhi + collaborator handles: no press coverage, interviews, brand deals, awards or controversies found.",
+  "Bio lists a Snapchat (iampreetkaxr) and a YouTube link, but the YouTube URL was not visible in the brief; not recorded.",
+  "Other 'Preet Kaur' profiles found (@itz_preet_caur, @officialpreettt, Snapchat im_preets, thehandbook fashion influencer) are not linked to this creator; treated as namesakes.",
+  "Wedding-themed reel captions are comedy sketches, not personal events."
+ ],
+ "searches_run": 2
+}

@@ -1,0 +1,26 @@
+{
+ "id": "NX-108",
+ "name": "Ankita Nag",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2022-11-05",
+   "detail": "Headline (YouTube): Aise kyun- Mismatched ❤️ Short Cover by Ankita Nag - YouTube",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Zeld4WUJqa0QxUXItN0tKNktBemZqYTBkcGdwWHJfckZZRHpQQlNwQ0F6UTVxUmdseTNpbTdxWFVCdw?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

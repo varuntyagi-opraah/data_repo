@@ -1,0 +1,130 @@
+{
+ "id": "mahi-deswal",
+ "name": "Mahi Deswal",
+ "reported_minor": false,
+ "identity_note": "Rows rely on the confirmed Instagram account @mahideswall, whose page links to youtube.com/@mahi.deswal, and on that channel and its videos. Other same-name profiles (LinkedIn, Pinterest) have no visible link to these accounts and are excluded.",
+ "summary": "Mahi Deswal (@mahideswall) is a digital creator who states age 23 in her Instagram bio and calls herself 'Tumhari internet wali badi bhen' (your internet elder sister); the account showed a verified badge and about 120K followers, and lists @opraahfx as management. Her YouTube channel @mahi.deswal describes itself as honest skincare reviews and showed 353 subscribers, 17 videos and 38,472 views on 2026-12-01. YouTube uploads cover skincare, makeup and haircare, with vlogs from August and September 2026. A 30 November 2026 Instagram post was co-authored with The Pink Foundry; no paid partnership label was visible in the fetched page. No press coverage, awards or controversies were found in the searches run.",
+ "achievements": [
+  {
+   "date": "2026-12-01",
+   "detail": "Her YouTube channel showed 353 subscribers, 17 videos and 38,472 total views.",
+   "confidence": "Verified",
+   "checked": "official platform data",
+   "url": "https://www.youtube.com/@mahi.deswal/about"
+  }
+ ],
+ "background": [
+  {
+   "date": "2026-12-01",
+   "detail": "States age 23 in her Instagram bio, with the line 'Tumhari internet wali badi bhen'.",
+   "confidence": "Verified",
+   "checked": "own bio",
+   "url": "https://www.instagram.com/mahideswall/"
+  },
+  {
+   "date": "2018-07-05",
+   "detail": "Her YouTube channel shows a join date of 5 July 2018; the oldest upload in the channel's recent-videos feed is dated 8 July 2025.",
+   "confidence": "Verified",
+   "checked": "official platform data",
+   "url": "https://www.youtube.com/@mahi.deswal/about"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "Her YouTube channel description reads 'Honest skincare reviews, no BS. I try it so you don't waste your money' and promises skincare tips and routines.",
+   "confidence": "Verified",
+   "checked": "own channel",
+   "url": "https://www.youtube.com/@mahi.deswal/about"
+  }
+ ],
+ "family": [
+  {
+   "date": "2026-08-16",
+   "detail": "She posted a vlog titled 'Papa Ko Shopping Karane Le Gaye... Par Inki Zidd' (about taking her father shopping), labelled Vlog #1; checked by title only.",
+   "confidence": "Verified",
+   "checked": "own video",
+   "url": "https://www.youtube.com/watch?v=12yHmLa2yKo"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "2026-11-30",
+   "detail": "Posted a winter makeup prep video co-authored with and tagging @thepinkfoundry, featuring its Essentia Barrier Repair & Restore Moisturiser; no paid partnership label appeared in the fetched page.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/p/DgXeim0BSBM/"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-09-17",
+   "detail": "Uploaded 'Rakshabandhan Vlog', which showed 5,048 views on 2026-12-01.",
+   "confidence": "Verified",
+   "checked": "official platform data",
+   "url": "https://www.youtube.com/watch?v=xFTHr_8vJ4w"
+  },
+  {
+   "date": "2026-02-05",
+   "detail": "Uploaded skincare before-and-after style videos titled 'Acne Treatment Transformation' (2,230 views at time of check) and 'My Skincare Transformation' (1,723 views); checked by title only.",
+   "confidence": "Verified",
+   "checked": "own video",
+   "url": "https://www.youtube.com/watch?v=PKTheKqhIoU"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "The channel's Shorts listing showed 'Skincare for dry skin' at about 5.1K views, the highest among the Shorts listed.",
+   "confidence": "Verified",
+   "checked": "official platform data",
+   "url": "https://www.youtube.com/@mahi.deswal/shorts"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "2026-12-01",
+   "detail": "Instagram @mahideswall: verified badge, about 120K followers, 510 following, bio lists management @opraahfx and links the YouTube channel.",
+   "confidence": "Verified",
+   "checked": "own bio",
+   "url": "https://www.instagram.com/mahideswall/"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "YouTube @mahi.deswal (channel ID UCk6FAmlNcM0kM71BP1B60ow), 353 subscribers.",
+   "confidence": "Verified",
+   "checked": "official platform data",
+   "url": "https://www.youtube.com/@mahi.deswal"
+  },
+  {
+   "date": "-",
+   "detail": "A Threads profile page for @mahideswall under the name Mahi Deswal loads; no bio, follower count or posts were visible.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.threads.com/@mahideswall"
+  },
+  {
+   "date": "2026-11-14",
+   "detail": "Third-party directory Socialveins lists @mahideswall as a digital creator with about 120,000 followers and 160 posts; its engagement figures are all zero and should not be used.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://socialveins.com/influencer/instagram/mahideswall"
+  },
+  {
+   "date": "2026-06-22",
+   "detail": "Management context: search results describe Opraah (formerly OpraahFX, matching the @opraahfx tag in her bio) as a creator management company that rebranded in June 2026; no result seen named her.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.cxodigitalpulse.com/from-opraahfx-to-opraah-indias-fastest-growing-creator-economy-company-unveils-new-identity-as-it-targets-%E2%82%B9250-crore-in-fy27/"
+  }
+ ],
+ "not_found": [
+  "No awards, interviews, biography pages or news articles about this creator found in English searches or the Hindi spelling search (one Hindi query failed with a rate limit).",
+  "No hometown, city, education or career story attributable to her. A LinkedIn profile for a Mahi Deswal (fashion society role at a Delhi University college) appeared in search; the page could not be opened (HTTP 999) and nothing links it to @mahideswall, so it is excluded.",
+  "Pinterest profiles mahideswal11 and mahideswal99 appeared in search; no link to this creator established, excluded.",
+  "No Facebook, X, Snapchat, second Instagram or second YouTube channel found.",
+  "No brand campaigns reported in the press; only the Pink Foundry co-authored post was confirmed. Other Instagram posts were not reviewed.",
+  "No controversies, legal matters or incidents found.",
+  "No vehicles, TV, film, music, event appearances or owned businesses found.",
+  "Video descriptions checked were empty or not retrievable; vlog contents were not watched. Videos titled '26 November 2026' and '26 August 2026' have no descriptive title."
+ ],
+ "searches_run": 14
+}

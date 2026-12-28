@@ -1,0 +1,53 @@
+{
+ "id": "NX-842",
+ "name": "Ramandeep Singh",
+ "reported_minor": false,
+ "identity_note": "Instagram @neetiandraman (display name Ramandeep Singh) matches the roster. Cricketer Ramandeep Singh (TOI, Aaj Tak) and a Los Angeles man charged in a drug case (LA Mag) are namesakes and were excluded.",
+ "summary": "Ramandeep Singh co-runs the couple comedy account @neetiandraman (about 462K Instagram followers) and the YouTube channel @neetiraman (about 177K subscribers). The bio describes couple banter, micro drama and a DINK (dual income, no kids) lifestyle with a dog. He lists himself as a TEDx speaker and runs @theindiancouplepodcast and a vlog account. The bio says the account is managed by @iplixmedia.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists him as a TEDx speaker.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/neetiandraman/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio: couple comedy banter and micro drama, DINKS, managed by @iplixmedia.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/neetiandraman/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @neetiandraman, about 462K followers, 2,422 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/neetiandraman/"
+  },
+  {
+   "date": "-",
+   "detail": "Vlog account @neetiramanvlogs (about 2.4K followers), which links @neetiandraman and @theindiancouplepodcast.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/neetiramanvlogs/"
+  }
+ ],
+ "not_found": [
+  "Cricketer Ramandeep Singh and an LA drug-case defendant are namesakes; excluded.",
+  "TEDx talk details and the partner's full name are not given in the digest.",
+  "No press, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

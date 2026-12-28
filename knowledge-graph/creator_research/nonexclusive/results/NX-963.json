@@ -1,0 +1,29 @@
+{
+ "id": "NX-963",
+ "name": "Nandita",
+ "reported_minor": false,
+ "identity_note": "Roster name is only 'Nandita'; handle nanditaswethaa with bio 'Multifaceted Actor' matches the South Indian actress Nandita Swetha, but no page seen links the handle to her, so the match is likely, not confirmed. Sources report birth years from 1986 to 1993, so she is an adult in all of them.",
+ "summary": "Nandita Swetha is a Kannada-born actress working in Tamil, Telugu and Kannada films, with Attakathi (2012) as her Tamil debut. She won the Filmfare South award for Best Supporting Actress (Telugu) in 2016 and a SIIMA award in 2013. Her Instagram nanditaswethaa has about 1.46M followers, and an own post in Oct 2026 promotes a Diwali shopping campaign for Vasanth & Co. No controversies were found.",
+ "achievements": [
+  {"date":"2016","detail":"Won Filmfare Award South, Best Supporting Actress (Telugu), for Ekkadiki Pothavu Chinnavada (64th edition).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nandita_Swetha"},
+  {"date":"2013","detail":"Won SIIMA Best Supporting Actress for Ethir Neechal and was nominated for Filmfare South Best Supporting Actress (Tamil).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nandita_Swetha"},
+  {"date":"2012","detail":"Won Jaya TV Movie Award for Best Debut Actress for Attakathi.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nandita_Swetha"}
+ ],
+ "background": [
+  {"date":"-","detail":"Born in Bangalore and studied at Christ University; Kannada debut Nanda Loves Nanditha (2008), Tamil debut Attakathi (2012).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nandita_Swetha"},
+  {"date":"-","detail":"Later films include Puli (2015), Devi 2 and Kalki (2019), Taana (2020), Raththam and Mangalavaaram (2023).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nandita_Swetha"},
+  {"date":"-","detail":"Interviewed by The News Minute ('Proud of making it so far without a godfather').","confidence":"Unverified","checked":"headline only","url":"https://www.thenewsminute.com/amp/story/flix/proud-making-it-so-far-without-godfather-actor-nandita-swetha-intv-105118"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-10-30","detail":"Own Instagram post promotes Vasanth & Co Global Home Products Diwali shopping campaign (from the brief; paid status not stated).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfIRT1ITpmD/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram nanditaswethaa, about 1.46M followers, bio 'Multifaceted Actor'; identity with the actress is likely, not confirmed by a page that links it.","confidence":"Unverified","checked":"own post","url":"https://www.instagram.com/nanditaswethaa"}
+ ],
+ "not_found": ["No brand ambassador reports found in search.","No controversies found.","Wikipedia lists no official social links, so the handle was not tied to her by an independent source.","Birth year conflicts across sources, so it is not recorded."],
+ "searches_run": 1
+}

@@ -1,0 +1,66 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The creator is based in Mumbai and focuses on food, travel, and lifestyle content.",
+   "confidence": "Likely",
+   "checked": "Roster and social media profiles; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.facebook.com/abouteverydamnthing/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator is part of the Glam team.",
+   "confidence": "Likely",
+   "checked": "Roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.tumblr.com/abouteverydamnthing"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @about_every_damnthing with 280,927 followers.",
+   "confidence": "Likely",
+   "checked": "Roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.tumblr.com/abouteverydamnthing"
+  },
+  {
+   "date": "-",
+   "detail": "The creator has a Tumblr blog at abouteverydamnthing.",
+   "confidence": "Likely",
+   "checked": "Social media profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.tumblr.com/abouteverydamnthing"
+  },
+  {
+   "date": "-",
+   "detail": "The creator has a Facebook page with 46,283 likes.",
+   "confidence": "Likely",
+   "checked": "Social media profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.facebook.com/abouteverydamnthing/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator has a Pinterest profile at abouteverydamnthing.",
+   "confidence": "Likely",
+   "checked": "Social media profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://fi.pinterest.com/abouteverydamnthing/"
+  }
+ ],
+ "not_found": [
+  "Full name of the creator",
+  "YouTube channel details",
+  "Specific brand partnerships or ambassador roles",
+  "Age or birth date"
+ ],
+ "reported_minor": false,
+ "id": "NX-931",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

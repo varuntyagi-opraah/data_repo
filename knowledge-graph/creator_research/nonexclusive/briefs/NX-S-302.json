@@ -1,0 +1,54 @@
+{
+ "id": "NX-S-302",
+ "name": "Ashu Ali",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@pyaarseashu",
+  "title": "Ashu ali",
+  "subscribers": 53500,
+  "description": "Haan haan yehi hain subscribe ka button 👇🏻"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2024-03-04",
+    "text": "If Bohemia were invited to Anant Ambani's wedding || #shorts",
+    "url": "https://www.youtube.com/watch?v=2uTBnNIS00o"
+   },
+   {
+    "date": "2024-02-22",
+    "text": "Jaldi shaadi hogi #ytshorts #youtubeshorts #shorts",
+    "url": "https://www.youtube.com/watch?v=MMhp26O2Xhk"
+   },
+   {
+    "date": "2023-12-31",
+    "text": "BEHEN KI SHAADI Main Rooya main🥲 #vlog #shaadi #wedding",
+    "url": "https://www.youtube.com/watch?v=JSEf5oxXheU"
+   },
+   {
+    "date": "2023-12-25",
+    "text": "BHAI KI SHAADI main Patakho se jala mera Haath😲 #shaadi",
+    "url": "https://www.youtube.com/watch?v=96Kx5fuhhlM"
+   },
+   {
+    "date": "2023-12-22",
+    "text": "BHAI KI HALDI Main maza agaya😍 #haldi #weddingseason #vlog",
+    "url": "https://www.youtube.com/watch?v=r1WXKWtPrTg"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@PyaarSeAshu/",
+  "youtube_subscribers": 54200
+ },
+ "possible_duplicate_roster_rows": []
+}

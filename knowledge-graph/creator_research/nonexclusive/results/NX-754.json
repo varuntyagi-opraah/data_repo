@@ -1,0 +1,51 @@
+{
+ "id": "NX-754",
+ "name": "Nitesh Paswan",
+ "reported_minor": false,
+ "identity_note": "Instagram @nitesh_paswan2 matches the roster and links @niteshfitlife. The nettv4u page names a Hindi YouTuber Nitesh Paswan but gives Mumbai while the roster gives Delhi, so its facts are Unverified.",
+ "summary": "Nitesh Paswan (@nitesh_paswan2, about 578K Instagram followers) is a Delhi creator whose bio claims 1.8M+ on YouTube. He runs a fitness account, @niteshfitlife (about 20K followers). A biography site says he was born in 2000 and started on TikTok, but this is unconfirmed.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio claims 1.8M+ followers on YouTube.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/nitesh_paswan2/"
+  },
+  {
+   "date": "2000",
+   "detail": "A biography site says he was born in 2000 and began making videos on TikTok (it also says Mumbai, which conflicts with the roster).",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/youtuber/nitesh-paswan"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @nitesh_paswan2, about 578K followers, 246 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/nitesh_paswan2/"
+  },
+  {
+   "date": "-",
+   "detail": "Fitness Instagram @niteshfitlife (about 20K followers), linked from his main bio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/niteshfitlife/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel URL not in the digest.",
+  "No press, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

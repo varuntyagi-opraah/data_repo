@@ -1,0 +1,54 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bharat Madaan is based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bharatmadaan7/"
+  },
+  {
+   "date": "-",
+   "detail": "Bharat Madaan is represented by the agency @pranimedia.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bharatmadaan7/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bharat Madaan's Instagram handle is @bharatmadaan7 with 329K followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bharatmadaan7/"
+  },
+  {
+   "date": "-",
+   "detail": "Bharat Madaan has a Threads account at @bharatmadaan7.",
+   "confidence": "Likely",
+   "checked": "Threads profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@bharatmadaan7"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific brand partnerships or campaigns",
+  "Age or birth date",
+  "Net worth or income",
+  "Family details",
+  "Vehicles owned"
+ ],
+ "reported_minor": false,
+ "id": "NX-056",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

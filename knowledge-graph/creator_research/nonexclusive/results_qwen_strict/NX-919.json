@@ -1,0 +1,90 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Identified as Moradabad Mandal's No. 1 News Channel.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhitaknews/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Lucknow.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhitaknews/"
+  },
+  {
+   "date": "-",
+   "detail": "Covers local, state, and national news updates.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhitaknews/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Offers paid promotion and brand collaborations.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhitaknews/"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-11-22",
+   "detail": "Published an article regarding the formation of a committee to preserve sacrifices from the 1947 Partition.",
+   "confidence": "Likely",
+   "checked": "Website; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.abhitaknews.com/english/national"
+  },
+  {
+   "date": "-",
+   "detail": "Covered the 'Writer Youth Parliament -2026' live digital session organized by Writer Connect India.",
+   "confidence": "Likely",
+   "checked": "Website; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.abhitaknews.com/national"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @abhitaknews has 164K followers and 2,096 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhitaknews/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @abhitaknewschannel has 227,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@abhitaknewschannel"
+  },
+  {
+   "date": "-",
+   "detail": "Official website is abhitaknews.com.",
+   "confidence": "Likely",
+   "checked": "Website; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.abhitaknews.com/"
+  }
+ ],
+ "not_found": [
+  "Full name of the individual behind the channel",
+  "Age of the creator",
+  "Specific team members",
+  "Details on the secondary Instagram account @abhitaknewsdks"
+ ],
+ "reported_minor": false,
+ "id": "NX-919",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

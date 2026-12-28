@@ -1,0 +1,16 @@
+{
+ "id": "090", "name": "Rajkumar Meena", "reported_minor": false,
+ "identity_note": "Handle therajkumar_17 and YouTube channel The Rajkumar come from the brief. A Favikon listing of 'The Rajkumar' (Indian comedy creator, 2.3M followers over 2 platforms) matches the follower totals but could not be opened. No press coverage found; the surname Meena was not confirmed by any source seen.",
+ "summary": "The Rajkumar is a comedy creator with about 1.25M YouTube subscribers and 1.24M Instagram followers, posting skits on marriage, police-wife and gaming themes. The channel has a short titled 'Nach Baliye Winner' (2025), which reads as a comedy skit, not a confirmed award. No press coverage, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Third-party analytics listing describes 'The Rajkumar' as an Indian comedy creator of viral reels and YouTube videos with 2.3M followers across 2 platforms.","confidence":"Unverified","checked":"search summary","url":"https://app.favikon.com/public/profile/the-rajkumar-6a0ca07ed5e01b8dc83e652d/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel The Rajkumar, about 1.25M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@therajkumar_17"},
+  {"date":"-","detail":"Instagram therajkumar_17, about 1.24M followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/therajkumar_17/"}
+ ],
+ "not_found": ["No news, awards, brand deals, interviews or controversies found.","Wedding and police themed titles in the brief are comedy skits; nothing shows a real marriage or real incident.","'Nach Baliye Winner' short is not confirmed as a real award.","Favikon page returned 403; not retried."],
+ "searches_run": 2
+}

@@ -1,0 +1,17 @@
+{
+ "id": "069", "name": "Palak Choudhary", "reported_minor": false,
+ "identity_note": "Sources are the creator's own Instagram bio (yoopalak, Jaipur) and YouTube channel YooPalak (@yooopalak). A Favikon analytics snippet in search results names Palak Choudhary (Yoopalak) as a Jaipur Hindi comedy creator; the page itself could not be opened. Other Palaks in results were excluded. Age not found; no indication of being under 18.",
+ "summary": "Palak Choudhary posts Hindi relatable comedy and storytime content from Jaipur as yoopalak on Instagram (about 576,000 followers) and YooPalak on YouTube (about 119,000 subscribers). Her bio describes the content as 'just here for avoid adulting'. In March 2026 she posted that she and her family bought a new car. No press coverage, awards, brand deals or controversies were found.",
+ "achievements": [], "background": [
+  {"date":"-","detail":"Described by Favikon (analytics site, search summary only) as a Jaipur-based Hindi relatable comedy and storytime creator who collaborates with her brother in posts.","confidence":"Unverified","checked":"search summary","url":"https://app.favikon.com/public/profile/palak-choudhary-69e27ec5ddb15a134432a936/"}
+ ],
+ "family": [{"date":"-","detail":"Family members appear in her content (a brother is mentioned by Favikon summary); not named here as they are not public figures. Her wedding-themed shorts are comedy sketches, not personal news.","confidence":"Unverified","checked":"search summary","url":"https://app.favikon.com/public/profile/palak-choudhary-69e27ec5ddb15a134432a936/"}],
+ "vehicles": [{"date":"2026-03-25","detail":"Posted a short saying 'we finally bought our new car'; make and model not stated in the title.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=_dNMCZe5dSs"}],
+ "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram yoopalak, about 576k followers, Jaipur.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/yoopalak/"},
+  {"date":"-","detail":"YouTube YooPalak, about 119k subscribers, business email listed on channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@yooopalak"}
+ ],
+ "not_found": ["Two searches (name, handle, Jaipur, brand, controversy, interview) found only the Favikon profile; no news coverage.","Favikon page fetch returned 403; not retried.","Awards, brand deals, education, relationships not found."],
+ "searches_run": 2
+}

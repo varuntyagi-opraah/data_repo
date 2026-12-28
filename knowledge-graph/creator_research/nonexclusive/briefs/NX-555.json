@@ -1,0 +1,37 @@
+{
+ "id": "NX-555",
+ "name": "Karan sharma",
+ "team": "UNKNOWN",
+ "city_on_roster": "Surat",
+ "instagram": {
+  "handle": "kingkaran.srk",
+  "followers": 69708,
+  "bio": "Actor | Writer | Director \nCreate Stories, Character & Little Chaos\nTraveller • Storyteller • Creator\nSRKian\nMGMT - @jenish_7711 \n#krishnasadasahayate"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-03",
+    "text": "તારી સાથે લગ્ન થયા ને તો હાલત તો આવી જ થશે આપણી😂🫣Tag/share with him . . #bestfriends #anji #karansharma #wedding #contentcreator @creators",
+    "url": "https://www.instagram.com/p/DeCEEE1u0Oi/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/kingkaran.srk?igsh=MXZwamI0cXg0MHJyMQ==",
+  "instagram_followers": 68663,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-689",
+   "name": "Karan sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

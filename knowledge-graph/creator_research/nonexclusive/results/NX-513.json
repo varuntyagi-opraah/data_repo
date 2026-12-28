@@ -1,0 +1,24 @@
+{
+ "id": "NX-513", "name": "Paayal", "reported_minor": false,
+ "identity_note": "Sources name Paayal Jain and sister Tena Jaiin running the comedy channel The Paayal Jain, matching the brief's YouTube channel and handle. No age information found; presented as an adult creator in interviews but exact age not confirmed.",
+ "summary": "Paayal Jain is an Indian comedy creator who runs The Paayal Jain YouTube channel (about 4.3M subscribers) with her sister Tena Jaiin, known for sketches about Indian weddings and family life. A 2023 interview says the sisters run more than four channels with a combined audience of about 10 million subscribers. Her Instagram has about 775K followers. A sponsorship-tracking site lists brands such as Himalaya and Duolingo on the channel, but this is estimated from video content.",
+ "achievements": [],
+ "background": [
+  {"date":"2023-03-16","detail":"Women Fitness India interview: sisters run more than four YouTube channels (about 10M combined subscribers) and say they build videos around their own everyday stories.","confidence":"Likely","checked":"article read","url":"https://www.womenfitness.org/?p=54479"}
+ ],
+ "family": [
+  {"date":"-","detail":"Sister Tena Jaiin co-runs the channel and appears in videos.","confidence":"Likely","checked":"article read","url":"https://www.womenfitness.org/?p=54479"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"SponsorRadar lists 5 brands that sponsored channel videos, including Himalaya and Duolingo; detected from video content, not confirmed by the channel or brands.","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/thepaayaljain"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube The Paayal Jain, about 4.28M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@thepaayaljain"},
+  {"date":"-","detail":"Instagram @thepaayaljain (about 775K); bio lists second account @paayaltenashortvideos1.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/thepaayaljain/"}
+ ],
+ "not_found": ["TEDx talk claimed in bio not confirmed in search.", "Bio says 19 million YouTube subs; only about 10M combined and 4.28M main channel confirmed.", "Favikon profile returned 404; not retried.", "No awards, controversies, hometown found."],
+ "searches_run": 1
+}

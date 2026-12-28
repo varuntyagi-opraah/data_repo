@@ -1,0 +1,12 @@
+{
+ "id": "056", "name": "Arpit Sharma", "reported_minor": false,
+ "identity_note": "Sources are the handles and channel in the brief (Instagram arpitdailyvlogs, YouTube @itnabadachannel). No press page was found that clearly refers to this creator. A UK-based satirist also called Arpit Sharma appears in search and is a different person, so was excluded.",
+ "summary": "Arpit Sharma runs the Instagram account arpitdailyvlogs (about 168K followers per the brief), with a bio saying Kota-Pune and a second handle @arpit10.01. He co-runs the comedy YouTube channel itnaBadaChannel with Prathamesh and Shashank (about 15.4K subscribers). Content is comedy and observational humour. No press coverage of brand deals, awards or controversies was found. Nothing suggests he is under 18.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel itnaBadaChannel, described as owned and run by Arpit, Prathamesh and Shashank; business contact is given in the channel description.","confidence":"Verified","checked":"own post (channel data in brief)","url":"https://www.youtube.com/@itnabadachannel"},
+  {"date":"-","detail":"Instagram bio lists a second account @arpit10.01 and says the account is managed by @opraah.in.","confidence":"Verified","checked":"own post (bio data in brief)","url":"https://www.instagram.com/arpitdailyvlogs/"}
+ ],
+ "not_found": ["3 searches run: name plus handles, channel name plus co-owners, Instagram handle. No press, award, brand-deal or controversy results for this creator.","Only third-party listing found was a stats directory (socialveins) with a different follower count and placeholder text; not used.","YouTube pages failed to fetch (header error); not retried.","Brief lists a 2026-11-26 video 'Married man trying to balance' (comedy skit) and a 2023 video titled 'Scam'; not opened, so not recorded as family or incident."],
+ "searches_run": 3
+}

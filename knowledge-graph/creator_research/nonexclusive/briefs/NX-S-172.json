@@ -1,0 +1,39 @@
+{
+ "id": "NX-S-172",
+ "name": "Whysotechie",
+ "team": "UNKNOWN",
+ "city_on_roster": "Uttrakhand",
+ "instagram": {
+  "handle": "",
+  "followers": 12800,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@whysotechie",
+  "title": "WhySoTechie",
+  "subscribers": 269000,
+  "description": "Tech | Gadgets | Unboxing | Reviews | Comparisons\n \n\n_______________________________________\nFOR BUSINESS INQUIRIES :-\nCONTACT- whysotechie@gmail.com\n______________________________________"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-05-03",
+    "text": "INDIA 🇮🇳 to THAILAND 🇹🇭 | Flipkart India’s Favourite Smartphone Awards 2026 🔥",
+    "url": "https://www.youtube.com/watch?v=2uBfyJQ2ATU"
+   },
+   {
+    "date": "2023-07-21",
+    "text": "Silver Play Button #Unboxing #Shorts #youtubecreatorawards",
+    "url": "https://www.youtube.com/watch?v=7JNSl3SUHgg"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 12800,
+  "youtube_url": "http://www.youtube.com/whysotechie",
+  "youtube_subscribers": 258000
+ },
+ "possible_duplicate_roster_rows": []
+}

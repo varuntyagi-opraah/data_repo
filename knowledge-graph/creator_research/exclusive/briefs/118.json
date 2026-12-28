@@ -1,0 +1,33 @@
+{
+ "id": "118",
+ "name": "Prateek Guglani",
+ "team": "CAP",
+ "city_on_roster": "Noida",
+ "instagram": {
+  "handle": "theautomationguy.ai",
+  "followers": 181402,
+  "bio": "I help brands grow with AI — from custom AI agents to 1:1 strategy calls\n✉️ Work: Prateek@theautomationguy.online\nBook a 1:1 AI call 👇"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@prateektheautomationguy-ai",
+  "title": "The Automation Guy",
+  "subscribers": 239,
+  "description": "AI Automation Expert 🤖 | Helping creators & startups automate workflows | Building real-world AI systems"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-09-07",
+    "text": "Your LinkedIn manager might be Claude now. 💀 Someone just dropped 11 FREE Claude Skills that can handle almost your entire LinkedIn workflow",
+    "url": "https://www.instagram.com/p/Dc_XwGCNSo7/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2025-10-28",
+    "text": "⚠️ STOP! 🚨 ‘m’ kahan gaya? Yeh Microsoft ka email nahi, ek scam hai! rnicrosft.com ek phishing attempt hai. Kisi link par click mat karna. 🙅",
+    "url": "https://www.instagram.com/p/DQW6xTDCJp3/"
+   }
+  ]
+ }
+}

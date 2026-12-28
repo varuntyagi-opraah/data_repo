@@ -1,0 +1,31 @@
+{
+ "id": "NX-641", "name": "Kanika", "reported_minor": false,
+ "identity_note": "Roster Instagram @kanikaluv has bio 'Kani Gaming' and business mail under kanigaming, so press on the streamer 'Kani Gaming' (Kanika Bisht) is attributed. A search summary also said a Gaming Nation list embedded an @kanikaluv post, but the page fetched later did not show it. Overwatch player 'Kani', VTuber Kanizawa Kani and others are namesakes and excluded.",
+ "summary": "Kanika (@kanikaluv, about 207K Instagram followers, roster city Pune) is the Indian BGMI/PUBG Mobile streamer known as Kani Gaming. Gaming Nation credits her YouTube channel with about 666K subscribers. It also says her regular streams ended in December 2024 and that she did sponsored Alienware streams up to August 2025. Her Instagram now covers travel and lifestyle as well as gaming. Earlier coverage describes her as a Loco streamer linked to the Hydra clan. No awards or controversies were found.",
+ "achievements": [
+  {"date":"2026","detail":"Gaming Nation says her Kani Gaming YouTube channel has about 666K subscribers, built on BGMI and PUBG streams; she was on its 2022 top girl gamers in India list.","confidence":"Likely","checked":"article read","url":"https://gamingnation.in/top-10-girl-gamers-in-india/"},
+  {"date":"-","detail":"Reported as one of the more popular streamers on Loco, with about 138K followers and 3.55M views there.","confidence":"Unverified","checked":"search summary","url":"https://afkgaming.com/esports/originals/the-journey-of-kani-gaming"}
+ ],
+ "background": [
+  {"date":"-","detail":"Real name reported as Kanika Bisht; streams as Kani Gaming. Gaming Nation calls her a streamer and found no pro team or tournament record.","confidence":"Likely","checked":"article read","url":"https://gamingnation.in/top-10-girl-gamers-in-india/"},
+  {"date":"-","detail":"Reportedly began gaming with PUBG Mobile while in college, with early streams limited by weak equipment; supported by Hydra clan and Loco, and also known as Hydra Kani.","confidence":"Unverified","checked":"search summary","url":"https://afkgaming.com/esports/originals/from-student-to-streamer-kani-gaming-shares-her-journey-as-a-content-creator-on-loco"},
+  {"date":"-","detail":"Instagram bio: 'Kani Gaming', Travel / Lifestyle and gaming, with a kanigaming business email.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kanikaluv/"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2025-08-01","detail":"Gaming Nation reports sponsored Alienware streams, the last on 1 August 2025.","confidence":"Likely","checked":"article read","url":"https://gamingnation.in/top-10-girl-gamers-in-india/"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2026-10-24","detail":"Gaming Nation lists her as 'mostly inactive' in gaming: regular streams ended December 2024, a BGMI shorts live in July 2025 and a non-gaming short in January 2026.","confidence":"Likely","checked":"article read","url":"https://gamingnation.in/top-10-girl-gamers-in-india/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @kanikaluv, about 207K followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kanikaluv/"}
+ ],
+ "not_found": [
+  "YouTube channel URL for Kani Gaming not seen on an opened page, so no accounts row; the subscriber figure comes from Gaming Nation.",
+  "AFK Gaming interview URL redirected to the homepage (not followed); letsgamenow interview timed out (not retried).",
+  "No awards, controversies, hometown confirmation or family details found."
+ ],
+ "searches_run": 1
+}

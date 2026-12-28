@@ -1,0 +1,31 @@
+{
+ "id": "NX-1098",
+ "name": "Prajakta",
+ "reported_minor": false,
+ "identity_note": "Instagram account @prajaktabangale, named Prajakta Bangale, matches the roster handle and bio. A Topmate page under the same name describes content creation and storytelling services, consistent with the bio. The Navbharat Times story on Prajakta Bongale joining the US Army is a namesake and was not used.",
+ "summary": "Prajakta Bangale (@prajaktabangale) is a 21-year-old Mumbai-based storyteller and health, lifestyle and fitness creator with about 48K Instagram followers. Her bio calls her a TEDx speaker, says she is training for the Nike ADT 2026 and that she is building @thesocialmediaschool_. She offers content creation and strategy guidance on Topmate.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio describes her as a TEDx speaker.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/prajaktabangale/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her as a 21-year-old storyteller in Bombay covering health, lifestyle and fitness, training for the Nike ADT 2026.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/prajaktabangale/"},
+  {"date": "-", "detail": "Her Instagram bio says she is building @thesocialmediaschool_.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/prajaktabangale/reels/"},
+  {"date": "2026-05-12", "detail": "Her Topmate page offers help with content creation, storytelling and brand strategy.", "confidence": "Likely", "checked": "search summary", "url": "https://topmate.io/prajakta_bangale"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @prajaktabangale with about 48K followers and around 70 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/prajaktabangale/"},
+  {"date": "-", "detail": "Topmate profile prajakta_bangale for paid consultations.", "confidence": "Likely", "checked": "search summary", "url": "https://topmate.io/prajakta_bangale"}
+ ],
+ "not_found": [
+  "The TEDx talk itself (event, date, title) was not found in the digest.",
+  "Navbharat Times story on Prajakta Bongale (US Army, Dapoli) is a namesake and was not used.",
+  "No press, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

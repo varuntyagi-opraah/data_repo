@@ -1,0 +1,21 @@
+{
+ "id": "NX-110", "name": "Kamalika Dey", "reported_minor": false,
+ "identity_note": "Instagram @foodyybangali (roster). Qoruz profile titled 'Foodyy Bangali | Kamalika Dey' shows the same handle, same bio text and contact, and the travel account @letsgokamalika named in her own bio.",
+ "summary": "Kamalika Dey runs 'Foodyy Bangali', a Kolkata-based Bengali comedy and food creator brand; her bio describes her as an engineer turned content creator. She has about 172K Instagram followers, and her bio claims 1M+ on Facebook and 550K+ on YouTube (Qoruz lists @FoodyyBangali at about 566K subscribers). In 2023 she posted that she received a 'Most Popular Digital Creator' award presented by Twinkle Khanna and Aman Yatan Verma, thanking INIFD Salt Lake Kolkata. She also runs a travel account, @letsgokamalika.",
+ "achievements": [
+  {"date":"2023-06-28","detail":"Posted that she received the 'Most Popular Digital Creator' award from Twinkle Khanna and Aman Yatan Verma, thanking INIFD Salt Lake Kolkata.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/CuCeicISP2S/"},
+  {"date":"-","detail":"Bio claims 1M+ Facebook followers and 550K+ YouTube subscribers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/foodyybangali/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Describes herself as an engineer turned content creator who makes funny videos.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/foodyybangali/"},
+  {"date":"-","detail":"Influencer platform lists her location as Kolkata, West Bengal.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/foodyybangali"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Travel Instagram account @letsgokamalika, named in her own bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/letsgokamalika/"},
+  {"date":"-","detail":"YouTube channel @FoodyyBangali, about 566K subscribers per Qoruz.","confidence":"Likely","checked":"article read","url":"https://www.youtube.com/@FoodyyBangali"},
+  {"date":"-","detail":"Facebook presence with 1M+ followers per her bio; page URL not confirmed.","confidence":"Unverified","checked":"own post","url":"https://www.instagram.com/foodyybangali/"}
+ ],
+ "not_found": ["Two searches for 'Kamalika Dey'/'Foodyy Bangali' with award, interview and brand terms found no press coverage, only the Qoruz profile.", "Brand collaborations on Qoruz are locked behind sign-up; not accessed.", "No controversies or press-reported brand deals found. Facebook page URL not found."],
+ "searches_run": 2
+}

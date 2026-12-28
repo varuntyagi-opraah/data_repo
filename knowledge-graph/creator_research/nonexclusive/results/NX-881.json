@@ -1,0 +1,117 @@
+{
+ "id": "NX-881",
+ "name": "Athiya Shetty",
+ "reported_minor": false,
+ "identity_note": "Instagram handle athiyashetty with ~4.6M followers matches the Bollywood actress Athiya Shetty; brand press and Wikipedia refer to the same person (daughter of Suniel Shetty, married to KL Rahul).",
+ "summary": "Athiya Shetty (born 1992) is a former Bollywood actress (debut Hero, 2015; last film Motichoor Chaknachoor, 2019) who now works mainly as a brand face and social media personality. She is married to cricketer KL Rahul (2023) and became a mother in 2025. Press reports show repeated beauty, parenting and fashion brand deals from 2023 to 2026. No controversies were found.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Won Stardust Best Jodi of the Year, PGF Most Promising Debut Jodi and IIFA Hottest Pair (the last two shared with Sooraj Pancholi) per Wikipedia.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Athiya_Shetty"
+  }
+ ],
+ "background": [
+  {
+   "date": "1992",
+   "detail": "Born in Bombay; attended Cathedral and John Connon School, American School of Bombay and New York Film Academy.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Athiya_Shetty"
+  },
+  {
+   "date": "2015",
+   "detail": "Film debut in Hero; later films Mubarakan (2017) and Motichoor Chaknachoor (2019), her last; Wikipedia calls her a former actress.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Athiya_Shetty"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Daughter of actor Suniel Shetty (public figure).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Athiya_Shetty"
+  },
+  {
+   "date": "2023-01-23",
+   "detail": "Married cricketer KL Rahul at Suniel Shetty's farmhouse in Khandala.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Athiya_Shetty"
+  },
+  {
+   "date": "2025-03-24",
+   "detail": "The couple had their first child, a daughter; birth announced on Instagram and widely reported.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.khaleejtimes.com/sports/cricket/india-batsman-kl-rahul-athiya-baby-girl"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "2025-09",
+   "detail": "Named brand ambassador of parenting retailer AllThingsBaby, across its social media, her own channels and performance marketing.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.socialsamosa.com/industry-updates/allthingsbaby-athiya-shetty-brand-ambassador-9889349"
+  },
+  {
+   "date": "2026-03",
+   "detail": "Face of Calling June's Spring-Summer 2026 'Islaa' collection campaign (search summary, date not confirmed).",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.medianews4u.com/?p=2471617"
+  },
+  {
+   "date": "2023-12",
+   "detail": "Featured in fashion-tech app LehLah's first video campaign.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.afaqs.com/news/advertising/lehlah-unveils-its-latest-campaign-featuring-athiya-shetty"
+  },
+  {
+   "date": "2023-05",
+   "detail": "Announced as Laneige's first Indian brand ambassador.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.campaignindia.in/article/laneige-gets-athiya-shetty-as-brand-ambassador/482922"
+  },
+  {
+   "date": "2023-06",
+   "detail": "Face of Just Herbs natural makeup line.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.afaqs.com/news/advertising/athiya-shetty-becomes-the-face-of-just-herbs-natural-makeup"
+  },
+  {
+   "date": "-",
+   "detail": "Earlier brand ambassador for Maybelline New York India (per Wikipedia).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Athiya_Shetty"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "X account @theathiyashetty linked from Wikipedia; not confirmed official.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Athiya_Shetty"
+  }
+ ],
+ "not_found": [
+  "No controversies, legal matters or recent awards found in searches.",
+  "Pride of Cows campaign mentioned in a search summary but year unconfirmed; left out.",
+  "Possible Soho Store / fashion business not confirmed; left out."
+ ],
+ "searches_run": 2
+}

@@ -1,0 +1,80 @@
+{
+ "id": "NX-S-396",
+ "name": "Rochelle Rao Sequeira",
+ "reported_minor": false,
+ "identity_note": "Roster has only name and 818K followers. Instagram @rochellerao (Rochelle Rao Sequeira, 813K) matches name and size, Open Creator Graph says she publishes as @rochellerao, and her X account @RochelleMRao names the same Instagram; two independent signals.",
+ "summary": "Rochelle Rao Sequeira is an actor, anchor and former Femina Miss India International (2012) with about 813K Instagram followers (@rochellerao). Her X bio cites IPL hosting, being a Bigg Boss 9 finalist and The Kapil Sharma Show, where she played 'Lottery'. A creator database now tags her as a family/parenting and beauty creator. No brand deals or controversies were found in the digest.",
+ "achievements": [
+  {
+   "date": "2012",
+   "detail": "Crowned Femina Miss India International 2012 and represented India at Miss International 2012.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rochelle_Rao"
+  },
+  {
+   "date": "-",
+   "detail": "Her X bio lists Miss India 2012, IPL host, Bigg Boss 9 finalist and The Kapil Sharma Show.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://x.com/RochelleMRao"
+  },
+  {
+   "date": "2014",
+   "detail": "Grokipedia says she appeared in the 2014 Kingfisher Supermodel Calendar and on Jhalak Dikhhla Jaa 7.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://grokipedia.com/page/Rochelle_Rao"
+  }
+ ],
+ "background": [
+  {
+   "date": "1988",
+   "detail": "Wikipedia gives birth year 1988 and describes her as an actress, model and pageant titleholder, née Rao.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rochelle_Rao"
+  },
+  {
+   "date": "-",
+   "detail": "Her Instagram bio describes her as 'Actor/Anchor/Chatterbox (a.k.a Lottery)'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/rochellerao/reels/"
+  },
+  {
+   "date": "-",
+   "detail": "Open Creator Graph classifies her as a Family & Parenting and Beauty & Makeup creator.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://creatorgraph.sparkonomy.com/SPRK-00013970/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @rochellerao, about 813K followers and 1,264 posts.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/rochellerao/reels/"
+  },
+  {
+   "date": "-",
+   "detail": "X @RochelleMRao.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://x.com/RochelleMRao"
+  }
+ ],
+ "not_found": [
+  "Birthplace and parents' details from Grokipedia not recorded (private relatives; AI-written source).",
+  "No press-reported brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

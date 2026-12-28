@@ -1,0 +1,123 @@
+{
+ "identity_note": "Creator is Abhishek Malhan, professionally known as Fukra Insaan. The roster lists him in Delhi, which matches the source data. A probable duplicate 'Fukra Insan' (NX-621) exists in the system.",
+ "summary": "Abhishek Malhan, known as Fukra Insaan, is an Indian YouTuber, singer, and television personality from Delhi. He launched his main YouTube channel in July 2019, focusing on high-budget challenge videos, comedy sketches, and vlogs. He has appeared in reality shows including Bigg Boss OTT 2 and The Traitors Season 2.",
+ "achievements": [
+  {
+   "date": "2026-09",
+   "detail": "Crossed 11 million subscribers on his main YouTube channel by September 2026.",
+   "confidence": "Likely",
+   "checked": "Wikigama",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "2026-06",
+   "detail": "Main YouTube channel grew to more than 13 million subscribers by mid-2026.",
+   "confidence": "Likely",
+   "checked": "Rapture Muse",
+   "url": "https://rapturemuse.com/persons/abhishek-malhan"
+  },
+  {
+   "date": "2026-08",
+   "detail": "Joined the cast of Prime Video's The Traitors Season 2.",
+   "confidence": "Verified",
+   "checked": "India Times",
+   "url": "https://www.indiatimes.com/entertainment/the-traitors-s2-who-is-abhishek-malhan-meet-the-popular-creator-and-bigg-boss-ott-runner-up/articleshow/133047336.html"
+  }
+ ],
+ "background": [
+  {
+   "date": "1997-05-24",
+   "detail": "Born Abhishek Vinay Malhan on May 24, 1997.",
+   "confidence": "Verified",
+   "checked": "Wikipedia",
+   "url": "https://ha.wikipedia.org/wiki/Abhishek_Malhan"
+  },
+  {
+   "date": "2019-07-01",
+   "detail": "Launched his primary YouTube channel, Fukra Insaan, on July 1, 2019.",
+   "confidence": "Verified",
+   "checked": "Wikigama",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "-",
+   "detail": "Completed schooling at Lancer Convent School in New Delhi.",
+   "confidence": "Likely",
+   "checked": "Wikigama",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "-",
+   "detail": "Earned a Bachelor of Commerce (B.Com) degree from the Delhi College of Arts and Commerce.",
+   "confidence": "Likely",
+   "checked": "Wikigama",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "His father is Vinay Malhan, a businessman.",
+   "confidence": "Likely",
+   "checked": "Wikigama",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "-",
+   "detail": "His mother is Dimple Malhan, a YouTuber known for cooking and family vlogs.",
+   "confidence": "Likely",
+   "checked": "Wikigama",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "-",
+   "detail": "His elder brother is Nischay Malhan, known as the YouTuber Triggered Insaan.",
+   "confidence": "Likely",
+   "checked": "Wikigama",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "-",
+   "detail": "His elder sister is Prerna Malhan, who runs the travel-focused channel Wanderers Hub.",
+   "confidence": "Likely",
+   "checked": "Wikigama",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-08-08",
+   "detail": "Featured in India Times coverage regarding his participation in The Traitors Season 2.",
+   "confidence": "Verified",
+   "checked": "India Times",
+   "url": "https://www.indiatimes.com/entertainment/the-traitors-s2-who-is-abhishek-malhan-meet-the-popular-creator-and-bigg-boss-ott-runner-up/articleshow/133047336.html"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel handle is Fukra Insaan.",
+   "confidence": "Verified",
+   "checked": "YouTube",
+   "url": "https://www.youtube.com/channel/UClfos9f7uDdoun8ZyE9jYFg"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram handle is @fukra_insaan.",
+   "confidence": "Verified",
+   "checked": "YouTube Channel Description",
+   "url": "https://www.youtube.com/channel/UClfos9f7uDdoun8ZyE9jYFg"
+  }
+ ],
+ "not_found": [
+  "No specific brand partnerships or ambassador roles were explicitly mentioned in the provided digest.",
+  "No controversies or legal issues were found in the provided digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-215",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

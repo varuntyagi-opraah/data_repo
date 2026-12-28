@@ -1,0 +1,34 @@
+{
+ "id": "NX-303",
+ "name": "Ria",
+ "team": "UNKNOWN",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "brewed_to_wander",
+  "followers": 49302,
+  "bio": "Not perfect, just perfectly together 💛\nLittle fights • Big love • Everyday us\n40K+ YT Fam, DM for collab 📩\n📍Gurugram"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-09",
+    "text": "Is ladke ko koi samjhao 🤷🏼‍♀️ . . . #husbandwife #pookie #married #couplegoals #wife",
+    "url": "https://www.instagram.com/p/DfhlkyyphL2/"
+   },
+   {
+    "date": "2026-10-24",
+    "text": "Share it with your partner 🙈 . . . #husbandwife #relatable #couple #wife #married",
+    "url": "https://www.instagram.com/p/De4hH9CJQme/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/brewed_to_wander/",
+  "instagram_followers": 45000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

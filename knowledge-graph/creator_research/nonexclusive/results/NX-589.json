@@ -1,0 +1,28 @@
+{
+  "id": "NX-589",
+  "name": "Asmita Pathik",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @asmitapathik. Biography-site claims about background were not independently supported.",
+  "summary": "Asmita Pathik describes her content as fashion and lifestyle. The digest does not document a specific campaign or reliable biographical detail beyond her profile.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio describes the account as fashion and lifestyle content.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/asmitapathik/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded birthplace and other claims from a biography site."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

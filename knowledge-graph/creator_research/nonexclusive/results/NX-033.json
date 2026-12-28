@@ -1,0 +1,37 @@
+{
+ "id": "NX-033",
+ "name": "SABA IBRAHIM",
+ "reported_minor": false,
+ "identity_note": "Free Press Journal article names her handle @saba_ka_jahaan and channel Saba Ka Jahaan, matching the brief. She is a wife and mother and married in 2022, so an adult. Saba Qamar results were a different person and were excluded.",
+ "summary": "Saba Ibrahim runs the family-lifestyle YouTube channel Saba Ka Jahaan (about 3.8 million subscribers per the brief) and an Instagram account with about 1.8 million followers. She is the sister of television actor Shoaib Ibrahim and sister-in-law of actress Dipika Kakar. She founded the brand Khushamadeed per her bio. In March 2026 a highway iftar scene in her vlog drew online criticism on safety grounds. No award or press-reported brand deal was found beyond her own sponsored posts.",
+ "achievements": [
+  {"date":"2020-08-21","detail":"Posted unboxing of YouTube Silver Play Button on her channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=FEslI2vzmS8"},
+  {"date":"2021-01-24","detail":"Posted unboxing of a second (Gold) Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=xqbhHMABvlM"},
+  {"date":"2021-10-01","detail":"Posted a video about receiving an award for the first time; award name not stated in title.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=6vNyhnsxLYs"}
+ ],
+ "background": [
+  {"date":"-","detail":"Reported to be from Bhopal and married in November 2022; sources are bio sites.","confidence":"Unverified","checked":"search summary","url":"https://beacons.ai/i/blog/saba-ibrahim-bio"},
+  {"date":"-","detail":"Channel describes her as daughter, sister, wife, mother and entrepreneur sharing beauty, fashion, motherhood, family and Khushamadeed content.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@sabakajahaan"}
+ ],
+ "family": [
+  {"date":"2026-03-15","detail":"Described by Free Press Journal as sister of TV actor Shoaib Ibrahim and sister-in-law of actress Dipika Kakar. Husband and child appear in vlogs.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/risky-very-wrong-shoaib-ibrahims-sister-youtuber-saba-ibrahim-slammed-for-iftar-on-highway-during-road-trip-with-infant-video"}
+ ],
+ "vehicles": [
+  {"date":"2026-05-09","detail":"Vlogs mention new cars on her channel (2022, 2023, 2026); make and model not confirmed.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=FOIYkF67xJU"}
+ ],
+ "brand_press": [
+  {"date":"2026-08-27","detail":"Instagram post recommending the Muslim matrimony app NikahForever (own sponsored-style post).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Dci7dWEsA9S/"}
+ ],
+ "controversies": [
+  {"date":"2026-03-15","detail":"Free Press Journal reported social media users called her family's roadside iftar on a highway, with a small child present, risky and some called it a publicity stunt; she had not responded at time of publication.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/risky-very-wrong-shoaib-ibrahims-sister-youtuber-saba-ibrahim-slammed-for-iftar-on-highway-during-road-trip-with-infant-video"}
+ ],
+ "news": [
+  {"date":"-","detail":"Headline reports she and her husband spoke about missing jewellery at home.","confidence":"Unverified","checked":"headline only","url":"https://www.bollywoodshaadis.com/articles/dipika-kakars-sis-in-law-saba-expresses-concern-on-theft-at-home-84261"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Saba Ka Jahaan.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@sabakajahaan"},
+  {"date":"-","detail":"Instagram @saba_ka_jahaan; bio names @khushamadeed_official as a business she founded.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/saba_ka_jahaan/"}
+ ],
+ "not_found": ["No press-reported brand campaigns or ambassador deals","No press-reported awards (only her own video)","No interviews found in search"],
+ "searches_run": 2
+}

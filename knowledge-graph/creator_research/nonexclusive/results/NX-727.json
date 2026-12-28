@@ -1,0 +1,11 @@
+{"id":"NX-727","name":"Anju Mor","reported_minor":false,
+"identity_note":"Qoruz lists Instagram @anjumordance linked to YouTube @anjumorvlogs; Famous Birthdays and Favikon describe the same account as a dancer/content creator. Both are aggregator sites, so identity rests on the handle match.",
+"summary":"Anju Mor is an Indian dance content creator with about 3.8 million Instagram followers (@anjumordance) and a linked YouTube channel, Anju Mor Vlogs, with about 10 million subscribers per aggregator data. She reportedly began on TikTok before its ban in India. No press coverage, brand deals, awards or controversies were found, only aggregator profiles.",
+"achievements":[{"date":"-","detail":"YouTube channel Anju Mor Vlogs reported at about 10.1 million subscribers; the Instagram bio claims '17M+ Youtube Family'.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/anjumordance/instagram"}],
+"background":[{"date":"1999","detail":"Reported birth year 1999 (adult); known for dance performances and choreography; began on TikTok before the India ban.","confidence":"Unverified","checked":"biography site","url":"https://www.famousbirthdays.com/people/anju-mor.html"}],
+"family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[{"date":"-","detail":"Instagram @anjumordance, about 3.8 million followers.","confidence":"Likely","checked":"article read","url":"https://qoruz.com/anjumordance/instagram"},
+{"date":"-","detail":"YouTube @anjumorvlogs (Anju Mor Vlogs), about 10.1 million subscribers; listed in Gurgaon, Haryana by Qoruz.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/Anju_Mor_Vlogs"},
+{"date":"-","detail":"Famous Birthdays also lists TikTok (pre-ban) and Snapchat accounts.","confidence":"Unverified","checked":"biography site","url":"https://www.famousbirthdays.com/people/anju-mor.html"}],
+"not_found":["No press articles, interviews, awards or controversies found","Brand collaborations on Qoruz are paywalled","A clothing line claim came only from a low-quality site and was left out","Delhi location not confirmed; Qoruz lists the YouTube channel in Gurgaon"],
+"searches_run":2}

@@ -1,0 +1,33 @@
+{
+ "id": "NX-S-209", "name": "Jayaraj", "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @jayarajgnath (Jayaraj G Nath). Third-party stats pages use the same channel id. No duplicate roster rows.",
+ "summary": "Jayaraj G Nath runs a Malayalam tech and gadget YouTube channel from Kerala, active since October 2015, and describes it as the most subscribed tech channel from Kerala. He says he began as a higher secondary IT teacher in Kerala and later worked as a manager in Dubai before becoming a full-time YouTuber. The channel is about 1.8M subscribers. Analytics sites list Lenovo as a detected sponsor. No controversies or press awards were found.",
+ "achievements": [
+  {"date":"2020-09-26","detail":"Posted a YouTube Gold Play Button unboxing video.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=H3_Uczw3894"},
+  {"date":"2017-09-23","detail":"Posted a YouTube Silver Play Button unboxing video.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=s6VU45uFWFc"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel description says he started as an IT teacher in a Kerala higher secondary school, later worked as a manager in Dubai, and now works full time as a YouTuber; tech videos since 24 Oct 2015.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@jayarajgnath"},
+  {"date":"-","detail":"Analytics site lists his location as Kollam, Kerala, with tech and gadgets as nearly all of his content.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/jayarajgnath/youtube"}
+ ],
+ "family": [
+  {"date":"2022-01-21","detail":"Own video titled as a new house tour; the family appears in his vlog content (no names recorded).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=jCqFA0AyvPA"}
+ ],
+ "vehicles": [
+  {"date":"2024-12-14","detail":"Own video unveiling a new electric car, titled as given by YouTube (likely a Play Button related reward or milestone, not checked).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=VoFEO91-LGI"},
+  {"date":"2022-07-05","detail":"Own video unveiling a new car.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=MekCcc7jfik"}
+ ],
+ "brand_press": [
+  {"date":"-","detail":"SponsorRadar lists Lenovo as the only detected sponsor (2 videos); the site says detections are inferred, not confirmed.","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/jayarajgnath"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2018-07-09","detail":"Own video about a Kerala Police alert (public-safety topic, not a matter involving him).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=sokoA7GcM18"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Candidate Instagram handle jayarajgnath, about 187.9K followers per a listing site; matches the YouTube handle and roster follower size (188K). Candidate, not confirmed by the roster.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/jayarajgnath"},
+  {"date":"-","detail":"YouTube channel Jayaraj G Nath, about 1.8M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@jayarajgnath"}
+ ],
+ "not_found": ["No press articles, awards, or controversies found for this creator in two searches","No full name, age or education details beyond channel description","Channel page not fetched"],
+ "searches_run": 2
+}

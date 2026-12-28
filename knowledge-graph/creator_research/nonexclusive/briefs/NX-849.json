@@ -1,0 +1,34 @@
+{
+ "id": "NX-849",
+ "name": "Team",
+ "team": "UNKNOWN",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "ashishbuilds",
+  "followers": 265215,
+  "bio": "🧑‍💻Ex-Google, Ex-Accenture\n💡Learning to make a living online\n🤖Digital Product • Affiliate • Apps • AI\n📩 collab@ashishbuilds.io"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@ashishbuilds",
+  "title": "AshishBuilds",
+  "subscribers": 5790,
+  "description": "🧑‍💻Ex-Google, Ex-Accenture\n💡 Learning to make a living online \n📄 Digital products • Affiliates • Apps \n📍 What works. What fails. Real lessons.\n📩 collab@ashishbuilds.io"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2025-09-05",
+    "text": "What if i told you there’s an ai tool that can 10x your LinkedIn engagement?✨ MagicPost",
+    "url": "https://www.youtube.com/watch?v=ZMZqwzhpEuM"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/AshishBuilds",
+  "instagram_followers": 266926,
+  "youtube_url": "https://www.youtube.com/@ashishbuilds",
+  "youtube_subscribers": 5780
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,19 @@
+{
+ "id": "NX-419",
+ "name": "Rohit Godse",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @dhating_rohitt (Mumbai, ~198k followers). No web source found mentioning this handle or name, so all rows come from the account's own bio.",
+ "summary": "Rohit Godse runs the Mumbai-based Instagram account @dhating_rohitt (~198k followers), which takes paid collaborations through a named manager. The bio includes a Marathi line ('शून्यातून वर आलेली company', roughly 'a company that rose from zero') and a term-insurance referral link, suggesting finance/insurance promotions. No press coverage, awards, brand deals reported in the press or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Bio lists Mumbai, 'DM for paid collaboration' with inquiries handled by a manager, a Marathi tagline, and a term-plan insurance promotion link.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/dhating_rohitt/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": ["English search for handle/name and Hindi/Marathi-script search returned only namesakes (Rohit Shetty, Rohit Sharma, Rohit Phalke, Mugdha Godse) - none linked to this creator.", "No press, awards, controversies or other official accounts found.", "Unrelated Mumbra police reel-apology story did not name this creator; excluded."],
+ "searches_run": 2
+}

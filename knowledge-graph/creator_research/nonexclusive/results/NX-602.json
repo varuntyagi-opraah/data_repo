@@ -1,0 +1,9 @@
+{"id":"NX-602","name":"Mizo","reported_minor":false,
+"identity_note":"Instagram mizoislive (bio: streamer, Mumbai, @godlike.in). Bollywood Hungama's Game Changers page links this handle to Mahek Syed 'Mizo', and search coverage ties Mahek 'Mizo' Syed to GodLike Esports, matching the bio.",
+"summary":"Mizo (Mahek Syed) is an Indian PC gaming streamer and content creator with about 1.32M Instagram followers. She is signed to Mumbai-based GodLike Esports as a content creator, reported as joining in 2023 when her audience was far smaller. No brand deals, awards or controversies were found.",
+"achievements":[],
+"background":[{"date":"2023","detail":"AFK Gaming reported she joined GodLike Esports as a content creator, with roughly 81K YouTube subscribers and 74K Instagram followers at that time (year inferred from URL, not stated in the text).","confidence":"Unverified","checked":"search summary","url":"https://afkgaming.com/esports/news/mizo-joins-godlike-as-a-content-creator"},{"date":"-","detail":"Bollywood Hungama Game Changers profile describes her as a gaming streamer and content creator associated with GodLike Esports.","confidence":"Likely","checked":"article read","url":"https://hungamagamechangers.bollywoodhungama.com/?p=2699"}],
+"family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[{"date":"-","detail":"Instagram mizoislive, about 1.32M followers; bio mentions YouTube and Kick links.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/mizoislive/"}],
+"not_found":["No brand deals, awards or controversies found in two searches.","AFK Gaming page redirected to its homepage on fetch, so it was read only as a search summary; not retried.","YouTube and Kick channel URLs not confirmed."],
+"searches_run":2}

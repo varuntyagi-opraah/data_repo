@@ -1,0 +1,53 @@
+{
+ "id": "NX-S-481",
+ "name": "Pathshala by Nova",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @pathshalabynova matches the channel pages and aggregators (Social Blade, SponsorRadar, Dexfluence) in the digest.",
+ "summary": "Pathshala by Nova is an Indian JEE-preparation and education YouTube channel with about 667K subscribers. The channel says its team built a new test platform, TestonGo. SponsorRadar lists 17 sponsored videos with 15 brands, including Testongo, Phodu and Scaler School Of Technology. Its videos include college reviews and JEE roadmaps, and it is discussed on the r/JEENEETards subreddit.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Channel description says it covers JEE preparation experiences and explains why the team built a new platform, TestonGo.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@PathshalaByNova"
+  },
+  {
+   "date": "-",
+   "detail": "Dexfluence quotes the channel bio as saying it is managed by Creatortube Media.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://www.dexfluence.com/creator/pathshalabynova"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "2026-11",
+   "detail": "SponsorRadar lists 17 sponsored videos with 15 brands, including Testongo (most recent, 10 November 2026), Phodu and Scaler School Of Technology.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://sponsorradar.com/channels/pathshalabynova"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @PathshalaByNova, about 667K subscribers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@PathshalaByNova"
+  }
+ ],
+ "not_found": [
+  "Creator's real name (Nova) and Instagram not confirmed in the digest.",
+  "Reddit threads exist but their content was not in the digest.",
+  "No press coverage or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

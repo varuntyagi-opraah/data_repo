@@ -1,0 +1,20 @@
+{
+  "id": "NX-S-082",
+  "name": "Jimmy",
+  "reported_minor": false,
+  "identity_note": "The roster has only the name Jimmy with no account handle. The digest result is about the fictional character Jimmy Neutron.",
+  "summary": "No attributable creator facts were found.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Search returned Jimmy Neutron, which does not identify this creator."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

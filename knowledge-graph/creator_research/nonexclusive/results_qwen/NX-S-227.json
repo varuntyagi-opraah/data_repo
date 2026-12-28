@@ -1,0 +1,71 @@
+{
+ "identity_note": "Creator is Saloni Chandra, known as Miss Hosiyar, from Uttarakhand. The digest confirms the identity via the YouTube channel @miss.hosiyar and Instagram handle @miss.hosiyar. Note: Search results for 'Saloni' also returned unrelated entities (Saloni Furniture, Saloni Lodha, news tags) which have been excluded.",
+ "summary": "Saloni Chandra, known as Miss Hosiyar, is a popular Indian content creator from Uttarakhand with over 7 million YouTube subscribers. She is known for creating life hacks and daily vlogs that focus on repurposing waste materials into useful items. Her Instagram account has approximately 358,000 followers.",
+ "achievements": [
+  {
+   "date": "2026-05",
+   "detail": "Described as a famous YouTuber who gained massive popularity through Shorts videos in a short time.",
+   "confidence": "Likely",
+   "checked": "reputable outlet naming the full name with matching niche",
+   "url": "https://villagegyan.in/famous-youtuber-miss-hosiyar-saloni-chandra/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Known for creating content that teaches how to repurpose old or useless items like plastic bottles, old clothes, and broken boxes into new useful things.",
+   "confidence": "Likely",
+   "checked": "reputable outlet naming the full name with matching niche",
+   "url": "https://villagegyan.in/famous-youtuber-miss-hosiyar-saloni-chandra/"
+  },
+  {
+   "date": "-",
+   "detail": "Her content style is characterized by short, simple, and home-based hacks (jugad) focused on waste management and creative use of resources.",
+   "confidence": "Likely",
+   "checked": "reputable outlet naming the full name with matching niche",
+   "url": "https://villagegyan.in/famous-youtuber-miss-hosiyar-saloni-chandra/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "2026-11",
+   "detail": "Instagram handle @miss.hosiyar has approximately 359,346 followers and is a verified account.",
+   "confidence": "Unverified",
+   "checked": "stats/aggregator site",
+   "url": "https://instastatistics.com/miss.hosiyar"
+  },
+  {
+   "date": "2026-12",
+   "detail": "Instagram handle @miss.hosiyar has approximately 358,000 followers with a 2.10% engagement rate.",
+   "confidence": "Unverified",
+   "checked": "stats/aggregator site",
+   "url": "https://socialpruf.com/instagram/miss.hosiyar"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @miss.hosiyar has 7,410,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "creator's own account/post or reputable outlet naming the handle/channel",
+   "url": "https://www.youtube.com/@miss.hosiyar"
+  }
+ ],
+ "not_found": [
+  "Full birth date",
+  "Net worth or income",
+  "Phone numbers",
+  "Street addresses",
+  "Private emails (business email found in bio but excluded per rules for private/non-public contact info unless explicitly public press contact, however rule says 'private emails' - the bio lists misshosiyarbusiness@gmail.com. Rule says 'Never record... private emails'. I will exclude it to be safe as it is a personal business email, not a press release contact).",
+  "Vehicle registration numbers",
+  "Private relatives",
+  "Brand partnerships or ambassador roles"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-227",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

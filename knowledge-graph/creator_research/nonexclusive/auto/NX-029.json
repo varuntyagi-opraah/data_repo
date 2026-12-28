@@ -1,0 +1,140 @@
+{
+ "id": "NX-029",
+ "name": "SHAHEER SHEIKH",
+ "reported_minor": false,
+ "identity_note": "Wikidata Q7461590 lists this creator's own Instagram username shaheernsheikh, so the identity is Verified.",
+ "summary": "Shaheer Nawaz Sheikh is an Indian actor who predominantly works in Hindi television. Considered as one of the highest paid television actors in India, Sheikh is a recipient of several accolades including an ITA Award, an Indian Telly Award and two Gold Awards. (Wikipedia summary; identity matched via Wikidata.)",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Occupation per Wikidata: model, photographer, actor, television actor.",
+   "confidence": "Verified",
+   "checked": "Wikidata (identity matched by own account id)",
+   "url": "https://www.wikidata.org/wiki/Q7461590"
+  },
+  {
+   "date": "-",
+   "detail": "Born 1984 in Bhaderwah (Wikidata; year and city only).",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q7461590"
+  },
+  {
+   "date": "-",
+   "detail": "Wikipedia article: Shaheer Nawaz Sheikh is an Indian actor who predominantly works in Hindi television. Considered as one of the highest paid television actors in India, Sheikh is a recipient of several accolades including an ITA Award, an Indian Telly Award and two Gold Awards.",
+   "confidence": "Likely",
+   "checked": "Wikipedia (open encyclopedia; check before quoting)",
+   "url": "https://en.wikipedia.org/wiki/Shaheer_Sheikh"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-12-06",
+   "detail": "Headline (IMDb): Shaheer Sheikh - IMDb",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMkVXX044bVk1eGFnYTVmcUpHcElES3J2OXVZWWQyQ25rSTJEcVZGR1VZVVVObVA1UzE1MDB1YUxDc3NCT0t0VFQzSnhxb1FuRzB1WkxFMWFqY1JsS0V5dDRpN2dvdlhIanRmVXB5N1F3b0llbWxodTBUMjZWNlZvUHoya3Q?oc=5"
+  },
+  {
+   "date": "2026-08-26",
+   "detail": "Headline (The Times of India): Shaheer Sheikh on joining ‘108 Base Hospital Uri’: Shooting in my hometown made this cameo special; Re-u - The Times of India",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNbzZrZzJPT1JQa2xEY3gwNVdMa01rSDZGd0tPSVpISm56M3FtY0dJN3JGZm1fX3RMWWZSVG9OVkNSaVNhVXNkUXpTMzlJbHV1eko2SGtiMlJINmlvTjRuZzBBNnZWZ0JUaElkR3lYa0dSTTFEazV2YjN6bklTNG1OSWpDTEZxenVoa3lxS2J5b0hTQXc3aXVKSUxWNmF6WTFJMVpyTjJxSmRCLTNZTEMzaUJhalRpLUphdTVWYUI5eGpjejYxcG1PbmRTemRNWlZVU2FRN1NpVmNJWjd0THM2d1oxMlNXWV9lclNZZlBBcWZZd0s5c3BJZ1BCSlI0WjhpOU9ySmxMMU1kamRUV0s3bDM2UnVnWngtUm1IdHFMd3YxLU1PN3F5cGZSc1hnbTJVQnZaclJIUVRpQdIBvwJBVV95cUxQSDFQT3o1M18wekY2WFdSbk5MTXlpNm8xbVZ6TTFpVW43bnJGMWNpdHZfb3d5VnF5LVdDenVabWc3cVFPVktZS2cxQVgzdkZmRmlVeG5SUURNRmc3U2s0LTdodkV0eUFvVm1qS1FGQVhMR3F5QmljdjI0ZV9laVprRFd1WFFKVERtM0Z1bU00RmZnM2dDd3RtUm56bXlYLW9ZN3ZuMl9zZHZLRHJybzhHM3lwN2hvREYzOEpFUjV5UGFFZ1dhX24xdFowR2ZZMXlndEY0ZXFDT3VONnRoWk96bW9HR2lVMks1eHN0X2pMTUVaM1Q3VEtoYU9INzVRWG9zbHNoOFlWRWpoX0gzb3lTaHdIZVBvWnN5aW5uMHViN2NvVklieGdfZkZLdVBRRDFFV2prSTNtZXc5V0VZRldV?oc=5"
+  },
+  {
+   "date": "2026-07-27",
+   "detail": "Headline (The Indian Express): Shaheer Sheikh was overwhelmed playing Arjun in Mahabharata: ‘Locked myself in bathroom’ - The Indian Express",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOWw0R2drQklRRUo3RlJXaWluVU9RWWJQSllXWWFjQkVEdDRBOGk2amJlLWJzYlpqdkdrdE1mZE1adHhGMzB6OG5LWG9fbDlrZjBkS1RKMXFrU09wQ1VSTWpFNnlSMkJwNTY0WjB5VUVuajlXbDJDQ3BudGhNWGxwd2JNbDBVcG00RGlhNmVJWTkwLUlqZFZ2bDdGaF9EX2tveVljUV95SWYtcDE2blVOVWd6V0NXdUNCUExLVE9YbDFHUHk1YjVWTFRySEpBYUUwZFpqaElTS1dWR1ZlSE1Bd29mTEdYcUsxdHfSAfABQVVfeXFMTk1Ba2ZsRzBlX0FvSHlaYUZ4bExmR1FUb3YwRkxXSDM0dXY0TnBDTWs1dXJPT0V3S0hHNGNUb3U2WmpBeGx5U2tKcEs1LVphWEhPZHZpaDhlWDdtTFp6elpINnFzVVpUTFVxMnFDSXU5UXl3SUFTZS1reldqbGdFMlZ4YjhKRWtzRzZaZFFlWUswYlhKMVowdkRvcVBNRldZUnNKZ3ZkUHYxdU9LSEZDcDRlT19HdEhwNGpIZEttWVlSZmpQbHgxbHRnRWdDLVJHY29wbnhpYXRxNGh3LURfUGlFcEdXMHRmTnNYd2tmUlBh?oc=5"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "Headline (IMDb): Yeh Rishtey Hain Pyaar Ke's Shaheer Sheikh And Rhea Sharma Reveal Secrets (2019) - IMDb",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WV2JnYVppTW9kbXJFbmxlUmFRaDhJcV9vM0xVMklibVpwSXdEblJDTzl4SG54a2I2UVhmTlI3d1hDeDE3TVNWenNseGVkV3RZeG95cmxUSGhXRUMyRXB1Y1pSRE9ub0dRcThnQllLRDdlTmJIWmM4?oc=5"
+  },
+  {
+   "date": "2026-06-12",
+   "detail": "Headline (ANI News): Trailer for Shaheer Sheikh, Mouni Roy starrer 'Ab Hoga Hisaab' unveiled - ANI News",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjlJclNOd0dzTXZvUjE0c3kwejVwUlk4blp0LXRmemlmSFNOTi1IbEY5N2xySm1zWWJqdDhvTFRxWVpOTG1uQUxmdE1FSnpYUEtkdUd2TDg2aFFYUkJRWVg4ejVCSzM5ZWt3U1U5Z1ctR3BMWHFhSzFQbUN0TkdubWRMLTNPZmZXR1I2ZmdzMXlOT0NhTEtvV20zRXFYVXJZZlo4OHp6Smx4cVVhTDhmZ0VfOGNNcm1SSkdvTW4xeGJzakdjUDFLbkdvMy1KQkZ5cVFGR3dnbHI?oc=5"
+  },
+  {
+   "date": "2026-10-27",
+   "detail": "Headline (MovieTalkies): Mahesh Bhatt, Shaheer Sheikh, Madurima Tuli & others attend Alphaneon Studioz launch event – - MovieTalkies",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzNTa01HWDB4Sm0zYUhVbkVlRzIyQ0JzMG9ZcHM5MFdreVB0X1p3UG1JcVlORzE4YjhPaUZwOFo2OHU0U1c2M2hoZHhaZ2oxT3lYTElhMXlXOUZiMTltNnhUM0d0M0M2QUNZclhNVmNFRHU3Vk94VXhWT1EyTEcwaV9xYnNhSm02SnVCcDBTT3EwZDZhWW9yUmdaZGFkcVEyMEF6WUZVUlNZT3Z4VTFjetIBsAFBVV95cUxQNzNTa01HWDB4Sm0zYUhVbkVlRzIyQ0JzMG9ZcHM5MFdreVB0X1p3UG1JcVlORzE4YjhPaUZwOFo2OHU0U1c2M2hoZHhaZ2oxT3lYTElhMXlXOUZiMTltNnhUM0d0M0M2QUNZclhNVmNFRHU3Vk94VXhWT1EyTEcwaV9xYnNhSm02SnVCcDBTT3EwZDZhWW9yUmdaZGFkcVEyMEF6WUZVUlNZT3Z4VTFjeg?oc=5"
+  },
+  {
+   "date": "2026-06-18",
+   "detail": "Headline (India Today): Ab Hoga Hisaab review: Shaheer Sheikh show has plenty of buildup, not enough payoff - India Today",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLXpYTWdZbmVqOFhsUTkwOFF4Tk5xbWUwNlBSSTlta0k0V2VIaGlhOWFyZldMajlpaTlhcXRaQjNISXVSZ3ZBd1VpT2dGVjlWSXp4VUJtdlFaMzJmRjNxc2dlWkdTYmVZVHJFbGQzbjU4cWEtRURLLWFQbXEzYTV0YlBzczRQWnJBSUxZMW9Ybjc0Y0MwNkZRVXJQVWc5aVM3QVVfWjJhSURyb0JtZUMwUVNwcS15MWZYUHRPLWFhOFQ2MHFLNE9Vc1FTR05KSm8tVzVKV25qblRPeEk1WGtRa3JGbFfSAeoBQVVfeXFMTlNlZTM4SWYzU1VrZVBNVDhqVFIxWElMZ3NGbTRKVjMzTWlveEZZR2lSYTBwb19IWGgxcGdUclBVQzctbmYyZGsyYU5jQjgxNTBoVzJlYTZIZlFqbi1QODZCWFR6TFpsZ2JvUjRXVmgwb1d5RTNBd3RPSkVuT3pWU2V0MWxIVVRvTU11ZHFUUm1ieEdWeXhhem5TUG91RTZFRU9OODlYR1J1NThwcXpuUWNfbDlaaFFyY0xNekFfam9Gb08wc2xZRjJQdUJLM21FekZiazNxNlpLcGdhSnViaFFjd2ZaRTdUTWN3?oc=5"
+  },
+  {
+   "date": "2026-09-05",
+   "detail": "Headline (IndiaWest): Shaheer Sheikh, Natasha Bharadwaj Bring Modern Love To New Song ‘Koi Aisi Chahiye’ - IndiaWest",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXROamQxWnFUXzRWRjl5dkdmcUd2WTNseTRPdV9ia2hXcjc3QXNwOTNGaGxUUHFLMmdZX3pKNFlnMzJGRGhOM2hDVDh1bGduQXRydEphMlZ6TlpHVmdaekNCcE0yM0hnbnZ5OE5haTVSUmJqa0hXZGR1cEJxTWdkeTJPc2didXBpd2h4czkwSHlmYXR5N2l0d0VwaHQzY2NfNThSZw?oc=5"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/shaheernsheikh/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/shaheernsheikh/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://x.com/Shaheer_S",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://x.com/Shaheer_S"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.facebook.com/SSOFCL",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.facebook.com/SSOFCL"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/shaheernsheikh/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/shaheernsheikh/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://x.com/Shaheer_S",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://x.com/Shaheer_S"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.facebook.com/SSOFCL",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.facebook.com/SSOFCL"
+  }
+ ],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

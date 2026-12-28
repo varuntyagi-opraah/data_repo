@@ -1,0 +1,30 @@
+{
+ "id": "NX-420",
+ "name": "Khubisen",
+ "reported_minor": false,
+ "identity_note": "Roster handle @khubisenofficial; the secondary account @khubisen_ (Indore, 'Also on: @khubisenofficial') links to it.",
+ "summary": "Khubisen (@khubisenofficial) is an Indore-based Instagram creator with about 255K followers. A smaller linked account @khubisen_ covers fashion, beauty and lifestyle.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Secondary Instagram @khubisen_ (about 4.3K followers, fashion/beauty/lifestyle, Indore) links to @khubisenofficial.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/khubisen_/"
+  }
+ ],
+ "not_found": [
+  "The main profile did not appear in results.",
+  "@khubisenofflcial (14 followers, misspelled handle) is not hers; not recorded.",
+  "No press coverage, brand campaigns, awards or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

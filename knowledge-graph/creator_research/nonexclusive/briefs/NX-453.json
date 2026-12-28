@@ -1,0 +1,59 @@
+{
+ "id": "NX-453",
+ "name": "Sahil",
+ "team": "UNKNOWN",
+ "city_on_roster": "banglore",
+ "instagram": {
+  "handle": "sahil_sill_",
+  "followers": 129010,
+  "bio": "✨ Fashion Influencer | Stylist\n🎥 Mini Vlogs & Lifestyle\n💃 Dancer | Choreographer\n📺 YouTube:@sahil_sill_Fashion\n🎥 “Fashion is art & I’m the canvas”"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-12",
+    "text": "Wedding vibes, main character energy.❤️ #WeddingGuest #WeddingFashion #MensFashion #MensStyle",
+    "url": "https://www.instagram.com/p/Dfqxs7jN-U9/"
+   },
+   {
+    "date": "2026-09-21",
+    "text": "His song. Her smile. Their story. ❤️🎶✨ #BrotherLove #CoupleGoals #EngagementVibes #LoveStory #MadeForEachOther",
+    "url": "https://www.instagram.com/p/Ddk58p2RkuW/"
+   },
+   {
+    "date": "2026-09-12",
+    "text": "May your journey together be filled with endless love, happiness, laughter, and countless beautiful memories. So happy to see you both begin",
+    "url": "https://www.instagram.com/p/DdNtSdLtcV_/"
+   },
+   {
+    "date": "2026-09-11",
+    "text": "“Dressed for a day that became a forever memory. 🤍✨” #EngagementLook #Menswear #EthnicMenswear #IndianMenswear #MensFashion",
+    "url": "https://www.instagram.com/p/DdLIeEjkh83/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/sahil_sill_?igsh=Znd2dmcxYWllcGpr",
+  "instagram_followers": 128000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-164",
+   "name": "Sahil",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-623",
+   "name": "Sahil",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

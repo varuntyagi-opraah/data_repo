@@ -1,0 +1,29 @@
+{
+ "id": "NX-496",
+ "name": "MALAIKA",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "malaikajosephhh",
+  "followers": 146914,
+  "bio": "Dance | Fashion | Model \n📍Mumbai\nCaution: May break into spontaneous dance and outfit changes"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/malaikajosephhh?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+  "instagram_followers": 134000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-957",
+   "name": "Malaika",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

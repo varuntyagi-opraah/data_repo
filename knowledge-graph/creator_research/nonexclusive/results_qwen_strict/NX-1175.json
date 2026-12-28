@@ -1,0 +1,51 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Roorkee.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bby_queen_67_/"
+  },
+  {
+   "date": "-",
+   "detail": "Associated with the Samsung team.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bby_queen_67_/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Profile bio states 'DM for paid Promotion'.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bby_queen_67_/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @bby_queen_67_ with 358K followers, 67 following, and 923 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/bby_queen_67_/"
+  }
+ ],
+ "not_found": [
+  "Sonam Bajwa (Punjabi actress) is a namesake and was excluded from facts as she is a different person.",
+  "Specific age, full name, or YouTube channel details were not found in the digest for the creator @bby_queen_67_."
+ ],
+ "reported_minor": false,
+ "id": "NX-1175",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

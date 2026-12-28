@@ -1,0 +1,73 @@
+{
+ "id": "NX-S-173",
+ "name": "Tech dreams",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 258000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@techdreams",
+  "title": "Tech Dreams",
+  "subscribers": 780000,
+  "description": "Welcome to Tech Dreams, We bring to you the latest technology stuff, unboxings, live reviews and tutorials with our frequent uploads. Do hit the subscribe button if you like our content and ring the bell to get notifications of new uploads.\nFor Business Inquiries Contact - business@techdreams.in"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2018-08-15",
+    "text": "Winners | Indian Setup Wars {HINDI} Congratulations & Celebrations",
+    "url": "https://www.youtube.com/watch?v=0FsoA3px37g"
+   },
+   {
+    "date": "2018-01-13",
+    "text": "Free Softwares To Boost Your PC Performance (Hindi) Keep Your OS Clean & Healthy | Giveaway Winners",
+    "url": "https://www.youtube.com/watch?v=N8eWZZuuRXw"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-06-13",
+    "text": "MSI 40th Anniversary Showcase Stunned me 😱",
+    "url": "https://www.youtube.com/watch?v=kRiZ_sQEn_g"
+   },
+   {
+    "date": "2018-02-08",
+    "text": "Best Desktop PC Build Under Rs.10000 (Hindi) Brand New Home/Office Use Desktop PC",
+    "url": "https://www.youtube.com/watch?v=2Bw8omLLgBE"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-07-16",
+    "text": "PC Case Airflow \"The Biggest Scam\" 😨",
+    "url": "https://www.youtube.com/watch?v=MPeXUXCf2gA"
+   },
+   {
+    "date": "2022-03-07",
+    "text": "*Scams Exposed* PC Market Dark Truths",
+    "url": "https://www.youtube.com/watch?v=ZRxc7-8QiZs"
+   },
+   {
+    "date": "2021-08-29",
+    "text": "Amazon Scammed Me 🥺💔",
+    "url": "https://www.youtube.com/watch?v=sFByw5xQl_U"
+   },
+   {
+    "date": "2018-01-28",
+    "text": "GTA V Police Ki Naak Mei Damm | Live QNA Session",
+    "url": "https://www.youtube.com/watch?v=f8chiSBhGFA"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 258000,
+  "youtube_url": "https://youtube.com/@techdreams?si=Tr-un7EMiEebTZq_",
+  "youtube_subscribers": 636000
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "NX-935",
+ "name": "Mrunal Jhaveri",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2019-02-01",
+   "detail": "Headline (Bollywood Hungama): Kunaal Roy Kapur, Mrunal Jhaveri, Vishal Rana and others grace the press meet of the film The Final Exit - Bollywood Hungama",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNHhLY280VzNYTWtKc0NNVHhabWVuRU4yb2FLTzRJV2ZWNW5qeUN2aXR5ZVFvbklYc0phWGZ2d3Z4X0ZHUnNNcGxPdjlBMXBZWXd2T255c0liMzlVUEZKY1RwbDgyY0tFZ1N5Y3ZQUXZWejk4YTc2dW5pRk9GWWc1dHJtVXFMYmZqVHk5QllLTDhuYVRoTDFSeUk0VVdfZDRlYXE0eXNpcDNPU1MxVmUyd2hOUE9WYnJDNnNBSmdXMEtyejVCQno0MktvWjMyQjBEaDFkNkZ2U3dEWURvNzExMURyYzQ4UkF1b0ZoX3kyRk1RUQ?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

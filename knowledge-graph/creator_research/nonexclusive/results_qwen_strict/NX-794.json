@@ -1,0 +1,57 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Rachna Yadav works as an actor and content creator.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rachhhna_yadav/"
+  },
+  {
+   "date": "-",
+   "detail": "She is based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rachhhna_yadav/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @rachhhna_yadav has 284,000 followers and 339 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rachhhna_yadav/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram handle @relatable_rachnayadav is listed as her 'other side' account.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rachhhna_yadav/"
+  },
+  {
+   "date": "-",
+   "detail": "Collaboration email is rachna.yadav@creatorsclout.com.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rachhhna_yadav/"
+  }
+ ],
+ "not_found": [
+  "News articles regarding the murder of a Rachna Yadav in Delhi (RWA president/shop owner) are excluded as they refer to a namesake, not the Mumbai-based creator.",
+  "An Instagram account @rachnayadav___17 with 73K followers was found but is likely a different person or impersonator, as the bio and contact details do not match the primary creator's profile."
+ ],
+ "reported_minor": false,
+ "id": "NX-794",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

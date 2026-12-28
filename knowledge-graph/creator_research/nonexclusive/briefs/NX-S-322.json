@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-322",
+ "name": "Megha",
+ "team": "UNKNOWN",
+ "city_on_roster": "Noida, UP",
+ "instagram": {
+  "handle": "",
+  "followers": 174000,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 174000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-950",
+   "name": "Megha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

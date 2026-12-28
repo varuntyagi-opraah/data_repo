@@ -1,0 +1,37 @@
+{
+ "id": "NX-823",
+ "name": "Hemal Soni",
+ "reported_minor": false,
+ "identity_note": "Instagram @hemallsoni (display name 'Hemall Ranjit Shaila Soni') matches the roster. A Manorama Online web story about Hemal Soni credits images to Instagram 'hemalrsoni', a slightly different handle, so it is treated as unconfirmed.",
+ "summary": "Hemal Soni is on Instagram as @hemallsoni (about 523-547K followers, 623 posts), Mumbai-based per roster. A 2023 Manorama Online web story describes a Hemal Soni as a short video creator, model and social media influencer active on Instagram Reels and YouTube. No brand deals or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "2023-06-26",
+   "detail": "Manorama Online web story describes Hemal Soni as a short video creator, model and social media influencer who started on Instagram Reels and YouTube (image credit handle 'hemalrsoni').",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://www.manoramaonline.com/web-stories/movies/2023/06/26/actress-hemal-soni-alluring-pictures.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @hemallsoni, display name 'Hemall Ranjit Shaila Soni', about 547K followers, 623 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/hemallsoni/"
+  }
+ ],
+ "not_found": [
+  "@_hemalsoni_ (372 followers) is a namesake and was excluded.",
+  "No brand deals, family or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

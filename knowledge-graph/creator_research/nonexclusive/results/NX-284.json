@@ -1,0 +1,15 @@
+{
+ "id": "NX-284", "name": "Piyush Sadhwani", "reported_minor": false,
+ "identity_note": "Instagram @piyushsadhwani__ matches the roster handle and bio.",
+ "summary": "Piyush Sadhwani (@piyushsadhwani__) has about 39K Instagram followers; the roster lists Mumbai. His bio states 100K subscribers on YouTube, but the channel URL is not in the digest. No press coverage was found.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio states he has reached 100K subscribers on YouTube (channel not identified in the digest).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/piyushsadhwani__/"}
+ ],
+ "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @piyushsadhwani__ with about 39K followers and 387 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/piyushsadhwani__/"}
+ ],
+ "not_found": ["YouTube channel name/URL not in digest.", "No press, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "003",
+ "name": "Deachan Angmo",
+ "team": "OpenAI",
+ "city_on_roster": "Chandigarh",
+ "instagram": {
+  "handle": "angmo.deachan",
+  "followers": 87084,
+  "bio": "Creating & dreaming from Ladakh\nFounder @khorbyangmo @fitt.station.ladakh \nAmbassador @fitindiaoff \nMA @opcap.in\ndeachanangmo97@gmail.com"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@deachanangmo",
+  "title": "Deachan Angmo",
+  "subscribers": 11400,
+  "description": "Julley! \nMy name is Deachan Angmo.\nThanks for visiting my channel. \nHave a good day!\n"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-17",
+    "text": "shaadi season✨",
+    "url": "https://www.instagram.com/p/DemQWH2glBc/"
+   },
+   {
+    "date": "2019-05-17",
+    "text": "This is what I do at weddings!!! #indianwedding #himachal #dharamshala #vlog #ladakhi",
+    "url": "https://www.youtube.com/watch?v=iJ_SjimgJes"
+   }
+  ]
+ }
+}

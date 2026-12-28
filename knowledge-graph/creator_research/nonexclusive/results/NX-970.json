@@ -1,0 +1,23 @@
+{
+ "id": "NX-970",
+ "name": "RISHI",
+ "reported_minor": false,
+ "identity_note": "Anchored on Instagram @therishishow from the roster. Searches for the handle and for 'The Rishi Show' returned no page about this creator.",
+ "summary": "RISHI (@therishishow) is an Instagram creator with about 155K followers whose bio lists sports and lifestyle. Recent posts are football commentary reels on players such as Ronaldo, Messi and Sunil Chhetri. No press coverage, brand deals reported in the press, awards or controversies were found. City and real name are not public in the sources checked.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists the account's focus as sports and lifestyle; recent posts are football commentary reels.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/therishishow"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "The 'award' posts in the brief are commentary on football awards (Ballon d'Or, FIFPro), not awards won by the creator.",
+  "Two searches (the handle; 'The Rishi Show' with football) found no press coverage, interviews, brand deals, controversies or other official accounts.",
+  "Real full name and city not found."
+ ],
+ "searches_run": 2
+}

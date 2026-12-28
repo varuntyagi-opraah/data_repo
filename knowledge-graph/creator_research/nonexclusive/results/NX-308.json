@@ -1,0 +1,23 @@
+{
+ "id": "NX-308",
+ "name": "Kripa Talreja",
+ "reported_minor": false,
+ "identity_note": "Instagram @_kripatalreja_ (display name 'Kiaa.') matches the roster bio; an Instagram 'popular' page for Kripa Talreja names the same handle.",
+ "summary": "Kripa Talreja posts as @_kripatalreja_ (display name Kiaa., about 61K Instagram followers) from Bhopal. Her bio describes her as an influencer, model and UGC creator open to paid collaborations and PR. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio describes her as an influencer, model and UGC creator based in Bhopal.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_kripatalreja_/reels/"},
+  {"date": "-", "detail": "Instagram's page for Kripa Talreja describes @_kripatalreja_ as a Bhopal-based influencer, model and UGC creator.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/popular/kripa-talreja/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @_kripatalreja_ (Kiaa.), about 61K followers and 153 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_kripatalreja_/reels/"}
+ ],
+ "not_found": ["No news, brand campaigns, awards or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

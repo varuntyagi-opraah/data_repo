@@ -1,0 +1,28 @@
+{
+ "id": "NX-443",
+ "name": "Collaboratewithsamsameer",
+ "reported_minor": false,
+ "identity_note": "Sources match the handle samsameer_insta and YouTube @Samsameerinsta76 (Kannada daily vlogger, Bengaluru). Posts mined from the creator's own channel are in the brief.",
+ "summary": "Kannada daily vlogger from Bengaluru with about 1.3M Instagram followers and about 1.4M YouTube subscribers. In November 2026 his own videos show a Gold Play Button unboxing. In September 2026 he posted videos of his engagement. His family appears often in vlogs. No press coverage, brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2026-11","detail":"Posted several videos about receiving and unboxing a YouTube Gold Play Button (1M subscribers).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=0e9EFh4nBJQ"}
+ ],
+ "background": [
+  {"date":"2026","detail":"Kannada daily vlogger based in Bengaluru, Karnataka; about 1.3M Instagram followers and 1.4M YouTube subscribers per an analytics listing.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/samsameer_insta/instagram"},
+  {"date":"-","detail":"YouTube channel description names Divo, a South India digital media company, as the channel's digital partner.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/samsameer_insta/instagram"}
+ ],
+ "family": [
+  {"date":"2026-09-09","detail":"Posted engagement videos and Instagram posts (engagement event in September 2026); partner not named in the material reviewed. Parents and siblings appear in vlogs.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Hae4VtWEmiE"}
+ ],
+ "vehicles": [
+  {"date":"2026-11-09","detail":"Video on surprising his parents with a new car delivery; earlier videos show a new car (2026-03) and new bike (2025-12).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=7GQMXgTk4OU"}
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Samsameer_insta (@Samsameerinsta76), about 1.4M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@samsameerinsta76"}
+ ],
+ "not_found": ["No press articles on brand deals, awards or controversies found in 3 searches; results were about other creators (e.g. Sameer MD, a different person, was excluded).","Qoruz brand collaborations section is locked."],
+ "searches_run": 3
+}

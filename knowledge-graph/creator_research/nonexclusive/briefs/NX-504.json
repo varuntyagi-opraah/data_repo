@@ -1,0 +1,29 @@
+{
+ "id": "NX-504",
+ "name": "KAVYA",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "ikavvyaa",
+  "followers": 102595,
+  "bio": "God’s favorite child ✨\nLifestyle | Beauty | Fitness \nFounder: @nyaavibykavya \n📍Delhi \nManaged by @flutch.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ikavvyaa",
+  "instagram_followers": 100000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-512",
+   "name": "Kavya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

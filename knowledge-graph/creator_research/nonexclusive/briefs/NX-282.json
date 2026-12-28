@@ -1,0 +1,44 @@
+{
+ "id": "NX-282",
+ "name": "Santosh",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "acharay_santosh",
+  "followers": 55410,
+  "bio": "Artist 🎬|| interviews ❣️\n📩DM FOR PROMOTIONS \nIf you believe in yourself anything is possible💪\nರಾಧಾ ಕೃಷ್ಣ 🪈📿"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-31",
+    "text": "Good opportunity & Make Your PUC Admission More Affordable! Harsha Institutions, with a proud legacy of 24 years, presents the Harsha Pre-Un",
+    "url": "https://www.instagram.com/p/DfJo9O9Sjjj/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-19",
+    "text": "ನಮ್ಮ ಹೆಮ್ಮೆ, ನಮ್ಮ ಕರ್ನಾಟಕ ಪೊಲೀಸ್ 💛❤️👮‍♂️ . . . . . #karnatakapolice #respect #mysorepalace #policeofficers #karnataka",
+    "url": "https://www.instagram.com/p/DeqwO4Eyh00/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/acharay_santosh/",
+  "instagram_followers": 37000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-510",
+   "name": "Santosh",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

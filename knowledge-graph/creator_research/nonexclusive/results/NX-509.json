@@ -1,0 +1,15 @@
+{
+ "id": "NX-509", "name": "CHAHIMA", "reported_minor": false,
+ "identity_note": "Anchored on the roster Instagram @chhahima___ (Delhi). Search results returned only other Delhi flight-attendant creators (namesake profiles with different names), which were excluded.",
+ "summary": "Chahima is a Delhi-based beauty creator on Instagram (@chhahima___, about 168-181K followers). Her bio describes her as a flight attendant and beauty creator, and it links to a YouTube channel that the roster does not list. No press coverage, brand-deal reporting, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Her Instagram bio describes her as a flight attendant and beauty creator based in Delhi, India.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/chhahima___/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @chhahima___, about 168K followers (181K on roster). The bio points to a YouTube channel, which was not identified.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/chhahima___/"}
+ ],
+ "not_found": ["One search ('chhahima' flight attendant beauty creator Delhi) returned only unrelated creators (Priyanka Thakur, Pooja Sapam, a podcast guest named Shima), so it was stopped early.", "The YouTube channel linked from her bio could not be identified, and the airline employer was not found.", "No press, awards, brand deals or controversies found."],
+ "searches_run": 1
+}

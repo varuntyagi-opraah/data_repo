@@ -1,0 +1,26 @@
+{
+ "id": "104",
+ "name": "Codvyn",
+ "team": "CAP",
+ "city_on_roster": "Nagpur",
+ "instagram": {
+  "handle": "codvyn",
+  "followers": 262444,
+  "bio": "I talk about coding , tech , AI and more..\n✉️business.codvyn@gmail.com\n🧳@opraah.in"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@codvyn",
+  "title": "codvyn",
+  "subscribers": 389,
+  "description": "Daily videos on coding , tech , AI and more \n\nInstagram : instagram.com/codvyn\nwebsite : codvyn.in\n\n30 day web-dev challenge : codvyn.in/course "
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-23",
+    "text": "NVIDIA and Nebius are running the Global AI Hackathon with $50,000+ in prizes and it closes 30 October. It’s fully online and open to everyo",
+    "url": "https://www.instagram.com/p/De1lx41K7vg/"
+   }
+  ]
+ }
+}

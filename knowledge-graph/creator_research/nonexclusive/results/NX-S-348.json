@@ -1,0 +1,34 @@
+{
+ "id": "NX-S-348", "name": "Amala Paul", "reported_minor": false,
+ "identity_note": "Roster has only a 5.6M Instagram follower count and no handle. Identified as the Kerala-born South Indian film actress Amala Paul, matching the roster city (Kerala) and the scale of following. Wikipedia links the Instagram handle amalapaul, but only one source (Wikipedia), so recorded as an unconfirmed candidate.",
+ "summary": "Amala Paul (born 1991, Kerala) is a South Indian film actress working mainly in Tamil, Malayalam and Telugu cinema. She debuted in 2009, broke through with Mynaa (2010), and has won a Tamil Nadu State Film Award, a Filmfare Critics Award (Malayalam), two SIIMA awards and a Vijay Award. She runs a production house that made Cadaver (2022) and in 2026 was reported as brand ambassador and equity partner for baby-care platform BabyAmore. Reported controversies include a 2018 car registration case (closed) and criticism over Aadai-related publicity.",
+ "achievements": [
+  {"date":"2010","detail":"Won Tamil Nadu State Film Award for Best Actress for Mynaa.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"},
+  {"date":"2015","detail":"Won Filmfare Critics Award for Best Actress (Malayalam) for Mili and a Vijay Award for Velaiilla Pattadhari; also two SIIMA Best Actress (Malayalam) awards.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"},
+  {"date":"2024","detail":"Appeared in The Goat Life (listed among her successful films).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"}
+ ],
+ "background": [
+  {"date":"1991","detail":"Born 1991 in Kerala (Aluva/Ernakulam, sources differ); studied BA English at St. Teresa's College, Kochi; film debut Neelathamara (2009).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"},
+  {"date":"2022","detail":"Founded a production house which produced the thriller Cadaver.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"}
+ ],
+ "family": [
+  {"date":"2014","detail":"Married director A. L. Vijay in 2014; divorced 2017.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"},
+  {"date":"2023","detail":"Married entrepreneur Jagat Desai in 2023; the couple have a child born 2024.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"}
+ ],
+ "vehicles": [
+  {"date":"2018-01","detail":"Was arrested over a luxury car registered in Puducherry allegedly with fake documents (see controversies).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"}
+ ],
+ "brand_press": [
+  {"date":"2026-09-05","detail":"Brand ambassador and equity partner (with husband Jagat Desai) of baby-care platform BabyAmore; plays a mother in a campaign shot in Mumbai.","confidence":"Likely","checked":"article read","url":"https://www.devdiscourse.com/article/business/3973034-amala-paul-embraces-role-as-brand-ambassador-for-babyamore-in-mumbai-ad-campaign"}
+ ],
+ "controversies": [
+  {"date":"2018-01","detail":"Arrested in a tax evasion matter after a Crime Branch probe alleged she registered a luxury car in Puducherry using fake documents; she was released and the case was reportedly closed in 2019 citing jurisdiction.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"},
+  {"date":"2019","detail":"Said a production company dropped her from the film VSP33 after the Aadai teaser showed a nude shot; the makers' side not checked.","confidence":"Unverified","checked":"search summary","url":"https://varnam.my/news/2019/10347/amala-paul-bashes-the-makers-of-vsp-33"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram amalapaul, candidate, not confirmed by the roster; linked from Wikipedia only (one signal).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Amala_Paul"}
+ ],
+ "not_found": ["Other brand endorsements not found in two searches.","Bollywoodshaadis personal-dispute article was not opened, so harassment-case claims are left out.","No other official accounts checked."],
+ "searches_run": 1
+}

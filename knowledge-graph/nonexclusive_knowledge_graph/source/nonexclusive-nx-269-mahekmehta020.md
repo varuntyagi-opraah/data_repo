@@ -1,0 +1,229 @@
+---
+creator_id: "NX-269"
+creator_name: "Mahek Mehta"
+instagram_handle: "@mahekmehta020"
+profile_url: "https://www.instagram.com/mahekmehta020"
+location_city: "Mumbai"
+location_confidence: "Likely"
+roster_instagram_followers_exact: "31000"
+live_instagram_followers_rounded: "38K"
+roster_ig_er_percent: ""
+public_contact_bio_only: ""
+content_category: "Likely - from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=1, C=29, total=30, feed POST/REEL only"
+youtube_handle: ""
+youtube_audit: "NOT APPLICABLE"
+youtube_last_30_A: "NOT APPLICABLE"
+youtube_last_30_B: "NOT APPLICABLE"
+youtube_last_30_C: "NOT APPLICABLE"
+exclusive_duplicate: "No - handle not in Exclusive roster"
+roster_type: "Agency talent"
+---
+
+# Creator NX-269 - Mahek Mehta (@mahekmehta020)
+
+## Fact Sheet
+
+- **Name:** Mahek Mehta
+- **Instagram:** https://www.instagram.com/mahekmehta020
+- **Live profile followers:** about 38K - Verified, live profile
+- **Roster exact followers:** 31000 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Mumbai - Confidence: Likely, see Location section.
+- **Public contact (bio only):** (blank) - Roster Email field is blank. No roster email claimed.
+- **Bio (public):** Bio paraphrase: presents herself as a fast-talking, loud Gujarati creator and invites DMs for collabs.
+- **Content focus:** Gujarati (Gujju) comedy POV skits, family / festival humour, and couple / friendship skits
+- **Deduplication check:** Overlap field for this creator is false. Marked as No - handle not in Exclusive roster, per assignment. Not assumed from a separate Exclusive file search in this session.
+- **YouTube:** See YouTube section below. Roster lists no YouTube channel. Audit NOT APPLICABLE per roster rule.
+
+## Performance
+
+- **IG ER (roster):** (blank) - Likely, roster field is blank, not recomputed from live data.
+- **Last 30 avg likes (available):** 10677.0 - Verified, own feed posts where like count was returned. Like counts were returned for 30 of 30 posts; others had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 34.6 - Verified, own feed posts
+- **Last 30 engagement proxy:** 34.55% - Likely, (avg available likes + avg comments) / roster followers 31000. Proxy only, not platform-reported ER.
+- **Avg IG views:** Not provided in roster. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-10-31 to 2026-11-30
+- **Reel vs Post ratio (Last 30 feed):** 30 Reels : 0 Posts
+- **YouTube (roster):** Subs blank if listed, else blank. See YouTube section for verification status.
+
+### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-11-10 - 110000 likes, 240 comments - https://www.instagram.com/reel/Dfj8QjoIt8p/ - The video captures a joyful indoor family gathering for Gujarati New Year ('Saal Mubarak'), as indicated by the on-screen text 'Po…
+- 2026-11-27 - 51000 likes, 170 comments - https://www.instagram.com/reel/DgP-OspoJk8/ - This is a POV comedy skit titled 'gujju mom & boyfriend'. A young woman plays an over-the-top Gujarati mother who warmly welcomes …
+- 2026-11-09 - 26000 likes, 100 comments - https://www.instagram.com/reel/DfhsrHLolxt/ - The video, captioned 'Pov: gujjus on diwali,' shows a young woman in a dark teal embroidered dress performing the traditional Indi…
+
+## Location - City Only
+
+- **location_city:** Mumbai
+- **How decided:** Roster Mumbai, bio location not used as Verified. Likely from roster. IG display is as listed in live profile.
+- **Roster location:** Mumbai (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Likely, not Verified, because it rests on roster / bio, not on a live profile city field.
+
+## Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 1. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, family gift unboxing, generic beauty / fashion / comedy content are C. Count: 29
+
+### A-posts
+
+No A-posts in Last 30. No direct view_posts check found #ad / paid partnership / sponsored / discount / promo / use-code language in any candidate.
+
+### B-posts in Last 30
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-02 | https://www.instagram.com/reel/DfPrmgeIM9i/ | Ocean Fruit Water | B | Sisters Diwali skit with Ocean Fruit Water ordered via Zepto, bottle shown, electrolytes/flavours described and tasted; brand is a… |
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-30 | https://www.instagram.com/reel/DgXcj4Fo58y/ | No single-brand demo | C | The video opens with a young woman walking outdoors on a sidewalk next to yellow construction barriers, with text overlay 'Pov: ex… |
+| 2026-11-29 | https://www.instagram.com/reel/DgVGHP8I0U7/ | No single-brand demo | C | The video is a short outdoor skit set on a sunny street next to a parked white Maruti Suzuki (license plate MH01FM1581) with trees… |
+| 2026-11-28 | https://www.instagram.com/reel/DgSd7h9oXk7/ | No single-brand demo | C | The video shows a young woman and man standing on a sidewalk next to a black scooter during golden-hour daylight, with yellow cons… |
+| 2026-11-27 | https://www.instagram.com/reel/DgP-OspoJk8/ | No single-brand demo | C | This is a POV comedy skit titled 'gujju mom & boyfriend'. A young woman plays an over-the-top Gujarati mother who warmly welcomes … |
+| 2026-11-26 | https://www.instagram.com/reel/DgNWL3XotCf/ | No single-brand demo | C | The video is a short outdoor skit set in a residential apartment complex courtyard. On-screen text reads 'Pov : Gta VI & gujju gf'… |
+| 2026-11-24 | https://www.instagram.com/reel/DgIUyqJoYb7/ | No single-brand demo | C | A young woman with long dark hair, wearing a black top, films herself selfie-style inside a warmly lit restaurant with wooden pane… |
+| 2026-11-23 | https://www.instagram.com/reel/DgFvWBWowOy/ | No single-brand demo | C | A young man and woman stand on a paved sidewalk next to a multi-lane road lined with palm trees during daylight. On-screen text re… |
+| 2026-11-22 | https://www.instagram.com/reel/DgDB-b9I1RL/ | No single-brand demo | C | A young man and woman stand in an outdoor residential courtyard in front of a multi-story apartment building with barred balconies… |
+| 2026-11-21 | https://www.instagram.com/reel/DgAgGZyosUB/ | No single-brand demo | C | The video is a short outdoor skit set in a residential apartment complex during evening hours, with scooters parked in the backgro… |
+| 2026-11-20 | https://www.instagram.com/reel/Df943DTIMKj/ | No single-brand demo | C | In a brightly lit living room, an older woman in a pink embroidered salwar suit sits on a yellow-patterned sofa. A younger woman i… |
+| 2026-11-19 | https://www.instagram.com/reel/Df7Znc9IkL8/ | No single-brand demo | C | The video is a short comedic skit labeled 'Pov: Gen Z gujju nani' featuring a young woman and an older woman, presumably her grand… |
+| 2026-11-18 | https://www.instagram.com/reel/Df4rX_4oaho/ | No single-brand demo | C | The video is a short comedic skit set outdoors at a casual cafe, centered on a young couple. The on-screen caption 'When she alway… |
+| 2026-11-17 | https://www.instagram.com/reel/Df2JCgzxb9L/ | No single-brand demo | C | The video opens with text 'Pov- when he doesn't understand, why u are irritated'. A young woman enters a bedroom looking annoyed, … |
+| 2026-11-16 | https://www.instagram.com/reel/DfzpdoTx62J/ | No single-brand demo | C | The video is an outdoor street-level skit set in a residential complex with parked scooters and apartment buildings in the backgro… |
+| 2026-11-15 | https://www.instagram.com/reel/DfxEyc4RTlF/ | No single-brand demo | C | A young man and woman sit across from each other at a light-wood table in what appears to be a fast-food restaurant (green booth, … |
+| 2026-11-14 | https://www.instagram.com/reel/Dfufh5KosPd/ | No single-brand demo | C | A young man and woman sit at a table in what appears to be a Subway restaurant, identifiable by the green booth seating and vegeta… |
+| 2026-11-13 | https://www.instagram.com/reel/Dfr3UgAIkV7/ | No single-brand demo | C | This is a short comedic skit labeled 'Pov: gujju mom & white colour' set in a modern Indian home. A young woman with henna on her … |
+| 2026-11-12 | https://www.instagram.com/reel/DfpXbqeITDf/ | No single-brand demo | C | A young woman presents a 'POV: how she appears in my dreams' transformation video. It opens indoors during daylight, where she wea… |
+| 2026-11-11 | https://www.instagram.com/reel/Dfm4ziTozU8/ | No single-brand demo | C | The video is a short social media skit labeled 'Pov: gujju besties in diwali'. It opens with a young woman in a black top and jean… |
+| 2026-11-11 | https://www.instagram.com/reel/Dfmesryos53/ | No single-brand demo | C | The video is a POV-style family skit set in a modern Indian living room, captioned 'Pov- Ghar na mota' (Point of view - the elders… |
+| 2026-11-10 | https://www.instagram.com/reel/Dfj8QjoIt8p/ | No single-brand demo | C | The video captures a joyful indoor family gathering for Gujarati New Year ('Saal Mubarak'), as indicated by the on-screen text 'Po… |
+| 2026-11-09 | https://www.instagram.com/reel/DfhsrHLolxt/ | No single-brand demo | C | The video, captioned 'Pov: gujjus on diwali,' shows a young woman in a dark teal embroidered dress performing the traditional Indi… |
+| 2026-11-07 | https://www.instagram.com/reel/Dfcd7ivxBLz/ | No single-brand demo | C | The video is a handheld, selfie-style nighttime vlog filmed outdoors under an overpass and along a city street. Two young women ar… |
+| 2026-11-06 | https://www.instagram.com/reel/DfZ9Tb9RiLs/ | No single-brand demo | C | The video is a short, lighthearted POV comedy set during Diwali in a decorated Indian home. A young woman in a blue embroidered tr… |
+| 2026-11-05 | https://www.instagram.com/reel/DfXVKINo0wY/ | No single-brand demo | C | The video is a short, lighthearted social media skit labeled 'Pov: that one dominating couple.' It features a young man in a brigh… |
+| 2026-11-04 | https://www.instagram.com/reel/DfUupOkoDDM/ | No single-brand demo | C | This is a short comedic skit labeled 'Pov: diwali & gujju chokri' set in a modern Indian home decorated for Diwali with lights, to… |
+| 2026-11-03 | https://www.instagram.com/reel/DfSIMLMoTIQ/ | No single-brand demo | C | The video is a short, static-shot comedy skit set in a living room with floral wallpaper. On-screen text reads 'Pov : misunderstan… |
+| 2026-11-02 | https://www.instagram.com/reel/DfPrmgeIM9i/ | Ocean Fruit Water | B | The video is a short Hindi-language comedy skit featuring two young women playing sisters at home during Diwali preparations. The … |
+| 2026-11-01 | https://www.instagram.com/reel/DfM_Kx4xjUP/ | No single-brand demo | C | This is a short comedic skit labeled 'Pov : that one desi gujju barber.' A young man dressed as a barber in an olive green shirt, … |
+| 2026-10-31 | https://www.instagram.com/reel/DfKboD_xgxn/ | No single-brand demo | C | A young man in a red-and-black racing jacket sits on a bright blue scooter on a residential street while a young woman in a black … |
+
+## Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field):** oceanbeverages, palmehta_08
+- **Other external creator collabs in Last 30:** See coauthor list above. No brand collab post is claimed from outside Last 30.
+- Brand coauthors, where present (e.g. a brand handle in the coauthor field), are listed above as coauthors and are also reflected in the A/B classification, not treated as creator collabs alone.
+
+## Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 1 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** NOT APPLICABLE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+## YouTube - Full Rule Applied
+
+- **youtube_handle:** (blank - roster lists no channel)
+- **youtube_audit:** NOT APPLICABLE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: blank (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** NOT APPLICABLE - do NOT read as 0
+- **youtube_last_30_B:** NOT APPLICABLE
+- **youtube_last_30_C:** NOT APPLICABLE
+- **youtube_historical_paid_list:** NOT APPLICABLE - no verified paid list, no YT paid deal claimed
+
+### Why YT is NOT APPLICABLE
+
+- Roster lists no YouTube channel. Audit NOT APPLICABLE per roster rule. No YouTube counts claimed.
+- Full YT Last 30 audit requires scraping 30/30 verified channel video descriptions (Long + Shorts separately, title + description + pinned comment + spoken segment). That scrape was NOT completed in this batch. Per the rule, YT audit is therefore marked NOT APPLICABLE (roster lists no channel), and NO YT A = 0 claim is made.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16.
+
+### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field, live Instagram profile bio / website fields.
+- **What was searched:** No YouTube search-result URL is listed as proof of live exact counts because search did not return verified exact live numbers.
+- **What would be needed to resolve:** YouTube Data API call on a verified channel ID to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video - only if a roster / verified channel is confirmed.
+
+### YouTube Last 30 table
+
+No table - NOT APPLICABLE. No verified channel videos audited, no YT A/B/C counts claimed.
+
+## Triples (22+)
+
+- (Mahek Mehta, has Instagram handle, @mahekmehta020) - Verified - live profile https://www.instagram.com/mahekmehta020
+- (Mahek Mehta, has roster Instagram followers, 31000) - Likely - roster exact count as of 2026-11-16, live profile shows about 38K
+- (Mahek Mehta, has live Instagram followers, about 38K) - Verified - live profile https://www.instagram.com/mahekmehta020
+- (Mahek Mehta, has public contact, blank in roster) - Likely - roster Email field is blank; no roster email claimed
+- (Mahek Mehta, is based in city, Mumbai) - Likely - see Location section
+- (Mahek Mehta, creates content about, Gujarati (Gujju) comedy POV skits, family / festival humour, and couple / friendship skits) - Likely - content audit of Last 30 feed posts
+- (Mahek Mehta, has Last 30 feed Reel count, 30) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Mahek Mehta, has Last 30 feed Post count, 0) - Verified - own feed posts
+- (Mahek Mehta, has Last 30 average available likes, 10677.0) - Verified - own feed posts where like count was returned, partial
+- (Mahek Mehta, has Last 30 average comments, 34.6) - Verified - own feed posts
+- (Mahek Mehta, has roster IG engagement rate, blank) - Likely - roster IG ER (%) field is blank, not recomputed
+- (Mahek Mehta, has Last 30 engagement proxy, 34.55%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Mahek Mehta, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for candidates, see A-posts above
+- (Mahek Mehta, has Likely undisclosed single-brand demos in Last 30 Instagram, 1) - Likely - content audit, B-posts above
+- (Mahek Mehta, has Not-sponsored posts in Last 30 Instagram, 29) - Likely - content audit, C = no single-brand demo
+- (Mahek Mehta, is in Non-Exclusive roster, yes) - Likely - roster row for @mahekmehta020
+- (Mahek Mehta, is in Exclusive roster, no) - Likely - overlap field for this creator is false; handle not in Exclusive roster per assignment
+- (Mahek Mehta, has roster Type, Agency talent) - Likely - roster Type field
+- (Mahek Mehta, has coauthors in Last 30, oceanbeverages, palmehta_08) - Likely - own-post coauthor field
+- (Mahek Mehta, has brand-safety disclosure gap, yes - B-posts present, confirm in writing) - Likely - Brand Safety section matches Last 30 B-posts
+- (Mahek Mehta, HAS_YOUTUBE, NOT_APPLICABLE) - Likely - roster lists no YouTube channel, audit NOT APPLICABLE
+- (Mahek Mehta, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - NOT APPLICABLE, no YT paid deal claimed
+- (Mahek Mehta, has posting cadence, 30 feed posts, 2026-10-31 to 2026-11-30) - Verified - own feed post dates
+- (Mahek Mehta, has top Last 30 post, https://www.instagram.com/reel/Dfj8QjoIt8p/) - Verified - own post with highest likes in Last 30
+- (Mahek Mehta, is managed by agency, Flip a Coin Media) - Likely - roster Agency field
+- (Mahek Mehta, has roster Creator Category, Comedy) - Likely - roster Creator Category field
+
+## Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-269",
+  "creator_name": "Mahek Mehta",
+  "instagram_handle": "@mahekmehta020",
+  "profile_url": "https://www.instagram.com/mahekmehta020",
+  "location_city": "Mumbai",
+  "roster_instagram_followers_exact": 31000,
+  "roster_ig_er_percent": "",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 1,
+  "instagram_last_30_C": 29,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "",
+  "youtube_audit": "NOT APPLICABLE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "NOT APPLICABLE",
+  "youtube_last_30_B": "NOT APPLICABLE",
+  "youtube_last_30_C": "NOT APPLICABLE",
+  "youtube_historical_paid_list": []
+}
+```
+
+## Brand Safety
+
+- 1 B-post(s) in Last 30 - disclosure gap to confirm. Brand Safety matches Last 30: A=0, B=1.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate.
+- YouTube Brand Safety: NOT APPLICABLE - no verified channel audit, no YT disclosure gap claimed.
+
+## Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/mahekmehta020
+- Roster exact followers / IG ER / YouTube: non-exclusive-roster file dated 2026-11-16, row for @mahekmehta020 (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: see A/B-post URLs above
+- YouTube: Roster lists no channel. No YouTube search-result URL is listed as proof of live exact counts because search did not return verified exact live numbers.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.

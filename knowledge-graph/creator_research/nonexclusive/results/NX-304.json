@@ -1,0 +1,27 @@
+{
+ "id": "NX-304",
+ "name": "Ayaan",
+ "reported_minor": false,
+ "identity_note": "Instagram account @being_ayaann, named Ayaan, matches the roster handle and bio. The Linktree page 'ayaaneiy' does not name this handle and was not used. News results about 'Ayaan' refer to children of actors (Allu Arjun, Arjun Bijlani) and are namesakes.",
+ "summary": "Ayaan (@being_ayaann) is a Mumbai-based comedy creator with about 48K Instagram followers and over 900 posts, who also posts football and cricket content. His bio links a rant-video page @ayaaanbhaiiiiii, a fitness page @ayaanbhai.fit and a YouTube channel he says has over 140K subscribers. The digest has no press coverage of him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes comedy content plus football and cricket, and says his YouTube channel has 140K+ subscribers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/being_ayaann/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @being_ayaann with about 48K followers and 912 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/being_ayaann/"},
+  {"date": "-", "detail": "His bio lists a separate rant-video account @ayaaanbhaiiiiii and a fitness page @ayaanbhai.fit.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/being_ayaann/"}
+ ],
+ "not_found": [
+  "The YouTube channel referred to in his bio was not identified in the digest.",
+  "Linktree 'ayaaneiy' and Instagram @____being_ayaan could not be tied to him and were not recorded.",
+  "No press, awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,63 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "2023-11",
+   "detail": "Participated in the first season of 'Temptation Island India' on JioCinema/Hotstar.",
+   "confidence": "Verified",
+   "checked": "creator's own account/post; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/urvishetty/"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Serves as an ambassador for Isopure India.",
+   "confidence": "Verified",
+   "checked": "creator's own account/post; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/urvishetty/"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-11-03",
+   "detail": "The first season of 'Temptation Island India' began airing.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.reddit.com/user/urvishetty/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @urvishetty has approximately 360,472 followers.",
+   "confidence": "Verified",
+   "checked": "creator's own account/post; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/urvishetty/"
+  },
+  {
+   "date": "-",
+   "detail": "Managed by the talent agency Talking Talent Reps.",
+   "confidence": "Verified",
+   "checked": "creator's own account/post; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/urvishetty/"
+  }
+ ],
+ "not_found": [
+  "City of residence",
+  "YouTube channel details",
+  "Full birth date or age",
+  "Net worth or income",
+  "Family details",
+  "Vehicle details"
+ ],
+ "reported_minor": false,
+ "id": "NX-047",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

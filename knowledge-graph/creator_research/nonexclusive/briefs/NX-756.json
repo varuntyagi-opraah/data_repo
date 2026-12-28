@@ -1,0 +1,42 @@
+{
+ "id": "NX-756",
+ "name": "Vaarish",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "ivaarishsadh",
+  "followers": 125862,
+  "bio": "Just doing what i love to\n📮: workwithvaarish@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-09-11",
+    "text": "Mumma bolti hai 8 bje tak ghar ajaya karo.!! . . . . . #mummasboy #married #relatable #sarcasm #shopping",
+    "url": "https://www.instagram.com/p/DdKQAOdzr9E/"
+   },
+   {
+    "date": "2026-08-20",
+    "text": "🎀✨This Raksha Bandhan, make every moment unforgettable with gifts that express your love and appreciation. 🛍️Find the perfect Rakhi from Ecr",
+    "url": "https://www.instagram.com/p/DcQ2oF1SJVr/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ivaarishsadh/",
+  "instagram_followers": 123000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-111",
+   "name": "Vaaris",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

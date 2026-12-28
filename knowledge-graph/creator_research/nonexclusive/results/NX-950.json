@@ -1,0 +1,25 @@
+{
+ "id": "NX-950",
+ "name": "Megha",
+ "reported_minor": false,
+ "identity_note": "Instagram account @_megha_ponnamma matches the roster handle and bio. Other results (an ABP News author and a Kerala news story) concern namesakes and were not used. Possible duplicate roster row NX-S-322 'Megha' is only a weak same-name match and was not merged.",
+ "summary": "Megha (@_megha_ponnamma) is a Bangalore-based Instagram creator from Mysore with about 49K followers and 126 posts. Her bio invites paid collaborations. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio lists Mysore and Bangalore and invites DMs for paid collaborations.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_megha_ponnamma/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @_megha_ponnamma with about 49K followers and 126 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_megha_ponnamma/"}
+ ],
+ "not_found": [
+  "News results about people named Megha (an ABP News author, a Kerala IB officer) are namesakes and were not used.",
+  "No press, awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

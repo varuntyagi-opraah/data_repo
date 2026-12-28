@@ -1,0 +1,28 @@
+{
+ "id": "NX-065", "name": "Saumya Kamble", "reported_minor": false,
+ "identity_note": "Roster Instagram saumyakamble_official has bio 'India's Best Dancer 2 Winner'; press (She The People, India TV, Outlook, Wikipedia) names Saumya Kamble of Pune as the winner of that season, matching the bio. A birth year of 2005 is reported (age about 21 now), so the minor rule does not apply; she was 16 at the 2022 win, so no family or school details are recorded.",
+ "summary": "Saumya Kamble is a dancer and choreographer from Pune who won India's Best Dancer Season 2 (finale 9 January 2022), taking the trophy, a car and a Rs 15 lakh prize. Judges nicknamed her 'Choti Helen' during the show. Since then she has been a finalist on Dance Icon (2022), a guest on Super Moms, and a choreographer on India's Best Dancer seasons 3 and 4. No brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2022-01-09","detail":"Won India's Best Dancer Season 2, with a trophy, a car and Rs 15 lakh cash prize; Gourav Sarwan was runner-up.","confidence":"Likely","checked":"article read","url":"https://www.shethepeople.tv/news/saumya-kamble-winner-indias-best-dancer-season-2"},
+  {"date":"2022","detail":"Finalist on Dance Icon.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Saumya_Kamble"}
+ ],
+ "background": [
+  {"date":"2005","detail":"Reported birth year 2005; from Pune; freestyle dancer with a belly dance strength, mentored by choreographer Vartika Jha on the show.","confidence":"Likely","checked":"article read","url":"https://www.shethepeople.tv/news/saumya-kamble-winner-indias-best-dancer-season-2"},
+  {"date":"2021-2022","detail":"Singer Asha Bhosle called her 'Choti Helen' on the show; Nora Fatehi later gave her a belly dance coin belt.","confidence":"Likely","checked":"article read","url":"https://www.shethepeople.tv/news/saumya-kamble-winner-indias-best-dancer-season-2"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date":"2022-01","detail":"A car was part of the India's Best Dancer 2 prize (model not recorded).","confidence":"Likely","checked":"article read","url":"https://www.shethepeople.tv/news/saumya-kamble-winner-indias-best-dancer-season-2"}
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2022","detail":"Guest performer on Super Moms Season 3.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Saumya_Kamble"},
+  {"date":"2024-08","detail":"Choreographer on India's Best Dancer 3 and 4; also captain of a team in Champions Ke Tashan Season 1 (Wikipedia, with citation flags).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Saumya_Kamble"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram saumyakamble_official (roster-confirmed); no other accounts found.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/saumyakamble_official/"}
+ ],
+ "not_found": ["No press-reported brand deals or endorsements found.","No controversies found.","Other official accounts (YouTube, Facebook, X) not found in sources opened."],
+ "searches_run": 1
+}

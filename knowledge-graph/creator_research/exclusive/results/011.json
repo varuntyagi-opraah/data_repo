@@ -1,0 +1,14 @@
+{
+ "id": "011", "name": "Sonal Raghuvanshi", "reported_minor": false,
+ "identity_note": "Sources are the creator's own YouTube channel and Instagram handle from the brief. No third-party page naming her was found.",
+ "summary": "Sonal Raghuvanshi is a comedy creator who posts relatable middle-class family skits. Her YouTube channel @raghuvanshi_sonal has about 1.89M subscribers and her Instagram thesonalraghuvanshi about 48K followers. Her bio gives Varanasi and Lucknow as locations. No press coverage, brand deals, awards or controversies were found in searches.",
+ "achievements": [{"date":"-","detail":"YouTube channel listed with about 1.89M subscribers (figure from brief).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@raghuvanshi_sonal"}],
+ "background": [{"date":"-","detail":"Instagram bio describes content as comedy and names Varanasi and Lucknow as locations.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/thesonalraghuvanshi/"}],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Sonal Raghuvanshi', about 1.89M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@raghuvanshi_sonal"},
+  {"date":"-","detail":"Instagram thesonalraghuvanshi, about 48K followers; bio says managed by opraah.in.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/thesonalraghuvanshi/"}
+ ],
+ "not_found": ["Three searches (name, name with Aruj Raghuvanshi, handle with brand/award) returned no page about her; results were other people (Sonal Holland, Raja Raghuvanshi case, Saloni Gaur) and were ignored.","Skit titles mentioning a 'scam', weddings or awards are scripted comedy, not real events.","Hashtag #aruj appears on her skits and a Banaras creator Aruj Raghuvanshi exists, but no source links them, so no relationship is recorded.","YouTube About page fetch failed (header overflow)."],
+ "searches_run": 3
+}

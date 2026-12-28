@@ -1,0 +1,12 @@
+{
+ "id": "NX-S-044", "name": "Bhavani reddy", "reported_minor": false,
+ "identity_note": "The roster row has no handle or channel, only the name and about 152K followers. Instagram @bhanu_ramireddy (display name 'Bhavani Reddy', about 151K followers) matches on name and audience size only, so it is recorded as an unconfirmed candidate and no other facts are attributed.",
+ "summary": "The roster lists Bhavani reddy with about 152K followers and no handle. A possible match is Instagram @bhanu_ramireddy ('Bhavani Reddy', about 151K followers), whose bio lists films, fashion, food and 'fantasies', representation by @the.limelight.media, and a second account @muddhugummaaa. That account is not confirmed by the roster.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Candidate Instagram @bhanu_ramireddy ('Bhavani Reddy', about 151K followers, bio lists films, fashion, food and representation by @the.limelight.media), not confirmed by the roster.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/bhanu_ramireddy/"}
+ ],
+ "not_found": ["The match rests on name and follower size only, so no further facts were attributed.", "An Instagram reel titled 'Bhavani Reddy' promoting the Creators Conclave Summit 2026 could not be tied to this creator.", "No news, awards, brand press or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

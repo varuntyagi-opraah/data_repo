@@ -1,0 +1,78 @@
+{
+  "id": "NX-074",
+  "name": "Abhishek Kumar",
+  "reported_minor": false,
+  "identity_note": "Indian Express's 2024 profile embeds @aebyborntoshine and identifies the Udaariyaan/Bigg Boss 17 actor. Other people named Abhishek Kumar are excluded.",
+  "summary": "Abhishek Kumar is the television actor associated with Udaariyaan and the runner-up of Bigg Boss 17. His roster handle is confirmed in Indian Express coverage. Review reported on-show violence and disputed allegations before pitching. Named paid brand work was not verified in this pass.",
+  "achievements": [
+    {
+      "date": "2024-02-02",
+      "detail": "Indian Express identifies him as the runner-up of Bigg Boss 17.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://indianexpress.com/article/entertainment/television/abhishek-kumar-confirms-that-isha-malviyas-mom-was-against-their-relationship-she-was-right-9141226/",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2026-08-06",
+      "detail": "Cached creator post calls this his first award; a search-indexed copy specifies Best Actor, but award organiser remains unconfirmed.",
+      "confidence": "Verified",
+      "checked": "previously collected own-post caption; current original fetch unavailable",
+      "url": "https://www.instagram.com/p/DbsnkVUN_8y/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "background": [
+    {
+      "date": "-",
+      "detail": "Indian Express identifies the Udaariyaan/Bigg Boss actor and embeds posts from roster handle @aebyborntoshine; he described beginning his acting pursuit in Mumbai in 2018.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://indianexpress.com/article/entertainment/television/abhishek-kumar-reveals-how-a-casting-couch-incident-left-him-feeling-suicidal-i-met-a-gay-person-he-tried-to-do-something-inappropriate-with-me-9367292/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [
+    {
+      "date": "2024-01-11",
+      "detail": "Indian Express reports he slapped co-contestant Samarth Jurel during Bigg Boss 17 and was subsequently brought back into the game; his family described it as a response to provocation.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-17-contestant-abhishek-kumars-mother-slams-isha-malviya-9105280/",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2024-01-17",
+      "detail": "Samarth Jurel supported Isha Malviya's allegation that Abhishek had slapped her at a New Year event; this is an allegation, not an adjudicated finding.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://indianexpress.com/article/entertainment/television/every-allegation-isha-malviya-made-against-abhishek-kumar-is-true-i-have-seen-their-chats-samarth-jurel-9112236/lite/",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2024-02-02",
+      "detail": "In his Indian Express interview, Abhishek denied the alleged New Year slap. No judicial outcome for that allegation was established in this pass.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://indianexpress.com/article/entertainment/television/abhishek-kumar-confirms-that-isha-malviyas-mom-was-against-their-relationship-she-was-right-9141226/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered handle identity, brand campaigns, awards and controversies.",
+    "Samsung ambassador claim appeared only in a booking directory; no original disclosure/official campaign was located, so it is not recorded as paid work.",
+    "Two different YouTube channel IDs used similar Aeby names; neither was added without a direct creator cross-link.",
+    "Original Instagram award post was inaccessible and was not retried by another route.",
+    "Previous unsupported IMDb namesake lead is preserved in the archive, not carried forward as a creator achievement."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 6
+}

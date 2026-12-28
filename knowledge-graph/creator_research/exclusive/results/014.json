@@ -1,0 +1,19 @@
+{
+ "id": "014", "name": "Lovepreet Kaur", "reported_minor": false,
+ "identity_note": "Sources are the creator's own Instagram bio (kauroplivee, managed by opraah.in) and YouTube channel KAUR OP LIVE (@kauroplive). Searches found no page naming her; Khushveen 'RebeL' Kaur (Godlike) is a different BGMI creator and was excluded. Age not found; nothing suggests under 18 (playing since 2018).",
+ "summary": "Lovepreet Kaur streams BGMI as KAUR OP LIVE on YouTube (about 497,000 subscribers) and Instagram kauroplivee (about 211,000 followers). Her bio and channel describe her as a BGMI official partner and from Punjab, and she calls herself India's No.1 girl gamer (self-description). She received the YouTube Silver Play Button in September 2023. No press coverage, third-party brand deals or controversies were found.",
+ "achievements": [{"date":"2023-09-21","detail":"Posted about receiving the YouTube Silver Play Button (100k subscribers) and unboxed it on stream the day before.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=FZplZsJysi4"}],
+ "background": [
+  {"date":"-","detail":"Bio says she has played since 2018 and is from Punjab; self-described as 'No.1 Girl Gamer' (self-claim, not independently ranked).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kauroplivee/"},
+  {"date":"-","detail":"Bio and channel description call her a 'BGMI official partner'; no press confirmation of the terms was found.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@kauroplive"}
+ ],
+ "family": [],
+ "vehicles": [{"date":"2021-10-05","detail":"Posted a stream titled 'new car'; make and model not stated in the title.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=U33cBr_R7Xw"}],
+ "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube KAUR OP LIVE, about 497k subscribers, daily live streams, business email listed on channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@kauroplive"},
+  {"date":"-","detail":"Instagram kauroplivee, about 211k followers; bio says managed by opraah.in.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kauroplivee/"}
+ ],
+ "not_found": ["Two searches (name, channel, BGMI, controversy, brand, award, interview) returned only other creators.","The brief's 'scam' videos are in-game stream-sniper jokes, not real incidents; not logged.","Education, family, press interviews not found."],
+ "searches_run": 2
+}

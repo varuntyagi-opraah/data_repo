@@ -1,0 +1,38 @@
+{
+ "id": "NX-059",
+ "name": "Nancy Raj",
+ "reported_minor": false,
+ "identity_note": "Instagram @nancyraj_14 and the Socialveins page name the roster handle. @nancyraj_14_ (55 followers) is a different account.",
+ "summary": "Nancy Raj (@nancyraj_14) is an Instagram reel creator with about 400K followers, managed by @pranimedia per her bio. An analytics site lists her location as Chennai. No press coverage, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Analytics site lists her as a reel creator located in Chennai, India.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://socialveins.com/influencer/instagram/nancyraj_14"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @nancyraj_14, about 400K followers and 1,438 posts; bio says managed by @pranimedia and lists a Snapchat handle (nancyr3650).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/nancyraj_14/"
+  }
+ ],
+ "not_found": [
+  "No press, awards, brand deals or controversies found in the digest.",
+  "Location Chennai is from an aggregator only.",
+  "@nancyraj_14_ is a separate small account; excluded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "NX-568",
+ "name": "Dev Raval",
+ "reported_minor": false,
+ "identity_note": "Sources are the creator's own YouTube channel (@dev_ravall, per brief) and its video titles/captions; third-party stats pages list a 'Dev Raval' channel (@DevRaval863) with a different handle, so they were not attributed.",
+ "summary": "Dev Raval is a Gujarati comedy creator with about 1.6M Instagram followers and about 1.59M YouTube subscribers (per brief). He posted a Silver Play Button in Feb 2025 (Shorts channel) and a Golden Play Button in Sep 2025. He runs clothing businesses (Kapdagram menswear, per Instagram bio) and posts about buying cars, including Bolero vehicles. No press coverage of brand deals or verified controversies was found.",
+ "achievements": [
+  {"date":"2025-09-10","detail":"Posted a Golden Play Button, dedicated to his mother.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=rUbX-nM8kZY"},
+  {"date":"2025-02-19","detail":"Posted a Silver Play Button for his Shorts channel @DevRavalshorts.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=XvPGzqA1i1M"}
+ ],
+ "background": [
+  {"date":"-","detail":"Gujarati-language comedy and skit creator; roster city is Ahmedabad/Rajkot, not confirmed by any source found.","confidence":"Unverified","checked":"search summary","url":"https://us.youtubers.me/dev-raval/youtuber-stats"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date":"2024-10-10","detail":"Posted about taking delivery of a second Bolero.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=kNVVk7_a7To"},
+  {"date":"2024-09-13","detail":"Posted about adding a new Bolero.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=wUvrofw5cvQ"},
+  {"date":"2023-12-26","detail":"Posted a video about buying an expensive car with YouTube earnings.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=k_ftg6KMgkQ"}
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @dev_ravall, about 1.59M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@dev_ravall"},
+  {"date":"-","detail":"Second YouTube channel @DevRavalshorts (Shorts), named in his Silver Play Button post.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=XvPGzqA1i1M"},
+  {"date":"-","detail":"Instagram bio lists business accounts @kapdagram_menswear and @kapdagram_.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/dev_ravall/"}
+ ],
+ "not_found": [
+  "No press on brand deals, awards beyond play buttons, or controversies found in 3 searches.",
+  "A video titled 'Devo Don controversy ma' (2025-10-11) could not be fetched (fetch error); content unknown, not recorded as a controversy.",
+  "Marriage-themed videos appear to be comedy skits; no personal family information confirmed.",
+  "Third-party stats pages show handle @DevRaval863; not confirmed as the same channel."
+ ],
+ "searches_run": 3
+}

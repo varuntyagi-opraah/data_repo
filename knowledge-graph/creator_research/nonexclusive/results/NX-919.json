@@ -1,0 +1,30 @@
+{
+ "id": "NX-919",
+ "name": "Abhitak News",
+ "reported_minor": false,
+ "identity_note": "Instagram @abhitaknews (search snippet) matches the roster name and bio.",
+ "summary": "Hyperlocal news page Abhitak News (@abhitaknews, about 164K followers) describing itself as Moradabad Mandal's No. 1 news channel with local, state and national updates. Bio states it takes paid promotions and brand collaborations. YouTube channel @abhitaknewschannel.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes it as Moradabad Mandal's No. 1 news channel covering local, state and national updates and offering paid promotion.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/abhitaknews/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "abhitaknews.com covers Chandigarh/Amritsar/Lucknow news and is not clearly linked to the Moradabad Instagram page; left out.",
+  "@abhitaknewsdks Instagram account not clearly linked; left out.",
+  "No press coverage about the page itself found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

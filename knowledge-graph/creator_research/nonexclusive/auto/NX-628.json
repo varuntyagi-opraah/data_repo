@@ -1,0 +1,34 @@
+{
+ "id": "NX-628",
+ "name": "SSR Vlogs",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "2026-04-18",
+   "detail": "Headline (heraldgoa.in): SSR Vlogs Joins Apex Gaming, Fans React to Big Collaboration - heraldgoa.in",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWhJNlhFdkhkZ1B6RDVkQTZjaEc1NzU3WUlBOGhkMjVmVHlSTHZ6VHduX01XbHJveWJlZ0lJUzRuZWZwVlBfZ2NGUDdxLVcyQm9jZFpuYVBXTzl2Um5EOVhYbUtzMXZMSWNaeENMS2pSNi1NSG5ZenRpVnBFbXpabVdiMTlyVXJ6QmNlSW5lUDh4bGMyNEhXOWZ5WFpVUEZ5WUdYbVR0aDY?oc=5"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-04-18",
+   "detail": "Headline (InsideSport): SSR Vlogs Joins Apex Gaming: Everything You Need - InsideSport",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0EyQkJZaEFXaEZhNzAxbkFVLVdMaUVPVnhOZ0FlSEpBUThoWkRQSTJFRXo4WFdDMUxMN3NyRUxlRVJHbm9oOHowZVpiUmNpZlJiZDU1aVRzNHlSeHg2RXFWOWp4dHVDNC0tbEd5VTI5cGhhQTNBZ0czRGt6RFBwQXdiQW9Uejg?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

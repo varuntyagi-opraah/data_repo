@@ -1,0 +1,44 @@
+{
+ "id": "NX-709",
+ "name": "Surbhi Palaria",
+ "reported_minor": false,
+ "identity_note": "Roster handle @surbhipalariaa matches the Instagram profile (display name 'Surbhi Rekha Palaria') and a Threads account with the same handle. @surbhipalaria208 is a different small account.",
+ "summary": "Surbhi Palaria (@surbhipalariaa, display name Surbhi Rekha Palaria) is a Delhi-based actor and creator with about 886K Instagram followers. Her bio describes her as a 'kalakar' and 'pahadan' (woman from the hills) and points to a second account @wowsurbhi for beauty content. Enquiries are handled via @thebureau.in and @hemantpanwar___. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes her as a 'kalakar' (artist) and 'pahadan' (from the hills).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/surbhipalariaa/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio lists a second account @wowsurbhi for makeup/beauty content and enquiries via @thebureau.in and @hemantpanwar___.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/surbhipalariaa/"
+  },
+  {
+   "date": "2026-11-21",
+   "detail": "Threads account @surbhipalariaa under the name Surbhi Rekha Palaria.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@surbhipalariaa"
+  }
+ ],
+ "not_found": [
+  "No news coverage, awards, brand partnerships or controversies found in the digest.",
+  "@surbhipalaria208 (New Delhi dancer, 71 followers) is a namesake and was left out."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

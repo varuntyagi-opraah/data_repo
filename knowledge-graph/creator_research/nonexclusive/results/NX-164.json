@@ -1,0 +1,23 @@
+{
+ "id": "NX-164",
+ "name": "Simran Hemwani",
+ "reported_minor": false,
+ "identity_note": "Instagram results for @simranyey (Simran Hemwani) match the roster bio.",
+ "summary": "Simran Hemwani posts as @simranyey (about 62-63K Instagram followers, 563 posts) on fashion, beauty and lifestyle from Mumbai. Her bio links a thrift store account, @second.skin.thrift. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists fashion, beauty and lifestyle content and Mumbai as her location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/simranyey/"},
+  {"date": "-", "detail": "Her bio lists a thrift store, @second.skin.thrift.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/simranyey/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @simranyey (Simran Hemwani), about 62-63K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/simranyey/"}
+ ],
+ "not_found": ["Thrift store account URL not in the digest; ownership is as stated in her bio only.", "No news, brand campaigns, awards or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

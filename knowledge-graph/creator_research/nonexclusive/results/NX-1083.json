@@ -1,0 +1,41 @@
+{
+  "id": "NX-1083",
+  "name": "Sonam Jaggi",
+  "reported_minor": false,
+  "identity_note": "The official site names Sonam Jaggi as the creator behind Momavengers, matching roster handle @momavengers and its linked website.",
+  "summary": "Sonam Jaggi runs Momavengers and describes it as a lifestyle platform covering parenting, wellness and related topics. Her roster-matched Instagram bio says she works in corporate HR.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "Her official site identifies Sonam Jaggi as the creator behind Momavengers.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.sonamjaggi.com/"
+    },
+    {
+      "date": "-",
+      "detail": "The Instagram bio describes her as working in corporate HR.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/momavengers/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "The roster-matched Instagram bio links her official website.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/momavengers/"
+    }
+  ],
+  "not_found": [],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

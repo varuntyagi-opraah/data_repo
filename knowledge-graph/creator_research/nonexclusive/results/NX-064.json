@@ -1,0 +1,32 @@
+{
+ "id": "NX-064", "name": "Prithvi Shaw", "reported_minor": false,
+ "identity_note": "Handle prithvishaw bio says professional cricketer/India; press articles refer to the Indian cricketer Prithvi Shaw, and the March 2026 engagement matches his own post.",
+ "summary": "Prithvi Shaw is an Indian professional cricketer who plays for Mumbai and in the IPL, with early endorsement deals reported in 2018 and 2021. He posted Ranji Trophy and Irani Trophy wins in 2024. He announced an engagement in March 2026 to influencer Akriti Agarwal, which was reported ended in September 2026. A 2019 doping suspension and a 2023 Mumbai selfie row are on record.",
+ "achievements": [
+  {"date":"2024-10-05","detail":"Own post says Mumbai won the Ranji Trophy and Irani Trophy.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DAvYftiP0_A/"}
+ ],
+ "background": [
+  {"date":"2026","detail":"Reported bought by Delhi Capitals for Rs 75 lakh in the IPL 2026 accelerated auction; one report says he played no match that season.","confidence":"Unverified","checked":"search summary","url":"https://khelnow.com/sports-entertainment/prithvi-shaw-cheating-scandal-fiancee-202607"}
+ ],
+ "family": [
+  {"date":"2026-03-08","detail":"Announced engagement to influencer Akriti Agarwal on Instagram.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DVnrOQnCMYr/"},
+  {"date":"2026-09-17","detail":"Khel Now reports Agarwal announced on Instagram that they had separated, citing different goals and circumstances; no statement from Shaw was in the article.","confidence":"Likely","checked":"article read","url":"https://khelnow.com/sports-entertainment/prithvi-shaw-akriti-agarwal-separation-202609"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2018","detail":"Named Protinex brand ambassador (reported as a five-year deal).","confidence":"Unverified","checked":"search summary","url":"https://www.exchange4media.com/marketing-news/protinex-is-proud-of-its-brand-ambassador-cricketing-prodigy-prithvi-shaw-92388.html"},
+  {"date":"2018","detail":"Youva (Navneet Education) announced him as brand ambassador.","confidence":"Unverified","checked":"search summary","url":"https://www.exchange4media.com/marketing-news/youva-from-navneet-education-limited-announces-prithvi-shaw-as-brand-ambassador-93077.html"},
+  {"date":"2021","detail":"Fantasy sports platform SportzXchange named him brand ambassador.","confidence":"Unverified","checked":"search summary","url":"https://www.mediainfoline.com/sports/fantasy-sports-platform-sportzxchange-ropes-in-prithvi-shaw-as-brand-ambassador"},
+  {"date":"2021","detail":"Bat sponsor moved from MRF to SG before IPL 2021.","confidence":"Unverified","checked":"search summary","url":"https://cricketaddictor.com/ipl-2021/explained-why-prithvi-shaw-changed-bat-sponsor-from-mrf-to-sg-ahead-of-ipl-2021"}
+ ],
+ "controversies": [
+  {"date":"2019","detail":"BCCI anti-doping test on a Feb 2019 sample found terbutaline (banned); Shaw said it came from cough syrup taken accidentally. He was suspended until 15 Nov 2019.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/cricket/3-biggest-controversies-prithvi-shaw-s-career"},
+  {"date":"2023-02","detail":"After a selfie dispute outside a Mumbai hotel, influencer Sapna Gill alleged Shaw and friends assaulted her; Gill was arrested. The article gives no response from Shaw.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/cricket/3-biggest-controversies-prithvi-shaw-s-career"},
+  {"date":"2022","detail":"Reported to have failed a Yo-Yo fitness test at the NCA before IPL 2022; he posted 'Please don't judge me when you don't know my situation.'","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/cricket/3-biggest-controversies-prithvi-shaw-s-career"},
+  {"date":"2026-07","detail":"Akriti Agarwal posted a cryptic message about being cheated on; media linked it to Shaw. She later said she had not announced a separation. This is an allegation by implication only and not confirmed.","confidence":"Unverified","checked":"search summary","url":"https://www.freepressjournal.in/entertainment/i-never-said-we-separated-prithvi-shaws-fiance-akriti-agarwal-breaks-silence-on-breakup-rumours-after-viral-cheated-post"}
+ ],
+ "news": [],
+ "accounts": [],
+ "not_found": ["No current 2026 brand deals found.", "Other official accounts not searched (budget).", "Nike sponsor claim on a list site not used.", "Not a minor (born 1999 per public record)."],
+ "searches_run": 2
+}

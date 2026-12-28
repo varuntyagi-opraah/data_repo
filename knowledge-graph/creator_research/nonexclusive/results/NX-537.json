@@ -1,0 +1,53 @@
+{
+  "id": "NX-537",
+  "name": "Deepika Pilli",
+  "reported_minor": false,
+  "identity_note": "Exchange4media explicitly identifies @deepika_pilli with her Telugu screen work; similar spellings and fan accounts excluded.",
+  "summary": "Deepika Pilli is a Telugu actor and presenter. Exchange4media links her to Wanted PanduGod, Comedy Stock Exchange and Sarkaar and reports Santoor and Wow Skin Science content. Payment/disclosure is unverified. In April 2026 she reportedly said a viral AI image was posted after an account hack; she is the reported target, not an alleged offender.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "Trade feature identifies @deepika_pilli and credits Wanted PanduGod, Comedy Stock Exchange, Sarkaar and Akkada Ammayi Ikkada Abbayi.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.exchange4media.com/influence-zone-news/from-pearle-maaney-to-ahaana-krishna-who-are-south-indias-top-10-influencers-139373.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "-",
+      "detail": "Trade feature reports Santoor shower-gel and Wow Skin Science Vitamin C content; originals/disclosure not inspected, so promotional associations only (B), not verified paid endorsements.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.exchange4media.com/influence-zone-news/from-pearle-maaney-to-ahaana-krishna-who-are-south-indias-top-10-influencers-139373.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [
+    {
+      "date": "2026-04-13",
+      "detail": "NTV Telugu reports her statement that an account hack led to an unauthorised AI-generated image being posted. She denied involvement and asked people not to circulate it. Reported target of impersonation; no misconduct attributed to her.",
+      "confidence": "Likely",
+      "checked": "Telugu article read; translated summary",
+      "url": "https://ntvtelugu.com/movie-news/deepika-pilli-clarifies-fake-ai-photo-with-sudigali-sudheer-instagram-hacked-958155.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered campaigns, identity, awards, interviews and controversy; no independently confirmed named award located.",
+    "Original brand disclosures unavailable; no paid relationship claimed.",
+    "Similar-handle fan profiles and an article embedding @deepika.pilii were not treated as roster-account evidence.",
+    "No inference made about a real relationship from the reportedly fabricated image; account recovery outcome not confirmed."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 3
+}

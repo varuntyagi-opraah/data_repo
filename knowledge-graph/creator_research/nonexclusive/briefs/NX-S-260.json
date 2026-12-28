@@ -1,0 +1,61 @@
+{
+ "id": "NX-S-260",
+ "name": "JT Jones",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@jtjones",
+  "title": "Jt Jones",
+  "subscribers": 187000,
+  "description": "Real-life experience-based reviews\n\nHere you will find sharp videos of \"Tech as it is \"\n\nFor business queries & sponsorship: jt@jtjones.in\nTwitter: @jonesyoutubejt\nInstagram :jtjonesthomas\n\n\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-02-28",
+    "text": "Motorola Signature VS iPhone 17 Blind Camera Test 🤯! Winner",
+    "url": "https://www.youtube.com/watch?v=edF6vFQwkPk"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-01",
+    "text": "Flipkart Amazon Is Scamming You! BBD Sale 2026",
+    "url": "https://www.youtube.com/watch?v=Kk3fUq2d5MA"
+   },
+   {
+    "date": "2026-02-04",
+    "text": "This Amazon Gadget Scammed Me!",
+    "url": "https://www.youtube.com/watch?v=qetRWVVJ3M8"
+   },
+   {
+    "date": "2020-05-13",
+    "text": "Vivo V19 my honest opinion ( controversial )",
+    "url": "https://www.youtube.com/watch?v=eIJ1fBzpOQY"
+   },
+   {
+    "date": "2020-03-30",
+    "text": "Youtube sponsorship scams during lockdown",
+    "url": "https://www.youtube.com/watch?v=4qtyzh8eNng"
+   },
+   {
+    "date": "2019-06-28",
+    "text": "How to Track stolen Phones! What To do When Your Phone Gets Stolen!",
+    "url": "https://www.youtube.com/watch?v=HVxoRX0j5II"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@JtJones/",
+  "youtube_subscribers": 171000
+ },
+ "possible_duplicate_roster_rows": []
+}

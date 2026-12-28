@@ -1,0 +1,26 @@
+{
+ "id": "129",
+ "name": "Varshinne Varma",
+ "team": "Glam",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "bunnyvox",
+  "followers": 2113323,
+  "bio": "Have a cup of positivitea 🤍\nManaged by @opraah.in"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@bunnyvoxofficial",
+  "title": "Bunny Vox",
+  "subscribers": 769000,
+  "description": "Hey Unicorns, Welcome to my youtube channel."
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-01-01",
+    "text": "Attending a wedding in a saree 😬 Saree : @varnikavarmaa ♥️ #bunnyvox",
+    "url": "https://www.instagram.com/p/DS_wfZokpJw/"
+   }
+  ]
+ }
+}

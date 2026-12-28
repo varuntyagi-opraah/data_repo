@@ -1,0 +1,51 @@
+{
+ "id": "NX-S-178",
+ "name": "Aman dhingra",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @amandhingrayt matches the YouTube channel in results; Open Creator Graph names the same handle.",
+ "summary": "Aman Dhingra is a New Delhi-based tech creator running the YouTube channel @amandhingrayt (roster: 525K subscribers). His channel describes him as a tech enthusiast and graphic designer by profession. An aggregator lists him as a tech and gadgets creator on YouTube, Facebook, Instagram and X.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His YouTube channel says he is a tech enthusiast and graphic designer by profession from New Delhi.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@amandhingrayt"
+  },
+  {
+   "date": "-",
+   "detail": "A LinkedIn profile lists Aman Dhingra as Tech Content Creator at YouTube with design and branding specialties.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/in/amandhingra"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @amandhingrayt (roster channel).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@amandhingrayt"
+  },
+  {
+   "date": "-",
+   "detail": "Open Creator Graph says he publishes on YouTube and Facebook as @amandhingrayt and also on Instagram and X.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://creatorgraph.sparkonomy.com/SPRK-00031002/"
+  }
+ ],
+ "not_found": [
+  "Economic Times topic page (F&B leaders) and MarketScreener (healthcare executive) are namesakes and were excluded.",
+  "No brand deals, family or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "NX-1022",
+ "name": "Shabeeb",
+ "reported_minor": false,
+ "identity_note": "Roster handle @shexbiii; the secondary account @njan.shebiii names @shexbiii as its main account, and the roster bio links back to @njan.shebiii.",
+ "summary": "Shabeeb (@shexbiii) is a Kerala-based Instagram creator with about 330K followers. His Instagram bio mentions a 2.5 lakh+ YouTube audience, but the YouTube channel was not identified in the digest. He runs a secondary Instagram account, @njan.shebiii.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Secondary Instagram account @njan.shebiii (about 32K followers) describes @shexbiii as its main account.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/njan.shebiii/"
+  }
+ ],
+ "not_found": [
+  "Age not reported; minor rule applied (no personal, family or location details beyond roster city).",
+  "Warren County (Ohio) drug charges against 'Odai Jaffar Shabeeb' are a namesake; left out.",
+  "Threads @shxbiii__ (Shabeeb U Rahaman) and Instagram @shebiii____ not linked to this creator; left out.",
+  "YouTube channel not identified; @_ms.concept_ in bio not explained.",
+  "No press coverage, brand deals or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

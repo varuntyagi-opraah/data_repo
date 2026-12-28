@@ -1,0 +1,34 @@
+{
+ "id": "NX-1126",
+ "name": "Ankit Jha",
+ "team": "OpenAI",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "fullstackmodiji",
+  "followers": 531612,
+  "bio": "👉🏻 Software Engineer | Educator | Entrepreneur \n✨ College, Internships & Skills \n👉🏻 Founder @desiaischool"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-17",
+    "text": "Award ki Raat Yaaron ke saath😎🫶 @parahittech",
+    "url": "https://www.instagram.com/p/DcIc7pBgWDh/"
+   },
+   {
+    "date": "2026-04-24",
+    "text": "Everyone’s talking about AI. Few rooms are actually building it. At the Masters’ Union AI Summit, I got to witness conversations that are go",
+    "url": "https://www.instagram.com/p/DXhC5_5EfQf/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/fullstackmodiji/",
+  "instagram_followers": 533620,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

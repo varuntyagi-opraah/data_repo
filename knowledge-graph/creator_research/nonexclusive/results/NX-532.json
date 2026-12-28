@@ -1,0 +1,21 @@
+{
+ "id": "NX-532", "name": "Priyanka Massey Walke", "reported_minor": false,
+ "identity_note": "Anchored on the roster Instagram @priyanka_walke_massey (Pune). An aggregator listing found in search names the same handle as 'Priyanka Massey', a Pune mom influencer.",
+ "summary": "Priyanka Massey Walke is a Pune-based parenting and plus-size fashion creator on Instagram (@priyanka_walke_massey, about 175-181K followers). She describes herself as a mother of two, and her bio says she is managed by the agency Markenza. Her bio claims features on 'Top 5 Mom Bloggers' and 'Top 10 Lifestyle Influencers' lists, but no source for these could be found. No press coverage, brand-deal reporting or controversies were found.",
+ "achievements": [
+  {"date":"-","detail":"Her bio claims features on 'Top 5 Mom Bloggers' and 'Top 10 Lifestyle Influencers' lists. The lists themselves were not found.","confidence":"Unverified","checked":"own post","url":"https://www.instagram.com/priyanka_walke_massey/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Her Instagram bio describes her as a parenting and plus-size fashion creator and says she is managed by @markenza.in.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/priyanka_walke_massey/"},
+  {"date":"-","detail":"An influencer aggregator lists the handle as 'Priyanka Massey', a Pune-based mom influencer tagged mom, food & drink and lifestyle.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/priyanka_walke_massey"}
+ ],
+ "family": [
+  {"date":"-","detail":"Describes herself as a 'Mom of 2' in her bio. The children are not named here.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/priyanka_walke_massey/"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @priyanka_walke_massey, about 175K followers (181K on roster).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/priyanka_walke_massey/"}
+ ],
+ "not_found": ["Two searches (name/handle + mom blogger plus size; Pune mom influencer 'top 5 mom bloggers') found no press articles, interviews, awards or reported brand deals.", "The bio's 'Top 5 Mom Bloggers' / 'Top 10 Lifestyle Influencers' features could not be traced to a source.", "No YouTube or other official accounts found."],
+ "searches_run": 2
+}

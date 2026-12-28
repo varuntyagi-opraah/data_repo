@@ -1,0 +1,23 @@
+{
+ "identity_note": "The search results contain three distinct individuals named Helly Shah: 1) An Indian actress/model (born 1996, known for Swaragini, Bigg Boss 15, L'Oréal Paris ambassador); 2) A poet/storyteller on Instagram (@hellyshah_); 3) A tech founder/CTO of Ralo (Y Combinator). The roster entry 'NX-S-093' lists 4.2M IG followers but no specific handle or niche. The Wikipedia and news results refer to the actress, while the Creator Graph result refers to a poet. Without a specific handle in the roster, it is impossible to definitively link the 4.2M follower count to the actress (who is a TV star) or the poet. The actress is the most prominent public figure with this name in India, but the 'Poet' label in the Creator Graph suggests a different persona. Due to the ambiguity and lack of a specific handle in the roster to disambiguate, most facts are excluded to avoid attributing the actress's career to a potential poet or vice versa. The 'possible duplicate' NX-015 is noted as probable but does not resolve the niche conflict.",
+ "summary": "The identity of the creator 'Helly Shah' in the roster is ambiguous due to multiple prominent individuals sharing the name, including an Indian television actress and an Instagram poet. No specific Instagram handle or niche was provided in the roster to distinguish between these entities. Consequently, no specific professional or personal facts can be confidently attributed to the single roster entry without risking misattribution.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Specific Instagram handle for the roster entry NX-S-093",
+  "Confirmation of which 'Helly Shah' (Actress vs. Poet vs. Tech Founder) the roster refers to",
+  "YouTube channel details",
+  "City of residence",
+  "Team/Agency details"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-093",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

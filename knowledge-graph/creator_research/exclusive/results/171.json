@@ -1,0 +1,16 @@
+{
+ "id": "171", "name": "Vibhor Adnani (ShutterBonsai)", "reported_minor": false,
+ "identity_note": "Only the creator's own YouTube channel and Instagram bio (from the brief) were used; web searches returned nothing about this creator. No age indicators found; content is adult couple interviews.",
+ "summary": "Vibhor Adnani, known as ShutterBonsai, makes street-podcast style videos interviewing couples about how they met and married. His YouTube channel has about 91,000 subscribers and his Instagram about 508,000 followers. The Instagram bio lists management by @opcap.in and @opraahfx. No press coverage, awards or controversies were found in public search.",
+ "achievements": [],
+ "background": [{"date":"-","detail":"YouTube channel describes him as creating unscripted conversations with couples and everyday people about love and life.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@shutterbonsai"}],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [{"date":"2025-11-07","detail":"The creator posted a video titled 'An apology Video' on his channel. Its content was not opened, so the reason for the apology is unknown.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=chiOqvZZrS8"}],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Vibhor Adnani, about 91,000 subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@shutterbonsai"},
+  {"date":"-","detail":"Instagram @shutterbonsai, about 508,000 followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/shutterbonsai/"}
+ ],
+ "not_found": ["Three searches (name, handle plus podcast/interview, controversy/award/brand) returned no relevant pages.","YouTube about page and apology video fetch failed with a parse error; not retried by another route.","No press brand deals, awards or news found."],
+ "searches_run": 3
+}

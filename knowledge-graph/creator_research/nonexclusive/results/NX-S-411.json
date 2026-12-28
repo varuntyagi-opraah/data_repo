@@ -1,0 +1,36 @@
+{
+ "id": "NX-S-411",
+ "name": "KEITH SEQUEIRA",
+ "reported_minor": false,
+ "identity_note": "Roster row has only the name and 205,000 Instagram followers (no handle, no YouTube). Matched to Indian actor/former VJ Keith Sequeira via Wikipedia, which links Instagram 'keithsequeira'; a third-party tracker lists @keithsequeira at ~220,800 followers (2022), similar in size to the roster figure. No other public figure of this name found.",
+ "summary": "Keith Sequeira is an Indian actor, former model and VJ ('VJ Keith' on B4U), active since 2001. He has TV roles (Dekho Magar Pyaar Se, Diya Aur Baati Hum, Udaan) and film roles (Sixteen, Calendar Girls, Malang). He was a contestant on Bigg Boss 9 (2015-16) and, with wife Rochelle Rao, on Nach Baliye 9 (2019). He has hosted AXN's Men 2.0 and Super Fight League coverage on Star Sports.",
+ "achievements": [
+  {"date":"2016","detail":"Contestant on Colors TV reality show Bigg Boss 9; listed as 4th runner-up.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"},
+  {"date":"2019","detail":"Contestant with Rochelle Rao on dance reality show Nach Baliye 9 (placed 14th).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"}
+ ],
+ "background": [
+  {"date":"1980","detail":"Born in 1980 in Delhi; family's native place is Goa.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"},
+  {"date":"-","detail":"Studied at St. Columba's School, Delhi, holds an economics degree, and studied fashion at the London College of Fashion.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"},
+  {"date":"2001","detail":"Became known as 'VJ Keith' on B4U; appeared in the 2001 music video 'Shake It Daddy' with Ayesha Takia.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"},
+  {"date":"2004-2018","detail":"TV acting roles include lead in Dekho Magar Pyaar Se (2004), Teri Meri Love Stories (2012), Diya Aur Baati Hum (2013-14), Love Ka Hai Intezaar (2017) and Udaan (2018).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"},
+  {"date":"2013-2020","detail":"Film debut in Sixteen (2013); later films Calendar Girls (2015) and Malang (2020).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"},
+  {"date":"2023","detail":"Listed as Captain Mehra in Pathaan (2023); this row is unreferenced on Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"},
+  {"date":"2010-2012","detail":"Hosted AXN's Men 2.0, VH1's Club Class and Super Fight League live coverage on Star Sports.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"}
+ ],
+ "family": [
+  {"date":"2018","detail":"Married actress/model Rochelle Rao in March 2018 in a beach ceremony in Mahabalipuram; the couple entered Bigg Boss 9 together in 2015.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"},
+  {"date":"2005","detail":"Previously married to actress Samyuktha Singh (2005); they separated in 2011.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Modelled for Raymond's 'The Complete Man' campaign.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Keith_Sequeira"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @keithsequeira - candidate, not confirmed by the roster: linked from his Wikipedia page and a tracker lists ~220,800 followers, close to the roster's 205,000.","confidence":"Unverified","checked":"article read","url":"https://www.speakrj.com/audit/report/keithsequeira/instagram"},
+  {"date":"-","detail":"IMDb profile nm5728623.","confidence":"Likely","checked":"search summary","url":"https://www.imdb.com/name/nm5728623"}
+ ],
+ "not_found": ["No awards, controversies or recent (2025-26) press found in 2 searches.", "No press-reported brand deals beyond the Raymond campaign.", "Instagram handle not confirmed by roster; follower figure from third-party tracker only.", "Child-related details deliberately not recorded (private relative)."],
+ "searches_run": 2
+}

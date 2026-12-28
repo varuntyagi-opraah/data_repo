@@ -1,0 +1,29 @@
+{
+ "id": "NX-1003",
+ "name": "Kirsten Lisa",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "makeup_with_kirsten",
+  "followers": 30244,
+  "bio": "Beauty, Food, & Mommy Adventures \n📍 Bangalore | Shillong\n💅Founder @mwk.nails\nCherry Blossom tickets Use Code ‘KIRSTEN’👇"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-17",
+    "text": "Most-WANTED wedding gifts have entered the chat! 😍 Wedding season calls for gifts that feel super special, and @kimirica.shop gifting collec",
+    "url": "https://www.instagram.com/p/Df2MLN9zfQf/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/makeup_with_kirsten/?hl=en",
+  "instagram_followers": 30410,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,21 @@
+{
+ "id": "NX-657",
+ "name": "Casper",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "casperminek",
+  "followers": 47450,
+  "bio": "Influencer/ content creator 🎀\nProfessional Valorant esports player \nAnd I stream sometimes🫠\nDM for collabs!"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/casperminek/",
+  "instagram_followers": 51900,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

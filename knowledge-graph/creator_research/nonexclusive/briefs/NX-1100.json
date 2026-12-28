@@ -1,0 +1,58 @@
+{
+ "id": "NX-1100",
+ "name": "Sahil Thakur",
+ "team": "OpenAI",
+ "city_on_roster": "Ludhiana",
+ "instagram": {
+  "handle": "blockseblock_",
+  "followers": 11740,
+  "bio": "AI does the work. You take the credit.\nLearn how it works. Build something that matters."
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-24",
+    "text": "Your security tools need a group chat. An alert in one tool. A login trail in another. Someone gets the exciting job of copy-pasting clues b",
+    "url": "https://www.instagram.com/p/De4TBEkiQ1Q/"
+   },
+   {
+    "date": "2026-10-24",
+    "text": "The AI got its homework checked. Someone finally asked for the working, not just a very confident answer. On October 22, Anthropic and Theor",
+    "url": "https://www.instagram.com/p/De4B2OFDRvX/"
+   },
+   {
+    "date": "2026-10-18",
+    "text": "He wanted me to remember everything. Cute. He hadn’t built the memory. Three hours explaining his app. Every tiny detail. Then a fresh sessi",
+    "url": "https://www.instagram.com/p/DeoazSCDSw4/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-10-22",
+    "text": "Your research agent has a hoarding problem. One useful paragraph. An entire page invited. Then eleven more pages join the party. More readin",
+    "url": "https://www.instagram.com/p/DeynFrugd_g/"
+   },
+   {
+    "date": "2026-10-21",
+    "text": "Buying more credits might be the wrong fix. Notion’s new AI allowance has two separate balances: Standard and Select. One can’t cover the ot",
+    "url": "https://www.instagram.com/p/DewCV3DDITA/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-28",
+    "text": "Please stop writing essays, AI. A customer was charged twice. Their parcel is missing. They want one charge refunded. Before drafting a beau",
+    "url": "https://www.instagram.com/p/DfCb4-gDI60/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/blockseblock_/",
+  "instagram_followers": 11844,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

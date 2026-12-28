@@ -1,0 +1,131 @@
+{
+ "id": "NX-S-223",
+ "name": "Swati",
+ "team": "UNKNOWN",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@swatisingh-j5g",
+  "title": "Swati Singh",
+  "subscribers": 141000,
+  "description": "Subscribe for more latest shorts on Indian family relatable content:)\nBusiness mail - sweatysani2016@gmail.com"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-05-16",
+    "text": "My silver play button #comedy #funny #relatable #saasbahu #vlog #shorts",
+    "url": "https://www.youtube.com/watch?v=-_t0FSD_lgM"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-28",
+    "text": "devrani ja rahi hai maike ki shadi me #relatable #funny #comedy #saasbahu #devranijethani #shorts",
+    "url": "https://www.youtube.com/watch?v=73Q5xvFquaU"
+   },
+   {
+    "date": "2026-11-26",
+    "text": "Princy ki shaadi ki training part-2 #relatable #funny #comedy #saasbahu #family #shorts",
+    "url": "https://www.youtube.com/watch?v=cwWs84jvPFA"
+   },
+   {
+    "date": "2026-11-25",
+    "text": "Princy ki shaadi ki training shuru part-1 #relatable #funny #comedy #saasbahu #family #shorts",
+    "url": "https://www.youtube.com/watch?v=5tiYZa4BL4o"
+   },
+   {
+    "date": "2026-10-17",
+    "text": "Shaadi ke baad ye har ladki mehsoos krti hai #relatable #funny #comedy #family #shorts #marriedlife",
+    "url": "https://www.youtube.com/watch?v=gP4pv3vbWT0"
+   },
+   {
+    "date": "2026-10-12",
+    "text": "That one mother-daughter’s pair in every wedding #relatable #funny #comedy #wedding #shorts",
+    "url": "https://www.youtube.com/watch?v=iUG_bQ9fxKY"
+   },
+   {
+    "date": "2026-08-31",
+    "text": "Shaadi k baad etna pyar ? #relatable #funny #comedy #saasbahu #family #shorts",
+    "url": "https://www.youtube.com/watch?v=9pGoVtVxy2E"
+   },
+   {
+    "date": "2026-07-12",
+    "text": "Maa beti ki Jodi #relatable #funny #comdey #family #shorts #wedding",
+    "url": "https://www.youtube.com/watch?v=jTOFCL-14TU"
+   },
+   {
+    "date": "2026-05-30",
+    "text": "Jab gaon ki ladki ki shadi sahar me ho jae #comedy #funny #relatable #saasbahu #family #shorts",
+    "url": "https://www.youtube.com/watch?v=CWx2Ag6gwzk"
+   },
+   {
+    "date": "2026-05-13",
+    "text": "Kuch saas shaadi me apni bahu se competition krti hai #comedy #funny #relatable #saasbahu #shorts",
+    "url": "https://www.youtube.com/watch?v=VumX-7aExlY"
+   },
+   {
+    "date": "2026-02-08",
+    "text": "shaadi k baad ka haal #funny #comedy #relatable #saasbahu #newlymarried #funny",
+    "url": "https://www.youtube.com/watch?v=xGSMUggjeJI"
+   },
+   {
+    "date": "2026-02-05",
+    "text": "Sasural ki burai krti hui bahu #comedy #newlymarried #saasbahu #relatable #devranijethani #shorts",
+    "url": "https://www.youtube.com/watch?v=BXboVv5GLHE"
+   },
+   {
+    "date": "2026-01-28",
+    "text": "Pahle pahle bhabhi sbko achhi lagti hai part 2 #relatable #comedy #funny #saasbahuki #newlymarried",
+    "url": "https://www.youtube.com/watch?v=KKpBSCTY0Gk"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-15",
+    "text": "Lo fir agyi Jethani ki mammi #relatable #saasbahu #devranijethani #shorts",
+    "url": "https://www.youtube.com/watch?v=gC2VPorHE38"
+   },
+   {
+    "date": "2026-09-02",
+    "text": "Chachi fir hui paresan #relatable #funny #comedy #shorts #reelitfeelit",
+    "url": "https://www.youtube.com/watch?v=4hyluKRJb-8"
+   },
+   {
+    "date": "2026-06-14",
+    "text": "Fir lad padi devrani jethani #relatable #funny #saasbahu #devranijethani #shorts",
+    "url": "https://www.youtube.com/watch?v=CiOItpQ9wSw"
+   },
+   {
+    "date": "2026-03-20",
+    "text": "Fir suru inka natak #relatable #funny #devranijethani #saasbahu #shorts #comedy #family",
+    "url": "https://www.youtube.com/watch?v=06bill1qyR4"
+   },
+   {
+    "date": "2025-11-25",
+    "text": "Bura bolte hai fir puchte hai bura toh nhi laga tumhe? #relatable #funny #comedy #devranijethani",
+    "url": "https://www.youtube.com/watch?v=4l4tG4mXuIg"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@swatisingh-j5g",
+  "youtube_subscribers": 99900
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-208",
+   "name": "Swati",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "NX-992",
+ "name": "Lakshmi Venugopal",
+ "reported_minor": false,
+ "identity_note": "Instagram account @_lakshmivenugopal matches the roster handle, name and bio. The Bollywood Hungama celebrity page and an Economic Times topic page carry no content tying them to this creator.",
+ "summary": "Lakshmi Venugopal (@_lakshmivenugopal) is a Kerala-based creator with about 44K Instagram followers and a YouTube channel (@lifewithlakshmii, about 13.2K subscribers per the roster). Her bio lists Trivandrum, Kochi and Bangalore and says she is managed by @grathentertainment. The digest has no press coverage that clearly refers to her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio lists Trivandrum, Kochi and Bangalore and says she is managed by @grathentertainment.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_lakshmivenugopal/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @_lakshmivenugopal with about 44K followers and 156 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_lakshmivenugopal/"},
+  {"date": "-", "detail": "The roster lists her YouTube channel @lifewithlakshmii with about 13.2K subscribers.", "confidence": "Likely", "checked": "roster", "url": "https://www.youtube.com/@lifewithlakshmii"}
+ ],
+ "not_found": [
+  "A Bollywood Hungama filmography page for Lakshmi Venugopal had no readable content; not attributed.",
+  "An Economic Times video topic page pairing 'rohan murthy lakshmi venugopal' is unrelated.",
+  "A separate account @_lakshmivenugopal_ is not linked to her and was not recorded.",
+  "No press, brand campaigns, awards or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

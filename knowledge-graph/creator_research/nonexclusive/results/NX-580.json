@@ -1,0 +1,29 @@
+{
+ "id": "NX-580", "name": "Shifa Merchant", "reported_minor": false,
+ "identity_note": "Roster handle sassyshifsays; Outlook Traveller article names Shifa and Salman Merchant and gives the same handle. Mumbai matches the Instagram bio.",
+ "summary": "Shifa Merchant runs Sassy Shif Says, a Mumbai-based family travel and lifestyle presence with about 1.5M Instagram followers. She previously worked in Bollywood film marketing and, with her husband Salman, who worked in animation, left those jobs to blog and vlog about travel. Her content now centres on travelling with their young son. Her Instagram bio says she is an Adobe ambassador. No controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Shifa worked in Bollywood marketing before travel content; husband Salman worked in animation; both quit to blog, later moving to YouTube.","confidence":"Likely","checked":"article read","url":"https://www.outlooktraveller.com/celebrating-people/from-blogging-to-vlogging-shifa-salman-on-travelling-with-kids"},
+  {"date":"-","detail":"Search summary of an IBTimes profile describes her as a former film marketer whose blog Sassy Shif Says grew from a hobby (page returned 403, not read).","confidence":"Unverified","checked":"search summary","url":"https://www.ibtimes.co.in/fashionista-shifa-merchant-now-sets-off-conquer-travel-world-797903"},
+  {"date":"-","detail":"Based in Mumbai per Instagram bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/sassyshifsays/"}
+ ],
+ "family": [
+  {"date":"-","detail":"Married to Salman Merchant, who appears alongside her in travel content; their young son appears in travel content (not named).","confidence":"Likely","checked":"article read","url":"https://www.outlooktraveller.com/celebrating-people/from-blogging-to-vlogging-shifa-salman-on-travelling-with-kids"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Instagram bio states she is an Adobe ambassador.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/sassyshifsays/"},
+  {"date":"2026-10-05","detail":"Sponsored-style post visiting Fun Unlimited play zone at Outlet Mall of India, Mumbai.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DeGzeUzuJ5c/"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"-","detail":"Outlook Traveller feature on how the couple moved from blogging to vlogging and travel with a child.","confidence":"Likely","checked":"article read","url":"https://www.outlooktraveller.com/celebrating-people/from-blogging-to-vlogging-shifa-salman-on-travelling-with-kids"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram sassyshifsays, about 1.48M followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/sassyshifsays/"},
+  {"date":"-","detail":"Article says the couple moved into YouTube videos; channel name not confirmed.","confidence":"Likely","checked":"article read","url":"https://www.outlooktraveller.com/celebrating-people/from-blogging-to-vlogging-shifa-salman-on-travelling-with-kids"}
+ ],
+ "not_found": ["No awards found. Adobe ambassador role not confirmed on Adobe pages. IBTimes fetch refused (403), not retried. Other search hits (CashKaro, Free Press Journal) not opened."],
+ "searches_run": 2
+}

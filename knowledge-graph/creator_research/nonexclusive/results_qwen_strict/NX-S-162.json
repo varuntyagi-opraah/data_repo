@@ -1,0 +1,53 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The team creates high-quality Malayalam tech videos that are creative, informative, and honest, packed with value, clarity, and originality.",
+   "confidence": "Verified",
+   "checked": "Official channel description; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@MalayalamTechOfficial"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official Instagram handle is @malayalamtechofficial with 46K followers and 604 posts.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/malayalamtechofficial/"
+  },
+  {
+   "date": "-",
+   "detail": "Official YouTube channel is @MalayalamTechOfficial.",
+   "confidence": "Verified",
+   "checked": "YouTube channel; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@MalayalamTechOfficial"
+  },
+  {
+   "date": "-",
+   "detail": "The lead creator's personal Instagram account is @thegeek_boy.",
+   "confidence": "Likely",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/malayalamtechofficial/"
+  }
+ ],
+ "not_found": [
+  "Full name of the lead creator",
+  "Specific city within Kerala",
+  "Team size or composition",
+  "Brand partnerships or sponsored campaigns",
+  "Controversies or legal issues"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-162",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

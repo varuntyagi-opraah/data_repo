@@ -1,0 +1,61 @@
+{
+ "id": "NX-S-096",
+ "name": "Yesha Sagar",
+ "reported_minor": false,
+ "identity_note": "Roster row has only the name and about 746K followers. Press and biography pages about Yesha Sagar (a distinctive name) consistently describe one Indo-Canadian model and sports presenter, and Instagram @yesha_sagar (about 1M followers, bio 'Sports Presenter | Broadcaster') matches that profile; the account is a candidate, not confirmed by the roster. @yesha_saagar (8K followers) is a different account.",
+ "summary": "Yesha Sagar is an Indo-Canadian model and sports presenter who first became known through Punjabi music videos, including work with Gippy Grewal. She anchored at the Women's Premier League 2026, and News18 reported she left the Bangladesh Premier League midway in 2025 after receiving a notice. A candidate Instagram @yesha_sagar has about 1M followers.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "2023-04-09",
+   "detail": "Times of India (ETimes) describes her as mainly known for music video appearances and as Gippy Grewal's co-star.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/topic/yesha-sagar/news"
+  },
+  {
+   "date": "-",
+   "detail": "Biography sites describe her as a Canadian model, actress and fitness influencer in the Punjabi industry who began with the 2017 music video 'Zamaane' and studied in Ludhiana.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.newsinbollywood.com/wiki/yesha-sagar/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {
+   "date": "2025-02-08",
+   "detail": "News18 Hindi reported she left the Bangladesh Premier League anchoring role midway after being sent a notice, reportedly linked to skipping a dinner; details not read.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://hindi.news18.com/cricket/yesha-sagar-controversy-model-turned-cricket-anchor-who-left-bpl-midway-after-notice-9017614.html"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-01-10",
+   "detail": "News18 Hindi profiled her as an anchor at the start of the Women's Premier League 2026.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://hindi.news18.com/photogallery/sports/cricket-who-is-yesha-sagar-wpl-2026-mystery-anchor-whose-beauty-captivated-fans-all-you-need-to-know-10049909.html"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @yesha_sagar, about 1M followers, bio 'Sports Presenter | Broadcaster'. Candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/yesha_sagar/"
+  }
+ ],
+ "not_found": [
+  "Dating rumours with a Delhi Capitals cricketer (Cricket Times, Republic) are unconfirmed rumours; not recorded. Republic's item on a journalist's religious-conversion allegation omitted (religion rule, allegation only).",
+  "Family and religion details on biography sites not recorded.",
+  "No brand campaigns found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

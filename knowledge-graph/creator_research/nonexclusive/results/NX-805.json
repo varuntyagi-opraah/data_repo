@@ -1,0 +1,18 @@
+{
+ "id": "NX-805", "name": "Vishu Bhundari", "reported_minor": false,
+ "identity_note": "Instagram @viishubhandari (profile name 'Viishu Bhandari') matches the roster handle; the roster spells the name 'Vishu Bhundari'.",
+ "summary": "Viishu Bhandari posts on Instagram as @viishubhandari (about 101-104K followers, 506 posts). His bio calls him 'Your friendly neighbourhood Batman!', a YouTuber with 4M+ subscribers, managed by @creatorsgram. The roster lists Delhi. No press coverage, brand deals or controversies were found in the digest.",
+ "achievements": [
+  {"date":"-","detail":"Instagram bio claims 4M+ YouTube subscribers; channel not in the digest.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/viishubhandari/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Instagram bio describes him as a YouTuber managed by @creatorsgram.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/viishubhandari/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @viishubhandari, about 101K followers and 506 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/viishubhandari/"}
+ ],
+ "not_found": ["YouTube channel URL not in the digest.","No news articles, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

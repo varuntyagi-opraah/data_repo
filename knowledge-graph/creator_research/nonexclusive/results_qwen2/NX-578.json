@@ -1,0 +1,54 @@
+{
+ "identity_note": "The primary account is @harshhrane (1.18M followers). A secondary account @harshranex (11 followers) exists, which explicitly directs users to the main account and identifies the creator as an Actor/Influencer based in Mumbai. No other distinct creators with this name were found in the digest.",
+ "summary": "Harsh Rane is an Indian actor and content creator based in Mumbai. He is managed by Clout Pocket Aces and maintains a primary Instagram presence with over 1.1 million followers.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Harsh Rane is an actor and content creator based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/harshhrane/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Harsh Rane is managed by Clout Pocket Aces.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/harshhrane/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Primary Instagram handle is @harshhrane with 1,184,116 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/harshhrane/"
+  },
+  {
+   "date": "-",
+   "detail": "Secondary Instagram handle is @harshranex with 11 followers, used for fan club and directing traffic to the main account.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/harshranex/"
+  }
+ ],
+ "not_found": [
+  "Full name confirmation beyond handle",
+  "Specific YouTube channel name or subscriber count",
+  "Team affiliation details beyond management agency",
+  "Specific brand partnerships or sponsored campaigns",
+  "Age or birth date"
+ ],
+ "reported_minor": false,
+ "id": "NX-578",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

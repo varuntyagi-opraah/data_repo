@@ -1,0 +1,17 @@
+{
+ "id": "NX-154", "name": "Sakshi Mishra", "reported_minor": false,
+ "identity_note": "Instagram account @sowhatsakshii (display name Sakshi Mishra Matiyari) matches the roster handle and bio. News results for 'Sakshi Mishra' (a BJP MLA's daughter in 2019, a dowry case, a Bharat24 journalist, a US politics writer, academic profiles) cannot be tied to this creator and were left out.",
+ "summary": "Sakshi Mishra Matiyari (@sowhatsakshii) is an Uttar Pradesh creator with about 41K Instagram followers and 161 posts. Her bio pitches humour content ('If you laugh, you follow'), describes her as a journalist, lists Gauriganj and Lucknow, and links a second account @oysakshi. The digest has no press coverage that clearly refers to her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio reads 'If you laugh, you follow', describes her as a journalist, and lists Gauriganj and Lucknow.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sowhatsakshii/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @sowhatsakshii (display name Sakshi Mishra Matiyari) with about 41K followers and 161 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sowhatsakshii/"},
+  {"date": "-", "detail": "Her Instagram bio links a second account, @oysakshi.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sowhatsakshii/"}
+ ],
+ "not_found": ["Headlines about Sakshi Mishra (2019 BJP MLA's daughter marriage case, 2024 dowry complaint, 'Sakshi Mishra quits Bharat24', Forbes, CMU, DoE) could not be tied to this creator and were left out.", "The Gmail address in her bio was not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

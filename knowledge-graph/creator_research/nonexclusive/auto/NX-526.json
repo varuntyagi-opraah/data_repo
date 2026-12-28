@@ -1,0 +1,26 @@
+{
+ "id": "NX-526",
+ "name": "Aditya Maurya",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-06-10",
+   "detail": "Headline (YouTube): तू मेरी राधा हो जाए || कवि आदित्य मौर्य || Kavi Aditya Maurya || Tu Meri Radha Ho Jaye || - YouTube",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wVWdHTW9yV2xxRzIxcWZnYjJ0dFJ6dFZLTzlvSzh1QUJET3B3elpmdEk2Tm00aGVlQUF3N3V5SUJObHdiWkZPNXV1b1FyM21vUEoxOUpodXZvb1NK?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

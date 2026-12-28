@@ -1,0 +1,96 @@
+{
+ "id": "NX-S-076",
+ "name": "Manisha Rani",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and 13.2M IG followers. Wikipedia and biography pages describe Manisha Rani the Bihar-born dancer, social media personality and Bigg Boss OTT 2 contestant, which fits a 13M-follower creator. Possible duplicate roster rows NX-664 and NX-S-350 (same name). A namesake Dalit rights activist appears in results and was excluded.",
+ "summary": "Manisha Rani is an Indian dancer, social media personality and actress from Munger, Bihar. She was 2nd runner-up on Bigg Boss OTT Season 2 (2023) and won Jhalak Dikhhla Jaa 11 (2024) as a wild-card contestant. In 2025 she played the female lead in the YouTube web drama Haale Dil. Before fame she worked in Kolkata as a waitress and background dancer.",
+ "achievements": [
+  {
+   "date": "2023",
+   "detail": "Finished as 2nd runner-up on Bigg Boss OTT Season 2.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manisha_Rani"
+  },
+  {
+   "date": "2024",
+   "detail": "Won Jhalak Dikhhla Jaa 11 after entering as a wild-card contestant.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manisha_Rani"
+  },
+  {
+   "date": "2025",
+   "detail": "Made her acting debut as female lead in the web drama Haale Dil on the YouTube channel Dreamiyata Drama.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manisha_Rani"
+  }
+ ],
+ "background": [
+  {
+   "date": "1997",
+   "detail": "Born in 1997 (birth year as reported by Wikipedia).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manisha_Rani"
+  },
+  {
+   "date": "-",
+   "detail": "Completed her education in her hometown Munger, Bihar, then moved to Kolkata to learn dancing.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manisha_Rani"
+  },
+  {
+   "date": "-",
+   "detail": "Worked as a waitress and background dancer in Kolkata before her TV breakthrough.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manisha_Rani"
+  },
+  {
+   "date": "-",
+   "detail": "First TV appearance was on Dance India Dance Season 5, where she was eliminated in the first round.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manisha_Rani"
+  },
+  {
+   "date": "-",
+   "detail": "Appeared in the TV show Gudiya Hamari Sabhi Pe Bhari before Bigg Boss OTT 2.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://thetvstars.com/manisha-rani/"
+  },
+  {
+   "date": "-",
+   "detail": "Gained early popularity through TikTok videos.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://starsunfolded.com/manisha-rani/"
+  }
+ ],
+ "family": [
+  {
+   "date": "2023",
+   "detail": "Biography site notes her close on-show friendship with fellow Bigg Boss OTT 2 contestant Abhishek Malhan (Fukra Insaan); no relationship confirmed.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://thetvstars.com/manisha-rani/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Headlines about buying a Mumbai home (May 2026), the book 'Munger Ki Rani' (Jan 2026) and a casting-couch account appeared only with redirect links and no source URL, so not recorded.",
+  "No Instagram handle confirmed from the digest; a StarsUnfolded snippet mentions @manisha____59 but the text is garbled and not reliable.",
+  "No brand deals, vehicles or controversies with usable sources.",
+  "Namesake: Manisha Rani the Dalit women's rights speaker at a UN side event is a different person."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

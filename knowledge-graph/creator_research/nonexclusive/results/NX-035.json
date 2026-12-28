@@ -1,0 +1,42 @@
+{
+ "id": "NX-035",
+ "name": "Dipika Kakar Ibrahim",
+ "reported_minor": false,
+ "identity_note": "Instagram ms.dipika and YouTube Dipika Ki Duniya match the TV actress Dipika Kakar Ibrahim, whose own vlogs cover her husband Shoaib Ibrahim and son Ruhaan; press pages name the same couple.",
+ "summary": "Dipika Kakar Ibrahim is a Hindi TV actress (born 1985, Pune) best known for Sasural Simar Ka and for winning Bigg Boss 12 in December 2018. She married actor Shoaib Ibrahim in 2018 and they run family vlog channels; she has a YouTube channel of about 4M subscribers and a son born in 2023. She reached 8th place on Celebrity MasterChef (2025). In May 2025 her husband disclosed in a vlog that she had a liver tumour, and she had surgery on 3 June 2025. A fashion label called Sitaara was reported in a lifestyle article.",
+ "achievements": [
+  {"date":"2018-12-30","detail":"Won Bigg Boss 12.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dipika_Kakar"},
+  {"date":"2020-08-29","detail":"Unboxed YouTube Silver Play Button for Dipika Ki Duniya (own video).","confidence":"Verified","checked":"headline only","url":"https://www.youtube.com/watch?v=Sdt00Jk7M1c"},
+  {"date":"2022-03-26","detail":"Own video says she won a Best Lifestyle Vlogger award.","confidence":"Verified","checked":"headline only","url":"https://www.youtube.com/watch?v=CBajGbV5goQ"},
+  {"date":"2025","detail":"Finished 8th on Celebrity MasterChef.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dipika_Kakar"}
+ ],
+ "background": [
+  {"date":"1985","detail":"Born in Pune; University of Mumbai graduate; worked about three years as a Jet Airways flight attendant before acting.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dipika_Kakar"},
+  {"date":"2010-2021","detail":"TV roles include Neer Bhare Tere Naina Devi, Sasural Simar Ka (2011-2017, sequel 2021) and Kahaan Hum Kahaan Tum; reality shows include Nach Baliye 8 (4th) and Jhalak Dikhhla Jaa 8.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dipika_Kakar"}
+ ],
+ "family": [
+  {"date":"2018","detail":"Married to actor Shoaib Ibrahim, a public TV actor who also vlogs.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dipika_Kakar"},
+  {"date":"2023","detail":"Son Ruhaan born in 2023; he appears in her vlogs.","confidence":"Verified","checked":"headline only","url":"https://www.youtube.com/watch?v=66sMQ-qUgvs"},
+  {"date":"2022-11","detail":"Vlogged the wedding of Shoaib's sister Saba Ibrahim, herself a public figure; parents appear in vlogs.","confidence":"Verified","checked":"headline only","url":"https://www.youtube.com/watch?v=IASM9RAM6gI"}
+ ],
+ "vehicles": [
+  {"date":"2023-01-01","detail":"Own vlog shows a new car bought at end of 2022 (model not stated in title).","confidence":"Verified","checked":"headline only","url":"https://www.youtube.com/watch?v=Kp-uP408Zso"}
+ ],
+ "brand_press": [
+  {"date":"-","detail":"Lifestyle article says she launched a fashion label, Sitaara, with Shoaib's sister Saba (undated; current status unknown).","confidence":"Unverified","checked":"search summary","url":"https://www.thebridgechronicle.com/lifestyle/art-culture/dipika-kakar-has-designs-her-mind-9187"}
+ ],
+ "controversies": [
+  {"date":"2024-06-05","detail":"She posted a vlog titled 'I genuinely Apologise' after a long break; reason not verified from the video.","confidence":"Verified","checked":"headline only","url":"https://www.youtube.com/watch?v=QgfHd_qsFcU"},
+  {"date":"2025-05","detail":"Reported by outlets: the couple were trolled online for an Instagram story saying they were safe during the Pahalgam attack; Saba Ibrahim separately answered trolls over celebrating her son's birth during Dipika's illness. No findings or outcome.","confidence":"Unverified","checked":"search summary","url":"https://www.bollywoodshaadis.com/articles/saba-slams-users-who-criticised-her-on-celebrating-son-birth-amid-dipika-illness-64815"}
+ ],
+ "news": [
+  {"date":"2025-05-16","detail":"Husband Shoaib Ibrahim disclosed in his YouTube vlog that she has a liver tumour; surgery reported on 2025-06-03.","confidence":"Likely","checked":"article read","url":"https://www.bollywoodhungama.com/amp/news/bollywood/dipika-kakar-diagnosed-liver-tumour-husband-shoaib-ibrahim-reveals-emotional-vlog"},
+  {"date":"2026-02","detail":"Wikipedia lists a further procedure in February 2026 for a stomach and liver cyst, reported as successful.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dipika_Kakar"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube Dipika Ki Duniya, about 4.02M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@dipikakiduniya"},
+  {"date":"-","detail":"Instagram ms.dipika, about 3.9M followers; brand contact via Webrangers Talent.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/ms.dipika/"}
+ ],
+ "not_found": ["No named brand ambassador deals found in trade press (search returned unrelated celebrities)","Reason for 2024 apology video not verified","Previous marriage and religion details omitted per rules"],
+ "searches_run": 3
+}

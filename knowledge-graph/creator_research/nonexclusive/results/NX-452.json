@@ -1,0 +1,27 @@
+{
+ "id": "NX-452",
+ "name": "Maanya S",
+ "reported_minor": false,
+ "identity_note": "Uses the creator's own Instagram bio (from the brief). An Elev8or media-kit page uses the exact handle _.maanyaaa. A separate 'maanya_official' profile is a different handle and was not used. Age is not known, so only professional channel facts are recorded.",
+ "summary": "Maanya S is a Bangalore-based lifestyle creator on Instagram (@_.maanyaaa, about 151K followers). Her bio names a second Instagram account, @moreofmaanyaaa, and a new YouTube channel, 'moreofmaanya'. An influencer media-kit directory lists her as a lifestyle creator in Bangalore. No press coverage, brand deals in the press, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Influencer directory media kit for handle _.maanyaaa lists her as a lifestyle creator based in Bangalore, Karnataka.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.elev8or.io/c/_.maanyaaa"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Main Instagram @_.maanyaaa.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_.maanyaaa/"},
+  {"date": "-", "detail": "Second Instagram @moreofmaanyaaa, named in her bio.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/moreofmaanyaaa/"},
+  {"date": "-", "detail": "Bio mentions a YouTube channel 'moreofmaanya' (exact URL not confirmed).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_.maanyaaa/"}
+ ],
+ "not_found": [
+  "One search found no press, interviews, brand deals, awards or controversies.",
+  "'maanya_official' (Elev8or) is a different handle; possible namesake, not used.",
+  "Age not found; personal details withheld under the minor rule."
+ ],
+ "searches_run": 1
+}

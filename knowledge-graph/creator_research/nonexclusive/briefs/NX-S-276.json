@@ -1,0 +1,34 @@
+{
+ "id": "NX-S-276",
+ "name": "Muskaan Malhotra",
+ "team": "UNKNOWN",
+ "city_on_roster": "Noida, UP",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@muskhahaan",
+  "title": "Muskaan Malhotra",
+  "subscribers": 218,
+  "description": "I make videos, seldom funny, seldom cringy, and mostly (wait, googling another adjective).\n\nInsta: @muskhahaan\n\nReach out to me: mmalhotra532@gmail.com "
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2025-11-14",
+    "text": "#newlymarriedlife Vlog1",
+    "url": "https://www.youtube.com/watch?v=IlkooPontXw"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@muskhahaan",
+  "youtube_subscribers": 212
+ },
+ "possible_duplicate_roster_rows": []
+}

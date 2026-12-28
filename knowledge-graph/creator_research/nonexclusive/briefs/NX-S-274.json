@@ -1,0 +1,39 @@
+{
+ "id": "NX-S-274",
+ "name": "Udaan Creators",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@udaan_creators",
+  "title": "Udaan Creatorz",
+  "subscribers": 122000,
+  "description": "\nFor Collab:  niasingh@creatorsgram.online"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-06-29",
+    "text": "shadi to mummy ki pasand se hi hogi #comedy #funny #relatable #mom #short",
+    "url": "https://www.youtube.com/watch?v=zArUBJQZcss"
+   },
+   {
+    "date": "2025-12-03",
+    "text": "When Mom Sees Me Looking at Girls #shorts #indianwedding",
+    "url": "https://www.youtube.com/watch?v=4yhbFZIIYLQ"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@udaan_creators",
+  "youtube_subscribers": 119000
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-346", "name": "Ashi Singh", "reported_minor": false,
+ "identity_note": "Roster has name, Mumbai and 2.4M Instagram followers. Matches the Indian TV actress Ashi Singh (Meet: Badlegi Duniya Ki Reet, Yeh Un Dinon Ki Baat Hai); two analytics sites list @i_ashisinghh at about 2.4M, equal to the roster. Probable match, not confirmed by the roster.",
+ "summary": "Ashi Singh is an Indian television actress who debuted in 2015 and is known for Yeh Un Dinon Ki Baat Hai, Aladdin - Naam Toh Suna Hoga, Meet: Badlegi Duniya Ki Reet and Ufff Yeh Love Hai Mushkil (Sony SAB, 2025). She also appeared in the OTT show First Copy. A listing reports TV awards including Indian Television Academy Best Actress (Drama) in 2021. In May 2025 she publicly criticised a Pakistani actress over remarks on Operation Sindoor and shared threatening messages she received. No brand deals were found in press.",
+ "achievements": [
+  {"date":"2021","detail":"Listed as winning Indian Television Academy Award for Best Actress (Drama) for Meet: Badlegi Duniya Ki Reet, plus 2021 Zee Rishtey Awards; also a 2023 Indian Telly Awards Best Actress award (reported by a wiki mirror).","confidence":"Unverified","checked":"search summary","url":"https://m.imdb.com/it/name/nm9235390/awards"}
+ ],
+ "background": [
+  {"date":"2015","detail":"Debuted in Secret Diaries: The Hidden Chapters; known also for Gumrah, Crime Patrol and Savdhaan India.","confidence":"Likely","checked":"article read","url":"https://www.thehansindia.com/featured/women/ashi-singh-on-staying-relevant-visibility-matters-but-not-at-the-cost-of-quality-990185"},
+  {"date":"2017","detail":"Played Naina Agarwal in Yeh Un Dinon Ki Baat Hai (2017-2019), then Yasmine in Aladdin - Naam Toh Suna Hoga and Meet Hooda in Meet: Badlegi Duniya Ki Reet.","confidence":"Likely","checked":"article read","url":"https://www.thehansindia.com/featured/women/ashi-singh-on-staying-relevant-visibility-matters-but-not-at-the-cost-of-quality-990185"},
+  {"date":"2025","detail":"Plays Kairi opposite Shabir Ahluwalia in Ufff Yeh Love Hai Mushkil (Sony SAB); played Afreen in the OTT show First Copy.","confidence":"Likely","checked":"article read","url":"https://www.thehansindia.com/featured/women/ashi-singh-on-staying-relevant-visibility-matters-but-not-at-the-cost-of-quality-990185"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2025-05-11","detail":"On Instagram stories she responded to Pakistani actress Mahira Khan's criticism of India's Operation Sindoor, and shared screenshots of hateful and threatening messages she received from Pakistani users. No outcome is reported.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/amp/entertainment/ashi-singh-slams-pak-actress-mahira-khan-over-anti-india-remarks-after-operation-sindoor-coming-from-a-country-that-hosted-osama"},
+  {"date":"-","detail":"She has spoken about being called 'aunty' by fans of Avneet Kaur after taking over the Aladdin role (she was the target of online mockery).","confidence":"Unverified","checked":"headline only","url":"https://tellychakkar.com/tv/tv-news/ashi-singh-opens-being-called-aunty-avneet-kaur-fans-after-taking-over-aladdin-naam-toh"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @i_ashisinghh, candidate, not confirmed by the roster. Signals: two analytics sites (Qoruz, Tring) list about 2.4M followers, equal to roster, for this actress.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/i_ashisinghh/instagram"}
+ ],
+ "not_found": ["No brand ambassador deals found in press","Wikiwand page refused (403), not retried by another route","IMDb awards page redirected and was not opened; awards rest on search summary","Searches also showed unrelated namesakes (Ashley R. Singh, comedian); excluded"],
+ "searches_run": 2
+}

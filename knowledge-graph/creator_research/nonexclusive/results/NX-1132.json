@@ -1,0 +1,35 @@
+{
+ "id": "NX-1132",
+ "name": "Jhony Pandey",
+ "reported_minor": false,
+ "identity_note": "Instagram @jhony_pandey (display name Vikrant Pandey, about 1M followers) matches the roster handle and bio; its bio links the backup account @jhony_pandey03, which links back.",
+ "summary": "Jhony Pandey posts on Instagram as @jhony_pandey, display name Vikrant Pandey, with about 1.16M followers and about 780 posts. A backup account @jhony_pandey03 has about 21K followers. No press coverage was found.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @jhony_pandey (Vikrant Pandey), about 1M followers and 779 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/jhony_pandey/"
+  },
+  {
+   "date": "-",
+   "detail": "Backup Instagram @jhony_pandey03 (about 21K followers), which names @jhony_pandey as main id.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/jhony_pandey03/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, brand deals, awards, background or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

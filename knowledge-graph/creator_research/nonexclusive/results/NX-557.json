@@ -1,0 +1,37 @@
+{
+ "id": "NX-557",
+ "name": "Dharmik 01 Rabri",
+ "reported_minor": false,
+ "identity_note": "Instagram search results for @dharmik_rabari1 match the roster handle and bio. Possible duplicate roster row NX-553 (Dharmik Rabari, same YouTube channel); not merged.",
+ "summary": "Dharmik Rabari posts Gujarati entertainment content on Instagram as @dharmik_rabari1 (display name BD Rabari, about 339K followers). His bio lists Gujarat and management by @jenish_7711. The roster also links the YouTube channel @dharmik_bhit.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio says his entertainment is in his own language, lists Gujarat, and names @jenish_7711 as management.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/dharmik_rabari1/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @dharmik_rabari1 (display name BD Rabari), about 339K followers and 1,905 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/dharmik_rabari1/"
+  }
+ ],
+ "not_found": [
+  "No news, brand campaigns or controversies found in the digest.",
+  "Possible duplicate roster row NX-553 noted, not merged."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

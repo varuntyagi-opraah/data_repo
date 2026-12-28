@@ -1,0 +1,29 @@
+{
+ "id": "NX-813",
+ "name": "Aaditya",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "aadiyouaresosmartt",
+  "followers": 467347,
+  "bio": "Actor, Writer, Storyteller\n📩 aadityapreeti@creatorsgram.online\nfor more  @unfiltered_aadi"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/aadiyouaresosmartt/",
+  "instagram_followers": 443000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-119",
+   "name": "Aditya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

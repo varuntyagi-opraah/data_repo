@@ -1,0 +1,51 @@
+{
+ "id": "NX-1139",
+ "name": "Utkarsh",
+ "reported_minor": false,
+ "identity_note": "Instagram @uvichar_ matches the roster handle and bio. Az1 Network explicitly ties Utkarsh Verma to the Uvichar YouTube channel, matching the handle; that site is a biography/Q&A page, so its rows are Unverified.",
+ "summary": "Utkarsh (@uvichar_, about 830-870K Instagram followers) describes himself as an ex-investment banker figuring out life beyond the 9-5, and says he is building @guapd.it. A biography site names him Utkarsh Verma of the Uvichar YouTube channel, from Haryana, with a B.Tech and an MBA. No press coverage, brand deals or controversies appeared in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio says he is an ex-investment banker now figuring out life beyond the 9-5.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/uvichar_/"
+  },
+  {
+   "date": "-",
+   "detail": "His Instagram bio says he is building @guapd.it.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/uvichar_/"
+  },
+  {
+   "date": "-",
+   "detail": "A biography site names him Utkarsh Verma, runs the Uvichar channel, from Haryana, with a B.Tech followed by an MBA.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://az1network.com/who-is-utkarsh-verma-uvichar-youtube-channel/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @uvichar_, about 827K-869K followers and 545-555 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/uvichar_/"
+  }
+ ],
+ "not_found": [
+  "No press articles, awards, brand deals or controversies in the digest.",
+  "Family details from the biography site concern private relatives and were not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

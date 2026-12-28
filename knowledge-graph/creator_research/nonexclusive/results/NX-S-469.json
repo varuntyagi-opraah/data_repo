@@ -1,0 +1,59 @@
+{
+ "id": "NX-S-469",
+ "name": "ROHIT SHAW",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @rohitshawiitd ('Rohit Shaw [IITD]') appears in results; Instagram @rohitshawiitd uses the same name and handle and cites 255k+ YouTube subscribers, matching the roster's 257K.",
+ "summary": "Rohit Shaw runs the YouTube channel 'Rohit Shaw [IITD]' (about 257K subscribers), aimed at guiding exam aspirants. He describes himself as a Mathematics and Computing student of IIT Delhi (batch of 2022). A matching Instagram account reports 100 million+ YouTube views.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Instagram bio claims 100 million+ views on YouTube.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/rohitshawiitd/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Channel description says he is a student of Mathematics and Computing and 'a middle class boy with big ambitions'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@RohitShawIITD/videos"
+  },
+  {
+   "date": "2022",
+   "detail": "Instagram bio states IIT Delhi, MnC, batch of 2022, and 'Guiding Aspirants to Success'.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/rohitshawiitd/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel 'Rohit Shaw [IITD]', described as his official channel.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@RohitShawIITD/videos"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @rohitshawiitd, about 20K followers, citing 255k+ YouTube subscribers (candidate, not confirmed by the roster).",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/rohitshawiitd/"
+  }
+ ],
+ "not_found": [
+  "iamrohit.info (actor/influencer/entrepreneur Rohit Shaw) and Arena Media's Rohit Shaw are not tied to this channel; left out as possible namesakes.",
+  "No brand campaigns, press coverage or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

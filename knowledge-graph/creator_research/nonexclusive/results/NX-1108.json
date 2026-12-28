@@ -1,0 +1,20 @@
+{
+  "id": "NX-1108",
+  "name": "Nishcal",
+  "reported_minor": false,
+  "identity_note": "The roster handle is @codewithnishchal, but digest search hits were for different @nish_cal and @nishcal6 accounts.",
+  "summary": "No independently attributable creator fact was found in the digest.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Returned Instagram accounts did not match the roster handle."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

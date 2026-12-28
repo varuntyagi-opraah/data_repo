@@ -1,0 +1,31 @@
+{
+ "id": "NX-S-181",
+ "name": "Tech Singh",
+ "reported_minor": false,
+ "identity_note": "No Instagram on the roster; anchored on roster YouTube channel @techsingh (Mumbai, ~243K subs). Search found @TechSingh (same handle) described as a tech review channel.",
+ "summary": "Tech Singh is a Mumbai-listed tech YouTube channel (@techsingh, about 243K subscribers per roster) that describes itself as 'a forum for all things tech related', with detailed reviews and unboxings.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @TechSingh: 'a forum for all things tech related. Detailed reviews, unboxing and more'.",
+   "confidence": "Verified",
+   "checked": "channel page (search summary)",
+   "url": "https://www.youtube.com/@TechSingh"
+  }
+ ],
+ "not_found": [
+  "A second channel named 'Tech Singh' (tech tutorials, AI, game design; channel UC7juPVZsHLOIbh_POMhVsMQ) is not confirmed as the same creator.",
+  "techsinghs.com (iPhone screen polishing) and NDTV topic page appear unrelated.",
+  "Creator's personal name and official Instagram not found.",
+  "No press coverage, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

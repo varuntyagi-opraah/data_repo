@@ -1,0 +1,11 @@
+{
+ "id": "NX-S-355", "name": "Anil Gupta", "reported_minor": false,
+ "identity_note": "Roster row has only the name 'Anil Gupta' and 4.3M Instagram followers; no handle or YouTube. Name is very common. Only a candidate account (@acttboi, listed as Anil Gupta with 4.3M followers on analytics sites) was found; not confirmed.",
+ "summary": "Little could be established. A candidate Instagram account, @acttboi, is listed by analytics sites as Anil Gupta with about 4.3M followers, based in Mumbai, with humour/fashion/travel content, but this is not confirmed by the roster. No press coverage, brand deals, awards or controversies were found that clearly refer to this creator.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Candidate, not confirmed by the roster: Instagram @acttboi, listed as Anil Gupta with about 4.3M followers (matches roster count) on an analytics site; only name and follower size agree, no channel or official link.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/acttboi"}
+ ],
+ "not_found": ["No news, interviews, awards, brand deals or controversies tied to this creator; results were other people (Appurv Gupta, Aakash Gupta, Gaurav Gupta), not used","Niche is unclear: one analytics site says humour, another fashion/travel","Analytics earnings estimates ignored"],
+ "searches_run": 2
+}

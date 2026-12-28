@@ -1,0 +1,43 @@
+{
+ "id": "NX-470",
+ "name": "2 cents",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "its2cents",
+  "followers": 41841,
+  "bio": "making short short films (till we make a feature)\nfor enquiries writeto2cents@gmail.com📩"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-05-30",
+    "text": "pls meri shaadi matt karaooooo😔 special thanks - pita ji, mata ji, didi ji, bachha party, nupur and aman sir <3 bgm - rocket saiyyan from sh",
+    "url": "https://www.instagram.com/p/DY9eC0VJD3m/"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2026-11-20",
+    "text": "the office parking chronicles🛵🚗 special thanks - @jai.kapooor @muskanmathpal @prateek.017 @naam.naman @dharm_andar_karm_bahar @practicallyim",
+    "url": "https://www.instagram.com/p/Df9qLZ6BiLm/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-05-10",
+    "text": "never gonna drink and drive again🥲 special thanks - @aman_sawhney @visuals.kuxh 🤟 bgm - jhooth bole kauva kate all characters and events in ",
+    "url": "https://www.instagram.com/p/DYJ--3fJDPy/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/its2cents?igsi=bnJuajg4Y3VhNHNo",
+  "instagram_followers": 40000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

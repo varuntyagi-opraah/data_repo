@@ -1,0 +1,29 @@
+{
+ "id": "NX-085",
+ "name": "Nikhil Ahuja",
+ "team": "UNKNOWN",
+ "city_on_roster": "Gurgaon",
+ "instagram": {
+  "handle": "technikbharat",
+  "followers": 23513,
+  "bio": "iPhone Tips & Tricks\nEmail for collab : business.technikindia@gmail.com\nFollow @technikindia for Tech tips & tricks"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-11-06",
+    "text": "365 din nahi, poore 380 din ka saath! BSNL ke ₹2,449 Annual Plan ke saath mil rahe hain 15 extra days, unlimited calls, 2GB daily data aur 1",
+    "url": "https://www.instagram.com/p/DfZgmCSSucR/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/technikbharat/",
+  "instagram_followers": 21000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

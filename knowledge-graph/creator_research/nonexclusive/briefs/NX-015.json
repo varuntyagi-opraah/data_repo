@@ -1,0 +1,29 @@
+{
+ "id": "NX-015",
+ "name": "HELLY SHAH",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "hellyshahofficial",
+  "followers": 4268044,
+  "bio": "✉️ ~ jubind@xiartistsmgt.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/hellyshahofficial/?hl=en",
+  "instagram_followers": 4270473,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-093",
+   "name": "Helly Shah",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

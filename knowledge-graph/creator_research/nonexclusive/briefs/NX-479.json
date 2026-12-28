@@ -1,0 +1,29 @@
+{
+ "id": "NX-479",
+ "name": "MRIDUL",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "mridul.meena17",
+  "followers": 1011052,
+  "bio": "𝕋𝕣𝕒𝕧𝕖𝕝 𝕒𝕟𝕕 𝕝𝕚𝕗𝕖𝕤𝕥𝕪𝕝𝕖\n𝔸𝕔𝕥𝕠𝕣 / 𝕡𝕣𝕠𝕕𝕦𝕔𝕖𝕣\n𝙁𝙤𝙧 𝙘𝙤𝙡𝙡𝙖𝙗𝙤𝙧𝙖𝙩𝙞𝙤𝙣 𝙘𝙡𝙞𝙘𝙠 𝙤𝙣 𝙚𝙢𝙖𝙞𝙡 𝙗𝙪𝙩𝙩𝙤𝙣\n𝔽𝕠𝕣 𝕒𝕝𝕝 𝕗𝕦𝕟 𝕔𝕠𝕟𝕥𝕖𝕟𝕥 𝕘𝕠 𝕗𝕠𝕝𝕝𝕠𝕨 @mrishu_unplugged"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/mridul.meena17",
+  "instagram_followers": 1000000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-376",
+   "name": "Mridul",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

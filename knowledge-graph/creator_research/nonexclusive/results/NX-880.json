@@ -1,0 +1,20 @@
+{
+ "id": "NX-880",
+ "name": "Divyachodrydivyachodry",
+ "reported_minor": false,
+ "identity_note": "The creator's Instagram @diyaaachoudharyy did not appear in the search results. A UGCrev media kit for 'Divya Solanki' uses a contact email whose prefix equals the roster name, but the surname differs and nothing names the Instagram handle, so it is recorded only as Unverified. The Facebook page (Divya Choudhary/Divya Jangid, artist) and LinkedIn (Divya Chaudhary, Amazon engineer) are namesakes.",
+ "summary": "The roster lists @diyaaachoudharyy (about 61K followers) with a bio about a 'Rajasthani diary' and Sojat, Pali, Rajasthan, and says work enquiries go to @rajatinpeace. No source page in the digest clearly refers to this account. A UGC media kit (fashion, beauty/skincare) under the name Divya Solanki may be connected through a matching contact email.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "A UGCrev media kit for 'Divya Solanki' (fashion, beauty/skincare UGC creator) uses a contact email matching the roster name; the link to @diyaaachoudharyy is unconfirmed.", "confidence": "Unverified", "checked": "search summary", "url": "https://ugcrev.com/media-kit/divyasolanki"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": ["Instagram @diyaaachoudharyy not in search results.", "Facebook page 'Divya Choudhary' (DivyaJangidOfficial, artist) and LinkedIn 'Divya Chaudhary' (Amazon, Seattle) are namesakes; excluded.", "No news, brand campaigns, awards or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

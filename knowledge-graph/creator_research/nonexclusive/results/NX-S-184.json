@@ -1,0 +1,68 @@
+{
+ "id": "NX-S-184",
+ "name": "Arsh goyal",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @arshgoyal and Bangalore. LinkedIn (Bengaluru, AI/engineering, 700K+ YouTube and Instagram), YourStory ('AI and engineering creator Arsh Goyal') and Instagram @arshgoyalyt (471K followers vs 478K on roster, bio cites YouTube and the same ex-ISRO / NIT Jalandhar background) all match. The esports Substack by an Arsh Goyal is likely a namesake and was excluded.",
+ "summary": "Arsh Goyal is a Bengaluru-based coding and AI educator with a YouTube channel (about 280K subscribers on the roster) and Instagram @arshgoyalyt (about 471K followers). He describes himself as a senior software engineer, ex-ISRO, a gold medalist from NIT Jalandhar, a Unacademy educator and a four-time TEDx speaker. YourStory covered his talk at DevSparks Hyderabad 2026 on security fundamentals over 'vibe coding'.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His LinkedIn headline (as shown by anchors.in) lists LinkedIn Top Voice '24, gold medal at NIT Jalandhar and 4x TEDx.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.anchors.in/arshgoyal"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His LinkedIn says he is a senior software engineer leading product and developer advocacy, having worked with Samsung, ISRO and CodeChef.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://in.linkedin.com/in/arshgoyal"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-08-20",
+   "detail": "YourStory reported his talk at DevSparks Hyderabad 2026 urging developers to focus on security fundamentals rather than vibe coding; it was his third stop after Pune and Bengaluru.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://yourstory.com/2026/08/fundamentals-first-arsh-goyal-warns-against-vibe-coding-without-security-basics-"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @arshgoyal (roster), about 280K subscribers.",
+   "confidence": "Likely",
+   "checked": "roster listing",
+   "url": "https://www.youtube.com/@arshgoyal"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @arshgoyalyt, about 471K followers, coding and AI bio citing ex-ISRO and NIT Jalandhar. Candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/arshgoyalyt/"
+  },
+  {
+   "date": "2026-05-15",
+   "detail": "LinkedIn profile in Bengaluru, about 382K followers per anchors.in, AI content.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://in.linkedin.com/in/arshgoyal"
+  }
+ ],
+ "not_found": [
+  "Arsh's Substack on esports likely belongs to a namesake; excluded.",
+  "Personal email on LinkedIn not recorded.",
+  "No brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

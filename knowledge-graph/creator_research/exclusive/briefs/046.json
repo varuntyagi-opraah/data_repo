@@ -1,0 +1,21 @@
+{
+ "id": "046",
+ "name": "Abhishek Sharma",
+ "team": "CAP",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "abhishekksrm",
+  "followers": 89389,
+  "bio": "Travel • Fashion • Lifestyle\nCurrently living my dream life....."
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-10-27",
+    "text": "Went to Ladakh for peace came back with trust issues 🥹 #travel #explore #ladakh #bikeride #accident",
+    "url": "https://www.instagram.com/p/De_5AxMt0I4/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "NX-1128", "name": "Sonali Kadam", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @messywoman6 and YouTube @clumsy_sonaliiii, whose description says she is 'clumsy sonali, i.e. @messywoman' and runs two channels. The Motion/Runneth aggregator page explicitly names the @messywoman6 handle. Other 'Sonali Kadam' results (biosummit Dharavi profile, a university PDF) were not linked to the handle and are excluded.",
+ "summary": "Sonali (@messywoman6) is a hair, skin and beauty creator with about 176K Instagram followers and a Marathi/English YouTube channel 'clumsy_sonaliiii' (about 31K subscribers). Her YouTube description says she balances a 9-to-7 job with content creation, and her Instagram bio mentions Surat while the roster lists Gurugram. An ad-library aggregator associates her with paid partnerships for Indian hair and beauty brands such as Traya, Mamaearth, Pilgrim, The Derma Co. and Plix; these are not press-reported. No awards, press coverage or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"YouTube channel description (Marathi) says she works a 9-to-7 job alongside creating skincare, haircare and fashion content.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@clumsy_sonaliiii"},
+  {"date":"-","detail":"Instagram bio lists Hair | Skin | Beauty and mentions Surat; roster city is Gurugram (location unresolved).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/messywoman6/"},
+  {"date":"-","detail":"Aggregator profile says she documents a hair-growth/hair-fall recovery journey, with topics including rosemary water and affordable cosmetics.","confidence":"Unverified","checked":"biography site","url":"https://motionapp.com/creator/messywoman6/"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Ad-tracking aggregator lists brands she has worked with: Pilgrim, The Derma Co., Love Beauty & Planet, Amazon India, Bare Anatomy, Plix, Traya, Conscious Chemist, Kapiva, Mamaearth, BBlunt (not press-reported).","confidence":"Unverified","checked":"biography site","url":"https://motionapp.com/creator/messywoman6/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @messywoman6, about 176K followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/messywoman6/"},
+  {"date":"-","detail":"YouTube 'clumsy_sonaliiii' (Marathi + English), about 31.4K subscribers; description says she has two channels, @messywoman6 (Hindi + English) and Clumsy Sonali.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@clumsy_sonaliiii"}
+ ],
+ "not_found": [
+  "Surname 'Kadam' is from the roster only; no public page confirms it.",
+  "Traya blog 'Sonali chunks to strands' checked: does not identify the creator, not attributed.",
+  "No press-reported brand deals, awards, interviews or controversies found; separate @messywoman6 YouTube channel URL not confirmed."
+ ],
+ "searches_run": 2
+}

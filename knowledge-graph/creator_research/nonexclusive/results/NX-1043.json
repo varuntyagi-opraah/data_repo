@@ -1,0 +1,17 @@
+{
+ "id": "NX-1043", "name": "Aashish", "reported_minor": false,
+ "identity_note": "Instagram @glowwithaashish matches the roster. The Collabstr profile for Aashish Pahwa (@okaashish, Feedough founder, AI content) is a different person.",
+ "summary": "Aashish posts men's grooming content on Instagram as @glowwithaashish (about 95-96K followers, about 300 posts), covering skincare, haircare and style. His bio says he helps Indian men make better grooming decisions and has been learning and testing since 2018. The roster lists Haryana and a YouTube channel with about 3K subscribers. No press coverage, brand deals or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date":"2018","detail":"Instagram bio says he helps Indian men make better grooming decisions and has been learning and testing since 2018.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/glowwithaashish/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @glowwithaashish (Skincare • Haircare • Style), about 96K followers and about 301-305 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/glowwithaashish/"},
+  {"date":"-","detail":"YouTube channel @glowwithaashish listed on the roster with about 3,060 subscribers.","confidence":"Likely","checked":"roster","url":"https://www.youtube.com/@glowwithaashish"}
+ ],
+ "not_found": ["Aashish Pahwa (@okaashish, Collabstr) is a namesake; excluded.","Full name not found.","No news articles, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "NX-676",
+ "name": "Bhumi Bundela",
+ "team": "UNKNOWN",
+ "city_on_roster": "Greater Noida",
+ "instagram": {
+  "handle": "bundela.shivi",
+  "followers": 360366,
+  "bio": "📍Khajuraho - Greaternoida\n1 million+Youtube family❤️🌷🕉️\nManaged by @opraah.in @opentertainment.in \nFor collabs: shivibundela.op@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-28",
+    "text": "Shaadi koi bhi ho, partner sahi hona chahiye ❤️🫶",
+    "url": "https://www.instagram.com/p/DfCbkR7zNqn/"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2026-10-25",
+    "text": "She belongs in a Jeep era.🫶♥️ #newpost #viral #jeep #instagood #dailypost",
+    "url": "https://www.instagram.com/p/De6OfdVCDuy/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/bundela.shivi/",
+  "instagram_followers": 245000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-037",
+   "name": "Bhumi Singh Bundela",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

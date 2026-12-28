@@ -1,0 +1,21 @@
+{
+ "id": "NX-1098",
+ "name": "Prajakta",
+ "team": "OpenAI",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "prajaktabangale",
+  "followers": 47864,
+  "bio": "Storyteller  |📍 Bombay\n21 | TEDx Speaker \nHealth | Lifestyle | Fitness |\nBuilding @thesocialmediaschool_"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/prajaktabangale",
+  "instagram_followers": 47436,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

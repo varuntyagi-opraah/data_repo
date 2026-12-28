@@ -1,0 +1,17 @@
+{
+ "id": "NX-S-260", "name": "JT Jones", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @JtJones ('Jt Jones'). The channel description in the brief lists a Twitter handle and an Instagram handle. Web searches found no third-party coverage; 'Jones'-named reviewers in results (Ryan Jones, Elton Jones, Andrew Jones, JonJonTech) are different people and were not used.",
+ "summary": "JT Jones runs the 'Jt Jones' YouTube channel (about 171K-187K subscribers), a Delhi-based tech channel that bills itself as 'real-life experience-based reviews' and 'Tech as it is'. Content includes smartphone reviews and blind camera tests (e.g. Motorola Signature vs iPhone 17, February 2026) and consumer-warning videos about e-commerce sale pricing and gadget scams. The channel has posted since at least 2019, including a 2020 video on YouTube sponsorship scams. No press coverage, awards, brand-deal reporting or controversies about the creator were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Channel description: real-life experience-based tech reviews under the line 'Tech as it is'; business email on its own domain jtjones.in.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@jtjones"},
+  {"date":"2026-10-01","detail":"Posts consumer-warning videos, e.g. 'Flipkart Amazon Is Scamming You! BBD Sale 2026' and 'This Amazon Gadget Scammed Me!' (Feb 2026).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Kk3fUq2d5MA"},
+  {"date":"2020-03-30","detail":"Published a video on YouTube sponsorship scams during the lockdown.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=4qtyzh8eNng"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Twitter/X @jonesyoutubejt, listed in the YouTube channel's own description.","confidence":"Likely","checked":"own post","url":"https://www.youtube.com/@jtjones"}
+ ],
+ "not_found": ["Searched 'JT Jones' tech YouTuber India / jtjones.in and 'jtjonesthomas': no news, interviews, awards, brand-deal reporting or controversies found; results were unrelated namesakes.", "Instagram 'jtjonesthomas' is named in the channel description, but no second independent signal was found, so it is not recorded as an account row (candidate only).", "jtjones.in did not resolve (DNS error); YouTube About page returned no details when fetched.", "Video titles such as 'Vivo V19 my honest opinion (controversial)' (2020) are the creator's own framing, not a reported controversy."],
+ "searches_run": 2
+}

@@ -1,0 +1,13 @@
+{
+ "id": "NX-854", "name": "Tarun Suthar", "reported_minor": false,
+ "identity_note": "Instagram profile @tarunsutharvlog (name Tarun Suthar) matches the roster handle.",
+ "summary": "Tarun Suthar runs @tarunsutharvlog on Instagram (~84-85K followers), posting couple travel, daily vlog and lifestyle content. The roster lists him in Jaipur with a small YouTube channel of the same name. The digest held no press coverage.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes couple travel, daily vlog and lifestyle content.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/tarunsutharvlog/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [], "accounts": [],
+ "not_found": ["The partner in the couple content is not named in the digest.", "No news, brand press or controversies in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

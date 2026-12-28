@@ -1,0 +1,45 @@
+{
+ "id": "NX-007",
+ "name": "SHEEN DASS",
+ "reported_minor": false,
+ "identity_note": "Instagram @sheendass shows name Sheen Savita Dass; biography sites describe TV actress Sheen Dass of Piyaa Albela.",
+ "summary": "TV actress Sheen Dass (@sheendass, about 362K Instagram followers; YouTube @iamsheendass), known for the TV show Piyaa Albela. Biography sites report she is married to her Piyaa Albela co-star Rohan. She has a Facebook page with about 24K followers.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Biography site describes her as an Indian television actress known for Piyaa Albela.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.sagalnews.com/wiki/sheen-dass/"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Wikibio quotes her husband Rohan saying they acted together in the TV show Piyaa Albela.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://wikibio.in/sheen-dass/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Facebook page Sheen Dass with about 24,063 followers.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/sheen.dass/"
+  }
+ ],
+ "not_found": [
+  "Only biography sites in the digest; News18 topic page had no readable content.",
+  "No brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

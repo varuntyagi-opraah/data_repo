@@ -1,0 +1,34 @@
+{
+ "id": "NX-S-293",
+ "name": "Jesus Mehta",
+ "team": "UNKNOWN",
+ "city_on_roster": "Gujarat",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@jesusmehta",
+  "title": "Jesus Mehta",
+  "subscribers": 3070000,
+  "description": "Hey there i am using YouTube \n"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2020-11-06",
+    "text": "The Scam 1992 - Intro Beatbox Cover | Harshad Mehta Scam | Jesus Mehta Beatbox",
+    "url": "https://www.youtube.com/watch?v=SDj-mLxnhs0"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@jesusmehta",
+  "youtube_subscribers": 3100000
+ },
+ "possible_duplicate_roster_rows": []
+}

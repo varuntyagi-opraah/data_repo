@@ -1,0 +1,94 @@
+{
+ "identity_note": "Paritosh Anand is an Indian entrepreneur, filmmaker, and social media influencer from Uttarakhand, known for cinematic travel vlogging and motivational content. He is the founder of WeSmile Media and Believe Clothing. The roster lists his city as Delhi - Mumbai, but sources confirm he hails from Uttarakhand and currently divides his time between India, Dubai, and Bali.",
+ "summary": "Paritosh Anand is a 24-year-old Indian entrepreneur, public speaker, and creator who left the National Defence Academy (NDA) to pursue storytelling and business. He is the founder of WeSmile Media and Believe Clothing, and is known for his cinematic travel vlogs and motivational reels on Instagram and YouTube.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Delivered four TEDx Talks.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://www.thebiounfolds.com/paritosh-anand/"
+  },
+  {
+   "date": "-",
+   "detail": "Left the National Defence Academy (NDA) to pursue his career as a creator and entrepreneur.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://sigmastory.in/paritosh-anand-from-introverted-school-kid-who-left-nda-to-founder-of-we-smile-media/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Hails from Uttarakhand, India.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://www.thebiounfolds.com/paritosh-anand/"
+  },
+  {
+   "date": "-",
+   "detail": "Founder of WeSmile Media and Believe Clothing.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://wesmilemedia.com/about-us/"
+  },
+  {
+   "date": "-",
+   "detail": "Describes himself as a Creator, Speaker, Entrepreneur, Musician, and Storyteller.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://wesmilemedia.com/about-us/"
+  },
+  {
+   "date": "2025-09",
+   "detail": "Divides his time between India, Dubai, and Bali while scaling We Smile Media internationally.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://sigmastory.in/paritosh-anand-from-introverted-school-kid-who-left-nda-to-founder-of-we-smile-media/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Mentioned in Forbes India article regarding influencer couples and brand partnerships.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://www.forbesindia.com/tag/paritosh-anand"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @iamparitoshanand with 1,300,000 followers.",
+   "confidence": "Likely",
+   "checked": "roster; machine-extracted (local Qwen), guarded",
+   "url": "https://sigmastory.in/paritosh-anand-from-introverted-school-kid-who-left-nda-to-founder-of-we-smile-media/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is Paritosh Mentality (@ParitoshMentality72).",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.youtube.com/@ParitoshMentality72"
+  },
+  {
+   "date": "-",
+   "detail": "LinkedIn profile is linked to the handle @iamparitoshanand.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://in.linkedin.com/in/iamparitoshanand"
+  }
+ ],
+ "not_found": [
+  "No specific brand partnerships or ambassador roles were explicitly detailed in the provided digest.",
+  "No controversies or legal issues were found in the provided digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-152",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

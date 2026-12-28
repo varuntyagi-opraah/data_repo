@@ -1,0 +1,42 @@
+{
+ "id": "NX-472",
+ "name": "Krupa",
+ "team": "UNKNOWN",
+ "city_on_roster": "Pune",
+ "instagram": {
+  "handle": "krupaat_",
+  "followers": 39525,
+  "bio": "📩: Krupatathed@gmail.com\nRep: @driftupmedia \nYes it is a “FASHION SHOW”\nOnly for girls and gay’s! 💋"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-22",
+    "text": "Wearing heritage never goes out of style. what’s the one traditional outfit you’d never give up? women’s fashion women empowerment women in ",
+    "url": "https://www.instagram.com/p/De04hW0DF1x/"
+   },
+   {
+    "date": "2026-02-26",
+    "text": "The jewellery stole the show here ✨💅🏼 We will not be talking about the weird ass tan that is going on cause I did not have body makeup to co",
+    "url": "https://www.instagram.com/p/DVNvUqrjIvX/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/krupaat_?igsh=d2ljMncxbG05am0y",
+  "instagram_followers": 36000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-455",
+   "name": "Krupa",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

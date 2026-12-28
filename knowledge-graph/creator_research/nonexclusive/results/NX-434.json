@@ -1,0 +1,37 @@
+{
+ "id": "NX-434",
+ "name": "Rashid",
+ "reported_minor": false,
+ "identity_note": "Instagram profile @rashi_drops (search snippet) shows display name ABOOBACKER RASHID and the roster bio text.",
+ "summary": "Kerala-based Instagram creator @rashi_drops (display name ABOOBACKER RASHID) with about 404K followers and over 1,100 posts. Runs a second account @rashi_drops_02. No press coverage found in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram display name is ABOOBACKER RASHID.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/rashi_drops/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio names a second account @rashi_drops_02.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/rashi_drops/"
+  }
+ ],
+ "not_found": [
+  "Wikipedia (Rashid Buttar), New Republic (Hafiz Rashid) and Joseph Rashid pharmacy lawsuit results are namesakes and were left out.",
+  "No news, brand deals, awards or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

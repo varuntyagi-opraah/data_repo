@@ -1,0 +1,17 @@
+{
+ "id": "NX-1079", "name": "Techtubersimba", "reported_minor": false,
+ "identity_note": "Instagram @techtuber_simba and YouTube @techtubersimba are both on the roster and cross-reference each other (IG bio cites '23k+ on YouTube'; same business email domain handle). The creator's real name is not stated in the brief or found online.",
+ "summary": "Techtuber Simba is a Surat-listed Hindi tech creator posting AI and smartphone tips, with about 150K Instagram followers (@techtuber_simba) and about 23.5K YouTube subscribers (@techtubersimba, daily uploads at 8:30pm per the channel description). Content frequently covers Samsung Galaxy features and scam-awareness alerts. The IG bio points to a separate vlog account, @seema_n_sheesh. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio describes the account as 'Tech - AI Simplified for You'.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/techtuber_simba/"},
+  {"date":"2021-2026","detail":"Recurring content on Samsung Galaxy tips (e.g. S24 Ultra vs S25 Ultra comparison) and online-scam awareness Shorts (WhatsApp, fake hotel rating, 'digital arrest' scams); these are topics, not incidents involving the creator.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=J7o9qtFeRnA"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Techtuber Simba' (@techtubersimba), about 23.5K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@techtubersimba"},
+  {"date":"-","detail":"Vlog Instagram account @seema_n_sheesh, named in the Instagram bio ('For Vlogs Follow').","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/seema_n_sheesh/"}
+ ],
+ "not_found": ["Searches for 'Techtuber Simba'/'techtuber_simba' Surat and for 'seema_n_sheesh' returned only unrelated Simba/Seema namesakes.", "YouTube about page fetch returned only the title.", "No press-reported brand deals (Samsung-related videos are not evidence of a paid deal), awards, interviews or controversies found. Real name not found."],
+ "searches_run": 2
+}

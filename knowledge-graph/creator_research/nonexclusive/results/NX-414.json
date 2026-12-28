@@ -1,0 +1,20 @@
+{
+ "id": "NX-414",
+ "name": "Robin Singh",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @robinsingh5491 (~204k followers; bio 'Artist', Delhi/Prayagraj). 'Robin Singh' is a common name (incl. the former cricketer); no web source tied any Robin Singh to this handle, so only own-account facts are recorded.",
+ "summary": "Robin Singh runs @robinsingh5491 (~204k followers), describing himself as an 'Artist' splitting time between Delhi and Prayagraj. Content appears to be comedy reels, e.g. a November 2026 skit about police meeting a lawyer ('adhivakta'). No press coverage, awards, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Bio: 'Artist', location Delhi and Prayagraj; business email listed for contact.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/robinsingh5491/"},
+  {"date":"2026-11-17","detail":"Posts comedy skits, e.g. 'When police meets adhivakta' tagged #funny #comedy (a scripted reel, not a real incident).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Df11NhBzpyc/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": ["Search for the handle with 'comedy reels Prayagraj' returned only unrelated creators; no press, interviews, awards or controversies.", "Namesakes (e.g. cricketer Robin Singh) excluded.", "Brief's 'incident' item is a comedy skit, not a real incident.", "Stopped after 1 search as results added nothing."],
+ "searches_run": 1
+}

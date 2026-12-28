@@ -1,0 +1,82 @@
+{
+ "id": "NX-S-093",
+ "name": "Helly Shah",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and 4.2M IG followers, no handle or niche. The follower count fits Helly Shah the Hindi TV actress (Wikipedia), but this is inferred, so rows are marked Unverified. Namesakes excluded: poet @hellyshah_ and the Y Combinator founder of Ralo. Possible duplicate roster row NX-015.",
+ "summary": "The most likely match is Helly Shah, an Indian TV actress and model known for Swaragini on Colors TV, who debuted in 2010. She walked the Cannes red carpet for L'Oreal Paris in 2022 and unveiled her debut film Kaya Palat there. Identity against the roster is not confirmed.",
+ "achievements": [
+  {
+   "date": "2021",
+   "detail": "Ranked in Eastern Eye's Top 30 under 30 Global Asian Stars list.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Helly_Shah"
+  },
+  {
+   "date": "2022-05-18",
+   "detail": "Made her Cannes red carpet debut, reported as the first Indian TV actress to walk it for L'Oreal Paris.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Helly_Shah"
+  },
+  {
+   "date": "2023",
+   "detail": "Ranked 3rd in Times Now's Popular Television Actresses list.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Helly_Shah"
+  }
+ ],
+ "background": [
+  {
+   "date": "1996",
+   "detail": "Born in 1996 (birth year as reported by Wikipedia).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Helly_Shah"
+  },
+  {
+   "date": "2010",
+   "detail": "Acting debut in the TV show Zindagi Ka Har Rang...Gulaal.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Helly_Shah"
+  },
+  {
+   "date": "2016",
+   "detail": "Known for playing Swara in the Colors TV show Swaragini.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsunfolded.com/helly-shah/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "2022-05",
+   "detail": "Walked the Cannes Film Festival red carpet for L'Oreal Paris.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Helly_Shah"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2022-05",
+   "detail": "Unveiled the poster of her debut film Kaya Palat at the Indian Pavilion in Cannes.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Helly_Shah"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "No Instagram handle in roster or digest to anchor identity.",
+  "News headlines (streaming series Chumbak, Bigg Boss 15 support for Vidhi Pandya) had only redirect links, not recorded.",
+  "No controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

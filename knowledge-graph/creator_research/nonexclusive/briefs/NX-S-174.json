@@ -1,0 +1,41 @@
+{
+ "id": "NX-S-174",
+ "name": "Meta tech reviews",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@metatechreviews",
+  "title": "Meta Tech Reviews",
+  "subscribers": 476000,
+  "description": "Welcome to my channel. I make reviews about everything on Technology. Stay tuned for amazing content... \nE-MAIL ID for Business Collaborations -  yee.pang@stride-social.com\n@stridetalent\nKICK Username- MohakThePlayer\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2024-05-23",
+    "text": "Silver Play Button Unboxing #playbutton #metatech",
+    "url": "https://www.youtube.com/watch?v=tBdJi60FpdA"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-19",
+    "text": "Your Keyboard Can Save You From Scams!",
+    "url": "https://www.youtube.com/watch?v=7LwzsjwGDrE"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://youtube.com/@metatechreviews?si=nTd_hYGf9JmIy-cW",
+  "youtube_subscribers": 430000
+ },
+ "possible_duplicate_roster_rows": []
+}

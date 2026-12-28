@@ -1,0 +1,29 @@
+{
+ "id": "NX-1066",
+ "name": "Chailsi Yadav",
+ "team": "UNKNOWN",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "decodewithchailsi",
+  "followers": 1375,
+  "bio": "Money, Marketing & everything in between.\nMaking sense of why we buy, spend & choose.\n↓ Decode with me"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-08-11",
+    "text": "The Biggest corporate scam #scam #corporatelife #company",
+    "url": "https://www.instagram.com/p/Db5picgO-7t/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/decodewithchailsi/",
+  "instagram_followers": 1365,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

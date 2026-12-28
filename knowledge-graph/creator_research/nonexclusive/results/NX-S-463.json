@@ -1,0 +1,52 @@
+{
+ "id": "NX-S-463",
+ "name": "Commerce and fun",
+ "reported_minor": false,
+ "identity_note": "No Instagram on the roster; anchored on roster YouTube channel @commerceandfun. A Telegram channel and Play Store app share the name but are not confirmed as linked.",
+ "summary": "Commerce and Fun is a YouTube channel (@commerceandfun, about 286K subscribers per roster) presenting itself as a hub for commerce content. A Telegram channel @commerceandfun (about 22.9K subscribers) and a Google Play learning app named 'Commerce and Fun' share the name but are not confirmed as run by the same creator.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @commerceandfun, described as 'the newest hub for commerce and fun on YouTube'.",
+   "confidence": "Verified",
+   "checked": "channel page (search summary)",
+   "url": "https://www.youtube.com/@commerceandfun"
+  },
+  {
+   "date": "-",
+   "detail": "Social Blade tracks the channel @commerceandfun.",
+   "confidence": "Unverified",
+   "checked": "stats site",
+   "url": "https://socialblade.com/youtube/handle/commerceandfun"
+  },
+  {
+   "date": "-",
+   "detail": "Telegram channel @commerceandfun with about 22,915 subscribers; candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "page read",
+   "url": "https://t.me/commerceandfun"
+  },
+  {
+   "date": "2026-03",
+   "detail": "Google Play app 'Commerce and Fun', a learning platform; candidate, not confirmed as the same creator.",
+   "confidence": "Unverified",
+   "checked": "page read",
+   "url": "https://play.google.com/store/apps/details?id=com.fpzpfu.tbozcd&hl=en-US"
+  }
+ ],
+ "not_found": [
+  "Creator's personal name not found.",
+  "YouTube channel @Commerce_and_fun (34-view comedy shorts) is a different, unrelated channel.",
+  "No official Instagram identified.",
+  "No press coverage, awards, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

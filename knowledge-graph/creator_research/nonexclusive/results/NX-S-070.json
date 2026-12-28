@@ -1,0 +1,54 @@
+{
+ "id": "NX-S-070",
+ "name": "Geet Goraya",
+ "reported_minor": false,
+ "identity_note": "Roster has only a follower count (831K) and no handle. Facts come from pages on the Punjabi actress/model Geet Goraya; the link between that person and this roster row rests on name only, so rows are Likely at most. No Instagram handle was identified in the digest.",
+ "summary": "Geet Goraya is a Punjabi actress and model known for appearances in Punjabi music videos. Times of India lists her in music videos such as Sohniye, Gallan Ni Karda, Viah and Camera, and in the film Dastaar. Biography sites give her real name as Gurjeet Kaur and say she is from Mohali, but disagree on her birth year. No brand deals or controversies were found.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Times of India topic page lists her in Punjabi music videos Sohniye, Gallan Ni Karda, Viah and Camera, and in the film Dastaar.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/topic/geet-goraya"
+  },
+  {
+   "date": "2022-2023",
+   "detail": "A celebrity site lists projects including Nikke Nikke Cha (2022), Mohabbat (2023), Kehar (2022), Tod Lagdi (2022) and Jatt Identity (2023).",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/punjabi/actress/geet-goraya"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Biography sites say her real name is Gurjeet Kaur, she is from Mohali, and she studied at Punjab University before modelling and music videos.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/punjabi/actress/geet-goraya"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Facebook page geetgoraya.official (Chandigarh, 'Artist', about 220K followers); candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/geetgoraya.official/reels/"
+  }
+ ],
+ "not_found": [
+  "Instagram handle not found in the digest; roster row unconfirmed beyond name.",
+  "Birth year conflicts across biography sites (1992 vs 1995); not recorded.",
+  "A second Facebook page (52,946 followers) could not be confirmed as official; not recorded.",
+  "No brand deals, awards or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

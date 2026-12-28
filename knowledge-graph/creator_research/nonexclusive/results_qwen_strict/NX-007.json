@@ -1,0 +1,44 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Sheen Dass is a recognizable face in Indian television with a career spanning over a decade.",
+   "confidence": "Unverified",
+   "checked": "reputable outlet naming the full name with matching niche; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.wikibiostar.com/profile/sheen-dass/"
+  },
+  {
+   "date": "-",
+   "detail": "Sheen Dass is known for her expressive acting and graceful screen presence.",
+   "confidence": "Unverified",
+   "checked": "reputable outlet naming the full name with matching niche; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.wikibiostar.com/profile/sheen-dass/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Sheen Savita Dass has an Instagram account with 362,000 followers, 593 following, and 1,319 posts.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/sheendass/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel @iamsheendass details (subscriber count, content) are not confirmed in the digest for this specific creator, only the roster lists it.",
+  "City of residence is not specified in the digest.",
+  "Team affiliation is not specified in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-007",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

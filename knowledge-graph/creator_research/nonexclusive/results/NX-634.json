@@ -1,0 +1,28 @@
+{
+ "id": "NX-634",
+ "name": "Harsh",
+ "reported_minor": false,
+ "identity_note": "Instagram bio of harshh.bgmii says 'Esports Athlete :- @team.apexgaming'. A press roster article lists a player 'Harsh' on Team Apex's BGMI roster; linked by team name only, not by handle. Possible duplicate roster row NX-978 (same single-word name, weak) was not merged.",
+ "summary": "Harsh is a BGMI (Battlegrounds Mobile India) esports player whose Instagram bio names Team Apex Gaming as his team. A 2026 esports news article lists 'Harsh' as a hybrid support-assaulter on Team Apex's BGMI roster for BMPS 2026, alongside founder Jonathan, Jelly, KioLmao and Hydro. The same article says Harsh previously played for True Rippers. Content focus is competitive mobile gaming.",
+ "achievements": [],
+ "background": [
+  {"date": "2026", "detail": "Article says Harsh, with Jelly, Hydro and KioLmao, previously played for True Rippers before joining Team Apex.", "confidence": "Likely", "checked": "article read", "url": "https://www.sportsdunia.com/esports/bgmi-team-apex-roster-announcement-april-30-2026"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date": "2026-04-30", "detail": "Named as hybrid support-assaulter in Team Apex's BGMI roster for BMPS 2026, with Jonathan Amaral as founder and fifth member.", "confidence": "Likely", "checked": "article read", "url": "https://www.sportsdunia.com/esports/bgmi-team-apex-roster-announcement-april-30-2026"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @harshh.bgmii; bio says Esports Athlete for @team.apexgaming.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/harshh.bgmii/"}
+ ],
+ "not_found": [
+  "A search summary gave the full name 'Harsh Rajpal Negi' and a 10th place at BGMI Showdown 2026; the source pages were not opened, so these are left out.",
+  "Esports Earnings 'Harsh' profile and an older Sportskeeda interview mentioning Team XO may be namesakes; not used.",
+  "talkesport.com returned 403; esportsverse redirected and was not followed (fetch budget).",
+  "No press brand deals, controversies or awards found."
+ ],
+ "searches_run": 1
+}

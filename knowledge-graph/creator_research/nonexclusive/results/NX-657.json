@@ -1,0 +1,26 @@
+{
+ "id": "NX-657",
+ "name": "Casper",
+ "reported_minor": false,
+ "identity_note": "Instagram @casperminek is titled 'Nehaa sottany' and describes a professional Valorant esports player. The VLR.gg player profile 'CaspeR' lists the real name Neha Sottany and the handle @CaspeRMineK, matching the Instagram handle. Casper, Wyoming news sites are unrelated.",
+ "summary": "Casper (Neha Sottany, @casperminek) is a Delhi-based content creator and professional Valorant esports player with about 47K Instagram followers. Her VLR.gg profile lists her as CaspeR from India, playing for Rising Esports GC in Valorant Game Changers 2026 events. Rising Esports GC beat Team Luna 3-1 in the GC 26: SA Split 2 grand final in July 2026, and later played GC 26: Pacific in September 2026. She also says she streams occasionally.",
+ "achievements": [
+  {"date": "2026-07-15", "detail": "Her team Rising Esports GC beat Team Luna 3-1 in the grand final of Valorant Game Changers 2026 SA Split 2, according to her VLR.gg match history.", "confidence": "Likely", "checked": "article read", "url": "https://www.vlr.gg/player/16642/casper"},
+  {"date": "2026-09", "detail": "Her VLR.gg match history shows Rising Esports GC playing at GC 26: Pacific in September 2026, losing 0-2 to Gen.G GC and 0-2 to WIWI.", "confidence": "Likely", "checked": "article read", "url": "https://www.vlr.gg/player/16642/casper"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her as an influencer and content creator, professional Valorant esports player, and occasional streamer.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/casperminek/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @casperminek ('Nehaa sottany') with about 47K followers and 251 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/casperminek/"},
+  {"date": "-", "detail": "VLR.gg Valorant player profile 'CaspeR' (Neha Sottany, @CaspeRMineK, India).", "confidence": "Likely", "checked": "article read", "url": "https://www.vlr.gg/player/16642/casper"}
+ ],
+ "not_found": [
+  "Results for CasperNews and Oil City News (Casper, Wyoming) are unrelated; left out.",
+  "Her streaming channel URL is not in the digest.",
+  "No press coverage, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

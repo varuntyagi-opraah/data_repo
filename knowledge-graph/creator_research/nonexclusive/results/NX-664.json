@@ -1,0 +1,34 @@
+{
+ "id": "NX-664", "name": "Manisha Rani", "reported_minor": false,
+ "identity_note": "Brief gives Instagram manisharani002 (Mumbai, entertainer). Wikipedia and entertainment press about the Bigg Boss OTT 2 and Jhalak Dikhhla Jaa 11 contestant use the same name; Instagram handle was not directly linked in the pages, so identity rests on name and career match. Born 1997 per Wikipedia, so adult.",
+ "summary": "Manisha Rani is a dancer, reality TV personality and content creator originally from Munger, Bihar. She finished 2nd runner-up on Bigg Boss OTT 2 (2023) and won Jhalak Dikhhla Jaa 11 (2024), reported as the first wild-card winner. She has hosted Hip Hop India S2 (2025) and The Treasure Hunters (2025), appeared in many music videos, and acted in the web series Haale Dil. No press on brand deals or controversies was found.",
+ "achievements": [
+  {"date":"2023","detail":"Second runner-up on Bigg Boss OTT Season 2, won by Elvish Yadav.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"},
+  {"date":"2024","detail":"Won Jhalak Dikhhla Jaa 11 as a wild-card entrant; the prize was reported as Rs 30 lakh.","confidence":"Likely","checked":"article read","url":"https://outlookindia.com/art-entertainment/jhalak-dikhhla-jaa-11-winner-manisha-rani-reveals-she-has-not-received-the-prize-money-yet"},
+  {"date":"2025-09","detail":"Placed 7th on Rise and Fall as a wild card, per Wikipedia.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"}
+ ],
+ "background": [
+  {"date":"1997","detail":"Born in 1997 in Munger, Bihar; moved to Kolkata to learn dance and worked as a waitress and background dancer; was evicted in the first round of Dance India Dance season 5.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"},
+  {"date":"2017","detail":"YouTube channel 'Manisha Rani' (comedy, vlogs) launched in 2017.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"},
+  {"date":"2025","detail":"Hosted Hip Hop India Season 2 and, with Scout OP, The Treasure Hunters on JioHotstar; acting debut in web series Haale Dil.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"},
+  {"date":"2023-2025","detail":"Appeared in music videos with Tony Kakkar, Neha Kakkar, Shreya Ghoshal, Payal Dev and others.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"},
+  {"date":"2026","detail":"Listed as a contestant on The 50 and a guest on Bhojpuri Bawaal.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"}
+ ],
+ "family": [
+  {"date":"-","detail":"Wikipedia says her parents separated when she was a child and her father raised her; he appeared with her on a 2026 show. Father not named here.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"},
+  {"date":"-","detail":"Friend and creator Mahesh Keshwala (Thugesh) appears in her vlogs.","confidence":"Likely","checked":"article read","url":"https://outlookindia.com/art-entertainment/jhalak-dikhhla-jaa-11-winner-manisha-rani-reveals-she-has-not-received-the-prize-money-yet"}
+ ],
+ "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2024-04-13","detail":"In a vlog she said she had not yet received the Jhalak Dikhhla Jaa 11 prize money and that half would be deducted; outlet reported her statement only, no response from the show.","confidence":"Likely","checked":"article read","url":"https://outlookindia.com/art-entertainment/jhalak-dikhhla-jaa-11-winner-manisha-rani-reveals-she-has-not-received-the-prize-money-yet"}
+ ],
+ "news": [
+  {"date":"2024-01-28","detail":"Reported injured during a dance reality show (headline only).","confidence":"Unverified","checked":"headline only","url":"https://www.indiatvnews.com/entertainment/news/bigg-boss-ott-2-fame-manisha-rani-hospitalised-after-sustaining-injury-in-a-dance-reality-show-2024-01-28-914008"}
+ ],
+ "accounts": [
+  {"date":"2017","detail":"YouTube channel 'Manisha Rani'.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Manisha_Rani"},
+  {"date":"-","detail":"Creator-marketplace listing for @manisharani002 gives Mumbai as location (Qoruz says Patna); aggregator data.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/manisharani002"}
+ ],
+ "not_found": ["No press on brand ambassador roles or campaigns found (searches returned unrelated celebrities).","No controversies found beyond the prize money remark.","Wikipedia lists no endorsements, businesses or relationships.","Collaboration with Abhishek Malhan (Fukra Insaan) music video reported by Navbharat (headline only, not recorded)."],
+ "searches_run": 3
+}

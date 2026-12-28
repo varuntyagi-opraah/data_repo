@@ -1,0 +1,17 @@
+{
+ "id": "NX-445", "name": "Realankusharya", "reported_minor": false,
+ "identity_note": "Instagram account @ankusharyaaa (display name Ankush Arya) matches the roster handle and bio; the small account @realankusharya says its professional account is @ankusharyaaa.",
+ "summary": "Ankush Arya (@ankusharyaaa) is a Gurugram-based creator who describes himself as an actor, creator and producer in entertainment and films. He has about 43K Instagram followers and 542 posts. The digest has no press coverage of him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as 'Actor | Creator | Producer' focused on entertainment and films.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ankusharyaaa/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @ankusharyaaa with about 43K followers and 542 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ankusharyaaa/"},
+  {"date": "-", "detail": "Secondary Instagram account @realankusharya (about 229 followers) whose bio names @ankusharyaaa as the professional account.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/realankusharya/"}
+ ],
+ "not_found": ["No press, film credits, brand campaigns, awards or controversies were found.", "The Gmail contact address in his bio was not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

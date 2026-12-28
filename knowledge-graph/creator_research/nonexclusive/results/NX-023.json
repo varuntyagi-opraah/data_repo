@@ -1,0 +1,26 @@
+{
+ "id": "NX-023", "name": "DEEPIKA SINGH", "reported_minor": false,
+ "identity_note": "Handle deepikasingh150 is listed on the Wikipedia page for actress Deepika Singh (Diya Aur Baati Hum); bio mentions Odissi and the query email name matches husband Rohit Raj Goyal. Deepika Padukone results excluded.",
+ "summary": "Deepika Singh (born 1989) is an Indian TV and film actress best known as IPS officer Sandhya Rathi in Diya Aur Baati Hum (2011-2016). She won television acting awards for that role and made her film debut in Titu Ambani (2022). She later appeared in Mangal Lakshmi (2024-2026). She has about 5.3M Instagram followers and is married to director Rohit Raj Goyal.",
+ "achievements": [
+  {"date":"-","detail":"Won ITA Award for Best Actress (Popular) and Indian Telly Award for Best Actress in a Lead Role for Diya Aur Baati Hum.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Deepika_Singh"},
+  {"date":"2015","detail":"Producers Guild Film Award for Best Actress in a Drama Series.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Deepika_Singh"}
+ ],
+ "background": [
+  {"date":"1989","detail":"Born in New Delhi (birth year only); MBA in Marketing from Punjab Technical University. TV debut in Diya Aur Baati Hum (2011-2016); returned 2019 with Kavach... Mahashivratri and web series Halala; film debut Titu Ambani (2022); Mangal Lakshmi (2024-2026). Trains in Odissi dance.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Deepika_Singh"}
+ ],
+ "family": [
+  {"date":"2014-05","detail":"Married director Rohit Raj Goyal (public figure); they have worked together, including on Titu Ambani. A son was born in 2017 (not named).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Deepika_Singh"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"-","detail":"Interview on working with husband Rohit Raj Goyal on Titu Ambani.","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/entertainment/there-are-always-differences-of-opinion-titu-ambani-actress-deepika-singh-goyal-on-working-with-husband-rohit-raj-goyal"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @deepikasingh150 (about 5.3M followers).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/deepikasingh150/"}
+ ],
+ "not_found": ["First search returned only Deepika Padukone; excluded.", "No press-reported brand deals or controversies found.", "Awards are from Wikipedia only; not cross-checked."],
+ "searches_run": 2
+}

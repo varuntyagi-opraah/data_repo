@@ -1,0 +1,13 @@
+{
+ "id": "NX-413", "name": "Shivank Panwanda", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @shivank_panwanda matches the roster bio. The Threads profile uses the same handle and name.",
+ "summary": "Shivank Panwanda (@shivank_panwanda) is a Delhi/NCR-listed Instagram creator with about 221K followers and 1,341 posts. His bio is a Hindi motivational line ('Suffer ke baad ka safar khoobsurat hoga'). He also has a Threads profile under the same handle. No press coverage was found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @shivank_panwanda with about 221K followers, 2,102 following and 1,341 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shivank_panwanda/"},
+  {"date": "2026-10-23", "detail": "Threads profile @shivank_panwanda under the same name.", "confidence": "Likely", "checked": "search summary", "url": "https://www.threads.com/@shivank_panwanda"}
+ ],
+ "not_found": ["No content niche, news, awards, brand press or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

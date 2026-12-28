@@ -1,0 +1,12 @@
+{
+ "id": "NX-762", "name": "Isha Sisodiya", "reported_minor": false,
+ "identity_note": "Instagram profile @ishhhhhhhhaaa (name Isha Sisodiya) matches the roster handle.",
+ "summary": "Isha Sisodiya posts on Instagram as @ishhhhhhhhaaa (~85K followers, 1,300+ posts), with search tags pointing to fashion content. Her bio says her YouTube audience is 4M+. The digest held no press coverage.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio states a YouTube audience of 4M+.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ishhhhhhhhaaa/"}
+ ],
+ "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [], "accounts": [],
+ "not_found": ["A small account @ishasisodiya24 with the same name is not confirmed as hers and was left out.", "Her YouTube channel name was not in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

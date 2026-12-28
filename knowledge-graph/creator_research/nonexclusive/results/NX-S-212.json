@@ -1,0 +1,38 @@
+{
+ "id": "NX-S-212",
+ "name": "Bee tech",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @beetech matches the YouTube result for Bee Tech (Hindi tech videos). Other 'Bee Tech' results are unrelated companies.",
+ "summary": "Bee Tech is a Hindi tech YouTube channel (about 106K subscribers per the roster) focused on smartphones, Android and computer accessories, offering reviews and unboxings.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Channel description says it makes Hindi tech videos on smartphones, Android and computer accessories, with reviews and unboxings.",
+   "confidence": "Verified",
+   "checked": "own channel (search result)",
+   "url": "https://www.youtube.com/@BeeTech"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @BeeTech.",
+   "confidence": "Verified",
+   "checked": "own channel (search result)",
+   "url": "https://www.youtube.com/@BeeTech"
+  }
+ ],
+ "not_found": [
+  "Bee Tech Solutions Corp, Bee Technologies, Horizon Bee Tech, Bee payment and BEE TECH 2026 convention are unrelated; left out.",
+  "No official Instagram confirmed in the digest.",
+  "No news or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

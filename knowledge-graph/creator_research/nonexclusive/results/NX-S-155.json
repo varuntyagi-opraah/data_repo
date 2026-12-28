@@ -1,0 +1,36 @@
+{
+ "id": "NX-S-155",
+ "name": "Drinksbreakk",
+ "reported_minor": false,
+ "identity_note": "Roster row has no handle; Instagram @drinksbreakk has the exact name and about 104K followers (roster 100K). Recorded as a candidate.",
+ "summary": "Drinks Breakk appears to be the Instagram account @drinksbreakk with about 104K followers, managed by @modwildhruv.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio reads 'The only break you need' and lists @modwildhruv as management.",
+   "confidence": "Likely",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/drinksbreakk/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @drinksbreakk, about 104K followers; candidate, not confirmed by the roster (exact name and similar follower size).",
+   "confidence": "Likely",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/drinksbreakk/"
+  }
+ ],
+ "not_found": [
+  "No news, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

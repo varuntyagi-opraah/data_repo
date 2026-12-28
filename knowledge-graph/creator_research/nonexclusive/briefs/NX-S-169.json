@@ -1,0 +1,39 @@
+{
+ "id": "NX-S-169",
+ "name": "Tech nova",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 187000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@_technova_",
+  "title": "TechNova",
+  "subscribers": 119000,
+  "description": "Welcome to Technova, your go-to spot for everything tech!\n\nHere, you’ll find quick, no-fluff videos about the latest gadgets, smartphone tips, tech hacks, and gear that actually makes life better. Whether it’s unboxing something new, breaking down a trending device, or helping you decide what’s worth your money, I keep it real, useful, and fun.\n\n🎥 New shorts & videos every week\n📱 Focused on tech you actually use\n🧠 Explained simply, without the jargon\n\nHit subscribe if you love smart tech, sharp insights, and staying ahead of the curve, without wasting your time.\n\nLet’s explore the future of te"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2025-02-11",
+    "text": "A Secret Feature Apple WON'T Tell You! 🤫🔥",
+    "url": "https://www.youtube.com/watch?v=WLF8tol_1HQ"
+   },
+   {
+    "date": "2024-12-10",
+    "text": "You Won't BELIEVE THIS!",
+    "url": "https://www.youtube.com/watch?v=Gr5UJ6hiTtE"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 187000,
+  "youtube_url": "https://youtube.com/@_technova_?si=QtBXU3QnlBrilnTU",
+  "youtube_subscribers": 104000
+ },
+ "possible_duplicate_roster_rows": []
+}

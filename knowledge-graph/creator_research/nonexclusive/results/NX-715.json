@@ -1,0 +1,43 @@
+{
+ "id": "NX-715",
+ "name": "Gandharv Malhotra",
+ "reported_minor": false,
+ "identity_note": "Instagram handle @gandharv_malhotra matches the roster (Delhi, ~266K followers); Threads uses the same handle.",
+ "summary": "Gandharv Malhotra (@gandharv_malhotra) is a Delhi NCR lifestyle creator with about 266K Instagram followers and over 2,000 posts. His bio advertises UGC and brand collaborations. He is also active on Threads under the same handle.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio: 'Lifestyle Creator', 'UGC • Brand Collaborations', Delhi NCR.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/gandharv_malhotra/"
+  },
+  {
+   "date": "-",
+   "detail": "Socialveins lists location Delhi, category Digital creator, and profile languages English and Hindi.",
+   "confidence": "Unverified",
+   "checked": "aggregator site",
+   "url": "https://socialveins.com/influencer/instagram/gandharv_malhotra"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Threads profile @gandharv_malhotra.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@gandharv_malhotra"
+  }
+ ],
+ "not_found": [
+  "No press coverage, awards, named brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

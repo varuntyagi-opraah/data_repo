@@ -1,0 +1,37 @@
+{
+ "id": "NX-663",
+ "name": "SPower Gaming",
+ "reported_minor": false,
+ "identity_note": "Instagram result for @ig_spowergaming matches the roster handle and bio (display name Rudra B).",
+ "summary": "SPower Gaming (@ig_spowergaming, display name Rudra B) is a gaming creator with about 290K Instagram followers. His bio describes him as an e-athlete with @godlike.in.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes him as an E-Athlete with @godlike.in.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/ig_spowergaming/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @ig_spowergaming (display name Rudra B), about 290K followers and 101 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/ig_spowergaming/"
+  }
+ ],
+ "not_found": [
+  "@spower__gaming (86 followers) is a different account.",
+  "No news, tournament results or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

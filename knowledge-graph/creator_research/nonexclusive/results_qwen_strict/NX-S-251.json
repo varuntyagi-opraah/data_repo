@@ -1,0 +1,67 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "YouTube channel has 373.0K subscribers and 266.9M views.",
+   "confidence": "Unverified",
+   "checked": "stats/aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://asknaveen.com/channel/@dharanigudla"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel ranks #120303 globally and #21154 in India.",
+   "confidence": "Unverified",
+   "checked": "stats/aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://asknaveen.com/channel/@dharanigudla"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Visakhapatnam, India.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/dharanigudla/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is categorized under People & Blogs.",
+   "confidence": "Unverified",
+   "checked": "stats/aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://asknaveen.com/channel/@dharanigudla"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @dharanigudla with 479K followers.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/dharanigudla/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel handle is @dharanigudla.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://asknaveen.com/channel/@dharanigudla"
+  }
+ ],
+ "not_found": [
+  "Full name confirmation beyond handle",
+  "Age",
+  "Specific professional background details",
+  "Brand partnerships or ambassador roles"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-251",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

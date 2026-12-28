@@ -1,0 +1,26 @@
+{
+ "id": "NX-288",
+ "name": "Purvi kohli",
+ "reported_minor": false,
+ "identity_note": "A September 2026 reel posted by _hey__purvi is titled 'Purvi kohli', matching the roster handle and name. One profile snapshot of @_hey__purvi shows a different display name ('Bitti kholi'), 532 followers and a bio pointing to @purvi_kohli, which conflicts with the roster. The vidIQ YouTube channel @purvikohli is not linked to this handle in the digest.",
+ "summary": "Purvi Kohli (@_hey__purvi) is listed on the roster as a Delhi-based comedy creator with about 81K Instagram followers. A September 2026 reel from the account drew about 118K likes. The digest has no press coverage, and a YouTube channel under the same name could not be confirmed as hers.",
+ "achievements": [
+  {"date": "2026-09-12", "detail": "A reel posted by _hey__purvi ('Ye koi hasne ki baat hai') had about 118K likes and 601 comments.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/reel/DdNrcVgIoQ8/"}
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @_hey__purvi (roster handle); a search snapshot of the profile shows conflicting details (532 followers, display name 'Bitti kholi').", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/_hey__purvi/"}
+ ],
+ "not_found": [
+  "vidIQ lists a YouTube channel @purvikohli (Purvi Kohli, about 920K subscribers), but nothing in the digest links it to @_hey__purvi; not recorded.",
+  "The roster bio (comedy, Delhi) was not seen in any digest result.",
+  "No press, brand campaigns, awards or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

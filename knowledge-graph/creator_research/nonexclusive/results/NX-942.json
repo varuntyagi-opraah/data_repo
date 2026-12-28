@@ -1,0 +1,27 @@
+{
+ "id": "NX-942", "name": "Bhumika Basavaraj", "reported_minor": false,
+ "identity_note": "Based on the confirmed Instagram @bhumika_basavaraj and YouTube @bhumika_basavaraj from the brief; press search returned only aggregator listings and namesakes (Bhumika Gurung, Bhumika Chawla), which were excluded. No source gives an age; vlog content (own car purchase, wedding-look and engagement-party videos) suggests an adult but this is not confirmed.",
+ "summary": "Bhumika Basavaraj is a Karnataka/Bengaluru-based creator posting fashion, lifestyle, travel and dance content, mostly in Kannada, with about 2.2M Instagram followers and about 298K YouTube subscribers. Her YouTube channel received a Play Button in 2023 and she posted about a trip to see the World Cup trophy in Mumbai that year. No press coverage, brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2023-05-07","detail":"Posted a video celebrating her YouTube Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=QTfbAX9vx10"},
+  {"date":"2023-07-23","detail":"Posted a vlog about visiting Mumbai to see the cricket World Cup trophy.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=749PTE7bJfk"}
+ ],
+ "background": [
+  {"date":"-","detail":"Aggregators describe her as a Bengaluru/Karnataka-based fashion, lifestyle, travel and dance creator; bio mentions 'Salute to Indian soldiers'.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/bhumika_basavaraj/instagram"}
+ ],
+ "family": [
+  {"date":"-","detail":"Her parents appear in her vlogs (for example anniversary celebration videos); they are not public figures and are not named.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Ax9btktVRk4"}
+ ],
+ "vehicles": [
+  {"date":"2026-10-19","detail":"Instagram post says she was buying a new car (make not confirmed from the snippet).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DerSF-MqBeq/"}
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @bhumika_basavaraj, about 298K subscribers (daily vlogs, travel, fashion).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@bhumika_basavaraj"},
+  {"date":"-","detail":"Instagram @bhumika_basavaraj, about 2.2M followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/bhumika_basavaraj/"}
+ ],
+ "not_found": ["No press articles, brand-deal reports, awards or controversies found; 'engagement/wedding/controversy' search returned only namesakes. Own-video titles mention an engagement party and wedding look but context (own vs someone else's) is unclear, so not recorded."],
+ "searches_run": 2
+}

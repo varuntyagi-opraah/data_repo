@@ -1,0 +1,58 @@
+{
+ "id": "NX-1047",
+ "name": "Abhishek Jaydeep",
+ "reported_minor": false,
+ "identity_note": "Instagram @abhishek_jayadeep_official (search snippet) shows name Abhishek Jayadeep and the roster bio; biography sites name the same person as a Bigg Boss Malayalam 6 contestant.",
+ "summary": "Kerala-based model and creator Abhishek Jayadeep (@abhishek_jayadeep_official, about 131K Instagram followers) posting skincare, men's grooming and fitness content. He was a contestant on Bigg Boss Malayalam season 6 and his bio lists Mr GWI India 2023 runner-up. Managed by @grathentertainment; YouTube channel @abhishekjayadeepbiggboss.",
+ "achievements": [
+  {
+   "date": "2024",
+   "detail": "Contestant on Bigg Boss Malayalam season 6.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/abhishek_jayadeep_official/"
+  },
+  {
+   "date": "2023",
+   "detail": "Bio lists 'Mr GWI India 2023' with RU (runner-up).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/abhishek_jayadeep_official/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes him as a model, 6'1\", posting skincare, men's grooming and fitness content.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/abhishek_jayadeep_official/"
+  },
+  {
+   "date": "-",
+   "detail": "A Bigg Boss voting fan site describes him as a software developer.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://biggbossmalayalamvoting.com/abhishek-jayadeep-wiki-biography/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio says he is managed by @grathentertainment.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/abhishek_jayadeep_official/"
+  }
+ ],
+ "not_found": [
+  "No brand campaigns, news articles or controversies found in the digest beyond biography sites."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

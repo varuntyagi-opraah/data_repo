@@ -1,0 +1,34 @@
+{
+ "id": "NX-255",
+ "name": "Ranchi",
+ "team": "UNKNOWN",
+ "city_on_roster": "Jharkhand",
+ "instagram": {
+  "handle": "xaviers_insight",
+  "followers": 3765,
+  "bio": "🦅 Once a Xavierian, Always a Xavierian!\n✨ Campus Life | Events | Confessions\n🫂 Connecting Xavierians, Free Collaboration \n⚠️ Unofficial"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-09",
+    "text": "Wedding & Festive season calls for the perfect style! ✨👠 Ranchi, your footwear shopping just got more exciting! ❤️ From trendy sandals and s",
+    "url": "https://www.instagram.com/p/DfjDYcOJURr/"
+   },
+   {
+    "date": "2026-10-30",
+    "text": "✨ 16 YEARS OF TRUST, COMFORT & HOSPITALITY! ❤️ Looking for a comfortable stay, warm hospitality and a memorable experience in the heart of R",
+    "url": "https://www.instagram.com/p/DfHlmz8pD0M/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/xaviers_insight/",
+  "instagram_followers": 26000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

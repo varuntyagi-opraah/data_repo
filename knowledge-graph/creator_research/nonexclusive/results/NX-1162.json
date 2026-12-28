@@ -1,0 +1,21 @@
+{
+ "id": "NX-1162", "name": "moksha rathore", "reported_minor": false,
+ "identity_note": "Results show the roster handle @dr.moksharathore (Dr. Moksha Rathore | Skin & Hair Doctor) on Instagram and Threads, plus her Linktree (linktr.ee/drmoksha) and booking page, all naming the same person and skin/acne niche.",
+ "summary": "Dr. Moksha Rathore (@dr.moksharathore) is a Mumbai-listed skin, hair and wellness doctor-creator with about 56K Instagram followers, focused on healing acne 'inside out' with a gut-health and minimal-skincare approach. Her bio cites 5000+ patients and 7+ years of experience. She sells phone consultations via a Setmore booking page and offers an acne guide and a 14-day gut cleanse program through Linktree. She also has Threads and YouTube presences.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio describes her as a skin, hair and wellness doctor helping people heal acne inside out, citing 5000+ patients and 7+ years of experience.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/dr.moksharathore/"},
+  {"date": "2026-07-19", "detail": "Threads post describes her approach as holistic healing, minimal skincare and a gut-health focused approach.", "confidence": "Verified", "checked": "own post (search snippet)", "url": "https://www.threads.com/@dr.moksharathore"},
+  {"date": "-", "detail": "She offers paid phone consultations for skin and hair concerns through a Setmore booking page.", "confidence": "Verified", "checked": "own booking page (search snippet)", "url": "https://drmoksha.setmore.com/"},
+  {"date": "-", "detail": "Her Linktree lists an Ultimate Acne Guide, a free guide on avoiding purging, priority DM, appointment booking and a 14 Day Gut Cleanse Program.", "confidence": "Verified", "checked": "own page extract", "url": "https://linktr.ee/drmoksha"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @dr.moksharathore, about 56K followers and 899 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/dr.moksharathore/"},
+  {"date": "-", "detail": "Threads account @dr.moksharathore.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.threads.com/@dr.moksharathore"},
+  {"date": "2025-10", "detail": "Linktree drmoksha (joined October 2025) links her Instagram and YouTube accounts.", "confidence": "Verified", "checked": "own page extract", "url": "https://linktr.ee/drmoksha"}
+ ],
+ "not_found": ["YouTube channel URL not given in the digest.", "No news, awards or brand campaigns found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

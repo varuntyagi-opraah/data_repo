@@ -1,0 +1,60 @@
+{
+ "id": "NX-596",
+ "name": "Lakshay Kaushik",
+ "reported_minor": false,
+ "identity_note": "Instagram @lakshay_36 matches the roster handle and bio; Socialveins and a biography site name the same handle.",
+ "summary": "Lakshay Kaushik is on Instagram as @lakshay_36 (about 477K followers), managed by @aman_verma2623_. A biography site describes him as a Delhi content creator associated with Team Elvish (Elvish Yadav's creator group) who entered reality TV via 'The 50' in January 2026; these claims are unconfirmed by press in the digest.",
+ "achievements": [
+  {
+   "date": "2026-01",
+   "detail": "A biography site says he entered reality television through 'The 50' in January 2026.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://theopinionatedindian.com/biographies/lakshay-kaushik-bio-age-height-career-family-in-2026/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "A biography site says he is associated with Team Elvish, a creator community connected with Elvish Yadav, and makes comedy and lifestyle content.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://theopinionatedindian.com/biographies/lakshay-kaushik-bio-age-height-career-family-in-2026/"
+  },
+  {
+   "date": "2001",
+   "detail": "A biography site reports he was born in 2001 in Delhi.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://theopinionatedindian.com/biographies/lakshay-kaushik-bio-age-height-career-family-in-2026/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @lakshay_36, about 477K followers, 121 posts; management @aman_verma2623_.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/lakshay_36/"
+  },
+  {
+   "date": "-",
+   "detail": "Socialveins aggregator lists @lakshay_36 as an Instagram-verified profile located in Delhi.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://socialveins.com/influencer/instagram/lakshay_36"
+  }
+ ],
+ "not_found": [
+  "@_lakshay_36 is a separate small fan/relative account and was excluded; the private relative it mentions is not recorded.",
+  "No reputable press source confirms The 50 participation or Team Elvish association in the digest.",
+  "No brand deals or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

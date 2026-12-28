@@ -1,0 +1,32 @@
+{
+ "id": "NX-S-398",
+ "name": "AISHWARYA RAJESH",
+ "reported_minor": false,
+ "identity_note": "Roster has only a name and 3.5M Instagram followers, no handle or channel. Matched to the Tamil/Telugu film actress Aishwarya Rajesh by name and follower scale; not confirmed by any roster link. Not to be confused with Aishwarya Rai Bachchan or Aishwarya Lekshmi.",
+ "summary": "Aishwarya Rajesh (born 1990, Chennai) is an Indian actress working in Tamil, Telugu, Malayalam and Hindi films. She began as a TV host and won the reality show Maanada Mayilada, then broke through with Attakathi (2012) and Kaaka Muttai (2015). She has won Tamil Nadu State Film, SIIMA, Filmfare Critics and Zee Cine awards. Her 2025 Telugu film Sankranthiki Vasthunam is described as a blockbuster. In May 2025 she was criticised online for a peace post during India-Pakistan tensions.",
+ "achievements": [
+  {"date":"2017","detail":"Won Tamil Nadu State Film Award for Best Actress for Kaaka Muttai, plus SIIMA Best Supporting Actress (Tamil) for Dharma Durai.","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"},
+  {"date":"2019","detail":"Won Filmfare Critics Best Actress (Tamil) and SIIMA Critics Best Actress (Tamil) for Kanaa.","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"},
+  {"date":"2020","detail":"Won Zee Cine Award (Tamil) for Best Actress and received the Kalaimamani honour.","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"},
+  {"date":"2021","detail":"SIIMA Best Actress (Tamil) for Ka Pae Ranasingam and SIIMA Critics Best Actress (Telugu) for World Famous Lover.","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"},
+  {"date":"2024","detail":"Filmfare Critics Best Actress (Tamil) for Farhana (2023).","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"},
+  {"date":"2026","detail":"SIIMA Critics Best Actress (Telugu) for Sankranthiki Vasthunam.","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"}
+ ],
+ "background": [
+  {"date":"1990","detail":"Born in Madras (Chennai); studied B.Com at Ethiraj College for Women, Chennai.","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"},
+  {"date":"-","detail":"Started as a TV host and won the reality dance show Maanada Mayilada (season 3) before films; debuted in Malayalam and Hindi (2017) and Telugu (2019).","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"},
+  {"date":"2020","detail":"Gave a TEDx talk on her childhood experiences and sexual harassment (as described by the wiki page, her own account).","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2025-05-09","detail":"After she posted a 'Say no to war' peace message on Instagram during India-Pakistan tensions following the Pahalgam attack, some social media users criticised it as neutral and not condemning Pakistan. No response from her was reported in the article; no further outcome found.","confidence":"Likely","checked":"article read","url":"https://www.gulte.com/movienews/352796/telugu-heroine-gives-no-war-message-gets-trolled"}
+ ],
+ "news": [
+  {"date":"2025","detail":"Sankranthiki Vasthunam released and is described as a blockbuster.","confidence":"Unverified","checked":"article read (wiki, partial)","url":"https://en.wikipedia.org/wiki/Aishwarya_Rajesh"}
+ ],
+ "accounts": [],
+ "not_found": ["No Instagram handle confirmed (no page linking to it opened; not recorded).","No press-reported brand deals found in 2 searches.","Wikipedia fetched only first 100000 characters; later sections unread."],
+ "searches_run": 2
+}

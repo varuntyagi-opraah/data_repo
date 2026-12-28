@@ -1,0 +1,27 @@
+{
+ "id": "NX-534", "name": "Aliya Hamidi", "reported_minor": false,
+ "identity_note": "Instagram aliya_hamidi and YouTube @aliya_hamidi (2.79M subs) from the brief; biography sites describe the same Mumbai/Dubai-based influencer, model and actor. Mostly low-quality biography sources.",
+ "summary": "Aliya Hamidi is an Indian influencer, model and actor based between Mumbai and Dubai, with about 1.8M Instagram followers and 2.79M YouTube subscribers. She began with lip-sync videos and later moved to vlogs, fashion and beauty content, Punjabi music videos and a small acting role. Her bio lists management by Markenza. No press-reported brand deals or controversies were found. Birth year is reported inconsistently (1994 or 1996), so she is an adult.",
+ "achievements": [
+  {"date":"2022-02","detail":"Received a YouTube silver play button for 100,000 subscribers, per a biography site.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/aliya-hamidi/"}
+ ],
+ "background": [
+  {"date":"2017-06","detail":"Started her YouTube channel on 9 June 2017 with vlogs and makeup tutorials; first known for lip-sync videos on TikTok, Moj and MX TakaTak.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/aliya-hamidi/"},
+  {"date":"2020","detail":"Acting debut in Pyaar Ho Gaya (year given as 2020 or 2022 on the same page); appeared in Punjabi music videos Shiv di Kitaab (2020), Mirror Down (2021), Faqeer (2021), Thummak (2022); credits By Chance by Navjeet (2021) as her modelling break.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/aliya-hamidi/"},
+  {"date":"2026","detail":"YouTube channel description: based between Mumbai and Dubai, weekly solo-travel vlogs (Moscow, Dubai, Kuwait, Oman) plus fashion and beauty.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@aliya_hamidi"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Instagram bio says she is managed by @markenza.in; no press-reported brand campaigns found.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/aliya_hamidi/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @aliya_hamidi (about 1.8M followers).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/aliya_hamidi/"},
+  {"date":"-","detail":"YouTube @aliya_hamidi (about 2.79M subscribers).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@aliya_hamidi"},
+  {"date":"-","detail":"Instagram bio also points to @coffee_rider_barista (coffee-related account).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/aliya_hamidi/"}
+ ],
+ "not_found": ["No press coverage, awards, controversies or brand-deal reports found; IBTimes page refused (403), not retried.","Birth year conflicting (1994 vs 1996), not recorded.","Brief's 'award' items are food-challenge wins in Shorts, not real awards; family items are comedy skits and a Diwali post, not family facts."],
+ "searches_run": 2
+}

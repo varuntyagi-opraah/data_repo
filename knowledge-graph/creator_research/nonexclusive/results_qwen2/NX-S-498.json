@@ -1,0 +1,53 @@
+{
+ "identity_note": "The search results identify Mohit Malik as a Hindi television and film actor (born 1983/1984), not a social media creator. The roster lists an Instagram handle with 1.2M followers, but no specific handle is provided in the digest to verify if this actor is the intended creator or if the name refers to a different individual (e.g., a blogger/affiliate marketer mentioned in one snippet). Due to the lack of a specific handle and the mismatch between the 'actor' profile in the results and the 'creator' roster category, facts are limited to the actor's public professional profile.",
+ "summary": "Mohit Malik is an Indian actor known for his roles in Hindi television and films, including Doli Armaano Ki and Kullfi Kumarr Bajewal. He began his career in 2005 and has recently portrayed Lord Shiva in the mythological series Ganesh Kartikey.",
+ "achievements": [
+  {
+   "date": "2025-09",
+   "detail": "Portrayed Lord Shiva in the mythological series 'Ganesh Kartikey', dedicating two months to preparation for the Tandav sequence.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://timesofindia.indiatimes.com/topic/Mohit-Malik/news"
+  },
+  {
+   "date": "2005",
+   "detail": "Began his acting journey with the television show Miilee on Star Plus.",
+   "confidence": "Unverified",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://www.filmibeat.com/celebs/mohit-malik/biography.html"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Works primarily in Hindi television and films.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://cinetown.org/people/profile/mohitmalik"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-04-03",
+   "detail": "Stated it took him almost two decades to gain confidence to do a film.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://indianexpress.com/about/mohit-malik/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Specific Instagram handle or YouTube channel name",
+  "Confirmation that the actor Mohit Malik is the same person as the social media creator in the roster",
+  "Net worth or income",
+  "Full birth date (only day/month/year available, but rule prohibits full dates if age is uncertain/minor, though he is an adult, the specific date is not a 'fact' about creator status, but rather biographical. However, the prompt asks to extract facts about the creator. Since the identity is ambiguous, I will leave accounts empty.)"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-498",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

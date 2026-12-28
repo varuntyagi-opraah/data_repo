@@ -1,0 +1,57 @@
+{
+ "id": "NX-698",
+ "name": "Kritina Patel",
+ "reported_minor": false,
+ "identity_note": "Wikidata Q134599568 lists this creator's own Instagram username kristinapatel_official_, so the identity is Verified.",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Occupation per Wikidata: actor.",
+   "confidence": "Verified",
+   "checked": "Wikidata (identity matched by own account id)",
+   "url": "https://www.wikidata.org/wiki/Q134599568"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/kristinapatel_official_/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/kristinapatel_official_/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.facebook.com/kristina.patel.963",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.facebook.com/kristina.patel.963"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/kristinapatel_official_/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/kristinapatel_official_/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.facebook.com/kristina.patel.963",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.facebook.com/kristina.patel.963"
+  }
+ ],
+ "not_found": [
+  "No news headline with the full name/handle (Google News RSS, 2026-12-10)."
+ ],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

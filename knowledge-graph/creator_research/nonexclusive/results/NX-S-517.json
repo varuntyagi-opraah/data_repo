@@ -1,0 +1,45 @@
+{
+ "id": "NX-S-517",
+ "name": "Priyam Saraswat",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @priyamsaraswat. Instagram @priyamsaraswat (home tours, 2M followers) shares the handle, and Economic Times names content creator Priyam Saraswat for a house-tour video; treated as a candidate. Voosh CEO (LinkedIn) and a Monk-E placeholder profile are namesakes/unreliable and were excluded.",
+ "summary": "Priyam Saraswat is a home-tour creator with a YouTube channel of about 781K subscribers per roster and a likely Instagram @priyamsaraswat (about 2M followers) featuring 'Best Houses and Stories'. In March 2025 Economic Times covered his video tour of a Bengaluru house built from stone without cement. No brand deals or controversies were found.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-03-23",
+   "detail": "Economic Times reported that content creator Priyam Saraswat's video tour of a Bengaluru house built from stone without cement drew wide attention.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://economictimes.indiatimes.com/magazines/panache/bengaluru-home-owner-shows-off-his-palatial-house-built-without-cement-netizens-compare-it-to-ancient-indian-temples/articleshow/119377681.cms"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @priyamsaraswat listed on the roster (about 781K subscribers).",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@priyamsaraswat"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @priyamsaraswat ('Best Houses and Stories'), about 2M followers; candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/priyamsaraswat/"
+  }
+ ],
+ "not_found": [
+  "Voosh co-founder Priyam Saraswat (LinkedIn) is a namesake; excluded.",
+  "Monk-E profile shows placeholder data; not used.",
+  "No brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

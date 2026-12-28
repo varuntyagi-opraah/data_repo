@@ -1,0 +1,27 @@
+{
+ "id": "NX-648", "name": "AS gaming", "reported_minor": false,
+ "identity_note": "Brief lists Instagram sahilrana (bio: YouTube 30 Million+, building @clipx_global). Sportskeeda pages name AS Gaming as Sahil Rana, a Free Fire YouTuber; the match is by name and channel, not by the handle.",
+ "summary": "Sahil Rana, known as AS Gaming, is an Indian Free Fire YouTuber who rose to prominence in 2020. Sportskeeda reported his channel passing 10 million subscribers; his own Instagram bio now claims 30 million+ across YouTube. A search summary says he co-founded the creator-management agency X Network; this was not confirmed on an opened page. No controversies or press-reported brand deals were found.",
+ "achievements": [
+  {"date":"-","detail":"Reported to have reached 10 million YouTube subscribers, described as the second Indian Free Fire YouTuber to do so after Total Gaming.","confidence":"Unverified","checked":"search summary","url":"https://sportskeeda.com/esports/news-popular-free-fire-streamer-a-s-gaming-hits-10-million-subscribers-youtube"},
+  {"date":"2025-12-21","detail":"Own Instagram post marking 7 years on the platform, thanking supporters.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DShqrIIkili/"}
+ ],
+ "background": [
+  {"date":"2020","detail":"Rose to prominence in 2020; subscribers grew from 2.5 million (Sept 2020) to 13.8 million at the time of the article.","confidence":"Likely","checked":"article read","url":"https://www.sportskeeda.com/free-fire/what-s-the-free-fire-id-a-s-gaming-in-game-stats-real-name-youtube-earnings-revealed"},
+  {"date":"-","detail":"Reported co-founder of X Network, a media agency managing YouTubers (Gyan Gaming, Lokesh Gamer, Aditech named in one source).","confidence":"Unverified","checked":"search summary","url":"https://www.sportsdunia.com/gaming/as-gaming-net-worth"}
+ ],
+ "family": [
+  {"date":"-","detail":"A source says the AS Army channel is now managed by a younger brother; he is not recorded by name.","confidence":"Unverified","checked":"search summary","url":"https://www.sportskeeda.com/free-fire/as-gaming-s-real-name-id-number-free-fire-stats-revealed"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"SponsorRadar lists sponsor detections in his videos (including Winzo and Binomo); the site says these are inferred from video content and not confirmed by the channel or brands.","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/asgamingsahil"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @sahilrana; bio mentions building @clipx_global.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/sahilrana/"}
+ ],
+ "not_found": ["No awards, press-reported brand campaigns or controversies found in 2 searches.","ClipX not mentioned in any search result.","Hometown not stated in the page opened.","The Statesman profile returned 403; not fetched another way."],
+ "searches_run": 2
+}

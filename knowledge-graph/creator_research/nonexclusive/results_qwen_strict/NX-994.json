@@ -1,0 +1,51 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has over 180,000 subscribers on her YouTube channel.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/passion_for_beautyy/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Rajasthan.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/passion_for_beautyy/"
+  },
+  {
+   "date": "-",
+   "detail": "Focuses on hair and skin care simplification and honest reviews.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/passion_for_beautyy/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @passion_for_beautyy with 389,058 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/passion_for_beautyy/"
+  }
+ ],
+ "not_found": [
+  "No specific brand partnerships, controversies, or recent news articles were found in the provided digest.",
+  "No family details or vehicle information were found."
+ ],
+ "reported_minor": false,
+ "id": "NX-994",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

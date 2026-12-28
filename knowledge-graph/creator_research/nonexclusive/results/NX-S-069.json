@@ -1,0 +1,67 @@
+{
+ "id": "NX-S-069",
+ "name": "Samridhi Shukla",
+ "reported_minor": false,
+ "identity_note": "Roster has no handle; matched by name to TV actress and voice artist Samridhi Shukla, whose bio pages mention 600k+ Instagram followers, close to the roster's 616K. Weak match: biography sites only.",
+ "summary": "Samridhi Shukla is reported by biography sites to be a Hindi TV actress and voice-over artist, noted in 2022 for playing Saavi on a Colors TV serial. Bio sites credit her with Hindi voice work on 13 Reasons Why, Bumblebee and Golmaal Jr, and one says she won an Indian Telly Award for Yeh Rishta Kya Kehlata Hai. All facts come from biography sites and are unconfirmed.",
+ "achievements": [
+  {
+   "date": "2025",
+   "detail": "A biography site says she won the Indian Telly Awards Editor's Choice Rising Star for Yeh Rishta Kya Kehlata Hai.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsbiohub.in/samridhi-shukla/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Biography sites describe her as an Indian TV actress and voice-over artist who was known in 2022 for playing Saavi on a Colors TV serial.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://wegreenkw.com/entertainment/samridhi-shukla/"
+  },
+  {
+   "date": "-",
+   "detail": "A biography site says she was born in Kanpur, Uttar Pradesh, and began as a voice artist at age 11 on Star Plus serial Sai Baba.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsbiohub.in/samridhi-shukla/"
+  },
+  {
+   "date": "2017",
+   "detail": "nettv4u says she voiced Hannah Baker in the Hindi version of 13 Reasons Why and Charlie Watson in the Hindi Bumblebee.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/tv-actress/samridhi-shukla"
+  },
+  {
+   "date": "2019",
+   "detail": "nettv4u says she voiced Mili in the Hindi animated series Golmaal Jr.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/tv-actress/samridhi-shukla"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "2020-05",
+   "detail": "A biography site says she created a YouTube channel 'Samridhi Shukla – Topic' in May 2020 with moral stories she narrates.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsbiohub.in/samridhi-shukla/"
+  }
+ ],
+ "not_found": [
+  "Bio sites give conflicting birth dates (2001 vs 1995); not recorded.",
+  "Mint author Samridhi Shukla is a namesake journalist; not recorded.",
+  "No reputable news article, brand deal or official account confirmed in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

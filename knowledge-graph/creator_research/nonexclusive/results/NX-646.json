@@ -1,0 +1,29 @@
+{
+ "id": "NX-646", "name": "Antaryami Gaming", "reported_minor": false,
+ "identity_note": "Roster Instagram @antaryamirb (bio: content creator at @godlike.in, collab email). Press describes Antaryami Gaming as Rishabh Verma, BGMI creator with about 4M YouTube subscribers; a search summary places him in Kanpur, matching the roster city, and the bio's GodLike mention matches a December 2024 report of him joining GodLike Esports. Reported birth year 1996, so adult. No duplicate roster rows. Note brief shows 609K IG followers vs 6.236M on roster (probably a roster typo; not resolved).",
+ "summary": "Antaryami Gaming (reported real name Rishabh Verma, born 1996) is a Kanpur-based BGMI/PUBG Mobile streamer and YouTuber with about 4M YouTube subscribers. He was signed by Revenant Esports in September 2023 and reported to have joined GodLike Esports as a creator in December 2024. He says he previously worked a 9-to-5 job and has worked with Realme, Asus, AMD and Logitech. No controversies were found.",
+ "achievements": [
+  {"date":"2022-10-05","detail":"Reported at over 3.5M YouTube subscribers; says he donated charity stream proceeds to an orphanage and that a subscriber recognised a child in his vlog as a missing kid who was reunited with family.","confidence":"Likely","checked":"article read","url":"https://animationxpress.com/?p=1450579"},
+  {"date":"2024-01-20","detail":"Own Instagram post thanking Samsung India and fellow creators for a gaming-related event or gift ('Trophy nhi par dil jeete hain'); not a formal award.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/C2UYto2PKN2/"}
+ ],
+ "background": [
+  {"date":"2022-10-05","detail":"Says he worked a 9-to-5 job and played with friends for fun; they suggested a gaming channel, and a collaboration video with Gareebo Bhai was his turning point before he quit his job to do YouTube full-time.","confidence":"Likely","checked":"article read","url":"https://animationxpress.com/?p=1450579"},
+  {"date":"2023-09-27","detail":"Press release identifies him as Rishabh Verma (born 1996), known for humorous live streams, mainly BGMI for over four years; about 4M YouTube subscribers and 500K+ Instagram followers at the time.","confidence":"Likely","checked":"article read","url":"https://www.medianews4u.com/revenant-esports-signs-antaryami-gaming-renowned-content-creator-with-4-million-youtube-subscribers-joins-the-team/"},
+  {"date":"-","detail":"Search summary places him in Kanpur and says he also runs side channels Antaryami RB and Antaryami Shorts.","confidence":"Unverified","checked":"search summary","url":"https://www.sportskeeda.com/bgmi/news-i-tried-build-beginning-bgmi-star-antaryami-gaming-shares-reason-joining-revenant-esports"}
+ ],
+ "family": [{"date":"2022-10-05","detail":"Says he bought a house for his family (family members not named).","confidence":"Likely","checked":"article read","url":"https://animationxpress.com/?p=1450579"}],
+ "vehicles": [{"date":"2022-10-05","detail":"Says a dream car is his next personal goal; no vehicle ownership found.","confidence":"Unverified","checked":"article read","url":"https://animationxpress.com/?p=1450579"}],
+ "brand_press": [
+  {"date":"2022-10-05","detail":"Names Realme, Asus, AMD and Logitech among brands he has worked with.","confidence":"Likely","checked":"article read","url":"https://animationxpress.com/?p=1450579"},
+  {"date":"2023-09-27","detail":"Revenant Esports (backed by actor Tiger Shroff) announced signing him as a creator, joining Bitty, Ayush Is Live, Emperor Plays and Alpha Clasher; based on a press release.","confidence":"Likely","checked":"article read","url":"https://www.medianews4u.com/revenant-esports-signs-antaryami-gaming-renowned-content-creator-with-4-million-youtube-subscribers-joins-the-team/"},
+  {"date":"2024-12-03","detail":"An iQOO community forum post says he joined GodLike Esports as a creator; the post does not say iQOO arranged it.","confidence":"Unverified","checked":"article read","url":"https://community.iqoo.com/in/thread/73896"}
+ ],
+ "controversies": [],
+ "news": [{"date":"2024-06-30","detail":"Own Instagram post saying goodbye ('Chalta hu dost, phir lautunga, more power ke saath') with #NADEOFFICIAL; context unclear.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/C817CffydxN/"}],
+ "accounts": [
+  {"date":"-","detail":"Instagram @antaryamirb (roster, bio mentions @godlike.in).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/antaryamirb/"},
+  {"date":"2023-09-27","detail":"Main YouTube channel with about 4M subscribers (channel URL not found); side channels Antaryami RB and Antaryami Shorts reported.","confidence":"Unverified","checked":"search summary","url":"https://www.sportskeeda.com/bgmi/news-i-tried-build-beginning-bgmi-star-antaryami-gaming-shares-reason-joining-revenant-esports"}
+ ],
+ "not_found": ["No controversies, formal awards or Samsung press found.","Main YouTube channel URL not confirmed.","Net worth figures seen and deliberately not recorded."],
+ "searches_run": 2
+}

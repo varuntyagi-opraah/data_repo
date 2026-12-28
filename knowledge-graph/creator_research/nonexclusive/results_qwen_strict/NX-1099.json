@@ -1,0 +1,50 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The creator's bio lists their location as Haddad Nagar, Bekal, Kasaragod.",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mr_mrs_salman_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "The creator's primary Instagram handle is @the__salmanul__official with 226,781 followers.",
+   "confidence": "Likely",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mr_mrs_salman_official/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator's YouTube channel is @mrmrssalmanmegha with 164,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@mrmrssalmanmegha"
+  },
+  {
+   "date": "-",
+   "detail": "A secondary Instagram account @mr_mrs_salman_official exists with 37 followers and 11 posts, tagging the main handle.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mr_mrs_salman_official/"
+  }
+ ],
+ "not_found": [
+  "No specific news articles, brand partnerships, or controversies were found in the provided digest.",
+  "The roster lists the city as Chennai, but the Instagram bio specifies Kasaragod, Kerala; the discrepancy is noted but no further clarification was available in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-1099",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

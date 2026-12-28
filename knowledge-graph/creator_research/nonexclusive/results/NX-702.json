@@ -1,0 +1,12 @@
+{
+ "id": "NX-702", "name": "Sakshi Devre", "reported_minor": false,
+ "identity_note": "Search result shows the roster handle @sakshi_devre (profile name Sakshi) with the same bio. A small account @sakshi_devre1 (173 followers) is not linked and was left out.",
+ "summary": "Sakshi Devre (@sakshi_devre) is a Pune-listed Instagram creator with about 53K followers and about 110 posts. Her bio reads 'Eat, Pray, Love' and invites collaborations by email. No press coverage was found in the digest.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @sakshi_devre, about 53K followers and 110 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/sakshi_devre/"}
+ ],
+ "not_found": ["@sakshi_devre1 not linked to the creator; left out.", "No news, awards or brand campaigns found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

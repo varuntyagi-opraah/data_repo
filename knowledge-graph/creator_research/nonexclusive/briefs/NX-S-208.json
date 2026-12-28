@@ -1,0 +1,63 @@
+{
+ "id": "NX-S-208",
+ "name": "Onespottech",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "",
+  "followers": 263000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@onespottech",
+  "title": "Onespot Tech",
+  "subscribers": 755000,
+  "description": "At OneSpot Tech you will find everything about Technology at OneSpot !\n\nFor Business inquiries email : tech@onespotgaming.com\n"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2023-11-27",
+    "text": "NEW HOUSE FOR MY ROBOT PET EMO !",
+    "url": "https://www.youtube.com/watch?v=3N9ECxqm2zI"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2026-03-16",
+    "text": "TESTING 5 BIKE GADGETS FOR MY NEW BIKE !",
+    "url": "https://www.youtube.com/watch?v=AvFOC-KgsV4"
+   },
+   {
+    "date": "2023-08-15",
+    "text": "MY NEW CAR ! (ELECTRIC HAI FULL)",
+    "url": "https://www.youtube.com/watch?v=9Bca1jToPaA"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-05-08",
+    "text": "Are they Scamming You With 2 Year Filter Life? Best 2 Year RO Water Purifier 2026",
+    "url": "https://www.youtube.com/watch?v=uvtcSchOVmk"
+   },
+   {
+    "date": "2025-08-22",
+    "text": "Cashify SCAM EXPOSED ! (Mera loss ho gaya)",
+    "url": "https://www.youtube.com/watch?v=JTVXng6qWIU"
+   },
+   {
+    "date": "2025-01-16",
+    "text": "WHO IS LYING? (ANARC SMARTWATCH UNBOXING AND CONTROVERSY)",
+    "url": "https://www.youtube.com/watch?v=OjZ3EoD7obs"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 263000,
+  "youtube_url": "https://youtube.com/@onespottech?si=SPnbBaJHIDyhtW0f",
+  "youtube_subscribers": 743000
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,27 @@
+{
+ "id": "NX-450", "name": "Shashank Sanghvi", "reported_minor": false,
+ "identity_note": "Brief lists Instagram iamshashh (luxury lifestyle and travel). Qoruz and Confluencr profiles use the same handle and name. Adult creator; no sign of minor status.",
+ "summary": "Shashank Sanghvi is a Mumbai-based luxury lifestyle and travel creator on Instagram (about 3.3M followers). His own posts claim two 2026 awards: Best Travel Content Creator 2026 from Exhibit Magazine and Favourite Lifestyle Influencer (Male) at the GlobalSpa Awards. Directory sites list collaborations with luxury and travel brands. No controversies were found.",
+ "achievements": [
+  {"date":"2026-11-02","detail":"Says he was named Best Travel Content Creator 2026 by Exhibit Magazine.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfRJl-WDIR1/"},
+  {"date":"2026-04-23","detail":"Says he won Favourite Lifestyle Influencer (Male) at the GlobalSpa Awards.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DXeqwrmjIMx/"},
+  {"date":"-","detail":"Bio claims Luxury Lifestyle & Travel Influencer title for 2024, 2025 and 2026; awarding body not identified. Directory pages also cite an earlier Best Luxury Lifestyle & Travel Influencer award.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/iamshashh/instagram"}
+ ],
+ "background": [
+  {"date":"-","detail":"Mumbai-based; bio claims 50 countries and 85 cities visited and interest in luxury cars, hotels, watches and spirits.","confidence":"Likely","checked":"search summary","url":"https://qoruz.com/iamshashh"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date":"-","detail":"Bio lists luxury cars as an interest; no specific vehicle confirmed.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/iamshashh"}
+ ],
+ "brand_press": [
+  {"date":"-","detail":"Confluencr lists recent collaborations with Germany Tourism, TUMI and IKEA; Tring lists GC and Burberry. Directory sites, not press.","confidence":"Unverified","checked":"search summary","url":"https://confluencr.com/influencer/shashank-sanghvi/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @iamshashh.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/iamshashh/"}
+ ],
+ "not_found": ["No controversies, wedding or Samsung coverage found in 2 searches.","IBTimes profile returned 403 and was not fetched another way.","A partner named Dimpi Sanghvi appeared in a search summary only; not recorded.","No independent press confirmation of the 2026 awards."],
+ "searches_run": 2
+}

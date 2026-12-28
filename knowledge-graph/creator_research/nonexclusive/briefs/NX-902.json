@@ -1,0 +1,47 @@
+{
+ "id": "NX-902",
+ "name": "shalini sharma",
+ "team": "CAP",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "shalinisharma_6",
+  "followers": 94923,
+  "bio": "Lifestyle • Fashion • Beauty • Travel •\n📍Chandigarh \n👉🏻 UGC & Brand story telling \nManaged by : @fluanz \n📧 Collaboration : shalini.iamsharma@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-23",
+    "text": "Karwa Chauth is all about love, traditions, beautiful rituals, and feeling your absolute best! ❤️🌙✨ From getting ready in my favourite tradi",
+    "url": "https://www.instagram.com/p/De1f-Enyp7u/"
+   },
+   {
+    "date": "2026-08-08",
+    "text": "POV: You found the perfect spot for a night that feels a little extra. ✨ Sufi • Dining • Cocktails • Luxury : @romeolanezirakpur Romeo Lane ",
+    "url": "https://www.instagram.com/p/Dbxp3tBPiE7/"
+   },
+   {
+    "date": "2024-06-26",
+    "text": "If you’re in search of stunning outfits for any special occasion, @shivain.creations is the place to be! 🧡 Their collection is nothing short",
+    "url": "https://www.instagram.com/p/C8rwOiavXRO/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/Shalinisharma_6/",
+  "instagram_followers": 99836,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-043",
+   "name": "SHALINI SHARMA",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

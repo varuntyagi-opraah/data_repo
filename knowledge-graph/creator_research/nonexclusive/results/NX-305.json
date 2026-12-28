@@ -1,0 +1,18 @@
+{
+ "id": "NX-305", "name": "Atharva Kherdekar", "reported_minor": false,
+ "identity_note": "An Instagram reel under @arey.atharva and a Facebook Reels page named Atharva Kherdekar that posts arey.atharva audio match the roster handle and name. The GitHub account atharvakherdekar is not linked to him and was left out.",
+ "summary": "Atharva Kherdekar (@arey.atharva) is a Mumbai-based creator with about 44K Instagram followers per the roster. A September 2023 reel drew about 3,374 likes, and a reel shared on Facebook in June 2023 shows about 128K views. The digest has no press coverage of him.",
+ "achievements": [],
+ "background": [],
+ "family": [
+  {"date": "2023-09-09", "detail": "A reel captioned 'Meri mummy to SHAANI nikli' suggests his mother appears in at least one of his videos.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/arey.atharva/reel/Cw-dEDyIif0/"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "2023-09-09", "detail": "Instagram reel by arey.atharva with about 3,374 likes and 15 comments.", "confidence": "Verified", "checked": "search summary", "url": "https://www.instagram.com/arey.atharva/reel/Cw-dEDyIif0/"},
+  {"date": "2023-06-11", "detail": "Facebook Reels from Atharva Kherdekar posting arey.atharva original audio, one reel showing about 128K views and 4.3K likes.", "confidence": "Likely", "checked": "search summary", "url": "https://www.facebook.com/Atharva+Kherdekar/videos/809652510502278/"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found.", "GitHub user atharvakherdekar was not linked to this creator and was left out."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

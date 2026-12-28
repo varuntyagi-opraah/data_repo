@@ -1,0 +1,21 @@
+{
+ "id": "NX-279",
+ "name": "Bristi",
+ "reported_minor": false,
+ "identity_note": "Instagram search results for @bristinandi31 match the roster handle and bio. Roster row NX-1001 'Bristi' is a weak possible duplicate (same single-word name only); nothing in this digest links them, so no facts are merged.",
+ "summary": "Bristi posts on Instagram as @bristinandi31 (about 108K followers, 152 posts per the search snippet). Her bio describes her as a content creator and UGC creator focused on entertainment. The bio directs collaboration requests to a second account, @dance.withbristi. The digest had no press coverage, brand reports or interviews.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @bristinandi31 (Bristi) with about 108K followers and 152 posts, bio 'Content creator || UGC creator'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bristinandi31/"},
+  {"date": "-", "detail": "The creator's Instagram bio points to @dance.withbristi for collaboration contact.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bristinandi31/"}
+ ],
+ "not_found": ["No news, interviews, awards, brand press or controversies found in the digest.", "Bio mentions a relationship with another account; not recorded because age is not reported.", "Possible duplicate NX-1001 not confirmed."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

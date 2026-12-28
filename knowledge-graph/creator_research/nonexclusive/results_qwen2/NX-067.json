@@ -1,0 +1,60 @@
+{
+ "identity_note": "The search results primarily refer to Faisal Khan, the brother of Bollywood actor Aamir Khan, who is a public figure in the entertainment industry. The Instagram handle @faisalkhan30 (1.5M followers) is associated with a creator whose bio is 'Be Real, Be You.' There is a high probability of a namesake conflict or a distinct social media personality sharing the name, as the news results discuss legal disputes and family drama involving Aamir Khan's brother, which does not align with the typical profile of a social media creator with a 'Be Real, Be You' bio. The Threads and Instagram links confirm the handle exists, but the news context points to the Aamir Khan sibling.",
+ "summary": "The Instagram handle @faisalkhan30 is active with approximately 1.5 million followers and the bio 'Be Real, Be You.' Search results for the name 'Faisal Khan' predominantly reference the brother of actor Aamir Khan, involving legal and family controversies, suggesting a potential namesake issue or that the creator is the same individual leveraging the name recognition.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {
+   "date": "2025-04-20",
+   "detail": "Faisal Khan alleged he was kidnapped and given unwanted drugs by his brother Aamir Khan.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://timesofindia.indiatimes.com/topic/Faisal-Khan/news"
+  },
+  {
+   "date": "-",
+   "detail": "Faissal Khan cut ties with his brother Aamir Khan and family, alleging defamation.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://www.hindustantimes.com/topic/faisal-khan"
+  }
+ ],
+ "news": [
+  {
+   "date": "2025-04-20",
+   "detail": "Faisal Khan claimed he was never mentally ill after a court case regarding his mental fitness.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://timesofindia.indiatimes.com/topic/Faisal-Khan/news"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram account @faisalkhan30 has 1,497,199 followers and 138 posts.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/faisalkhan30/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @faisalkhan30 is active.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.threads.com/@faisalkhan30"
+  }
+ ],
+ "not_found": [
+  "City of residence",
+  "YouTube channel details",
+  "Specific social media creator niche distinct from the Aamir Khan sibling identity",
+  "Age"
+ ],
+ "reported_minor": false,
+ "id": "NX-067",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

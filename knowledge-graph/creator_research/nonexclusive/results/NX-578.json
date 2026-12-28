@@ -1,0 +1,44 @@
+{
+ "id": "NX-578",
+ "name": "Harsh Rane",
+ "reported_minor": false,
+ "identity_note": "Roster handle @harshhrane (about 1.18M followers). The Instagram profile matches the handle and bio.",
+ "summary": "Harsh Rane (@harshhrane) is an actor and content creator with about 1M Instagram followers and 964 posts. His bio says he is managed by Clout (Pocket Aces). A fan-club account describes him as Mumbai-based.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes him as an actor and content creator, managed by @cloutpocketaces (Pocket Aces' Clout).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/harshhrane/"
+  },
+  {
+   "date": "-",
+   "detail": "A fan-club account lists Mumbai as his location.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/harshranex/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @harshhrane, about 1M followers and 964 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/harshhrane/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, acting credits, brand deals or controversies found.",
+  "@harshranex is a fan club account, not his own."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

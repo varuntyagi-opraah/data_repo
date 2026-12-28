@@ -1,0 +1,42 @@
+{
+ "id": "NX-041",
+ "name": "Ananya",
+ "team": "OpenAI",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "enchanted_threads._",
+  "followers": 53541,
+  "bio": "By @_anaaa25_ \nCrochet Handmade India\nFeatured in @elleindia @shethepeopletv @thebetterindia @indiatoday @dainikjagraninextofficial @economictimes"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-09-22",
+    "text": "Our best selling flower pot, handmade Crochet Daisy pot. These cuties have been used for events like Baby Shower‘s wedding giveaway is perso",
+    "url": "https://www.instagram.com/p/Ddluu7YBAyn/"
+   },
+   {
+    "date": "2025-08-29",
+    "text": "Crochet varmalas: where traditional beauty meets the art of innovation. We’re constantly refining our designs to ensure every bloom flows pe",
+    "url": "https://www.instagram.com/p/DN8E-0iE3Ug/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/enchanted_threads._?rpxt=eDFtanFuMTF6M2g=",
+  "instagram_followers": 53225,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1125",
+   "name": "Ananya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

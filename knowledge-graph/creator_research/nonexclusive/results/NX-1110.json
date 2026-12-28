@@ -1,0 +1,24 @@
+{
+ "id": "NX-1110",
+ "name": "Ritu",
+ "reported_minor": false,
+ "identity_note": "Instagram search result for @revenue.engineer (display name Ritu Maurya) carries the same bio as the roster; a Hook Management post names 'Ritu Maurya: @revenue.engineer'. Possible duplicates NX-945 and NX-S-221 share only the single name Ritu and were not merged.",
+ "summary": "Ritu Maurya runs @revenue.engineer (about 63K Instagram followers), posting about working as a GTM (go-to-market) engineer without coding skills and landing remote global jobs. Her bio offers a recorded workshop and says she is managed by @hookmedia.mgmt. The roster also lists a small YouTube channel at @revenue.engineer.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram profile describes her as an AI/GTM engineer without coding skills who helps followers land remote global jobs and sells a recorded workshop.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/revenue.engineer/"},
+  {"date": "-", "detail": "Hook Management featured her (@revenue.engineer) in a post breaking down how to make money remotely as a GTM Engineer.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/p/DfRREKKKzlA/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @revenue.engineer (Ritu Maurya), about 63K followers and 88 posts; bio says managed by @hookmedia.mgmt.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/revenue.engineer/"},
+  {"date": "-", "detail": "YouTube channel @revenue.engineer listed on the roster.", "confidence": "Likely", "checked": "search summary", "url": "https://www.youtube.com/@revenue.engineer"}
+ ],
+ "not_found": ["No press coverage, awards, brand campaigns or controversies found in the digest.", "No background details (education, hometown) beyond the Instagram bio."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

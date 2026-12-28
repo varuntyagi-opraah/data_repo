@@ -1,0 +1,74 @@
+{
+ "id": "NX-S-342",
+ "name": "Yukti Thareja",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name, about 933K followers and Mumbai. The name is distinctive and all pages describe one model and actress (Wikipedia, Economic Times, Times of India). Her own Instagram did not appear; a fan account names @realyukti, which is not enough to confirm.",
+ "summary": "Yukti Thareja is a model and actress who took part in MTV Supermodel of the Year in 2019 and rose with Punjabi music videos such as Maninder Buttar's 'Ik Tera'. She played Maria in the Malayalam film Marco (2024) and appeared in the Telugu films Rangabali (2023) and K-Ramp (2025). She also featured with Emraan Hashmi in T-Series' song 'Lut Gaye'.",
+ "achievements": [
+  {
+   "date": "2019",
+   "detail": "Participated in the reality show MTV Supermodel of the Year.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Yukti_Thareja"
+  },
+  {
+   "date": "2024",
+   "detail": "Economic Times reported her debut as Maria, Marco's girlfriend, in the Malayalam film Marco, calling it a standout performance.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://economictimes.indiatimes.com/topic/yukti-thareja"
+  }
+ ],
+ "background": [
+  {
+   "date": "2000",
+   "detail": "Wikipedia gives her birth year as 2000 and lists films Rangabali (2023) and Marco (2024).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Yukti_Thareja"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site says her turning point was Maninder Buttar's Punjabi song 'Ik Tera'.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://leaderbiography.com/yukti-thareja/"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site says she was born in Karnal, Haryana.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.wikibiostar.com/biography/yukti-thareja/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Wikipedia cites reports that she featured with Emraan Hashmi in T-Series' 'Lut Gaye', signed a second Telugu film, and was replaced by Samyuktha Menon in 'Devil'.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Yukti_Thareja"
+  },
+  {
+   "date": "2025-10-17",
+   "detail": "Photo gallery from the K Ramp movie pre-release event featuring her.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.ragalahari.com/stars/profile/97739/yukti-thareja.aspx"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Official Instagram not confirmed: @yuktii_thareja is a fan account naming @realyukti; no second signal.",
+  "Full birth date on Wikipedia not recorded (rule).",
+  "No brand campaigns or controversies found; relationship details on biography sites not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

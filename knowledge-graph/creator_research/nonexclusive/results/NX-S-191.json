@@ -1,0 +1,20 @@
+{
+ "id": "NX-S-191", "name": "Amal", "reported_minor": false,
+ "identity_note": "Roster gives only the name Amal, Kerala, 329K Instagram followers and YouTube channel Gadgets One Malayalam Tech Tips (1.27M). No page found names Amal as the host; an aggregator says the Instagram is managed by another handle, so the person behind the channel is unconfirmed. Age unknown; treated as possibly under 18, so only channel facts are recorded.",
+ "summary": "The roster anchors on the Malayalam tech YouTube channel Gadgets One Malayalam Tech Tips, about 1.3M subscribers, covering mobiles and technology. An aggregator lists it as based in Thiruvananthapuram, Kerala, with a linked Instagram of about 320K followers. No press, awards, brand deals or controversies were found, and the host's identity was not confirmed.",
+ "achievements": [
+  {"date":"2026-12","detail":"Channel about 1.3M YouTube subscribers per an aggregator.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/gadgetsonemallu/youtube"}
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube @GADGETSONEMALAYALAMTECHTIPS, mobile and tech content in Malayalam.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/gadgetsonemallu/youtube"},
+  {"date":"-","detail":"Candidate Instagram gadgets_one_malayalam_official, about 320K followers; candidate, not confirmed by the roster. Signals: aggregator links it to the channel and follower size is close to the roster's 329K.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/gadgetsonemallu/youtube"}
+ ],
+ "not_found": ["No page naming Amal as the channel host. No awards, brand press, controversies or interviews found in two searches/fetches."],
+ "searches_run": 1
+}

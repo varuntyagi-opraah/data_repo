@@ -1,0 +1,44 @@
+{
+ "id": "NX-664",
+ "name": "Manisha Rani",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "manisharani002",
+  "followers": 12666080,
+  "bio": "Entertainer\nMail- manisharanibusiness@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-09-02",
+    "text": "Khud se jyada Sundar ladke se Pyar ho gaya ,Fir kya 😂Jo Usse karwana Chahti thi ,wo mujhse karwa raha hai ! #manisharani #trending #funny Ou",
+    "url": "https://www.instagram.com/p/Dc0Ajmvsr_8/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/manisharani002?igsh=MWI0bXowaGh5cDRpMg==",
+  "instagram_followers": 13100000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-076",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-350",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

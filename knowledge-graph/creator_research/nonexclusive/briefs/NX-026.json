@@ -1,0 +1,54 @@
+{
+ "id": "NX-026",
+ "name": "TINA DATTA",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "tinadatta",
+  "followers": 4245241,
+  "bio": "🔱Shiva’s Gurl🔱 \n✨SURVIVOR! ✨\n✨WARRIORPRINCESS ✨ \n🧚‍♀️Be kind and have courage🧚‍♀️\nFor collab~ tinaintinzeltown@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-15",
+    "text": "All about last night… ❤️✨ Came back home with a heart so much happier, warmer, and fuller than before. 🥹❤️ The love, warmth, smiles, laughte",
+    "url": "https://www.instagram.com/p/DehN7prDuU6/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-16",
+    "text": "Backless, bow-tied and unapologetically overdressed. Polka dots, playful knots & a whole lot of main-character energy. 😉🎀 . . . Beautiful po",
+    "url": "https://www.instagram.com/p/Df07w7QE7AD/"
+   },
+   {
+    "date": "2026-11-07",
+    "text": "“Somewhere between art and comfort, this carpet has stolen my heart. So beautiful, so intricate, so full of stories… that stepping out sudde",
+    "url": "https://www.instagram.com/p/DfcVElMDqMx/"
+   },
+   {
+    "date": "2026-10-26",
+    "text": "Judge me, label me, call me names — you’re entitled to your opinions, not to define my worth hun !! . 💋 I’m my own Senorita, dancing to my o",
+    "url": "https://www.instagram.com/p/De-2UwRkzm_/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/tinadatta/?hl=en",
+  "instagram_followers": 4254852,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-490",
+   "name": "Tina Datta",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

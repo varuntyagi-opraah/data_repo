@@ -1,0 +1,44 @@
+{
+ "id": "NX-S-189",
+ "name": "Walloftech",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @walloftech (about 354K subs, Hyderabad). Instagram @wall_of_tech uses the name 'Walloftech', claims 350,000 YouTube subs, and has about 148K followers vs. roster 145K; Threads and Telegram use the same brand name.",
+ "summary": "Walloftech is a tech YouTube channel (about 354K subscribers) covering phones and accessories, with roster city Hyderabad. Its Instagram appears to be @wall_of_tech (about 148K followers). It also runs a Threads account and a Telegram channel.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @wall_of_tech ('Walloftech', about 148K followers, bio cites 350,000 YouTube subs); candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/wall_of_tech/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @wall_of_tech posting tech news under the Walloftech name.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@wall_of_tech"
+  },
+  {
+   "date": "-",
+   "detail": "Telegram channel @walloftechofficial ('Walloftech', tech youtuber, about 2,049 subscribers).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://t.me/walloftechofficial"
+  }
+ ],
+ "not_found": [
+  "Creator's personal name not found in digest.",
+  "A Ringke iPhone case post seen on a mirror site is not described as a partnership; not recorded as a brand deal.",
+  "No news, awards or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

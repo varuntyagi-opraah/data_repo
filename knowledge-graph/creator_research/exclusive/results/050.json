@@ -1,0 +1,26 @@
+{
+ "id": "050",
+ "name": "Shishta Maurya",
+ "reported_minor": false,
+ "identity_note": "Based on the brief only (Instagram shishta_maurya, YouTube @shishtamaurya, Lucknow). Web searches returned nothing about her; facts below come from her own post excerpts in the brief. Bio says she has been creating since 2013, so not a minor.",
+ "summary": "Lucknow-based fashion, beauty, home and lifestyle creator with about 130k Instagram followers and a YouTube channel of about 23k subscribers. She says she has created content since 2013 and her bio describes her as award-winning. In August 2026 she posted that she was nominated for, then won, a fashion creator award (name of the award not visible in the excerpt). She posted about local brand events in October 2026 (Aisshpra Gems & Jewels launch, Seiko display at Phoenix Palassio). No independent press coverage was found.",
+ "achievements": [
+  {"date":"2026-08-20","detail":"Posted that she won an award after creating since 2013; post excerpt does not show the award name.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DcQsn9KPLmR/"},
+  {"date":"2026-08-17","detail":"Posted about being nominated for a 'Best Fashion C...' (truncated, likely creator) award.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DcJUEi4lLAB/"}
+ ],
+ "background": [{"date":"2026-08-20","detail":"Says she has been creating content constantly since 2013; YouTube videos date from at least 2018 (wedding lookbook, venue vlogs).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DcQsn9KPLmR/"}],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2018-01-05","detail":"YouTube video 'Wedding Lookbook | Ft. VMart' (brand-featured video).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=_Zr3rCIiCfk"},
+  {"date":"2026-10-17","detail":"Instagram post promoting the grand launch of Aisshpra Gems & Jewels in Lucknow on 23 Oct; paid status not stated.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DemUrzxPZR3/"},
+  {"date":"2026-10-31","detail":"Instagram post about Seiko's 145-year display at Phoenix Palassio Mall; paid status not stated.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfKLrj-PsqB/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram shishta_maurya (about 130k followers), managed by Opraah per bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/shishta_maurya/"},
+  {"date":"-","detail":"YouTube channel Shishta Maurya (about 23.4k subscribers), linked from her Instagram bio.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@shishtamaurya"}
+ ],
+ "not_found": ["2 searches (name+award, exact name) returned only unrelated pages (other influencers, Maurya dynasty)","Award name, organiser and category not confirmed; Instagram posts not opened","No press brand deals, controversies or other accounts found"],
+ "searches_run": 2
+}

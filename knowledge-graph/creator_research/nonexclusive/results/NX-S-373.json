@@ -1,0 +1,74 @@
+{
+ "id": "NX-S-373",
+ "name": "Swagger Sharma",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name and about 1M followers. Instagram @swaggersharmaa (Swagger Sharma, 1M followers, bio about web shows) matches the name, the follower count and the web-series niche described by several pages, so it is recorded as a candidate. Biography pages all describe one Delhi/NCR comedy creator whose real name is Shivam Sharma.",
+ "summary": "Swagger Sharma (reported real name Shivam Sharma) is a Delhi/NCR comedy creator known for relatable sketches and web series, active since 2017. A biography site says his YouTube channel has over 7M subscribers and he runs a second short-form channel. IMDb lists acting and writing credits including Maid for Each Other (2022), Lucky Guy (2023) and Sharma Ji Ki Shadi (2024). A candidate Instagram @swaggersharmaa has about 1M followers.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Biography site says his YouTube channel, launched in 2017, has over 7 million subscribers and more than one billion views.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://rapturemuse.com/persons/swagger-sharma"
+  },
+  {
+   "date": "-",
+   "detail": "IMDb lists him as actor and writer for Maid for Each Other (2022), Lucky Guy (2023) and Sharma Ji Ki Shadi (2024).",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.imdb.com/name/nm13627158/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Biography sites give his real name as Shivam Sharma and describe him as a comedian from Delhi/NCR.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://wikiindetail.com/swagger-sharma-biography/"
+  },
+  {
+   "date": "1996",
+   "detail": "IMDb reports birth year 1996.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.imdb.com/name/nm13627158/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel Swagger Sharma.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.youtube.com/channel/UCGu3oftYZmB-DKGlbR8Yrpw"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @swaggersharmaa, about 1M followers, bio 'Engineer who didn't get a job at google... Quality Webshows & cheap reels'. Candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/swaggersharmaa/"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site says he runs a second YouTube channel 'Swagger Sharma Shots' for short clips.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://rapturemuse.com/persons/swagger-sharma"
+  }
+ ],
+ "not_found": [
+  "Economic Times topic page found by search is about Chahatt Khanna, not him.",
+  "mule.page fan site not used.",
+  "No reputable press coverage, brand campaigns or controversies found; family details on biography sites not recorded; full birth date not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

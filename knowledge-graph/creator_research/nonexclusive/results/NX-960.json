@@ -1,0 +1,44 @@
+{
+  "id": "NX-960",
+  "name": "Nisha Ravindra",
+  "reported_minor": false,
+  "identity_note": "Roster identifies @nisha_ravindra_official_ and links Nikhil Nisha Vlogs; direct Instagram fetch failed, so current naming changes and affiliations are not inferred.",
+  "summary": "Nisha Ravindra's roster account is @nisha_ravindra_official_, linked in the supplied brief to Nikhil Nisha Vlogs. The previously collected profile lists @nidhu_vastra. Public searches mainly returned directories and copied biographies. Named paid campaigns, awards and current business ownership were not established.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "2026-12-02",
+      "detail": "Previously collected creator profile lists @nidhu_vastra; this is an account mention, not verification of ownership or a paid collaboration.",
+      "confidence": "Verified",
+      "checked": "creator profile in supplied research brief; current fetch unavailable",
+      "url": "https://www.instagram.com/nisha_ravindra_official_/",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "detail": "Nikhil Nisha Vlogs channel is linked in the supplied brief; its cached description calls it sibling vlogs.",
+      "confidence": "Verified",
+      "checked": "previously collected own-channel description in supplied brief",
+      "url": "https://www.youtube.com/@nikhilnisha2113",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "not_found": [
+    "Five searches covered roster identity, brand campaigns, awards, controversies and Nidhu Vastra; no original disclosed campaign or independently sourced award found.",
+    "Instagram fetch failed; YouTube returned only boilerplate. No alternative fetch of either page attempted.",
+    "Asianet's 23 September 2024 speeding report concerns Nikhil Ravindra, not Nisha; no speeding allegation attributed to her.",
+    "Biography farms and unrelated court records excluded. No safety clearance follows from limited press results.",
+    "A profile mention of @nidhu_vastra is insufficient to confirm business ownership."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 2
+}

@@ -1,0 +1,47 @@
+{
+ "id": "NX-1093",
+ "name": "Muskan",
+ "team": "OpenAI",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "muskanonair",
+  "followers": 208736,
+  "bio": "I am the best HOST\nJust acting & talking on camera🫶🏼\nManaged by - @thebureau.in\nThe YouTube version of me😉👇🏻"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@muskanonair",
+  "title": "Muskan",
+  "subscribers": 41100,
+  "description": "This channel is created with one simple intention: that my buddies never feel stuck in life.\n\nIf you ever struggle while talking to someone, dealing with people or figuring out what to say or do in a situation, you’ve got one video from here.\nHey, budds!"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2024-07-31",
+    "text": "Real or scripted controversy?Watch the full podcast on @muskanonair #shorts",
+    "url": "https://www.youtube.com/watch?v=XuIwAazSpyw"
+   },
+   {
+    "date": "2024-07-22",
+    "text": "Controversies,Childhood,Gaming,Life and Bigg Boss:- The Untold Story",
+    "url": "https://www.youtube.com/watch?v=ePc6a-Nout0"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/muskanonair/?hl=en",
+  "instagram_followers": 208947,
+  "youtube_url": "https://www.youtube.com/@muskanonair",
+  "youtube_subscribers": 41000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-733",
+   "name": "Muskaan",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

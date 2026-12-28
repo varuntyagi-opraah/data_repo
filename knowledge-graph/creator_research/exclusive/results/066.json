@@ -1,0 +1,24 @@
+{
+ "id": "066", "name": "Aditya Prasad Sharma", "reported_minor": false,
+ "identity_note": "Press names the creator Casetoo as Aditya Sharma; the brief has Aditya Prasad Sharma with handles casetooyt / THE CASETOO. Match is by the Casetoo name and gaming niche, so treated as Likely, not certain. Birth year reported as 2001 (search summary only), so adult.",
+ "summary": "Casetoo (Aditya Sharma) is a gaming YouTuber from Dehradun, known early for PUBG Mobile and BGMI content, plus commentary, skits and reaction videos. EarlyGame India calls him one of the earliest PUBG Mobile creators globally and says he runs a second channel, Kasetwo, with about 4.6M followers across channels. The brief's channel THE CASETOO has about 754K subscribers and Instagram casetooyt about 719K. No controversies, awards or press-reported brand deals were found.",
+ "achievements": [
+  {"date":"-","detail":"Reported by a gaming news site (headline only; page returned 403) to hold the record for highest kills in a single BGMI match, 51 kills.","confidence":"Unverified","checked":"search summary","url":"https://www.talkesport.com/news/casetoo-sets-a-new-record-for-highest-kills-in-bgmi/"},
+  {"date":"-","detail":"EarlyGame India interview describes him as one of the earliest creators of PUBG Mobile content globally.","confidence":"Likely","checked":"article read","url":"https://earlygame.in/news/influencers/in-conversation-with-casetoo-aka-aditya-sharma"}
+ ],
+ "background": [
+  {"date":"-","detail":"From Dehradun; known for gaming commentary, skits, reactions and gameplay; catchphrase 'Welcome the Back'. Born 2001 per Sportskeeda summary.","confidence":"Likely","checked":"article read","url":"https://earlygame.in/news/influencers/in-conversation-with-casetoo-aka-aditya-sharma"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2026-03","detail":"Sponsor-tracking site infers sponsors such as Phone Ocean, My11circle and Ironite Gaming from video content on a channel named casetoo; not confirmed by the creator or brands, and channel match is uncertain.","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/casetooop"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube THE CASETOO, about 754K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@thecasetoopapa"},
+  {"date":"-","detail":"Instagram casetooyt, about 719K followers; bio lists YouTube channels Casetoo is Live, Casetoo, The Casetoo and Casetoo Clips.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/casetooyt/"},
+  {"date":"-","detail":"Second channel Kasetwo for reactions and roasting videos.","confidence":"Likely","checked":"article read","url":"https://earlygame.in/news/influencers/in-conversation-with-casetoo-aka-aditya-sharma"}
+ ],
+ "not_found": ["Three searches, two fetches. No controversy, award or team news found; results about Casetify and other creators were ignored.","Talkesport fetch returned 403 and was not retried.","Video titles about buying cars, houses, scams or police are in-game content, not real events.","Income and earnings figures in search results deliberately not recorded."],
+ "searches_run": 2
+}

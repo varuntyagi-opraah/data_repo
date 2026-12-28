@@ -1,0 +1,42 @@
+{
+ "id": "NX-799",
+ "name": "Sonal Raghuvanshi",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "thesonalraghuvanshi",
+  "followers": 48171,
+  "bio": "1M reasons to smile 😌\nComedy | Chaos | Camera 🎥\n📍Varanasi | Lucknow \nFor collaboration: sonal.collab1@gmail.com\nManaged by- @opraah.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-27",
+    "text": "Unmarried Nibbi ka secret Karvachauth🤫😂 #funny #relatable #sonalraghuvanshi #middleclassfamily #karvachauth",
+    "url": "https://www.instagram.com/p/De_lUKMSteD/"
+   },
+   {
+    "date": "2026-02-09",
+    "text": "Ethnic vibes, wedding lights, and a heart full of happy moments💓 #byraash #indianweddingbuzz #traditonal #sonalraghuvanshi",
+    "url": "https://www.instagram.com/p/DUir2s5Ekqk/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/thesonalraghuvanshi/",
+  "instagram_followers": 45700,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-011",
+   "name": "Sonal Raghuvanshi",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

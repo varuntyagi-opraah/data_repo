@@ -1,0 +1,36 @@
+{
+ "id": "NX-090",
+ "name": "Shubhangee",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "shubhaangee_",
+  "followers": 16264,
+  "bio": "Actor 🎬 | Content Creator ✨\nSomewhere between reality & reel.\nShubhaangee36@gmail.com\n🎶Gaana sunna ho to 👉🏻🤝 @shubh_siings\nCo-Founder @icinemathics"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-10",
+    "text": "One month. Aankhon Ki Shararat+ released on 10 July. Since then it has won four awards across Paris, Athens and Milan, been selected for the",
+    "url": "https://www.instagram.com/p/Db2g8g6N1uh/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-01-20",
+    "text": "Up close & unapologetic 🔥 Shot by : @icinemathics",
+    "url": "https://www.instagram.com/p/DTu2DzyiD-o/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shubhaangee_/",
+  "instagram_followers": 14000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

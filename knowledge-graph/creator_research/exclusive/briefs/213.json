@@ -1,0 +1,38 @@
+{
+ "id": "213",
+ "name": "Dhairya Gandhi",
+ "team": "Glam",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "dhairya.gandhi",
+  "followers": 171861,
+  "bio": "📹 VFX/Comedy\n📍 Gurgaon\n✉️ Managed by @opglam.in"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@dhairyagandhi",
+  "title": "Dhairya Gandhi",
+  "subscribers": 104000,
+  "description": "Comedy • VFX • Anime \n"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2024-07-17",
+    "text": "Gulab Jamun: Ek Anant Katha #ambani #ambaniwedding",
+    "url": "https://www.instagram.com/p/C9hEq4iyC0i/"
+   },
+   {
+    "date": "2024-07-17",
+    "text": "Ambani Wedding: Unseen Footage #shorts #ambani #ambaniwedding",
+    "url": "https://www.youtube.com/watch?v=0zS-ioFzsKQ"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-03-31",
+    "text": "Saare aura par paani fir gaya #prava #collab #drinkingwateronly",
+    "url": "https://www.instagram.com/p/DWjTIiDk9oN/"
+   }
+  ]
+ }
+}

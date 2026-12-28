@@ -1,0 +1,31 @@
+{
+ "id": "101", "name": "Shilpa Chaudhary", "reported_minor": false,
+ "identity_note": "Handle _shilpa7799 and channel @shilpachaudharyvlogs come from the brief. Qoruz lists these accounts under the LongHairUnicorn name. The National Herald interview describes a Shilpa Chaudhary whose long-hair videos went viral, which fits but never names the handle, so it is treated as probable only. Adult based on 2022 interview describing her as an established influencer.",
+ "summary": "Shilpa Chaudhary is a Delhi/UAE-linked lifestyle and fashion vlogger with about 1.16M YouTube subscribers and 1.07M Instagram followers, known as LongHairUnicorn. A 2022 interview (probably her) says she began on TikTok, where long-hair videos went viral, then did six or seven music-video appearances. Her channel posts videos titled as awards, new cars and wedding events. No named brand deals or controversies were found in press.",
+ "achievements": [
+  {"date":"2023-12-10","detail":"Own channel video titled 'Best Fashion Influencer Award'; award body not named in the title.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=wcLC6pnY6_s"},
+  {"date":"2023-05-26","detail":"Own channel video titled 'Mujhe Mila Creator Award'; award body not named in the title.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Q2eKKx4ThV8"}
+ ],
+ "background": [
+  {"date":"2022-04-05","detail":"Interview describes an actor, model and influencer who started on TikTok where long-hair videos went viral, was verified in 6-7 months, grew on Instagram and YouTube, and did about six or seven songs. Identity match is probable, not confirmed.","confidence":"Unverified","checked":"article read","url":"https://www.nationalheraldindia.com/social-watch/as-social-media-influencer-biggest-challenge-is-meeting-peoples-expectations-actress-shilpa-chaudhary"},
+  {"date":"-","detail":"Outlook India spotlight (page returned 410, only the search summary seen) says she is Delhi-based, began YouTube vlogging in 2021 and works in fashion content.","confidence":"Unverified","checked":"search summary","url":"https://www.outlookindia.com/website/story/outlook-spotlight-shilpa-chaudhary-is-on-her-way-to-recreating-the-fashion-industry-with-uniqueness/406557"},
+  {"date":"-","detail":"Third-party listing tags her as LongHairUnicorn with locations Delhi and UAE; beauty, travel and fashion content.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/_shilpa7799"}
+ ],
+ "family": [
+  {"date":"2026-11-18","detail":"Own channel posted engagement and wedding vlogs in Nov 2026 and a Feb 2026 wedding vlog; not clear whether these are her own wedding or relatives', so no relationship is recorded.","confidence":"Unverified","checked":"own post","url":"https://www.youtube.com/watch?v=f7Ehbf4SfxE"}
+ ],
+ "vehicles": [
+  {"date":"2022-04-05","detail":"Interview says she bought her first Mercedes-Benz with influencer earnings (identity match probable only).","confidence":"Unverified","checked":"article read","url":"https://www.nationalheraldindia.com/social-watch/as-social-media-influencer-biggest-challenge-is-meeting-peoples-expectations-actress-shilpa-chaudhary"},
+  {"date":"2023-07-13","detail":"Own channel posted new car delivery vlogs in mid-2023.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=fqqLF26W66E"}
+ ],
+ "brand_press": [
+  {"date":"2022-04-05","detail":"Interview says she earns from song promotions and brand deals but names no brands.","confidence":"Unverified","checked":"article read","url":"https://www.nationalheraldindia.com/social-watch/as-social-media-influencer-biggest-challenge-is-meeting-peoples-expectations-actress-shilpa-chaudhary"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Shilpa Chaudhary, about 1.16M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@shilpachaudharyvlogs"},
+  {"date":"-","detail":"Instagram _shilpa7799, about 1.07M followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/_shilpa7799/"}
+ ],
+ "not_found": ["No press on controversies; accident, police and theft titles in the brief are her own vlogs, not reported news, and were not verified.","Named brand deals not found.","Outlook India page returned 410 and was not retried.","Sahil Dagar, Maulik: appear in her vlog titles; relationships not confirmed so not recorded.","Award bodies for the 2022-2023 award videos not found."],
+ "searches_run": 2
+}

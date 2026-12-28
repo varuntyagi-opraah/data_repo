@@ -1,0 +1,29 @@
+{
+ "id": "NX-786",
+ "name": "Bhupinder Kaur",
+ "team": "UNKNOWN",
+ "city_on_roster": "Jalandhar, Punjab",
+ "instagram": {
+  "handle": "bhupinder_19",
+  "followers": 1915561,
+  "bio": "Chhota Bheem wali jadugarni 🧙🏻‍♀️\nManaged by- @opraah.in \nbusinesswithbhupi@gmail.com\nSnapchat: bhupinder611\n6 million+ youtube fam 🫶🏻✨"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/bhupinder_19/",
+  "instagram_followers": 1800000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-087",
+   "name": "Bhupinder Kaur",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "NX-141", "name": "Manas Vaity", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @manas_vaity (profile name manas) with the same bio, Mumbai.",
+ "summary": "Manas Vaity (@manas_vaity) is a Mumbai-based Instagram creator with about 56K followers but only about 15 posts. His bio calls him an 'aspiring model and shitposter', gives his age as 23, and invites paid collaborations. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio describes him as an 'aspiring model and shitposter' and lists 'Mumbai | 23'.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/manas_vaity/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @manas_vaity, about 56K followers and 15 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/manas_vaity/reels/"}
+ ],
+ "not_found": ["No news, awards or brand campaigns in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,2218 @@
+{
+ "NX-015": [
+  {
+   "label": "NX-S-093",
+   "name": "Helly Shah",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-093": [
+  {
+   "label": "NX-015",
+   "name": "HELLY SHAH",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-026": [
+  {
+   "label": "NX-S-490",
+   "name": "Tina Datta",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-490": [
+  {
+   "label": "NX-026",
+   "name": "TINA DATTA",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-040": [
+  {
+   "label": "NX-1106",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-278",
+   "name": "Shivangi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-523",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-763",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-S-080",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-523": [
+  {
+   "label": "NX-040",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-1106",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-278",
+   "name": "Shivangi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-763",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-S-080",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-763": [
+  {
+   "label": "NX-040",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-1106",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-278",
+   "name": "Shivangi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-523",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-S-080",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-1106": [
+  {
+   "label": "NX-040",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-278",
+   "name": "Shivangi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-523",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-763",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-S-080",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-080": [
+  {
+   "label": "NX-040",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-1106",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-278",
+   "name": "Shivangi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-523",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-763",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-041": [
+  {
+   "label": "NX-1125",
+   "name": "Ananya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1125": [
+  {
+   "label": "NX-041",
+   "name": "Ananya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-137",
+   "name": "Ananyaa",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-054": [
+  {
+   "label": "NX-S-291",
+   "name": "Abhishek Soni",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-291": [
+  {
+   "label": "NX-054",
+   "name": "Abhishek Soni",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-067": [
+  {
+   "label": "NX-S-503",
+   "name": "Faisal Khan",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-503": [
+  {
+   "label": "NX-067",
+   "name": "Faisal Khan",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-086": [
+  {
+   "label": "NX-1118",
+   "name": "Ankit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1118": [
+  {
+   "label": "NX-086",
+   "name": "Ankit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-182": [
+  {
+   "label": "EX-074",
+   "name": "Ankita Mestry",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-074": [
+  {
+   "label": "NX-182",
+   "name": "Ankita Mestry",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-201": [
+  {
+   "label": "NX-1191",
+   "name": "Surbhi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1191": [
+  {
+   "label": "NX-201",
+   "name": "Surbhi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-205": [
+  {
+   "label": "NX-478",
+   "name": "TANISHA",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-478": [
+  {
+   "label": "NX-205",
+   "name": "Tanisha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-221": [
+  {
+   "label": "EX-142",
+   "name": "Yash",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-142": [
+  {
+   "label": "NX-221",
+   "name": "Yash",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-227": [
+  {
+   "label": "NX-575",
+   "name": "Khushi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-575": [
+  {
+   "label": "NX-227",
+   "name": "Khushi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-279": [
+  {
+   "label": "NX-1001",
+   "name": "Bristi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1001": [
+  {
+   "label": "NX-279",
+   "name": "Bristi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-280": [
+  {
+   "label": "NX-S-119",
+   "name": "Aditya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-119": [
+  {
+   "label": "NX-280",
+   "name": "Aditya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-813",
+   "name": "Aaditya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-282": [
+  {
+   "label": "NX-510",
+   "name": "Santosh",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-510": [
+  {
+   "label": "NX-282",
+   "name": "Santosh",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-299": [
+  {
+   "label": "NX-572",
+   "name": "Shreya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-572": [
+  {
+   "label": "NX-299",
+   "name": "Shreya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-491",
+   "name": "SHREYAS",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-387": [
+  {
+   "label": "NX-S-149",
+   "name": "Gaurav Arya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-149": [
+  {
+   "label": "NX-387",
+   "name": "Gaurav Arya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-398": [
+  {
+   "label": "NX-S-134",
+   "name": "Vanshika Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-134": [
+  {
+   "label": "NX-398",
+   "name": "Vanshika Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-402": [
+  {
+   "label": "EX-056",
+   "name": "Arpit Sharma",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  },
+  {
+   "label": "NX-S-131",
+   "name": "Arpit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-056": [
+  {
+   "label": "NX-402",
+   "name": "Arpit",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-S-131": [
+  {
+   "label": "NX-402",
+   "name": "Arpit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-408": [
+  {
+   "label": "EX-041",
+   "name": "Priyanshu Dogra",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  },
+  {
+   "label": "NX-S-233",
+   "name": "Priyanshu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-041": [
+  {
+   "label": "NX-408",
+   "name": "Priyanshu",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-S-233": [
+  {
+   "label": "NX-408",
+   "name": "Priyanshu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-410": [
+  {
+   "label": "NX-S-141",
+   "name": "Lovish Pahuja",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-141": [
+  {
+   "label": "NX-410",
+   "name": "Lovish Pahuja",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-421": [
+  {
+   "label": "NX-S-287",
+   "name": "Shaurya Gupta",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-287": [
+  {
+   "label": "NX-421",
+   "name": "Shaurya Gupta",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-439": [
+  {
+   "label": "NX-S-324",
+   "name": "SukhmanPreet Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-324": [
+  {
+   "label": "NX-439",
+   "name": "Sukhmanpreet Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-440": [
+  {
+   "label": "NX-S-371",
+   "name": "Taiya Balam",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-371": [
+  {
+   "label": "NX-440",
+   "name": "Taiyab Alam",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-443": [
+  {
+   "label": "NX-S-104",
+   "name": "samsamee YT",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-104": [
+  {
+   "label": "NX-443",
+   "name": "Collaboratewithsamsameer",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-447": [
+  {
+   "label": "NX-S-153",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-329",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-153": [
+  {
+   "label": "NX-447",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-329",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-329": [
+  {
+   "label": "NX-447",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-153",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-453": [
+  {
+   "label": "EX-164",
+   "name": "Sahil",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-623",
+   "name": "Sahil",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-623": [
+  {
+   "label": "EX-164",
+   "name": "Sahil",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-453",
+   "name": "Sahil",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-164": [
+  {
+   "label": "EX-216",
+   "name": "Vivek Chaurasiya",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  },
+  {
+   "label": "NX-453",
+   "name": "Sahil",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-623",
+   "name": "Sahil",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-455": [
+  {
+   "label": "NX-472",
+   "name": "Krupa",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-472": [
+  {
+   "label": "NX-455",
+   "name": "Krupa",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-471": [
+  {
+   "label": "NX-764",
+   "name": "Simran",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-966",
+   "name": "Simran",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-764": [
+  {
+   "label": "NX-471",
+   "name": "SIMRAN",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-966",
+   "name": "Simran",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-966": [
+  {
+   "label": "NX-471",
+   "name": "SIMRAN",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-764",
+   "name": "Simran",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-476": [
+  {
+   "label": "NX-1034",
+   "name": "Isha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-546",
+   "name": "isha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-546": [
+  {
+   "label": "NX-1034",
+   "name": "Isha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-476",
+   "name": "ISHA",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1034": [
+  {
+   "label": "NX-476",
+   "name": "ISHA",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-546",
+   "name": "isha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-479": [
+  {
+   "label": "NX-S-376",
+   "name": "Mridul",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-376": [
+  {
+   "label": "NX-479",
+   "name": "MRIDUL",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-485": [
+  {
+   "label": "NX-984",
+   "name": "Mansi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-984": [
+  {
+   "label": "NX-485",
+   "name": "MANSI",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-496": [
+  {
+   "label": "NX-957",
+   "name": "Malaika",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-957": [
+  {
+   "label": "NX-496",
+   "name": "MALAIKA",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-504": [
+  {
+   "label": "NX-S-512",
+   "name": "Kavya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-512": [
+  {
+   "label": "NX-504",
+   "name": "KAVYA",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-513": [
+  {
+   "label": "NX-S-311",
+   "name": "Paayal Jain",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-311": [
+  {
+   "label": "NX-513",
+   "name": "Paayal",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-518": [
+  {
+   "label": "EX-038",
+   "name": "Anuj",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-038": [
+  {
+   "label": "NX-518",
+   "name": "Anuj",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-553": [
+  {
+   "label": "NX-557",
+   "name": "Dharmik 01 Rabri",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-557": [
+  {
+   "label": "NX-553",
+   "name": "Dharmik Rabari",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-555": [
+  {
+   "label": "NX-689",
+   "name": "Karan sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-689": [
+  {
+   "label": "NX-555",
+   "name": "Karan sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-587": [
+  {
+   "label": "EX-121",
+   "name": "Vartika Shukla",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-121": [
+  {
+   "label": "NX-587",
+   "name": "Vartika",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-610": [
+  {
+   "label": "NX-1197",
+   "name": "Harshit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-976",
+   "name": "HARSHIT",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-976": [
+  {
+   "label": "NX-1197",
+   "name": "Harshit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-610",
+   "name": "Harshit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1197": [
+  {
+   "label": "NX-610",
+   "name": "Harshit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-976",
+   "name": "HARSHIT",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-634": [
+  {
+   "label": "NX-978",
+   "name": "HARSH",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-978": [
+  {
+   "label": "NX-634",
+   "name": "Harsh",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-664": [
+  {
+   "label": "NX-S-076",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-350",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-076": [
+  {
+   "label": "NX-664",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-350",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-350": [
+  {
+   "label": "NX-664",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-076",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-676": [
+  {
+   "label": "EX-037",
+   "name": "Bhumi Singh Bundela",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-037": [
+  {
+   "label": "NX-676",
+   "name": "Bhumi Bundela",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-678": [
+  {
+   "label": "EX-190",
+   "name": "Rahul",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-190": [
+  {
+   "label": "NX-678",
+   "name": "Rahul",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-685": [
+  {
+   "label": "EX-039",
+   "name": "Aastha Soni",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-039": [
+  {
+   "label": "NX-685",
+   "name": "Aastha",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-703": [
+  {
+   "label": "EX-063",
+   "name": "Jayesh Kothari",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-063": [
+  {
+   "label": "NX-703",
+   "name": "Jayesh Kothari",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-712": [
+  {
+   "label": "EX-022",
+   "name": "Om Kumar",
+   "set": "Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "EX-022": [
+  {
+   "label": "NX-712",
+   "name": "Om Kumar",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-751": [
+  {
+   "label": "EX-215",
+   "name": "Mayank",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-215": [
+  {
+   "label": "NX-751",
+   "name": "Mayank",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-755": [
+  {
+   "label": "EX-045",
+   "name": "Sagar Siddhant",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-045": [
+  {
+   "label": "NX-755",
+   "name": "Mon Sagar",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-765": [
+  {
+   "label": "EX-062",
+   "name": "Pratibha Arora",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-062": [
+  {
+   "label": "NX-765",
+   "name": "Pratibha Arora",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-768": [
+  {
+   "label": "EX-054",
+   "name": "Shivam Singh Rajput",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-054": [
+  {
+   "label": "NX-768",
+   "name": "Shivam Singh Rajput",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-784": [
+  {
+   "label": "EX-071",
+   "name": "Inderpreet Singh",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-071": [
+  {
+   "label": "NX-784",
+   "name": "Inder Damie",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  },
+  {
+   "label": "NX-S-318",
+   "name": "Inderpreet",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-786": [
+  {
+   "label": "EX-087",
+   "name": "Bhupinder Kaur",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-087": [
+  {
+   "label": "NX-786",
+   "name": "Bhupinder Kaur",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  },
+  {
+   "label": "NX-S-317",
+   "name": "Bhupinder",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-799": [
+  {
+   "label": "EX-011",
+   "name": "Sonal Raghuvanshi",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-011": [
+  {
+   "label": "NX-799",
+   "name": "Sonal Raghuvanshi",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-801": [
+  {
+   "label": "EX-015",
+   "name": "Sandeep Singh",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-015": [
+  {
+   "label": "NX-801",
+   "name": "Sandeep Singh",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-804": [
+  {
+   "label": "EX-020",
+   "name": "Anurag Sharma",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-020": [
+  {
+   "label": "NX-804",
+   "name": "Anurag Sharma",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-807": [
+  {
+   "label": "EX-013",
+   "name": "Rekha Varani",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-013": [
+  {
+   "label": "NX-807",
+   "name": "Rekha Varani",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-810": [
+  {
+   "label": "EX-017",
+   "name": "Arshdeep Singh",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-017": [
+  {
+   "label": "NX-810",
+   "name": "Arsh Bhinder",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-814": [
+  {
+   "label": "EX-036",
+   "name": "Preet Kaur",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-036": [
+  {
+   "label": "NX-814",
+   "name": "Preet Kaur",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-824": [
+  {
+   "label": "EX-068",
+   "name": "Ansh Sharma",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "EX-068": [
+  {
+   "label": "NX-824",
+   "name": "Collab Anshsharma",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-902": [
+  {
+   "label": "NX-S-043",
+   "name": "SHALINI SHARMA",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-043": [
+  {
+   "label": "NX-902",
+   "name": "shalini sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-942": [
+  {
+   "label": "NX-S-128",
+   "name": "Bhumika",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-128": [
+  {
+   "label": "NX-942",
+   "name": "Bhumika",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-944": [
+  {
+   "label": "EX-035",
+   "name": "Vibha",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-035": [
+  {
+   "label": "NX-944",
+   "name": "Vibha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-945": [
+  {
+   "label": "NX-1110",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-S-221",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1110": [
+  {
+   "label": "NX-945",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-S-221",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-221": [
+  {
+   "label": "NX-1110",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-945",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-947": [
+  {
+   "label": "NX-948",
+   "name": "Adhvithi Shetty",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-948": [
+  {
+   "label": "NX-947",
+   "name": "Ashvithi Shetty",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-950": [
+  {
+   "label": "NX-S-322",
+   "name": "Megha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-322": [
+  {
+   "label": "NX-950",
+   "name": "Megha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1104": [
+  {
+   "label": "NX-S-227",
+   "name": "Saloni",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-227": [
+  {
+   "label": "NX-1104",
+   "name": "Miss Hosiyar",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-1111": [
+  {
+   "label": "NX-S-473",
+   "name": "KARTIK",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-473": [
+  {
+   "label": "NX-1111",
+   "name": "Kartik",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1136": [
+  {
+   "label": "NX-S-330",
+   "name": "Vaishnavi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-330": [
+  {
+   "label": "NX-1136",
+   "name": "Vaishnavi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-1149": [
+  {
+   "label": "NX-S-008",
+   "name": "Ankit Kumar",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-008": [
+  {
+   "label": "NX-1149",
+   "name": "Ankit Kumar",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-1193": [
+  {
+   "label": "EX-141",
+   "name": "Deepak",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-141": [
+  {
+   "label": "NX-1193",
+   "name": "Deepak",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-016": [
+  {
+   "label": "EX-070",
+   "name": "Ravleen Kaur",
+   "set": "Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "EX-070": [
+  {
+   "label": "NX-S-016",
+   "name": "Ravleen Kaur",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-125": [
+  {
+   "label": "NX-S-284",
+   "name": "Sakshi Sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-284": [
+  {
+   "label": "NX-S-125",
+   "name": "Sakshi sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-156": [
+  {
+   "label": "NX-S-316",
+   "name": "Ankur Agarwal",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-316": [
+  {
+   "label": "NX-S-156",
+   "name": "Ankur Agarwal",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-158": [
+  {
+   "label": "EX-100",
+   "name": "Shivam Mishra",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "EX-100": [
+  {
+   "label": "NX-S-158",
+   "name": "Micro tech",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-159": [
+  {
+   "label": "EX-098",
+   "name": "Satyam Mishra",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "EX-098": [
+  {
+   "label": "NX-S-159",
+   "name": "Tech merchant",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-160": [
+  {
+   "label": "EX-099",
+   "name": "Shreya Patidar",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "EX-099": [
+  {
+   "label": "NX-S-160",
+   "name": "Miss tech",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-223": [
+  {
+   "label": "EX-208",
+   "name": "Swati",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-208": [
+  {
+   "label": "NX-S-223",
+   "name": "Swati",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "NX-S-240": [
+  {
+   "label": "EX-114",
+   "name": "Atul Mishra",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "EX-114": [
+  {
+   "label": "NX-S-240",
+   "name": "Atul Mishra",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-250": [
+  {
+   "label": "NX-S-513",
+   "name": "ABHIJEET SINGH",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-513": [
+  {
+   "label": "NX-S-250",
+   "name": "Abhijeet Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-295": [
+  {
+   "label": "EX-090",
+   "name": "Rajkumar Meena",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "EX-090": [
+  {
+   "label": "NX-S-295",
+   "name": "Rajkumar Meena",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-308": [
+  {
+   "label": "NX-S-372",
+   "name": "Vibhu Varshney",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-372": [
+  {
+   "label": "NX-S-308",
+   "name": "Vibhu Varshney",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ],
+ "NX-S-317": [
+  {
+   "label": "EX-087",
+   "name": "Bhupinder Kaur",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "NX-S-318": [
+  {
+   "label": "EX-071",
+   "name": "Inderpreet Singh",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "EX-055": [
+  {
+   "label": "EX-060",
+   "name": "Tanya Rathi",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "EX-060": [
+  {
+   "label": "EX-055",
+   "name": "Shivam Grover",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ],
+ "EX-059": [
+  {
+   "label": "EX-081",
+   "name": "Aryan",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-081": [
+  {
+   "label": "EX-059",
+   "name": "Aryan",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ],
+ "EX-216": [
+  {
+   "label": "EX-164",
+   "name": "Sahil",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ],
+ "NX-278": [
+  {
+   "label": "NX-040",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-1106",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-523",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-763",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-S-080",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-137": [
+  {
+   "label": "NX-1125",
+   "name": "Ananya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-285": [
+  {
+   "label": "NX-S-135",
+   "name": "Nadessh Bhambi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-135": [
+  {
+   "label": "NX-285",
+   "name": "Nadeesh Bhambi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-482": [
+  {
+   "label": "NX-787",
+   "name": "Shreyansh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-787": [
+  {
+   "label": "NX-482",
+   "name": "SREYANSH",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-491": [
+  {
+   "label": "NX-572",
+   "name": "Shreya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-621": [
+  {
+   "label": "NX-S-215",
+   "name": "Fukra Insaan",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-215": [
+  {
+   "label": "NX-621",
+   "name": "Fukra Insan",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-733": [
+  {
+   "label": "NX-1093",
+   "name": "Muskan",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-1093": [
+  {
+   "label": "NX-733",
+   "name": "Muskaan",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-741": [
+  {
+   "label": "NX-S-129",
+   "name": "Anish Dhadhich",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-129": [
+  {
+   "label": "NX-741",
+   "name": "Anish Dadhich",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-756": [
+  {
+   "label": "NX-S-111",
+   "name": "Vaaris",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-111": [
+  {
+   "label": "NX-756",
+   "name": "Vaarish",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-813": [
+  {
+   "label": "NX-S-119",
+   "name": "Aditya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-1129": [
+  {
+   "label": "NX-S-303",
+   "name": "Ritik Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-303": [
+  {
+   "label": "NX-1129",
+   "name": "Ritika Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-290": [
+  {
+   "label": "NX-S-304",
+   "name": "Ayush Sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-304": [
+  {
+   "label": "NX-S-290",
+   "name": "Ayushi Sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "NX-S-309": [
+  {
+   "label": "EX-204",
+   "name": "Anupria",
+   "set": "Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ],
+ "EX-204": [
+  {
+   "label": "NX-S-309",
+   "name": "Anupriya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

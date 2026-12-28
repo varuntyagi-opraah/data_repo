@@ -1,0 +1,16 @@
+{
+ "id": "NX-089", "name": "Utsav", "reported_minor": false,
+ "identity_note": "Instagram @utsav.plays and a reel on that account match the roster handle and bio. The WION 'Utsav' tag page is unrelated and was excluded.",
+ "summary": "Utsav (@utsav.plays) is a gaming and tech creator with about 34K Instagram followers; the roster lists Delhi. His bio covers tech reviews, PCs, laptops, gear and game recommendations. A November 2026 reel encouraged viewers to build games with GDevelop. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "2026-11-12", "detail": "Posted a reel titled 'Stop playing games. Start making them.' saying viewers can build their own games with GDevelop; the digest does not say whether it was a partnership.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/reel/DfpLxqivF7u/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @utsav.plays (Utsav | Gaming & Tech) with about 34K followers and 65 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/utsav.plays/"}
+ ],
+ "not_found": ["Full name not stated in digest.", "No press, awards or controversies found; WION tag page unrelated."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

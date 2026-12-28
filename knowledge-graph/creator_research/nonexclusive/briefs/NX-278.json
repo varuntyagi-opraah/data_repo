@@ -1,0 +1,82 @@
+{
+ "id": "NX-278",
+ "name": "Shivangi",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "shivangiisinghh",
+  "followers": 42713,
+  "bio": "📍Jaipur | Mumbai🇮🇳"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-22",
+    "text": "What do you say when your family won’t stop asking you to get married?🙈😭 . . . . . . . . . #family #trending #shadi",
+    "url": "https://www.instagram.com/p/DezYP77IwDG/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-10-22",
+    "text": "What do you say when your family won’t stop asking you to get married?🙈😭 . . . . . . . . . #family #trending #shadi",
+    "url": "https://www.instagram.com/p/DezYP77IwDG/"
+   },
+   {
+    "date": "2026-10-18",
+    "text": "#ad Jinki bhi shadiyan hone wali hain- Satark rahein, Savdhan rahein🙏🏻 . . . . . . . #shadiseason #weddings #guests #relatives",
+    "url": "https://www.instagram.com/p/DepAOFuIY_s/"
+   },
+   {
+    "date": "2026-09-08",
+    "text": "Shadi ke side characters💀 . . . . . . . . . . . #weddings #guests #relatives",
+    "url": "https://www.instagram.com/p/DdCDmFWp77M/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shivangiisinghh/",
+  "instagram_followers": 35000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-040",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-1106",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-523",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-763",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-S-080",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

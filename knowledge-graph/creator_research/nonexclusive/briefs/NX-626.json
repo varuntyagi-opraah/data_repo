@@ -1,0 +1,29 @@
+{
+ "id": "NX-626",
+ "name": "KD",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "kd._.ff_",
+  "followers": 61926,
+  "bio": "FFMIC SPRING 2026 🏆\nFFMIC FALL 2026 🏆\nFFMIC FALL FMVP 🏆\nEsports athlete @team.apexgaming \n✉️: kdffbusiness@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-07-21",
+    "text": "> Six years. Three kids with one dream. I still remember our very first LAN. We finished 3rd, but even then, deep down, we knew this wasn’t ",
+    "url": "https://www.instagram.com/p/DbDF8_yjS5J/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/kd._.ff_?igsi=MWhncjNrd3J5ZjgwYg==",
+  "instagram_followers": 28800,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

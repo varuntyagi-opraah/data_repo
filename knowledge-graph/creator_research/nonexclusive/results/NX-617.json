@@ -1,0 +1,13 @@
+{
+ "id": "NX-617", "name": "Aanchal Punjabi", "reported_minor": false,
+ "identity_note": "Instagram profile @aanchpunjabi (Aanchal Punjabi | Content Creator) matches the roster handle.",
+ "summary": "Aanchal Punjabi is a content creator on Instagram (@aanchpunjabi, ~85K followers, 850 posts). Her bio covers fashion, travel, food, makeup, self-care and Aquarius memes. The roster bio places her in Mumbai and lists a Snapchat account. The digest held no press coverage.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes content on fashion, travel, food, makeup, self-care and Aquarius memes.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/aanchpunjabi/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [], "accounts": [],
+ "not_found": ["@anchalpunjabi1 is an unconfirmed similar-name account and was left out.", "The Mumbai location and Snapchat handle appear only in the roster bio, not in the truncated search snippet."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

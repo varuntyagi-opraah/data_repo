@@ -1,0 +1,12 @@
+{
+ "id": "NX-221", "name": "Yash", "reported_minor": false,
+ "identity_note": "Instagram @yashvibesonly_ (display name Yxshhhh) matches the roster handle and bio. The roster flags a weak possible duplicate EX-142 (same single-word name); no facts were merged.",
+ "summary": "Yash (@yashvibesonly_) has about 34K Instagram followers; his bio describes a 'YASH Universe' of positive vibes and lists Mumbai. No press coverage was found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @yashvibesonly_ (display name Yxshhhh) with about 34K followers and 117 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/yashvibesonly_/reels/"}
+ ],
+ "not_found": ["Full name and content niche not stated in digest.", "No press, awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

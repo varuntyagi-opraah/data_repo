@@ -1,0 +1,37 @@
+{
+ "id": "NX-1078",
+ "name": "Oyefam Official",
+ "reported_minor": false,
+ "identity_note": "Instagram @oyenitin.official (Nitin Batra) matches the roster handle and bio.",
+ "summary": "Oyefam is a Faridabad-based family vlog brand led by Nitin Batra (@oyenitin.official, about 73K Instagram followers; roster YouTube about 183K). His bio links separate accounts for his child and for the child's mother, @oyebhawna.official.",
+ "achievements": [],
+ "background": [],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Bio links the account @oyebhawna.official, described as the mother of his child, and a separate account for the child.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/oyenitin.official/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @oyenitin.official (Nitin Batra), about 73K followers; bio 'Living it. Filming it. Sharing it'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/oyenitin.official/"
+  }
+ ],
+ "not_found": [
+  "Child's details deliberately not recorded beyond the existence of a linked account.",
+  "No press coverage, brand campaigns, awards or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

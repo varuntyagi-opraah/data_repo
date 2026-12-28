@@ -1,0 +1,13 @@
+{
+ "id": "083", "name": "Mridul Sharma", "reported_minor": false,
+ "identity_note": "Only the creator's own accounts (Instagram sirfmridul, YouTube @sirfmridulteam) and one directory page match. Search results for 'The MriDul' (Mridul Tiwari) and a Mumbai fashion creator Mridul Sharma are different people and were excluded. Age is not stated anywhere found, so minor status could not be ruled out; only professional channel facts are recorded.",
+ "summary": "Mridul Sharma runs the Hindi comedy channel Sirf MriDuL (about 1.56M YouTube subscribers) and Instagram @sirfmridul (about 512K followers); his bio mentions Himachal and Mumbai. No press coverage, awards, brand deals or controversies were found. Age could not be established, so no personal details are recorded.",
+ "achievements": [], "background": [], "family": [], "vehicles": [],
+ "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Sirf MriDuL (@sirfmridulteam), described as funny content, about 1.56M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@sirfmridulteam"},
+  {"date":"-","detail":"Instagram @sirfmridul; bio says YouTube 1M+ and lists a management handle. Directory page confirms the bio and found no confirmed brand collaboration.","confidence":"Unverified","checked":"biography site","url":"https://socialveins.com/influencer/instagram/sirfmridul"}
+ ],
+ "not_found": ["No news, awards, brand deals or controversies found for this creator","Age/minor status not found; family and location detail deliberately omitted","Search results about The MriDul (Mridul Tiwari) and another Mridul Sharma excluded as namesakes"],
+ "searches_run": 2
+}

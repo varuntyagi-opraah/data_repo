@@ -1,0 +1,34 @@
+{
+ "id": "NX-970",
+ "name": "RISHI",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "therishishow",
+  "followers": 155154,
+  "bio": "Sports | Lifestyle \n♾️Hello Children's of Immortal Bliss.\n⌛For freedom of oneself & for the welfare of all."
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-10",
+    "text": "The GOAT was right about these awards. . . #Ronaldo #cristiano #messi #fifpro11 #fifapro11",
+    "url": "https://www.instagram.com/p/DfkcuWuAh-j/"
+   },
+   {
+    "date": "2026-10-21",
+    "text": "GOAT picks up his Ballon d’Or winner. . . #sunilchhetri #chhetri #mbappe #lamineyamal #harrykane",
+    "url": "https://www.instagram.com/p/DewqLQzgF0T/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/therishishow",
+  "instagram_followers": 144767,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

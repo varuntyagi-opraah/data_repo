@@ -1,0 +1,53 @@
+{
+ "identity_note": "The creator is Deepak Garg, known online as @deepestgarg. Search results for the name 'Deepak Garg' also returned unrelated individuals, including Dr. Deepak Garg (Vice Chancellor of SR University) and various news subjects in Mumbai/Delhi, which have been excluded. The creator is based in Delhi/Mumbai and originates from Faridabad, Haryana.",
+ "summary": "Deepak Garg is an Indian content creator and digital artist who gained popularity in 2021 through emotional reels and relatable lifestyle content on Instagram. He is based in Delhi and Mumbai and is known for his unpredictable style and connection with young audiences.",
+ "achievements": [
+  {
+   "date": "2021",
+   "detail": "Gained popularity and went viral with expressive short-form videos and emotional storytelling.",
+   "confidence": "Unverified",
+   "checked": "Aggregator site; machine-extracted (local Qwen), guarded",
+   "url": "https://www.timotamo.com/celebrities/deepak-garg/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "He is an Indian digital creator, actor, and digital artist who has built a career in the modern creator economy.",
+   "confidence": "Unverified",
+   "checked": "Aggregator site; machine-extracted (local Qwen), guarded",
+   "url": "https://www.timotamo.com/celebrities/deepak-garg/"
+  },
+  {
+   "date": "-",
+   "detail": "He is from the local community of Faridabad, Haryana, and has discussed his upbringing and family dynamics there.",
+   "confidence": "Unverified",
+   "checked": "Aggregator site; machine-extracted (local Qwen), guarded",
+   "url": "https://www.timotamo.com/celebrities/deepak-garg/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "His Instagram handle is @deepestgarg with approximately 1.27 million followers.",
+   "confidence": "Verified",
+   "checked": "Creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/deepestgarg/"
+  }
+ ],
+ "not_found": [
+  "Dr Deepak Garg (Vice Chancellor SR University) is a namesake and not the creator.",
+  "Mumbai Mirror news stories about 'Deepak Garg' refer to unrelated individuals or events.",
+  "No specific brand partnerships or ambassador roles were found in the digest.",
+  "No controversies or specific news events regarding the creator were found in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-816",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

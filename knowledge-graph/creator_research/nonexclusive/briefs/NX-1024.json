@@ -1,0 +1,34 @@
+{
+ "id": "NX-1024",
+ "name": "Roshni",
+ "team": "UNKNOWN",
+ "city_on_roster": "Maharashtra",
+ "instagram": {
+  "handle": "roarshnii",
+  "followers": 33144,
+  "bio": "Brottaaa Salna😋 \nI love lipgloss full gloss n shine only\nOther tongue @roseshnii \n💌:roarshnii@gmail.com\nManaged by: @grathentertainment"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@roarshnii",
+  "title": "roarshnii",
+  "subscribers": 1340,
+  "description": "Hi, I’m Roshni!\nThat’s all about me you should know.\nBye."
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2025-04-27",
+    "text": "Inspired from my mom’s wedding video #music #youtube #shorts",
+    "url": "https://www.youtube.com/watch?v=Vqt_3JMr7YQ"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/roarshnii/",
+  "instagram_followers": 26096,
+  "youtube_url": "youtube.com/@roarshnii?si=dloThZVdyLgc_pmi",
+  "youtube_subscribers": 712
+ },
+ "possible_duplicate_roster_rows": []
+}

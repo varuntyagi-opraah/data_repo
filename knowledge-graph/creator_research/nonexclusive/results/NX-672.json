@@ -1,0 +1,19 @@
+{
+ "id": "NX-672", "name": "Tanisha Gulati", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @tanisha_gulatiii (display name 'Miss Taanii | Fashion & Style') matches the roster bio. A Snapchat profile with a near-identical handle is titled tanisha_gulatiii and names Tanisha Gulati.",
+ "summary": "Tanisha Gulati (@tanisha_gulatiii, 'Miss Taanii') is a Panipat-based fashion and style creator with about 226K Instagram followers and 769 posts. Her bio says she owns @tivaah.official. Her Snapchat profile features traditional Indian wedding outfits.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists Panipat and describes the account as fashion and style.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/tanisha_gulatiii/"},
+  {"date": "2025-03-15", "detail": "A Snapchat story shows Tanisha Gulati presenting traditional Indian wedding outfits for brides and guests.", "confidence": "Likely", "checked": "search summary", "url": "https://www.snapchat.com/@tanishagulatiii"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @tanisha_gulatiii with about 226K followers and 769 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/tanisha_gulatiii/"},
+  {"date": "-", "detail": "Her Instagram bio says she is the 'OWNER OF @tivaah.official', a business account.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/tanisha_gulatiii/"},
+  {"date": "-", "detail": "Snapchat profile @tanishagulatiii, titled tanisha_gulatiii.", "confidence": "Likely", "checked": "search summary", "url": "https://www.snapchat.com/@tanishagulatiii"}
+ ],
+ "not_found": ["The digest does not say what @tivaah.official sells.", "No news, awards, brand press or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

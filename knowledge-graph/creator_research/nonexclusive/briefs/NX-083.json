@@ -1,0 +1,41 @@
+{
+ "id": "NX-083",
+ "name": "Ashia Sajjat",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "techladkii",
+  "followers": 12915,
+  "bio": "lets make tech fun 🥰\n150k+ YT"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-09-10",
+    "text": "15 Saal purana iphone vs latest iPhone 🧐 who won? #tech #fyp",
+    "url": "https://www.instagram.com/p/DdG2pSFKdg8/"
+   },
+   {
+    "date": "2026-07-16",
+    "text": "Gaming Powerbank vs Normal Powerbank vs MagSafe Powerbank... which one is actually worth buying? 🔋👀 Here’s the comparison: 🟢 Normal Powerban",
+    "url": "https://www.instagram.com/p/Da2xPtVKIdk/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-06-30",
+    "text": "Spam calls? Let AI handle them. 📞🤖 Equal AI is a smart call assistant that answers unknown calls on your behalf, filters out scammers, and s",
+    "url": "https://www.instagram.com/p/DaNS78YK1zi/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/techladkii/",
+  "instagram_followers": 14000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

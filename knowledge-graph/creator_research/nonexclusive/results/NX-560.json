@@ -1,0 +1,44 @@
+{
+ "id": "NX-560",
+ "name": "Nidhi Gajjar",
+ "reported_minor": false,
+ "identity_note": "Instagram result for @_nidhi_gajjar matches the roster bio exactly (display name 'Nidhi Amraniya'); other Nidhi Gajjar pages are namesakes.",
+ "summary": "Nidhi Gajjar runs the Instagram account @_nidhi_gajjar (display name 'Nidhi Amraniya') with about 125K followers. Her bio lists a management contact (@jenish_7711) and a second account @also_nidhi_. The roster lists Ahmedabad and a small YouTube channel. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Her Instagram bio names @jenish_7711 as her management contact.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/_nidhi_gajjar/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @_nidhi_gajjar (display name 'Nidhi Amraniya'), about 125K followers, 187 posts.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/_nidhi_gajjar/"
+  },
+  {
+   "date": "-",
+   "detail": "Second Instagram account @also_nidhi_ is linked from her main bio ('More @also_nidhi_').",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/_nidhi_gajjar/"
+  }
+ ],
+ "not_found": [
+  "No news, awards, brand campaigns or interviews found.",
+  "nidhigajjar.com (an A Level student) and @gajjar.nidhi are namesakes and were left out."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

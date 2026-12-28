@@ -1,0 +1,21 @@
+{
+ "id": "NX-339",
+ "name": "Jay Waghela",
+ "reported_minor": false,
+ "identity_note": "Instagram @_jay_waghela matches the roster handle; its bio points to YouTube, and a YouTube channel with the same handle @_jay_waghela describes comedy and Mumbai content. The Official Board page for a Jay Waghela at Fourth Partner Energy is a namesake.",
+ "summary": "Jay Waghela posts comedy content on Instagram as @_jay_waghela (about 64K followers, 369 posts per the search snippet). He also runs a YouTube channel with the same handle, described as comedy, relatable moments, street-food chaos and funny shorts. The digest had no press coverage, brand reports or interviews.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @_jay_waghela (Jay Waghela) with about 64K followers and 369 posts, bio 'Normal hai re... Believe The process' pointing to YouTube.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_jay_waghela/"},
+  {"date": "-", "detail": "YouTube channel @_jay_waghela describes itself as comedy, relatable moments, street-food chaos and funny shorts.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@_jay_waghela"}
+ ],
+ "not_found": ["Jay Waghela, CEO Distributed Solar at Fourth Partner Energy (The Official Board), is a namesake; left out.", "No news, interviews, awards, brand press or controversies found in the digest.", "YouTube subscriber count not in the digest.", "Age not reported, so no personal details are recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

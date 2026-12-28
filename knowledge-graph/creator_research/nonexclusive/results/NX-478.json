@@ -1,0 +1,25 @@
+{
+ "id": "NX-478",
+ "name": "TANISHA",
+ "reported_minor": false,
+ "identity_note": "Instagram account @taniiissha, display name Tanisha Shah, matches the roster handle and bio. News results about other Tanishas (badminton player Tanisha Crasto, Tanishaa Mukerji, creator Tanisha Chadha, an NDTV sub-editor) are namesakes. Possible duplicate roster row NX-205 'Tanisha' is only a weak same-name match and was not merged.",
+ "summary": "Tanisha Shah (@taniiissha) is an Ahmedabad-based fashion, beauty and lifestyle digital creator with about 48K Instagram followers. Her bio calls her a 'lil miss finance girl', lists creative direction, social media and branding work, and shows Indian and British flags. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her as a fashion, beauty and lifestyle digital creator and 'lil miss finance girl' working in creative direction, social media and branding, with Indian and UK flags.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/taniiissha/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @taniiissha (Tanisha Shah) with about 48K followers and 151 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/taniiissha/"}
+ ],
+ "not_found": [
+  "News results about Tanisha Crasto, Tanishaa Mukerji, Tanisha Chadha and others are namesakes and were not used.",
+  "No press, awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

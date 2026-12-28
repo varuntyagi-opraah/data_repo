@@ -1,0 +1,67 @@
+{
+ "id": "NX-S-288",
+ "name": "Aseno Ayemi",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @asenoayemi appears in results ('Hi my name is Aseno ayemi'); Eastern Mirror and Nagaland Profiles name the same full name as a Nagaland comedian/creator, consistent with roster city Kohima.",
+ "summary": "Aseno Ayemi is a Nagaland comedian and content creator (stage name Aseno Vili Angami) with about 267K YouTube subscribers. She is known for comedic takes on the accents of Naga tribes and characters such as Naro, Rokono Ama and Savili Ama. A candidate Instagram account (@aseno_vili_ayemi, about 137K followers) cites a Meta 'Best Story teller' award from 2023.",
+ "achievements": [
+  {
+   "date": "2023",
+   "detail": "The candidate Instagram bio states she received a 'Best Story teller Award' from Meta in 2023.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/aseno_vili_ayemi/"
+  }
+ ],
+ "background": [
+  {
+   "date": "2023-04-02",
+   "detail": "Eastern Mirror reports she goes by the stage name Aseno Vili Angami, works as a full-time comedian and influencer, and is known for characters such as Naro, Rokono Ama and Savili Ama.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://easternmirrornagaland.com/aseno-ayemi-gets-candid-about-career"
+  },
+  {
+   "date": "-",
+   "detail": "Nagaland Profiles describes her as a content creator, comedian and actor from Kohima with a BA from Baptist College, Kohima.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nagalandprofiles.com/profiles/aseno-ayemi/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @asenoayemi; she describes creating fun vlog videos for a living.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@asenoayemi"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @aseno_vili_ayemi, about 137K followers, beauty/lifestyle/fashion bio citing 260K on YouTube (candidate, not confirmed by the roster).",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/aseno_vili_ayemi/"
+  },
+  {
+   "date": "-",
+   "detail": "IMDb has a name page for Aseno Ayemi.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.imdb.com/name/nm16917151/news/"
+  }
+ ],
+ "not_found": [
+  "Instagram @aseno_vili_ayemi is a candidate account not confirmed by the roster; its award claim is recorded as Likely only.",
+  "Birth date and sibling details on Nagaland Profiles deliberately not recorded.",
+  "No brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

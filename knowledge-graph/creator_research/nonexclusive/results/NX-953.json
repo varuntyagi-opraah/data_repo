@@ -1,0 +1,27 @@
+{
+ "id": "NX-953",
+ "name": "Disha",
+ "reported_minor": false,
+ "identity_note": "Instagram account @disha.dharm matches the roster handle and bio. The Socialveins page is keyed to the same handle. Other 'Disha' results (Disha Daily, Disha Salian case, Hindi vastu article) are unrelated.",
+ "summary": "Disha (@disha.dharm) is a Bangalore-based fitness, fashion and lifestyle creator with about 100K Instagram followers. An influencer aggregator lists her profile languages as English and Kannada and notes that she has a Threads profile. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio gives Bangalore as her location and describes her content as fitness, fashion and lifestyle.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/disha.dharm/"},
+  {"date": "-", "detail": "An influencer aggregator lists her location as Bengaluru and her profile languages as English and Kannada.", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/disha.dharm"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @disha.dharm with about 100K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/disha.dharm/"},
+  {"date": "-", "detail": "An influencer aggregator records a Threads profile under disha.dharm.", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/disha.dharm"}
+ ],
+ "not_found": [
+  "No full name, press coverage, brand campaigns, awards or controversies were found for @disha.dharm.",
+  "The name searches mostly returned unrelated results: Disha Daily (Telugu news), the Disha Salian death case, and a Hindi article about vastu direction. These were left out."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

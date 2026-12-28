@@ -1,0 +1,45 @@
+{
+ "id": "NX-448",
+ "name": "Inderpreet Kaur",
+ "reported_minor": false,
+ "identity_note": "Instagram @ipglitz ('INDERPREET KAUR | MAKEUP ARTIST') matches the roster handle; the mytribe page uses the same 'ipglitz' slug.",
+ "summary": "Inderpreet Kaur (@ipglitz) is a self-taught bridal makeup artist on Instagram with about 267K followers. Her bio says she is a former gymnast. A booking page under the same slug describes a studio called IP Glitz Makeovers.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes her as a self-taught bridal makeup artist and a former gymnast.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/ipglitz/"
+  },
+  {
+   "date": "-",
+   "detail": "A mytribe booking page under the 'ipglitz' slug describes a studio called IP Glitz Makeovers offering bridal and event makeup.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://mytribe.in/ipglitz/bridal-event-makeup/gallery"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @ipglitz, about 267K followers, 3,400+ posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/ipglitz/"
+  }
+ ],
+ "not_found": [
+  "News headlines about Inderpreet Kaur (ex-wife of Bhagwant Mann), a Punjabi devotional singer, and Nimrit Kaur Ahluwalia's mother are namesakes; left out.",
+  "Phone numbers in the bio deliberately not recorded.",
+  "No press coverage, awards or controversies found for this creator in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

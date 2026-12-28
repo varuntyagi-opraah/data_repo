@@ -1,0 +1,45 @@
+{
+ "id": "190",
+ "name": "Rahul",
+ "team": "OpenAI",
+ "city_on_roster": "Greater Noida",
+ "instagram": {
+  "handle": "roxycheeni.007",
+  "followers": 511905,
+  "bio": "🏆 YouTube 2M | Pet Video’s \n🥂 MGMT- @opraahfx \n🚀 Building - @rahullab2026 \n📧 cheenuroxy@gmail.com\n📀 pet influencer | Dog Video"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@reviewreloaded",
+  "title": "Review Reloaded",
+  "subscribers": 2050000,
+  "description": "Rottweiler + Cat + Huskies + Bully = \nChaos & Cuteness!\n\n✅ Laughs Guaranteed (Husky meltdowns, Rottweiler shenanigans, cat royalty drama!)  \n✅ Quick Pet Care Tips (Training, grooming, health hacks for pet parents).  \n✅ Weekly Challenges (Pets vs. owners, DIY toys, & more!).  \n\n🔔 Turn on Notifications** to never miss the fun!  \nFor collabs: Workforroxycheeni@gmail.com"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2020-06-23",
+    "text": "Rottweiler And Husky Got Silver play button || Dog can talk part 39 || Review reloaded. Cheeni. Roxy",
+    "url": "https://www.youtube.com/watch?v=Kgozh1zx5RQ"
+   }
+  ],
+  "family": [
+   {
+    "date": "2024-10-02",
+    "text": "My dogs need new House 😭🚨#shorts #dog #husky #trendingsongs",
+    "url": "https://www.youtube.com/watch?v=LDcrTXORqOU"
+   },
+   {
+    "date": "2020-12-02",
+    "text": "My Dog's Helping Me for Making a New Home For Roxy Puppies😍🔥 || Review reloaded || Funny Dog videos",
+    "url": "https://www.youtube.com/watch?v=Je1rLJ5Sa3g"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-03-31",
+    "text": "Oye Police AA gayi #short #reviewreloaded #dog",
+    "url": "https://www.youtube.com/watch?v=KJKCcSvhjoE"
+   }
+  ]
+ }
+}

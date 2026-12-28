@@ -1,0 +1,25 @@
+{
+ "id": "NX-867",
+ "name": "Boldlykavya",
+ "reported_minor": false,
+ "identity_note": "Instagram @boldlykavya (Kavya CV) and the Linkme page link.me/boldlykavya match the roster handle and bio. A second account @boldlykavyaofficial (Kavya C V) uses the same Bengaluru bio text and the same contact email, so it is recorded as her account. An unrelated spam search page with no content was ignored.",
+ "summary": "Kavya CV (@boldlykavya) is a Bengaluru-based fashion, beauty and lifestyle creator with about 51-54K Instagram followers and around 90 posts. Her bio says she takes paid collaborations only. A second account, @boldlykavyaofficial (about 14K followers), describes her as a model and actress. She has a Linkme page linking to her socials. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes fashion, beauty and lifestyle content from Bengaluru and says she takes paid collaborations only.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/boldlykavya/"},
+  {"date": "-", "detail": "Her second Instagram account describes her as a model and actress.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/boldlykavyaofficial/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @boldlykavya (Kavya CV) with about 54K followers and 90 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/boldlykavya/"},
+  {"date": "-", "detail": "Second Instagram account @boldlykavyaofficial (Kavya C V) with about 14K followers, same bio text and contact email.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/boldlykavyaofficial/"},
+  {"date": "-", "detail": "Linkme page @boldlykavya linking her Instagram and a contact page.", "confidence": "Verified", "checked": "own post", "url": "https://link.me/boldlykavya"}
+ ],
+ "not_found": [
+  "No press, awards, brand campaigns or controversies found.",
+  "An unrelated spam search page returned no content about her and was ignored.",
+  "The email in her bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

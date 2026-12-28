@@ -1,0 +1,52 @@
+{
+ "id": "NX-1198",
+ "name": "Vikram Singh",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads results for @the_two_panthers match the roster bio; all news results are namesakes.",
+ "summary": "Vikram Singh runs @the_two_panthers, a Kanpur-listed Instagram account with about 61K followers posting weekly 'simple life stories', experiments and trends. The roster also lists a YouTube channel @twopanthers with about 61K subscribers. No press coverage of this creator was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio describes weekly videos of simple life stories, experiments, trends and Amazon content.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/the_two_panthers/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @the_two_panthers (Vikram Singh), about 61K followers, 545 posts.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/the_two_panthers/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @the_two_panthers, about 1.5K followers.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.threads.com/@the_two_panthers"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @twopanthers listed on the roster with about 61K subscribers.",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@twopanthers"
+  }
+ ],
+ "not_found": [
+  "No news, awards or reported brand campaigns found for @the_two_panthers.",
+  "News about musician Chongtham Vikram Singh, a former UP DGP, actor Vikram Singh, a former Fatehpur MLA, corporate appointments and a Tribune author are namesakes and were left out.",
+  "Roster team 'Samsung' is not supported by any text in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

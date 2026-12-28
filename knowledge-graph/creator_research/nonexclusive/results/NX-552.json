@@ -1,0 +1,28 @@
+{
+  "id": "NX-552",
+  "name": "Jimit parmar",
+  "reported_minor": false,
+  "identity_note": "The main Instagram result matches roster handle @jimit_parmar1; @jimit_extraa1 links back to that main account, confirming the secondary account.",
+  "summary": "Jimit Parmar links a secondary Instagram account devoted to comedy reels from his roster-matched main account.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "The main Instagram bio links secondary account @jimit_extraa1, which links back to @jimit_parmar1.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/jimit_parmar1/"
+    }
+  ],
+  "not_found": [
+    "The GitHub developer with the same name was not connected to the roster account."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

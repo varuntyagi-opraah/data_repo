@@ -1,0 +1,17 @@
+{
+ "id": "NX-454", "name": "Makeover with KK", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @makeoverswith_kk with the same bio and about 56K followers; profile name shown as KEERTHI KRUPA Certified Makeup Artist & Educator.",
+ "summary": "Makeover with KK (@makeoverswith_kk) is a Bangalore makeup artist account run under the name KEERTHI KRUPA, describing herself as a certified makeup artist and educator. Her bio cites 5 years of experience in artistry and teaching and 500+ clients. She offers workshops, personal training, and bridal and editorial makeup. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram profile describes the creator as KEERTHI KRUPA, a certified makeup artist and educator with 5 years of experience in artistry and teaching and 500+ clients.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/makeoverswith_kk/"},
+  {"date": "-", "detail": "Bio lists workshops, personal training, and bridal and editorial makeup as services.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/makeoverswith_kk/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @makeoverswith_kk, about 56K followers and 1,943 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/makeoverswith_kk/"}
+ ],
+ "not_found": ["No news, awards, brand campaigns or other platform accounts in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

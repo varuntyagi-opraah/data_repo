@@ -1,0 +1,34 @@
+{
+ "id": "NX-1101",
+ "name": "Sejal Bohra",
+ "team": "OpenAI",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "sejcurates",
+  "followers": 121627,
+  "bio": "Relatable chaos: D2C, travel & trends\nWith every video, let’s learn something new :)\n👩‍🎓@londonbschool ‘24 | Strategist | Explorer"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@sejcurates",
+  "title": "Sejal Bohra",
+  "subscribers": 12600,
+  "description": "Welcome to Sejcurates- where brands, trends, and culture get decoded in 60 seconds!\n\nI am Sejal Bohra, a London Business School graduate and I uncover everything from Indian D2C upstarts to global fashion giants, from material-tech innovations to shifts in consumer behaviors- I break down how brands win (and sometimes stumble)\n\nThink of it as your shortcut to understanding the playbooks behind Zudio, Zara, Nykaa, Nike, and beyond- not through hype, but through insights. Each video offers a valuable takeaway that you can apply to your own world.\n\nIf you’re curious about how consumers are changi"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-08-08",
+    "text": "Reebok top leadership Allegedly* Reebok is a fascinating case study in brand positioning and competitive advantage owning 51-53% of branded ",
+    "url": "https://www.instagram.com/p/DbyTP_BJ2W8/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/sejcurates/",
+  "instagram_followers": 119229,
+  "youtube_url": "https://www.youtube.com/@Sejcurates",
+  "youtube_subscribers": 10300
+ },
+ "possible_duplicate_roster_rows": []
+}

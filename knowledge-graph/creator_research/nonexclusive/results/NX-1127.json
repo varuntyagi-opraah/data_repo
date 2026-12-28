@@ -1,0 +1,25 @@
+{
+ "id": "NX-1127",
+ "name": "Saku Shukla",
+ "reported_minor": false,
+ "identity_note": "Instagram account @sakuonloop (display name 'Saku Shukla') matches the roster handle and bio.",
+ "summary": "Saku Shukla (@sakuonloop) is a Mumbai-based creator with about 60K Instagram followers. She posts skincare, storytelling and humour, and her bio describes a corporate day job alongside content. She links a second account, @saksshe.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio lists Mumbai, describes skincare, storytelling and chaos content, and calls her a 'part-time corporate majdur'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sakuonloop/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @sakuonloop with about 60K followers and 120 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sakuonloop/"},
+  {"date": "-", "detail": "Her Instagram bio names @saksshe as her 'other personality' (second account).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sakuonloop/"}
+ ],
+ "not_found": [
+  "The digest only has the Instagram profile. No press, brand campaigns, awards or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

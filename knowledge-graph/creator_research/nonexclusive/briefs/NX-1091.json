@@ -1,0 +1,21 @@
+{
+ "id": "NX-1091",
+ "name": "Kong",
+ "team": "OpenAI",
+ "city_on_roster": "Guwahati",
+ "instagram": {
+  "handle": "heyyakong",
+  "followers": 28112,
+  "bio": "lessgoo\ncollaborations: heyyakong@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/heyyakong/",
+  "instagram_followers": 28140,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

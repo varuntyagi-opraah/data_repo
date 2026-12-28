@@ -1,0 +1,28 @@
+{
+  "id": "NX-812",
+  "name": "Jasmine Hussain",
+  "reported_minor": false,
+  "identity_note": "The Instagram result matches roster handle @heyjassuu. The Lokmat article refers to a Guwahati education executive, not this account.",
+  "summary": "The creator lists Delhi and Mumbai in her Instagram bio. No matching press or campaign was found.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio lists Delhi and Mumbai as locations.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/heyjassuu/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded the Guwahati education-executive article as a namesake."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "NX-577",
+ "name": "Kashish",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads @kashishratnani04 (Kashish Ratnani) match the roster handle. Lokmat Times names Kashish Ratnani, actor-model and fashion designer, as a Splitsvilla X4 contestant; full name matches but the article does not cite the handle.",
+ "summary": "Kashish Ratnani is on Instagram as @kashishratnani04 (about 492-501K followers, about 850 posts), managed via @iplixmedia. Lokmat Times lists a Kashish Ratnani, described as an actor-model and fashion designer, among contestants of MTV's Splitsvilla X4. No brand deals or controversies were found in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Lokmat Times lists Kashish Ratnani, actor-model and fashion designer, as a contestant on MTV's Splitsvilla X4.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.lokmattimes.com/topics/kashish-ratnani/"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Lokmat Times reported that on Splitsvilla X4 contestant Honey Kamboj made a connection with Kashish Ratnani after his earlier interest was evicted.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.lokmattimes.com/topics/kashish-ratnani/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @kashishratnani04, about 501K followers, 850 posts; collaborations via @iplixmedia.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kashishratnani04/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads @kashishratnani04.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.threads.com/@kashishratnani04"
+  }
+ ],
+ "not_found": [
+  "Threads post snippets in the results contain reposted commentary not clearly authored by her and were not used.",
+  "No brand deals, family or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

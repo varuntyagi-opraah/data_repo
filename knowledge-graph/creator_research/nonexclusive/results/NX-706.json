@@ -1,0 +1,28 @@
+{
+  "id": "NX-706",
+  "name": "Cassy",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @cassiusclydepereira and names Cassy Pereira. The Bengaluru idli article names Cassy Pereira but does not show the handle; treat it as a lead only.",
+  "summary": "Cassy Pereira links @rivsandcassy from the roster-matched Instagram account. The Bengaluru idli article may refer to the creator but was not tied to the handle in the digest.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "The main Instagram bio links @rivsandcassy.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/cassiusclydepereira/"
+    }
+  ],
+  "not_found": [
+    "The idli article was only a search summary and did not include the roster handle."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "NX-S-372",
+ "name": "Vibhu Varshney",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and 1.2M IG followers. Results describe Vibhu Varshney (Guddu Bhaiya), a comedy creator; Instagram @dilsepaneer under his name has about 1M followers and links to his latest vlog, and his YouTube vlog channel uses his name. Possible duplicate roster row NX-S-308.",
+ "summary": "Vibhu Varshney, known as Guddu Bhaiya, is a comedy creator making sketches, pranks and vlogs on YouTube and Instagram. He runs the channel Vibhu Varshney Vlogs, where he calls himself a dwarf vlog creator, and posts on Instagram as @dilsepaneer (about 1M followers). In 2023 he appeared as Badbu in Ashish Chanchlani Vines.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Comedy creator known as Guddu Bhaiya, making videos about everyday scenarios with exaggerated humour.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://app.favikon.com/public/profile/vibhu-varshney-6392985344a6c2032cd551cf/"
+  },
+  {
+   "date": "1994",
+   "detail": "Birth year reported as 1994.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/vibhu-varshney.html"
+  },
+  {
+   "date": "-",
+   "detail": "Reported to run two YouTube channels, including Guddu Bhaiya.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/vibhu-varshney.html"
+  },
+  {
+   "date": "-",
+   "detail": "Describes himself as a dwarf vlog creator sharing everyday and travel vlogs.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@VibhuVarshney"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023",
+   "detail": "Appeared as Badbu in Ashish Chanchlani Vines content.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsunfolded.com/vibhu-varshney/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel Vibhu Varshney Vlogs.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@VibhuVarshney"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @dilsepaneer (Vibhu Varshney), about 1M followers, bio links his latest vlog; candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/dilsepaneer/"
+  }
+ ],
+ "not_found": [
+  "StarsUnfolded snippet also mentions an Instagram @vibhu_varshney; relationship to @dilsepaneer unclear.",
+  "No press coverage, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

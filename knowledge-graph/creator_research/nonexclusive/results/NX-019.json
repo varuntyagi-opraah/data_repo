@@ -1,0 +1,27 @@
+{
+ "id": "NX-019", "name": "SAMBHAVNA SETH", "reported_minor": false,
+ "identity_note": "Brief handle sambhavnasethofficial; bio names her management. Wikipedia and 2021 news name her husband Avinash Dwivedi and the channel Sambhavna Seth Entertainment; her own July 2026 post marks a 10th anniversary, consistent with the July 2016 marriage. Roster YouTube link is only a search URL.",
+ "summary": "Sambhavna Seth (born 1980 per Wikipedia) is an actor and dancer known for Bhojpuri item songs, Hindi reality TV (Bigg Boss 2, Khatron Ke Khiladi 4, Bigg Boss Halla Bol) and the YouTube channel Sambhavna Seth Entertainment, which she runs with her husband Avinash Dwivedi. In 2021 a vlog in which the couple mocked their house help's language drew backlash from Adivasi groups and online users, and they apologised. No brand deals were found in the press.",
+ "achievements": [
+  {"date":"2008-2009","detail":"Won the TV show Dancing Queen (Colors), per Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Sambhavna_Seth"},
+  {"date":"2016-2018","detail":"Wikipedia lists Sabrang Film Awards wins (Best Entertainer 2016, Best Item Dancer 2018) and an IBF Awards Dancing Queen title (2018); Bhojpuri Film Awards for Best Dancer (2007) and Best Item Dance (2010).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Sambhavna_Seth"}
+ ],
+ "background": [
+  {"date":"2001-2025","detail":"Began as a dancer in Bhojpuri item songs; films include Kids No. 1, Zameer, Welcome Back, Mandala Murders (2025); digital debut Hero Vardiwala (ALTBalaji, 2019).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Sambhavna_Seth"},
+  {"date":"2008-2017","detail":"TV: Bigg Boss 2 (10th, 2008), Khatron Ke Khiladi 4 (13th, 2011), Bigg Boss Halla Bol (6th, 2015), judge on BIG Memsaab (2017).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Sambhavna_Seth"}
+ ],
+ "family": [
+  {"date":"2016-07","detail":"Married Avinash Dwivedi, who co-manages the family YouTube channel with her.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Sambhavna_Seth"},
+  {"date":"2026-07-14","detail":"Her own post marks a 10th wedding anniversary.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Daxhi8diDKM/"}
+ ],
+ "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2021-07","detail":"A vlog posted 16 June 2021 showed the couple mocking their house help's native language; social media users and the Adivasi Post criticised it. Avinash Dwivedi apologised in a video, saying the language belonged to an Adivasi community in Jharkhand; Seth said no insult was intended and that the videos are unscripted. The video was deleted. The Quint reports no legal action.","confidence":"Likely","checked":"article read","url":"https://www.thequint.com/entertainment/celebrities/sambhavna-seth-avinash-dwivedi-apology-adivasi-community-youtube-vlog"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date":"2014-07-26","detail":"YouTube channel Sambhavna Seth Entertainment (vlogs, lifestyle, travel), reportedly 3.81 million subscribers per Wikipedia; roster lists 3.91M. Exact channel URL not confirmed.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Sambhavna_Seth"}
+ ],
+ "not_found": ["No press-reported brand deals or ambassador roles found.","Hindustan Times/PressReader page returned 403; not retried.","No FIR or legal case found for the 2021 incident."],
+ "searches_run": 2
+}

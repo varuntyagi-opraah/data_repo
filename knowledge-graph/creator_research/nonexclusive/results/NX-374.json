@@ -1,0 +1,16 @@
+{
+ "id": "NX-374", "name": "Shanaya Singh", "reported_minor": false,
+ "identity_note": "Instagram @kyushanaya with profile name Shanaya Singh matches the roster.",
+ "summary": "Shanaya Singh posts humour content on Instagram as @kyushanaya (about 107-108K followers, 268 posts); the roster lists Delhi. No press coverage, brand deals or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio frames her content as humour ('Humour toh pasand hai na…?').","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kyushanaya/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @kyushanaya, about 107-108K followers and 268 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kyushanaya/"}
+ ],
+ "not_found": ["No news articles, awards, brand campaigns or controversies found in the digest.","Age not stated; no personal details recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

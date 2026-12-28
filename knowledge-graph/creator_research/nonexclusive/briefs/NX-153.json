@@ -1,0 +1,34 @@
+{
+ "id": "NX-153",
+ "name": "Nivedita",
+ "team": "UNKNOWN",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "northammaii",
+  "followers": 40900,
+  "bio": "Lifestyle| UGC | food & fun \n.˚𖦹 हैदराबाद 📍⋆✮⋆ \nEmail 📧 bongscookery@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-27",
+    "text": "🌻💕 . . . . . . . . . . . #saree #weddinglook",
+    "url": "https://www.instagram.com/p/DgQADBXjdZJ/"
+   },
+   {
+    "date": "2026-10-10",
+    "text": "Hyderabad’s newest bridalwear destination ✨💍 If you’re a bride-to-be, this might just be your next stop for finding the wedding outfit ✨💭 #h",
+    "url": "https://www.instagram.com/p/DeT1ydxTAf5/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/northammaii/",
+  "instagram_followers": 41000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "NX-S-377", "name": "Aaryan Kelvin", "reported_minor": false,
+ "identity_note": "Roster has only a name and 20M Instagram followers, no handle. Trackers (HypeAuditor, CreatorDB) list instagram.com/aaryankelvin at 26.8-27.4M, so the roster count looks older; the name and scale agree but this is a candidate match only. Age was not found, so no minor status is confirmed; many fan pages with similar names exist and were ignored.",
+ "summary": "Aaryan Kelvin (also spelled Aryan Kelvin) is an Instagram short-video creator from Dhanbad, Jharkhand, nicknamed the Algorithm King by followers. Trackers show roughly 27M Instagram followers and a YouTube presence of about 6.6M. He did not come from film or TV. No brand deals, awards or controversies were found in the searches run.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Brut describes him as a creator from Dhanbad, Jharkhand, who built a large following through short-form Instagram videos without a film or TV background.","confidence":"Likely","checked":"article read","url":"https://www.brut.media/in/articles/culture-lifestyle/social-media/who-is-aryan-kelvin-meet-the-jharkhand-creator-known-as-the-algorithm-king"},
+  {"date":"-","detail":"The nickname Algorithm King is used by fans; Brut notes neither he nor Instagram has officially recognised it.","confidence":"Likely","checked":"article read","url":"https://www.brut.media/in/articles/culture-lifestyle/social-media/who-is-aryan-kelvin-meet-the-jharkhand-creator-known-as-the-algorithm-king"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"2026-10-04","detail":"Candidate Instagram @aaryankelvin, about 26.8M followers per CreatorDB, candidate, not confirmed by the roster.","confidence":"Unverified","checked":"search summary","url":"https://creatordb.app/creatorstats/aaryankelvin/"},
+  {"date":"2026-10-04","detail":"CreatorDB also lists a YouTube presence of about 6.56M; channel not identified or opened.","confidence":"Unverified","checked":"search summary","url":"https://creatordb.app/creatorstats/aaryankelvin/"}
+ ],
+ "not_found": ["No brand campaigns, awards or controversies found in two searches.","Age and birth year not found; minor status unknown.","Roster follower count (20M) is lower than tracker counts (26.8-27.4M)."],
+ "searches_run": 2
+}

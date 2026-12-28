@@ -1,0 +1,24 @@
+{
+ "id": "NX-S-203", "name": "Techno ruhez", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @technoruhez (channel title Techno Ruhez, creator Ruhez Amrelia, Mumbai). Entrepreneur India article names Ruhez Amrelia as the Techno Ruhez channel owner. Roster has no Instagram handle.",
+ "summary": "Ruhez Amrelia runs the Techno Ruhez YouTube channel, a Mumbai-based smartphone and tech news channel with about 4.3 million subscribers. He began uploading tech videos around 2015 and reached 3 million subscribers about five years later. Press and sponsor-tracking sites say he has worked with many phone and electronics brands. No controversies or awards were found in the sources checked.",
+ "achievements": [
+  {"date":"2020","detail":"Channel reached about 3 million subscribers roughly five years after he started uploading around 2015, per his own account in an interview.","confidence":"Likely","checked":"article read","url":"https://india.entrepreneur.com/news-and-trends/ruhez-amrelia-the-man-with-a-passion/411536"}
+ ],
+ "background": [
+  {"date":"2022-01-05","detail":"Entrepreneur India profile: he did not plan to be a creator, was inspired by global tech creators in 2015, and credits following trends and consistency. The article appears to be company-supplied.","confidence":"Likely","checked":"article read","url":"https://india.entrepreneur.com/news-and-trends/ruhez-amrelia-the-man-with-a-passion/411536"},
+  {"date":"-","detail":"Channel description calls him Mumbai's No.1 tech creator and one of the top 10 tech creators in India (self-description).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@technoruhez"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2022-01-05","detail":"Entrepreneur India says he has worked with most major tech brands in India and many abroad; no specific campaigns named.","confidence":"Likely","checked":"article read","url":"https://india.entrepreneur.com/news-and-trends/ruhez-amrelia-the-man-with-a-passion/411536"},
+  {"date":"-","detail":"SponsorRadar lists detected sponsors including Samsung, Nothing, Motorola, Flipkart and Panasonic; the site says detections are inferred from video content, not confirmed.","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/technoruhez"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Channel description links to Twitter/X account AmreliaRuhez and a Facebook page technoruhez.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@technoruhez"},
+  {"date":"-","detail":"Instagram candidate, not confirmed by the roster: channel description links instagram.com/technoruhez. Follower count not checked against the roster's 829k.","confidence":"Unverified","checked":"own post","url":"https://www.instagram.com/technoruhez/"}
+ ],
+ "not_found": ["No awards, controversies, family or vehicle info found in 2 searches and 1 fetch.","Second search returned unrelated techno music results."],
+ "searches_run": 2
+}

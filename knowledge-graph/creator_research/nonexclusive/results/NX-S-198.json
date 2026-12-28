@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-198", "name": "Sharmajitechnical", "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @sharmajitechnical (Sharmaji Technical, channel description names Praval Sharma, started 2015, Hindi tech). Social Samosa interview and Qoruz profile name Praval Sharma / Sharmaji Technical with the same handle and Jaipur base. No possible duplicate roster rows.",
+ "summary": "Praval Sharma runs Sharmaji Technical, a Hindi tech channel started in 2015 with about 1.6 million YouTube subscribers, based in Jaipur. He left a corporate job for YouTube when he had about 35,000 supporters. Income per a 2017 interview came from AdSense, affiliate links and brand sponsorships. He also ran a non-tech channel, Sharmaji Infinity. His own videos include scam-awareness content and a 2023 car review (ADAS Level 2.0); no press-reported controversy was found.",
+ "achievements": [
+  {"date":"2015","detail":"Started the Sharmaji Technical Hindi tech channel; it now reports 1.6 million+ subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@sharmajitechnical"},
+  {"date":"2019-12-20","detail":"Posted a 'Smartphone Awards 2019' video with other tech creators (an own-channel awards video, not an award received).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=8y7uYectPX0"}
+ ],
+ "background": [
+  {"date":"2017","detail":"Left a steady corporate job to do YouTube full time at about 35,000 supporters, making Hindi gadget videos because few others did.","confidence":"Likely","checked":"article read","url":"https://www.socialsamosa.com/2017/06/sharmaji-technical-interview"},
+  {"date":"-","detail":"Qoruz lists him as Praval Sharma, Jaipur, tech and gadgets creator.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/sharmajitech"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date":"2022-07-03","detail":"Posted a 2-year ownership review of a Mercedes C220.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=X-KVz7dGryA"},
+  {"date":"2023-07-25","detail":"Posted a video on a new car with ADAS Level 2.0.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=kiK_FPcTPTk"}
+ ],
+ "brand_press": [
+  {"date":"2017","detail":"Said he began getting brand sponsorships in early 2017; one Chinese sponsor did not pay for completed work and Indian agencies often pay after about 90 days.","confidence":"Likely","checked":"article read","url":"https://www.socialsamosa.com/2017/06/sharmaji-technical-interview"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Second YouTube channel / project Sharmaji Infinity (non-tech collaborations); channel description says related websites were closed.","confidence":"Likely","checked":"article read","url":"https://www.socialsamosa.com/2017/06/sharmaji-technical-interview"}
+ ],
+ "not_found": ["Official Instagram not recorded: only third-party listings (Qoruz, marketplace) mention a handle, no two independent signals.","No press-reported controversy, awards received or brand ambassador deals found.","Own videos titled 'Controversy' (2025-02) exist but were not opened, so details unknown."],
+ "searches_run": 2
+}

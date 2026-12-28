@@ -1,0 +1,37 @@
+{
+ "id": "NX-098",
+ "name": "Kruzin Singhania",
+ "reported_minor": false,
+ "identity_note": "Only the Instagram profile @kruzin_singhania_official appears in the digest.",
+ "summary": "Gujarat-based creator Kruzin Singhania (@kruzin_singhania_official, about 335K Instagram followers). Her bio describes her as an Indian film actress, influencer, dancer and choreographer, and national karate champion. No independent coverage found.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Bio claims she is a National Karate Champion (self-reported, not independently confirmed).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kruzin_singhania_official/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes her as an Indian film actress, influencer, dancer and choreographer.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kruzin_singhania_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Film credits and karate title not confirmed by any independent source in the digest.",
+  "No news, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

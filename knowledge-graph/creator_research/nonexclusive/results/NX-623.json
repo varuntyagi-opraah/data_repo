@@ -1,0 +1,16 @@
+{
+ "id": "NX-623", "name": "Sahil", "reported_minor": false,
+ "identity_note": "Instagram account @sahiljaatx7 (display name SAHIL DAHIYA) matches the roster handle and bio. ABP and News18 'Sahil' topic pages and @iamsahilofficial07 are unrelated. Age is not reported, so only professional facts were recorded.",
+ "summary": "Sahil Dahiya (@sahiljaatx7) is an esports athlete with @team.apexgaming and has about 43K Instagram followers and 37 posts. The digest has no press coverage of him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as an 'Esports athlete @team.apexgaming'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sahiljaatx7/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @sahiljaatx7 (display name SAHIL DAHIYA) with about 43K followers and 37 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sahiljaatx7/"}
+ ],
+ "not_found": ["No press, tournament results, brand campaigns or controversies were found.", "Age not reported; no personal details recorded. The business Gmail in his bio was not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

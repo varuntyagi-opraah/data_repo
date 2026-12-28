@@ -1,0 +1,52 @@
+{
+ "id": "NX-730",
+ "name": "Neha Kulkarni",
+ "reported_minor": false,
+ "identity_note": "Instagram @nasti_uthathev_ (Neha Kulkarni) matches the roster handle; rangmarathi names Neha Kulkarni as 'Nasti Uthathev'.",
+ "summary": "Neha Kulkarni (@nasti_uthathev_) is a Pune-based Marathi comedy and motivation creator with about 255K Instagram followers. Her bio says she plays 'Kimaya' in Zee Marathi's 'Dhaktya Sunbai'. She also runs a second account, @nasti_uthathev_2.o.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Instagram bio says she plays 'Kimaya' in 'Dhaktya Sunbai' on Zee Marathi.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/nasti_uthathev_/reels/"
+  }
+ ],
+ "background": [
+  {
+   "date": "2026-10-20",
+   "detail": "rangmarathi says she built her career through Marathi comedy and reaction videos on social media.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://rangmarathi.com/neha-kulkarni-biography-marathi-nasti-uthathev/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @nasti_uthathev_, about 255K followers; bio 'Your dose of laughter and motivation'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/nasti_uthathev_/"
+  },
+  {
+   "date": "-",
+   "detail": "Second Instagram account @nasti_uthathev_2.o linked from her bio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/nasti_uthathev_/"
+  }
+ ],
+ "not_found": [
+  "Mid-Day headline about a Neha Kulkarni in appliance performance testing is a namesake.",
+  "No brand campaigns, awards or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

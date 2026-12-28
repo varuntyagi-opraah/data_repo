@@ -1,0 +1,23 @@
+{
+ "id": "NX-297",
+ "name": "Mariyam",
+ "reported_minor": false,
+ "identity_note": "Instagram @mariyamsidd07 matches the roster handle and bio. The older account @marymsidd (Mariyam, Delhi) tells followers to follow 'my new account @mariyamsidd07', linking the two. @its_mariyamm (Mumbai/UAE, 300K) and news about other Mariyams (including a 2015 Gita contest winner) are namesakes.",
+ "summary": "Mariyam (@mariyamsidd07) is a Delhi-based reels creator with about 51K Instagram followers and around 400 posts, whose bio says she is 'spreading smiles through reels'. She previously posted from @marymsidd (about 15K followers), which now points to her new account and invites paid promotions. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio reads 'Be kind to every kind' and describes her as spreading smiles through reels.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mariyamsidd07/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @mariyamsidd07 with about 51K followers and 407 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mariyamsidd07/"},
+  {"date": "-", "detail": "Older Instagram account @marymsidd (about 15K followers, 663 posts, Delhi) whose bio directs followers to her new account @mariyamsidd07.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/marymsidd/"}
+ ],
+ "not_found": [
+  "@its_mariyamm (Mumbai/UAE, about 300K followers) is a different creator; left out.",
+  "India.com items on Mariyam Asif Siddiqui (2015 Bhagavad Gita contest, Maharashtra) and other Mariyams are not linked to this creator; left out.",
+  "No awards, brand campaigns or controversies found; the email in her bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

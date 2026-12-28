@@ -1,0 +1,45 @@
+{
+ "id": "NX-061",
+ "name": "Aarush Tiwari",
+ "reported_minor": false,
+ "identity_note": "Only the Instagram profile @aarushtiwari.5 matches. The figure skater Aarush Tiwari (Delhi, DPS Vasant Kunj student) is a namesake and was excluded.",
+ "summary": "Aarush Tiwari is an Instagram creator (@aarushtiwari.5, about 585K followers) whose bio claims 12 million on YouTube. His bio lists him as founder of @la.tinns and, in different snapshots, @oldbombay97 or @hotel_udupi_pureveg. No press coverage of this creator was found in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists him as founder of @la.tinns and @oldbombay97 (an earlier roster bio listed @hotel_udupi_pureveg).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/aarushtiwari.5/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram bio claims '12 Millions On YouTube'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/aarushtiwari.5/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @aarushtiwari.5, about 585K followers, 1,433 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/aarushtiwari.5/"
+  }
+ ],
+ "not_found": [
+  "Figure skater Aarush Tiwari (aarushtiwari.com, Asian Open 2026 silver) is a namesake; excluded.",
+  "@__aarushtiwari__ is a different account.",
+  "YouTube channel URL not found in the digest; no press, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

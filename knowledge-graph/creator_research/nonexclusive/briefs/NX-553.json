@@ -1,0 +1,49 @@
+{
+ "id": "NX-553",
+ "name": "Dharmik Rabari",
+ "team": "UNKNOWN",
+ "city_on_roster": "Baroda",
+ "instagram": {
+  "handle": "dharmik_04__",
+  "followers": 119505,
+  "bio": "Just a Guy with big dreams 🙌🏻\nLet Whoever think Whatever."
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@dharmik_bhit",
+  "title": "Dharmik Rabari",
+  "subscribers": 22200,
+  "description": "\n#DharmikRabari\n"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2025-02-05",
+    "text": "BHAI KI SHAADI HAI 😁",
+    "url": "https://www.youtube.com/watch?v=JjAhHACqKFA"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2025-12-17",
+    "text": "Police 👞 #explorepage #trending #foryou",
+    "url": "https://www.instagram.com/p/DSXl3qUEkz7/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/dharmik_04__?igsh=MXJ5dGt4OXZxYXE3bg==",
+  "instagram_followers": 121451,
+  "youtube_url": "https://youtube.com/@dharmik_bhit?si=pY7mN98O2pa6uwa-",
+  "youtube_subscribers": 22000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-557",
+   "name": "Dharmik 01 Rabri",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

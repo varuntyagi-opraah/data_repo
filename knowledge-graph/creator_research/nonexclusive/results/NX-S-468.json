@@ -1,0 +1,43 @@
+{
+ "id": "NX-S-468",
+ "name": "CODE HELP",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @codehelp ('CodeHelp - by Babbar', about 874K subscribers). The LinkedIn company page code-help-bylovebabbar matches the 'by Babbar' name and education focus. Instagram @code_help_ uses the same 'Curated Education' tagline as the LinkedIn page, so it is recorded as a candidate only. Hospital 'Code Help' programmes (HSO, Mass.gov) are unrelated.",
+ "summary": "CodeHelp (by Babbar) is a coding-education YouTube channel with about 874K subscribers on the roster. Its LinkedIn company page has about 115K followers and describes curated education for students. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @codehelp (roster), about 874K subscribers.",
+   "confidence": "Likely",
+   "checked": "roster listing",
+   "url": "https://www.youtube.com/@codehelp"
+  },
+  {
+   "date": "-",
+   "detail": "LinkedIn company page Code Help (code-help-bylovebabbar), about 114,655 followers, 'curated education' for students.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/company/code-help-bylovebabbar"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @code_help_ (about 35K followers) with a 'Curated Education' tagline matching the LinkedIn page. Candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/code_help_/"
+  }
+ ],
+ "not_found": [
+  "Hospital 'Code Help' pages (HSO, Mass.gov) are unrelated namesakes.",
+  "No press coverage, founder interviews, brand campaigns or controversies in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

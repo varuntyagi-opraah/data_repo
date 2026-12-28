@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-462",
+ "name": "tha ghai family",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @theghaifamily (about 814K subscribers). No search result mentioned the channel or name.",
+ "summary": "The roster lists a family YouTube channel, @theghaifamily, with about 814K subscribers. No press coverage or other accounts were found in the digest.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @theghaifamily (about 814,000 subscribers per roster).",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@theghaifamily"
+  }
+ ],
+ "not_found": [
+  "Searches for 'tha ghai family' / 'The Ghai Family' returned no results naming the channel.",
+  "No Instagram account, press, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

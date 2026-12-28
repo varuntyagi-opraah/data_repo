@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-016",
+ "name": "Ravleen Kaur",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi/NCR",
+ "instagram": {
+  "handle": "",
+  "followers": 69000,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 69000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-070",
+   "name": "Ravleen Kaur",
+   "set": "Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

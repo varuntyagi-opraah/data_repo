@@ -1,0 +1,53 @@
+{
+ "id": "NX-S-313",
+ "name": "Soham Sahane",
+ "team": "UNKNOWN",
+ "city_on_roster": "Pune",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@rjsoham",
+  "title": "RJ Soham",
+  "subscribers": 546000,
+  "description": "RJ Soham | Roast + Real + Ridiculous\nYede content var roast aani sensible lokanna voice – both served hot.\nMic haathaat hota, ata content haathaat ahe.\nSubscribe for Marathi Roast\n\ncontact: sociallysoham@gmail.com\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2020-11-22",
+    "text": "Funny Unboxing Silver Play Button | RJ Soham | Funny Unboxing | Latest Marathi Comedy",
+    "url": "https://www.youtube.com/watch?v=rh7y6fUNS8I"
+   }
+  ],
+  "family": [
+   {
+    "date": "2021-12-13",
+    "text": "Vicky Katrina Wedding Roast | RJ Soham | Marathi Roast | Latest Marathi Funny",
+    "url": "https://www.youtube.com/watch?v=FQqZeHafq5A"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-11-07",
+    "text": "Sanika Bhoite Controversy | RJ Soham | Marathi Roast | Latest Marathi Funny",
+    "url": "https://www.youtube.com/watch?v=O_H88mHz6NU"
+   },
+   {
+    "date": "2022-09-11",
+    "text": "MLM Scams in Colleges | RJ Soham | Marathi Roast | Latest Marathi Funny",
+    "url": "https://www.youtube.com/watch?v=hmeZD4F0el0"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@RJSoham/",
+  "youtube_subscribers": 537000
+ },
+ "possible_duplicate_roster_rows": []
+}

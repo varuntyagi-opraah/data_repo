@@ -1,0 +1,33 @@
+{
+ "id": "NX-666",
+ "name": "Total Gaming",
+ "reported_minor": false,
+ "identity_note": "Instagram handle totalgaming_official matches the handle listed by Sportskeeda for Total Gaming (Ajjubhai, Free Fire creator). Roster city Surat is consistent with Gujarat residence.",
+ "summary": "Total Gaming, known as Ajjubhai, is a Free Fire gaming creator from Gujarat who has run a YouTube channel since the late 2010s and owns the Total Gaming Esports team. He has not revealed his face publicly as of the 2020 report. His Instagram bio calls him 'Asia ka no.1 gamer' and the account has about 7.27 million followers. In June 2026 he posted that he was closing his Booyah Awards chapter. Press has covered copyright strike disputes and a team disqualification in 2021.",
+ "achievements": [
+  {"date":"2026-06-09","detail":"Instagram post says he is closing his Booyah Awards chapter but not the game chapter (context not checked).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DZZArSilBYm/"},
+  {"date":"2025","detail":"A search summary headline says Total Gaming claimed a top honour at Free Fire Max Booyah Awards 2025; not opened.","confidence":"Unverified","checked":"search summary","url":"https://freefirenation.com/creators/total-gaming/"}
+ ],
+ "background": [
+  {"date":"2020-08-31","detail":"Sportskeeda profile: first name Ajay, lives in Gujarat, works as a growth hacker, started Free Fire after seeing a colleague play, and said he might reveal his face in 3 or 4 years.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/esports/who-total-gaming-aka-ajju-bhai"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"A low-quality site says he promotes brands for income; no named brand deals found.","confidence":"Unverified","checked":"search summary","url":"https://gurugamer.com/total-gaming.html"}
+ ],
+ "controversies": [
+  {"date":"2021-05-20","detail":"Garena's Free Fire India esports page disqualified the Total Gaming Esports entries (TG-Delhi, FOMZYvai) from Free Fire City Open 2021 after two players were found signed up multiple times; no response from the team was reported in the article.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/esports/news-total-gaming-banned-free-fire-city-open-violating-rules"},
+  {"date":"-","detail":"Sportskeeda headlines report he received fake or mass copyright strikes on YouTube videos (reported by him; headlines only).","confidence":"Unverified","checked":"headline only","url":"https://www.sportskeeda.com/esports/news-total-gaming-receives-copyright-strikes-1300-youtube-videos"},
+  {"date":"-","detail":"One outlet reported alleged leaked chat screenshots linked to him and his Instagram account disappearing; no proof reported, possibly a smear; victim/subject of an allegation only.","confidence":"Unverified","checked":"search summary","url":"https://www.sportskeeda.com/free-fire/ajjubhai-s-face-reveal-might-finally-happen-gets-challenged-mythpat-garena-free-fire-match"}
+ ],
+ "news": [
+  {"date":"-","detail":"Sportskeeda headline: Instagram account hacked.","confidence":"Unverified","checked":"headline only","url":"https://www.sportskeeda.com/esports/free-fire-streamer-ajjubhai-s-total-gaming-instagram-account-hacked"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram totalgaming_official, about 7.27M followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/totalgaming_official/"},
+  {"date":"2020-08-31","detail":"Also on YouTube and a Facebook page named Total Gaming (per Sportskeeda).","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/esports/who-total-gaming-aka-ajju-bhai"}
+ ],
+ "not_found": ["No named brand-ambassador deals found.","Brief had no YouTube link; channel not confirmed directly.","The chat-leak item is unclear on date and source; search summary only."],
+ "searches_run": 2
+}

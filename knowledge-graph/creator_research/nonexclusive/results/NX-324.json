@@ -1,0 +1,26 @@
+{
+ "id": "NX-324",
+ "name": "Sonam Soni",
+ "reported_minor": false,
+ "identity_note": "Instagram account @montuniguddi (display name Sonam Soni) matches the roster handle and bio. A GitHub profile for a Sonam Soni (technical trainer) is a namesake.",
+ "summary": "Sonam Soni (@montuniguddi) is a Gujarat-based desi relatable comedy creator from Sabarkantha with about 58K Instagram followers. Her bio calls her a 'Laughing Therapist'. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes desi relatable comedy and names Sabarkantha.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/montuniguddi/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @montuniguddi with about 58K followers and 640 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/montuniguddi/"}
+ ],
+ "not_found": [
+  "GitHub user sonam-niit (technical trainer) is a namesake.",
+  "No press, brand campaigns, awards or controversies were found.",
+  "The Gmail contact address in her bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

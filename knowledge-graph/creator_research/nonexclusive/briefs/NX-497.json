@@ -1,0 +1,36 @@
+{
+ "id": "NX-497",
+ "name": "YASHIKA",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "yashikapoojari",
+  "followers": 25159,
+  "bio": "♡ your online bestie for styling, kpop edits & doomscrolling \n.☘︎ ݁˖ outfits | food | multi stan\n📍Mumbai, India"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-25",
+    "text": "we got a winner y’ll dressed for my fav @toofacedlovesindia 🎀",
+    "url": "https://www.instagram.com/p/DcdwBYUMO3h/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-10-06",
+    "text": "she’s off the market 💍 shoutout to my friends who took all these pictures from the digi cam at our engagement 😭",
+    "url": "https://www.instagram.com/p/DeJ9dNaEuLt/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/yashikapoojari?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+  "instagram_followers": 24400,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

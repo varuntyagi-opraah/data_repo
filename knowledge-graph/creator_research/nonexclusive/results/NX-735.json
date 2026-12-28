@@ -1,0 +1,61 @@
+{
+  "id": "NX-735",
+  "name": "Ekta Sandhir",
+  "reported_minor": false,
+  "identity_note": "Moneycontrol and Flora Fountain explicitly connect Ekta Sandhir with @ektainlove; the former identifies her Mirchi/Spotify work.",
+  "summary": "Ekta Sandhir is a radio and podcast presenter associated with Radio Mirchi and DecodeDilWithEkta on Spotify. Published campaign coverage links her to Kitchen Xpress, and Vietnam's culture ministry confirms a Da Nang tourism/Vietjet promotional visit. Payment and disclosure terms for these activities were not established. Current city needs confirmation because roster and public listings differ.",
+  "achievements": [
+    {
+      "date": "2022",
+      "detail": "Named among Kamala Rising Star Awards recipients in an organiser-sponsored Mediawire article.",
+      "confidence": "Likely",
+      "checked": "organiser-sponsored article read",
+      "url": "https://timesofindia.indiatimes.com/life-style/events/nidarshana-gowani-launches-kamala-rising-star-awards/articleshow/91350168.cms",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "background": [
+    {
+      "date": "2022",
+      "detail": "Moneycontrol identifies @ektainlove as DecodeDilWithEkta's Spotify host and a Radio Mirchi RJ; this is historical career information.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.moneycontrol.com/news/trends/lifestyle-trends/india75-75-young-cultural-ambassadors-of-india-9027691.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "-",
+      "detail": "Kitchen Xpress campaign analysis names Ekta as an influencer partner and embeds @ektainlove; promotional participation reported, payment/disclosure unverified (B).",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://florafountain.com/decoding-kitchen-xpresss-new-ad-campaign-in-ahmedabad/",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2024-10-21/2024-10-23",
+      "detail": "Vietnam's culture ministry reports Da Nang Tourism and Vietjet Air hosted Ekta and Rhea Singha to promote the new Da Nang–Ahmedabad route; official participation confirmed, compensation/disclosure not established (B).",
+      "confidence": "Verified",
+      "checked": "official government report read",
+      "url": "https://bvhttdl.gov.vn/da-nang-quang-ba-du-lich-den-thi-truong-an-do-qua-suc-hut-cua-hoa-hau-hoan-vu-an-do-rhea-singha-20241024161814321.htm",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered identity, campaigns, awards, controversies and presenting work; no substantiated controversy found; not safety clearance.",
+    "Current city is unresolved: roster says Delhi, historical press links her to Ahmedabad; do not replace roster city from an old article.",
+    "EkTalk YouTube video was indexed under ektainlove, but the original fetch failed; no additional official account asserted from that result.",
+    "Fateh Education campaign was described in a public agency LinkedIn post, but not independently cross-linked to the roster handle in this pass."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 4
+}

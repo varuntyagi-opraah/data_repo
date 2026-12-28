@@ -1,0 +1,24 @@
+{
+ "id": "NX-080",
+ "name": "Gargi Shelte",
+ "reported_minor": false,
+ "identity_note": "Instagram, Threads, ImgInn and UGCREV pages all use the roster handle @garggisaurus and the name gargi shelte.",
+ "summary": "Gargi Shelte (@garggisaurus) is a Mumbai-based Instagram creator with about 52-53K followers but only around 19 posts, suggesting a reel-led account. Her bio reads 'romanticizing my existential crisis' and gives her age as 19. She also posts on Threads under the same handle and has a profile on the UGC marketplace UGCREV with pricing on request. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio gives Mumbai as her location and states her age as 19.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/garggisaurus/"},
+  {"date": "2026-09-14", "detail": "She posted a 'maza bappa' post on Instagram.", "confidence": "Unverified", "checked": "search summary", "url": "https://imginn.com/p/DdSQoOGCAzu/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @garggisaurus with about 53K followers and 19 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/garggisaurus/"},
+  {"date": "2026-05", "detail": "Threads account @garggisaurus.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@garggisaurus"},
+  {"date": "-", "detail": "Creator profile on UGC marketplace UGCREV under @garggisaurus, pricing on request, no sample videos.", "confidence": "Unverified", "checked": "biography site", "url": "https://ugcrev.com/garggisaurus"}
+ ],
+ "not_found": [
+  "No press, awards, brand campaigns or controversies found.",
+  "The work email in her bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

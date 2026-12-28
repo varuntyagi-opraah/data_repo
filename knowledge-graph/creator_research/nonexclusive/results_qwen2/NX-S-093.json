@@ -1,0 +1,21 @@
+{
+ "identity_note": "The search results contain multiple distinct individuals named Helly Shah: an Indian television actress (born 1996), a Y Combinator founder/CTO of Ralo, and a poet/storyteller on Instagram. The roster entry for NX-S-093 lists an Instagram handle with 4.2M followers, but the provided digest does not confirm which specific 'Helly Shah' this refers to, nor does it link the 4.2M follower count to any of the identified profiles. The Wikipedia actress and the YC founder are clearly different people. The Instagram poet profile is a potential match for a 'creator' but lacks confirmation of the 4.2M follower count or the specific roster identity. Due to the ambiguity and lack of a confirmed link between the roster's specific metrics and a single verified identity in the digest, no facts can be safely attributed to NX-S-093 without risking namesake confusion.",
+ "summary": "The digest identifies three distinct individuals named Helly Shah: an Indian TV actress, a tech founder, and an Instagram poet. It is not possible to confirm which of these corresponds to the roster entry NX-S-093, particularly given the 4.2M Instagram follower metric which is not explicitly verified for any of the profiles in the text.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Identity confirmation: The digest lists three different people named Helly Shah (Actress, Tech Founder, Poet). It is unclear which one matches the roster entry NX-S-093.",
+  "Instagram Follower Count: The roster lists 4,200,000 followers, but the digest does not verify this number for any specific Helly Shah profile.",
+  "City: No city is provided in the roster or confirmed in the digest for the specific creator in question."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-093",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

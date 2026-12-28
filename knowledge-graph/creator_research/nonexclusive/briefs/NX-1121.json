@@ -1,0 +1,44 @@
+{
+ "id": "NX-1121",
+ "name": "Ananta Narayani",
+ "team": "OpenAI",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "ananta.narayani",
+  "followers": 20098,
+  "bio": "marketing × AI × startups\nmental health | ex-founder\nIIMK | 99.21 %ile CAT’23"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-05-23",
+    "text": "There is actually no way to learn case comps except doing them and looking at winning decks! Doing courses on them is a complete waste of ti",
+    "url": "https://www.instagram.com/p/DYrCu8Svh6N/"
+   },
+   {
+    "date": "2026-05-16",
+    "text": "So many of you worried about whether you will be able to survive term 1. These will help! 1. Build your master CV with proof. You need proof",
+    "url": "https://www.instagram.com/p/DYaBpo2MfKK/"
+   },
+   {
+    "date": "2026-05-14",
+    "text": "1. Primary research > Google Forms. Everyone is releasing Google Forms. Judges have seen that 1000 times already. Do something that makes yo",
+    "url": "https://www.instagram.com/p/DYUei8fPQlm/"
+   },
+   {
+    "date": "2026-05-06",
+    "text": "There have been so many DMs on how to actually solve case comps and present your ideas properly, and I’ll make sure I address all of that th",
+    "url": "https://www.instagram.com/p/DYBt6WYvxZV/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/ananta.narayani/",
+  "instagram_followers": 20261,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

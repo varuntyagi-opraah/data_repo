@@ -1,0 +1,45 @@
+{
+ "id": "NX-667",
+ "name": "Yash Thakker (Lolzzz Gaming)",
+ "reported_minor": false,
+ "identity_note": "Instagram @lolzzzgaming (display name Yash Thakker) matches the roster. The Kick channel LoLzZzGaming shares the brand name but is not linked in the digest.",
+ "summary": "Yash Thakker runs the gaming brand Lolzzz Gaming; his Instagram @lolzzzgaming has about 643K followers and his bio claims 2.5M+ YouTube followers. His bio says he is managed by @team.apexgaming. A Kick channel named LoLzZzGaming has about 160K followers, but the digest does not confirm it is his.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio claims 2.5M+ followers on YouTube and says he is managed by @team.apexgaming.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/lolzzzgaming/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @lolzzzgaming, about 643K followers, 295 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/lolzzzgaming/"
+  },
+  {
+   "date": "2026-05",
+   "detail": "Kick channel LoLzZzGaming with about 159.6K followers; same brand name, not confirmed as his.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://kick.com/lolzzzgaming"
+  }
+ ],
+ "not_found": [
+  "lolzzzgaming.com is a gaming news site whose link to the creator is not shown; excluded.",
+  "@lolzzzgaming_ (250 followers) is a different account.",
+  "No press, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

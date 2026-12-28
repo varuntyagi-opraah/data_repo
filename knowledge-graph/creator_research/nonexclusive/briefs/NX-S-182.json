@@ -1,0 +1,61 @@
+{
+ "id": "NX-S-182",
+ "name": "Mohit balani",
+ "team": "UNKNOWN",
+ "city_on_roster": "MP",
+ "instagram": {
+  "handle": "",
+  "followers": 127000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@mohitbalani",
+  "title": "Mohit Balani",
+  "subscribers": 397000,
+  "description": "My name is Mohit Balani, \nI review gadgets, smartphones and Tech in Hindi.\nFor business- mohitbalani.inquiries@gmail.com\n\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2025-03-18",
+    "text": "iPhone 16 Pro Max Vs Galaxy S25 Ultra | The Final Winner is here",
+    "url": "https://www.youtube.com/watch?v=dQiqq9-tZnY"
+   },
+   {
+    "date": "2024-08-31",
+    "text": "Pixel 9 Vs iPhone 15 Camera Test | Here is the Winner",
+    "url": "https://www.youtube.com/watch?v=02pWAql7vTs"
+   },
+   {
+    "date": "2024-05-05",
+    "text": "iPhone 15 Vs Samsung S24 Speed Test | Finally Here is The Winner | Mohit Balani",
+    "url": "https://www.youtube.com/watch?v=0FkY-45NjTU"
+   },
+   {
+    "date": "2023-07-30",
+    "text": "iPhone 14 Vs Nothing Phone 2 Who is The Winner ? Full In Depth Comparison in Hindi | Mohit Balani",
+    "url": "https://www.youtube.com/watch?v=kXiMVRNKOVw"
+   },
+   {
+    "date": "2021-08-19",
+    "text": "Silver Play Button | Finally it’s here | Unboxing | Mohit Balani",
+    "url": "https://www.youtube.com/watch?v=nj_C9wvkdV0"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-10-09",
+    "text": "Don’t Get Fooled By SALE SCAM in Flipkart Big Billion Day Sale 2023 & Amazon Great Indian Sale | BBD",
+    "url": "https://www.youtube.com/watch?v=5ey_T8__sW4"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 127000,
+  "youtube_url": "https://youtube.com/@mohitbalani?si=DjfTH0IjyIule9f2",
+  "youtube_subscribers": 387000
+ },
+ "possible_duplicate_roster_rows": []
+}

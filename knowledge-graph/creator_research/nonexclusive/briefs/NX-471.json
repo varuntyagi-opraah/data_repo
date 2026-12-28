@@ -1,0 +1,36 @@
+{
+ "id": "NX-471",
+ "name": "SIMRAN",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "sim.ranawayyyy",
+  "followers": 64807,
+  "bio": "Social Media Manager | Content Creator | Graphic Designer | Artist | Shutterbug | ✨\nSee you at the movies! @themistymovie \n📧 simran.sach01@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/sim.ranawayyyy?igsh=ZHI3bXgzazRtcXcz",
+  "instagram_followers": 60000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-764",
+   "name": "Simran",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-966",
+   "name": "Simran",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

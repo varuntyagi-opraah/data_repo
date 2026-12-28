@@ -1,0 +1,13 @@
+{
+ "id": "NX-1096", "name": "Aryaman Madaan", "reported_minor": false,
+ "identity_note": "Instagram account @aryamanmadaan matches the roster handle and bio; a Socialveins stats page names the same handle.",
+ "summary": "Aryaman Madaan (@aryamanmadaan) is a Mumbai-based creator with about 42K Instagram followers and 184 posts. His bio reads 'spontaneous, trying to live life to the fullest'. The digest has no press coverage of him.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @aryamanmadaan (display name Aryaman) with about 42K followers and 184 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/aryamanmadaan/"},
+  {"date": "2026-04-16", "detail": "A Socialveins snapshot recorded about 40.4K followers and 155 posts for @aryamanmadaan.", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/aryamanmadaan"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

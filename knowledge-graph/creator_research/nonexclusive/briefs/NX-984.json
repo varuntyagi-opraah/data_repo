@@ -1,0 +1,37 @@
+{
+ "id": "NX-984",
+ "name": "Mansi",
+ "team": "UNKNOWN",
+ "city_on_roster": "Uttar Pradesh",
+ "instagram": {
+  "handle": "mansi.skin",
+  "followers": 83163,
+  "bio": "🔮Global Beauty Creator \n🌷100k+ YT fam🧿\n🪽Also :  @mansi.aura   \nGlobal: mansigautam54321@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-06-13",
+    "text": "One package. A million memories. 🏆✨ What started with a simple upload turned into something I once only dreamed about. Silver Play Button un",
+    "url": "https://www.instagram.com/p/DZhhN-2GQHx/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/mansi.skin?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+  "instagram_followers": 81312,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-485",
+   "name": "MANSI",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

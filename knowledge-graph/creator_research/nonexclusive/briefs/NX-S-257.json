@@ -1,0 +1,44 @@
+{
+ "id": "NX-S-257",
+ "name": "Sunil Arya",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@techarya01",
+  "title": "Tech Arya ",
+  "subscribers": 271000,
+  "description": "✅ Tech Arya | Tech That Matters\n\nWelcome to Tech Arya – your daily dose of smartphone reviews, budget gadgets, and quick tech tips.\n🎥 What you’ll find here:\n* Phone comparisons.\n* Honest, no-nonsense reviews\n* useful tech videos daily updates \n\n💼 Brand Collaborations:\nWorked with Samsung, Boya, and more.\n📧 Business: techaryaofficial@gmail.com\n\nJoin 200K+ tech lovers now – hit Subscribe 🔔\n"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-01-12",
+    "text": "iPhone 17 Pro Max Scam 😱",
+    "url": "https://www.youtube.com/watch?v=biJ8Lk4CwzY"
+   },
+   {
+    "date": "2026-01-09",
+    "text": "WhatsApp Scam Alert! Abhi Dekho, Warna Pachtaoge",
+    "url": "https://www.youtube.com/watch?v=WywCVQIOrJU"
+   },
+   {
+    "date": "2025-02-07",
+    "text": "India Gets Moving SCAM & HDFC India ! Bigest SCAM 2025",
+    "url": "https://www.youtube.com/watch?v=gNanCgg6HYo"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@techarya01/",
+  "youtube_subscribers": 249000
+ },
+ "possible_duplicate_roster_rows": []
+}

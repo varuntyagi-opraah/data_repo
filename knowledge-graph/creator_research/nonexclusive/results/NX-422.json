@@ -1,0 +1,19 @@
+{
+ "id": "NX-422", "name": "Mahir Malhotra", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @mahir_malhotra matches the roster bio. The Famous Birthdays page names the mahir_malhotra Instagram account but is a biography site.",
+ "summary": "Mahir Malhotra (@mahir_malhotra) is a Delhi/NCR Instagram creator with about 225K followers and 1,379 posts. His bio tagline is 'Maximise Memories' and lists 'IIT, Tedx' next to a speaking emoji. Famous Birthdays describes him as making comedy skits and gives a 2002 birth year. His bio also points to the accounts @itspalakandmahir and @myfamilyjeweller.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio lists 'IIT, Tedx' next to a speaking emoji, suggesting talks at IIT and TEDx events; no event details were found.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mahir_malhotra/"}
+ ],
+ "background": [
+  {"date": "2002", "detail": "Famous Birthdays describes him as an Indian content creator known for comedy skits on mahir_malhotra and gives his birth year as 2002.", "confidence": "Unverified", "checked": "biography site", "url": "https://www.famousbirthdays.com/people/mahir-malhotra.html"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @mahir_malhotra with about 225K followers and 1,379 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mahir_malhotra/"},
+  {"date": "-", "detail": "His Instagram bio also names the accounts @itspalakandmahir and @myfamilyjeweller.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mahir_malhotra/"}
+ ],
+ "not_found": ["Instagram @trustmahir ('Mahir Malhotra 2.0', claims 1.5B+ views and 200+ brands) is not linked from the main bio in the digest and was not attributed.", "An X handle appears only in a merged search title and was not recorded.", "No news articles, brand press or controversies found; socialveins and instastatistics pages give only follower stats."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

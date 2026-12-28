@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-333",
+ "name": "Nitya Mathur",
+ "reported_minor": false,
+ "identity_note": "The roster gives only the name Nitya Mathur, Mumbai and about 47.1K followers, with no handle. The digest results describe a Mumbai-based actress and theatre artist named Nitya Mathur; the name and city match, but no result ties her to a roster handle, so rows are Likely at most. nityamathur.com (a typeface/design portfolio) appears to be a different person and was not used. No Instagram account could be confirmed.",
+ "summary": "The roster's Nitya Mathur appears to be the Mumbai-based actress, writer and theatre artist of that name, though no handle confirms the link. Times of India lists a Nitya Mathur in the cast of the Disney+ Hotstar series 'Taaza Khabar' with Bhuvan Bam. Biography sites credit her with roles in Netflix's 'The Fame Game' (2022) and the ZEE5 film 'Blurr' (2023).",
+ "achievements": [],
+ "background": [
+  {"date": "2022-07-07", "detail": "Times of India (IANS) lists Nitya Mathur in the cast of the comedy-drama 'Taaza Khabar' alongside Bhuvan Bam and Shriya Pilgaonkar.", "confidence": "Likely", "checked": "article read", "url": "https://timesofindia.indiatimes.com/topic/nitya-mathur/news"},
+  {"date": "2022", "detail": "Biography sites say she played young Ayah in the Netflix series 'The Fame Game'.", "confidence": "Unverified", "checked": "biography site", "url": "https://wikibio.in/nitya-mathur/"},
+  {"date": "2023", "detail": "A biography site lists her film debut as Ira in 'Blurr' and describes her as an actress, theatre artist and writer from Mumbai.", "confidence": "Unverified", "checked": "biography site", "url": "https://nettv4u.com/celebrity/hindi/actress/nitya-mathur"},
+  {"date": "2023", "detail": "A biography site says she played Shazia in the Disney+ Hotstar series 'Taaza Khabar'.", "confidence": "Unverified", "checked": "biography site", "url": "https://starsunfolded.com/nitya-mathur/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "No Instagram or other social account could be confirmed for the roster row; the link to the actress rests on name and city only.",
+  "nityamathur.com (design portfolio) was not attributed to her.",
+  "Birth date, school and personal details on biography sites were not recorded.",
+  "No brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

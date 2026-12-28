@@ -1,0 +1,23 @@
+{
+ "id": "NX-041",
+ "name": "Ananya",
+ "reported_minor": false,
+ "identity_note": "Instagram posts by @enchanted_threads._ (the roster handle) state 'I'm Ananya, founder of Enchanted Threads'. Possible duplicate NX-1125 shares only the single name Ananya and was not merged.",
+ "summary": "Ananya runs @enchanted_threads._, the Instagram account of Enchanted Threads, a handmade crochet brand she founded, with about 54K followers. The account's page title places the brand in Dehradun, India. The roster bio says the brand has been featured by Elle India, SheThePeople, The Better India, India Today, Dainik Jagran Inext and Economic Times, but the digest has no article to confirm these features.",
+ "achievements": [],
+ "background": [
+  {"date": "2026-03-02", "detail": "In an Instagram post she introduces herself as Ananya, founder of Enchanted Threads, a crochet brand making custom creations.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/DVgPgMsEywo/"},
+  {"date": "2026-04-14", "detail": "A reel describes Enchanted Threads as a handcraft crochet small business, with the account titled 'Crochet by Enchanted Threads | India | Dehradun'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/reel/DXIoOeWE_dd/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "2026-03-02", "detail": "Brand Instagram account @enchanted_threads._ (Crochet by Enchanted Threads).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/DVgPgMsEywo/"}
+ ],
+ "not_found": [
+  "Press features claimed in the bio (Elle India, SheThePeople, The Better India, India Today, Dainik Jagran Inext, Economic Times) were not found as articles in the digest.",
+  "Her personal account @_anaaa25_ is named in the bio but no page for it is in the digest.",
+  "Age not reported; only professional facts recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

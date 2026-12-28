@@ -1,0 +1,31 @@
+{
+ "id": "NX-066",
+ "name": "Resty Kamboj",
+ "reported_minor": false,
+ "identity_note": "Brief handle @restykamboj (bio: actor, influencer, traveller, @travelwithrestyneha) matches biography sites on actor and creator Resty Kamboj, married to Neha Bagga. Details come mostly from fan-wiki sites, so most rows are Unverified.",
+ "summary": "Resty Kamboj is an Indian actor and content creator, known for comedy reels and travel content with his wife, actor Neha Bagga, under the page Travel with Resty Neha. Reported credits include the Punjabi film Mitran Da Naa Chalda (2023) and Punjabi short films he directed in 2017. He reportedly received YouTube Silver Play Buttons in 2021. His own post names Club Med Maldives and Pickyourtrail as hosts of a 2024 anniversary trip. No controversies were found.",
+ "achievements": [
+  {"date": "2021", "detail": "Reported to have received YouTube Silver Play Button for his and Neha Bagga's self-titled channels.", "confidence": "Unverified", "checked": "biography site", "url": "https://wikibio.in/resty-kamboj/"},
+  {"date": "2019", "detail": "Reported Indian Icon of the Year Award from Time Cyber Media Pvt Ltd.", "confidence": "Unverified", "checked": "biography site", "url": "https://wikibio.in/resty-kamboj/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Biography sites give hometown as Sirsa, Haryana (one says Mumbai) and training at My Dream Academy, Chandigarh; sources conflict and birth year is not given.", "confidence": "Unverified", "checked": "biography site", "url": "https://wikibio.in/resty-kamboj/"},
+  {"date": "2023", "detail": "Appeared in Punjabi film Mitran Da Naa Chalda and Punjabi TV show Order Order; earlier credits include NDTV show What's Your Choice (2015), web series Fuckar Niwas (2016), assistant director on Reejhan (2019), and short films Perception and Sardar Saab The Great (2017).", "confidence": "Unverified", "checked": "biography site", "url": "https://wikibio.in/resty-kamboj/"},
+  {"date": "2020", "detail": "Became known for comedy videos with Neha Bagga on TikTok, moving to Instagram reels after the June 2020 ban.", "confidence": "Unverified", "checked": "search summary", "url": "https://starsunfolded.com/resty-kamboj/"}
+ ],
+ "family": [
+  {"date": "2023-11-09", "detail": "Married actor and creator Neha Bagga; anniversary posts on his Instagram confirm the date. They run the travel page together.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/CzbfV_5twRI/"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date": "2024-11-09", "detail": "His anniversary post thanks Club Med, Club Med Maldives and Pickyourtrail for making the trip special (appears to be a hosted or partner stay; not stated as paid).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/DCKJGPGzyID/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @travelwithrestyneha, joint travel page with Neha Bagga (named in his bio).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/restykamboj"},
+  {"date": "-", "detail": "YouTube: self-titled channel and Restynehavlogs travel channel; Facebook resty.kamboj (per biography site).", "confidence": "Unverified", "checked": "biography site", "url": "https://wikibio.in/resty-kamboj/"}
+ ],
+ "not_found": ["No press coverage of brand deals or controversies found; first search returned unrelated influencer stories.", "IMDb page not found for him.", "Birth year not found."],
+ "searches_run": 2
+}

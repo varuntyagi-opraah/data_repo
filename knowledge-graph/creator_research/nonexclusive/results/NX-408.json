@@ -1,0 +1,13 @@
+{
+ "id": "NX-408", "name": "Priyanshu", "reported_minor": false,
+ "identity_note": "Instagram @priyanshudograa (roster, Delhi/NCR). The bio's joke ('writing the name twice gets better reach') and collab email handle suggest the full name Priyanshu Dogra. Strong duplicate roster row EX-041 'Priyanshu Dogra' shares the same Instagram handle; weak duplicate NX-S-233 'Priyanshu' was not merged. Age is not publicly stated; no personal facts recorded.",
+ "summary": "Priyanshu (likely Priyanshu Dogra) is a Delhi/NCR Instagram creator at @priyanshudograa with about 143K-175K followers, who takes brand collaborations through the email in his bio. Web searches found no press coverage, brand deals, awards or controversies attributable to him.",
+ "achievements": [],
+ "background": [],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @priyanshudograa (roster account); bio lists a dedicated collaborations email.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/priyanshudograa/"}
+ ],
+ "not_found": ["Searches for 'Priyanshu Dogra' with the handle and with 'Instagram creator reels' returned only namesakes (LinkedIn profiles, a Dharamshala 'priyanshu3059' directory listing, other Priyanshus); none attributed.", "No press brand deals, interviews, awards, controversies or other official accounts found.", "Age unknown; personal details withheld under the minor rule as a precaution."],
+ "searches_run": 2
+}

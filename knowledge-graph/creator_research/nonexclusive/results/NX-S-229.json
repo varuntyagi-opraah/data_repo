@@ -1,0 +1,22 @@
+{
+ "id": "NX-S-229", "name": "Prerana", "reported_minor": false,
+ "identity_note": "No Instagram handle on roster. Anchored on YouTube channel 'Prerana Das' (@i.preranadas, about 1.4M subscribers, roster city kolkata / mumbai). A Socialveins listing shows an Instagram account with the same handle text (i.preranadas) in Kolkata but with 758K followers, which does not match the channel's size, so it is not recorded as her Instagram. A Social Nation Now profile of a creator named Prerana Das is used only as unverified background because it does not state the channel.",
+ "summary": "Prerana Das is a Bengali-context comedy and skit creator with a YouTube channel of about 1.4 million subscribers, based in Kolkata/Mumbai per the roster. Her own videos show appearances at the Mirchi Music Awards (2023, her first red carpet) and promotion for the Star Jalsha Parivaar Awards 2024. An unverified profile article says she began with makeup videos, joined theatre during lockdown and has worked with Apple and Netflix. No controversies were found.",
+ "achievements": [
+  {"date":"2023-03-13","detail":"Her own video says she attended the Mirchi Music Awards red carpet for the first time.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=7HOX9bc3e1w"},
+  {"date":"2024-03-08","detail":"Her own video promotes the Star Jalsha Parivaar Awards 2024 (broadcast 10 March, 6 pm); the nature of her role is not stated.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=7RjumPUq8f0"}
+ ],
+ "background": [
+  {"date":"-","detail":"Profile article says she started with makeup tutorials, joined a theatre group during lockdown, had a script-based video pass 500K views, and writes, acts and produces her own content. It does not name her YouTube channel, so match is not confirmed.","confidence":"Unverified","checked":"article read","url":"https://blog.socialnationnow.com/prerana-das-the-creator-who-turned-everyday-moments-into-art/amp"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Same profile article says her collaborations include Apple and Netflix; no campaign details.","confidence":"Unverified","checked":"article read","url":"https://blog.socialnationnow.com/prerana-das-the-creator-who-turned-everyday-moments-into-art/amp"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Prerana Das' (@i.preranadas), about 1.41M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@i.preranadas"}
+ ],
+ "not_found": ["Instagram not recorded: only a same-handle listing with mismatched follower count (758K) found; one signal, below the two-signal rule.","No press coverage of Star Jalsha or Mirchi appearance beyond her own videos; search of award names with her name returned nothing about her.","No controversies, interviews or vehicles found."],
+ "searches_run": 2
+}

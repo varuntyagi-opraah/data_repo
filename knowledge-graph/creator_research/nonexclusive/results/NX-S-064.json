@@ -1,0 +1,90 @@
+{
+ "id": "NX-S-064",
+ "name": "Jagriti Pahwa",
+ "reported_minor": false,
+ "identity_note": "Roster row has no handle, only the name and about 914K followers. The YouTube channel @jagritipahwa ('Hello people!! I am Jagriti') points to Instagram iamjagritipahwa, and that Instagram bio cites 'Youtube- 16 M+' and a vlog account @jagritipahwavlogs; two independent signals link the channel and Instagram. Biography sites matching the name and comedy niche are used only as Unverified.",
+ "summary": "Jagriti Pahwa is a comedy creator known for relatable sketches about everyday Indian life, with a YouTube channel (@jagritipahwa) that a stats site puts at about 16.7M subscribers in December 2026 and an Instagram (@iamjagritipahwa) with about 1M followers. Biography sites say she is from Haryana (Fatehabad) and list promotions for brands such as Garnier, Dove, Himalaya, Wheel and L'Oreal Paris. Her marital status is reported inconsistently across biography sites.",
+ "achievements": [
+  {
+   "date": "2026-12-09",
+   "detail": "youtuber.wiki lists the channel, created in 2012, at 16.7M subscribers and 19.2B views.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://youtuber.wiki/wiki/jagritipahwa"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Her YouTube channel says she creates fun and relatable videos.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@jagritipahwa"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site says she comes from Fatehabad, Haryana.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/jagriti-pahwa/"
+  },
+  {
+   "date": "1997",
+   "detail": "Biography site reports birth year 1997 in Haryana and a Master's in Biotechnology.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://hamariweb.com/profiles/jagriti-pahwa_21460"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Timotamo says she is married to creator Jai Arora (Tech iELA), while Hamariweb says she is unmarried; conflicting sources.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/jagriti-pahwa/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Timotamo lists a 'Wheel Wali Reel – Bhabhi-Nanad Campaign' for Wheel.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/jagriti-pahwa/"
+  },
+  {
+   "date": "-",
+   "detail": "Timotamo lists a sponsored YouTube video for L'Oréal Paris, campaign title not publicly confirmed.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/jagriti-pahwa/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @jagritipahwa, whose description points to Instagram iamjagritipahwa.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@jagritipahwa"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @iamjagritipahwa, about 1M followers; bio cites 16M+ YouTube and vlog account @jagritipahwavlogs. Candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/iamjagritipahwa/"
+  }
+ ],
+ "not_found": [
+  "Timotamo also lists promotions for Himalaya, Garnier and Dove; not recorded as campaigns because the page calls them promotions only.",
+  "Full birth date on biography sites not recorded (rule).",
+  "No reputable press coverage, awards or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

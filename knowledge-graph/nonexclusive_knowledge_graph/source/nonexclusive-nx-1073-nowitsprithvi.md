@@ -1,0 +1,226 @@
+---
+creator_id: "NX-1073"
+creator_name: "Cakash04"
+instagram_handle: "@nowitsprithvi"
+profile_url: "https://www.instagram.com/nowitsprithvi"
+location_city: "Noida"
+location_confidence: "Likely"
+roster_instagram_followers_exact: "227158"
+live_instagram_followers_rounded: "230K"
+roster_ig_er_percent: "0.03"
+public_contact_bio_only: "cakash04@gmail.com"
+content_category: "Likely - from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=0, C=30, total=30, feed POST/REEL only"
+youtube_handle: ""
+youtube_audit: "NOT APPLICABLE"
+youtube_last_30_A: "NOT APPLICABLE"
+youtube_last_30_B: "NOT APPLICABLE"
+youtube_last_30_C: "NOT APPLICABLE"
+exclusive_duplicate: "No - handle not in Exclusive roster"
+roster_type: "Non-Exclusive"
+---
+
+# Creator NX-1073 - Cakash04 (@nowitsprithvi)
+
+## Fact Sheet
+
+- **Name:** Cakash04
+- **Instagram:** https://www.instagram.com/nowitsprithvi
+- **Live profile followers:** about 230K - Verified, live profile
+- **Roster exact followers:** 227158 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Noida - Confidence: Likely, see Location section.
+- **Public contact (bio only):** cakash04@gmail.com
+- **Bio (public):** Mentions another account @aavi_chauhanji, with a YouTube website link in the live profile.
+- **Content focus:** Lip-sync and dance reels, often selfie-style indoors
+- **Name / handle note:** Roster Creator Name is Cakash04, roster Email is cakash04@gmail.com, but the live Instagram display name is Avi Chauhan. The roster name / email and live display name do not match. This file uses the roster Creator Name in frontmatter as instructed, and records the live display name here. Do not assume the roster name is the creator's live display name.
+- **Deduplication check:** Overlap field for this creator is false. Marked as No - handle not in Exclusive roster, per the assignment list. No independent Exclusive-roster cross-check was run in this file.
+- **YouTube:** See YouTube section below. Roster lists no YouTube channel, so roster YT audit is NOT APPLICABLE. The live bio website is a YouTube link, noted separately and not audited.
+
+## Performance
+
+- **IG ER (roster):** 0.03 % - Likely, roster field, not recomputed from live data.
+- **Last 30 avg likes (available):** 53.2 - Verified, own feed posts where like count was returned. Like counts were returned for 29 of 30 posts; one post had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 4.2 - Verified, own feed posts
+- **Last 30 engagement proxy:** 0.03% - Likely, (avg available likes + avg comments) / roster followers 227158. Proxy only, not platform-reported ER. Rounded to two decimals this is 0.03%.
+- **Avg IG views:** Not provided as a verified live figure. Roster Avg IG Views is 0 - Likely, roster field, not used as a live exact. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-09-27 to 2026-11-30. The fetch returned 50 posts in total for the window; only the first 30 newest feed POST/REEL posts are used here, as instructed.
+- **Reel vs Post ratio (Last 30 feed):** 30 Reels : 0 Posts
+- **YouTube (roster):** No channel listed in roster. See YouTube section for verification status.
+
+### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-10-14 - 220 likes, 5 comments - https://www.instagram.com/reel/Dedb3Xrhnhg/ - A child dressed as Lord Krishna performs a joyful outdoor dance to a devotional song.
+- 2026-10-27 - 140 likes, 6 comments - https://www.instagram.com/reel/De_e1JABS1Y/ - A selfie-style hair-flip lip-sync video indoors to a Hindi pop song.
+- 2026-11-10 - 100 likes, 0 comments - https://www.instagram.com/reel/Dfj6teIBQMJ/ - A nighttime alley video of people lighting a large firework and running away as it explodes.
+
+## Location - City Only
+
+- **location_city:** Noida
+- **How decided:** Roster Noida, bio shows no location. Likely from roster.
+- **Roster location:** Noida (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Likely, not Verified, because it rests on roster, not on a live profile city field.
+
+## Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 0. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, generic beauty / fashion / comedy / lip-sync content are C. Count: 30
+
+### A-posts: None in Last 30.
+
+No A-post was found. No post in the Last 30 presents as a single-brand demo, so no view_posts disclosure check was required for a B/A candidate under the stated method.
+
+### B-posts: None in Last 30.
+
+No post in the Last 30 is a full single-brand demo / review / haul / integration. All 30 are lip-sync, dance, transformation, Diwali / firework, or costume content with no single-brand demo.
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-30 | https://www.instagram.com/reel/DgW5XFchygk/ | No single-brand demo | C | A young girl with shoulder-length dark hair stands in a tiled outdoor entryway in front of a dark wooden door, with a blue motorcy |
+| 2026-11-30 | https://www.instagram.com/reel/DgW32zwR0qh/ | No single-brand demo | C | A young girl with shoulder-length dark hair, wearing a yellow and blue checkered shirt over a yellow sweater, records a selfie-sty |
+| 2026-11-29 | https://www.instagram.com/reel/DgUfTxcTNHb/ | No single-brand demo | C | A young girl with shoulder-length dark wavy hair performs directly to the camera in an indoor room with a bright lime-green wall.  |
+| 2026-11-28 | https://www.instagram.com/reel/DgR_U_Chyi8/ | No single-brand demo | C | A young girl with shoulder-length dark wavy hair, wearing a yellow and blue checkered collared shirt under a yellow knit sweater v |
+| 2026-11-22 | https://www.instagram.com/reel/DgCYwR-xQ9k/ | No single-brand demo | C | A young woman with shoulder-length dark hair is filmed indoors against a light green wall with a dark blue curtain behind her. She |
+| 2026-11-21 | https://www.instagram.com/reel/DgAuvLQBP_3/ | No single-brand demo | C | A young girl with shoulder-length dark hair stands in a room with a light green wall and blue curtains behind her. She is initiall |
+| 2026-11-18 | https://www.instagram.com/reel/Df3qi3cRiDd/ | No single-brand demo | C | A young person with shoulder-length wavy brown hair, wearing a dark blue button-up shirt, films themselves indoors against a light |
+| 2026-11-10 | https://www.instagram.com/reel/Dfj6teIBQMJ/ | No single-brand demo | C | At night in a narrow concrete alley between buildings, three people are present. A man in a light-colored shirt sits on a red scoo |
+| 2026-11-10 | https://www.instagram.com/reel/DfjKX4EB7R5/ | No single-brand demo | C | At night in a narrow concrete alley between brick buildings, a woman wearing a colorful headscarf and red skirt crouches to light  |
+| 2026-11-09 | https://www.instagram.com/reel/DfhASe7hKwi/ | No single-brand demo | C | A young child with shoulder-length dark hair, wearing a dark blue button-up shirt and a white scarf with thin red and green stripe |
+| 2026-11-09 | https://www.instagram.com/reel/Dfg-FvWhSr0/ | No single-brand demo | C | The video captures a nighttime outdoor celebration, likely a cultural festival such as Diwali, centered on fireworks. In the foreg |
+| 2026-11-08 | https://www.instagram.com/reel/DfeCPm8xp8_/ | No single-brand demo | C | A young girl with shoulder-length wavy brown hair, wearing a dark blue button-up shirt and a white scarf with saffron and green st |
+| 2026-11-06 | https://www.instagram.com/reel/DfZWMqDhL5k/ | No single-brand demo | C | The video captures a young girl from behind as she walks down a paved, crowded street market at night. She has shoulder-length dar |
+| 2026-11-03 | https://www.instagram.com/reel/DfRXRM8B0KC/ | No single-brand demo | C | A young woman with shoulder-length dark wavy hair films herself in a selfie-style, vertically oriented video indoors against a lig |
+| 2026-11-02 | https://www.instagram.com/reel/DfO9CxDBV-x/ | No single-brand demo | C | A young girl with shoulder-length dark wavy hair is filmed indoors against a bright lime-green wall, performing a lively dance and |
+| 2026-10-27 | https://www.instagram.com/reel/De_e1JABS1Y/ | No single-brand demo | C | A young girl with shoulder-length dark wavy hair is filmed indoors against a plain yellow wall with a small framed picture hanging |
+| 2026-10-22 | https://www.instagram.com/reel/DeyHYvohMGn/ | No single-brand demo | C | The video is a vertical, handheld selfie filmed indoors against a light green wall. A young woman with shoulder-length dark wavy h |
+| 2026-10-19 | https://www.instagram.com/reel/Deqtg98hoNE/ | No single-brand demo | C | A young person with shoulder-length dark wavy hair stands indoors against a light green wall with a small framed picture hanging b |
+| 2026-10-18 | https://www.instagram.com/reel/DeodH8_B6e0/ | No single-brand demo | C | A young person with shoulder-length dark wavy hair, wearing a light-colored T-shirt with the mirrored red text 'COURAGE IS GRACE U |
+| 2026-10-14 | https://www.instagram.com/reel/Dedb3Xrhnhg/ | No single-brand demo | C | A young child dressed as Lord Krishna performs for the camera in an outdoor alley between brightly painted buildings. Initially se |
+| 2026-10-09 | https://www.instagram.com/reel/DeQx9egh3-k/ | No single-brand demo | C | A young girl with shoulder-length wavy dark hair, wearing a black-and-white abstract-patterned short-sleeve shirt and blue pants,  |
+| 2026-10-05 | https://www.instagram.com/reel/DeG-Z81hNuj/ | No single-brand demo | C | A young girl with shoulder-length wavy hair, wearing a white short-sleeved shirt with bold black abstract patterns and blue bottom |
+| 2026-10-03 | https://www.instagram.com/reel/DeBjIlZB2tO/ | No single-brand demo | C | A young person with shoulder-length dark wavy hair, wearing a rust-brown short-sleeved polo shirt, films themselves indoors agains |
+| 2026-10-01 | https://www.instagram.com/reel/Dd8vs_DB72J/ | No single-brand demo | C | The video features a single young person with shoulder-length wavy brown hair, wearing a black oversized T-shirt with large orange |
+| 2026-10-01 | https://www.instagram.com/reel/Dd712T4h6oM/ | No single-brand demo | C | A young person with shoulder-length dark wavy hair, wearing a rust-brown short-sleeve polo shirt, records a selfie-style video ind |
+| 2026-09-30 | https://www.instagram.com/reel/Dd6GSIjJ5ry/ | No single-brand demo | C | A young person with shoulder-length dark wavy hair, wearing a rust-colored short-sleeve polo shirt, records a selfie-style video i |
+| 2026-09-30 | https://www.instagram.com/reel/Dd5jaOzh3b_/ | No single-brand demo | C | A young person with shoulder-length dark wavy hair, wearing a rust-colored short-sleeve polo shirt, records a selfie-style video i |
+| 2026-09-29 | https://www.instagram.com/reel/Dd2-y5WBdgS/ | No single-brand demo | C | A young girl with shoulder-length curly brown hair is filmed in a selfie-style close-up indoors against a bright lime-green wall.  |
+| 2026-09-28 | https://www.instagram.com/reel/Dd0cPNVhAeU/ | No single-brand demo | C | The video features a young person with shoulder-length wavy brown hair, wearing a black graphic t-shirt with orange text reading ' |
+| 2026-09-27 | https://www.instagram.com/reel/Ddyu1nahAmB/ | No single-brand demo | C | A young child with shoulder-length dark wavy hair, wearing a rust-colored polo shirt, performs directly to the camera in an indoor |
+
+## Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field):** aavi_chauhanji
+- **Other external creator collabs in Last 30:** See coauthor list above. The coauthor appears on the 2026-11-30 and 2026-10-09 posts in the Last 30 set. No brand collab post is claimed from outside Last 30.
+
+## Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 0 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** NOT APPLICABLE for roster channel - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+## YouTube - Full Rule Applied
+
+- **youtube_handle:** (blank in roster) - live bio website is https://youtube.com/@AviChauhanVlogs2.0, not audited
+- **youtube_audit:** NOT APPLICABLE
+- **youtube_subscribers_live:** UNKNOWN - not verified live. Roster subs: blank (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** NOT APPLICABLE - do NOT read as 0 for a roster channel, and no bio-linked channel audit was completed
+- **youtube_last_30_B:** NOT APPLICABLE
+- **youtube_last_30_C:** NOT APPLICABLE
+- **youtube_historical_paid_list:** NOT APPLICABLE - no verified paid list, no YT paid deal claimed
+
+### Why YT is NOT APPLICABLE
+
+- Roster lists no YouTube channel for this creator, so per the rule the roster YT audit is NOT APPLICABLE. The live Instagram bio does link to a YouTube address, but that bio-linked channel was NOT verified as the roster channel and was NOT audited here, so no YT A/B/C counts are claimed for it either.
+- Full YT Last 30 audit requires scraping 30/30 verified channel video descriptions (Long + Shorts separately, title + description + pinned comment + spoken segment). That scrape was NOT completed in this batch. NO YT A = 0 claim is made.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16.
+
+### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field (blank), live Instagram profile bio / website fields.
+- **What was searched:** No verified 30/30 YouTube video description set was obtained, so no live exact subscriber / video / view counts are claimed.
+- **What would be needed to resolve:** Confirm whether the bio-linked YouTube channel belongs to this creator, then YouTube Data API call on the verified channel ID to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video.
+
+### YouTube Last 30 table
+
+No table - NOT APPLICABLE for roster channel. No verified channel videos audited, no YT A/B/C counts claimed.
+
+## Triples (22+)
+
+- (Cakash04, has Instagram handle, @nowitsprithvi) - Verified - live profile https://www.instagram.com/nowitsprithvi
+- (Cakash04, has live display name, Avi Chauhan) - Verified - live profile https://www.instagram.com/nowitsprithvi
+- (Cakash04, has roster Instagram followers, 227158) - Likely - roster exact count as of 2026-11-16, live profile shows about 230K
+- (Cakash04, has live Instagram followers, about 230K) - Verified - live profile https://www.instagram.com/nowitsprithvi
+- (Cakash04, has public bio contact, cakash04@gmail.com) - Likely - roster email, live bio shows another account and a YouTube website, not this email in the returned bio
+- (Cakash04, is based in city, Noida) - Likely - see Location section
+- (Cakash04, creates content about, lip-sync and dance reels) - Likely - content audit of Last 30 feed posts
+- (Cakash04, has Last 30 feed Reel count, 30) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Cakash04, has Last 30 feed Post count, 0) - Verified - own feed posts
+- (Cakash04, has Last 30 average available likes, 53.2) - Verified - own feed posts where like count was returned, partial
+- (Cakash04, has Last 30 average comments, 4.2) - Verified - own feed posts
+- (Cakash04, has roster IG engagement rate, 0.03%) - Likely - roster field, not recomputed from live data
+- (Cakash04, has Last 30 engagement proxy, 0.03%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Cakash04, has verified paid posts in Last 30 Instagram, 0) - Verified - no single-brand demo candidate required a view_posts check, see A-posts above
+- (Cakash04, has Likely undisclosed single-brand demos in Last 30 Instagram, 0) - Likely - content audit, B-posts above
+- (Cakash04, has Not-sponsored posts in Last 30 Instagram, 30) - Likely - content audit, C = no single-brand demo
+- (Cakash04, is in Exclusive roster, no) - Likely - overlap field false in assignment list, marked No - handle not in Exclusive roster
+- (Cakash04, has roster type, Non-Exclusive) - Likely - roster Type field
+- (Cakash04, has coauthors in Last 30, aavi_chauhanji) - Likely - own-post coauthor field
+- (Cakash04, has brand-safety disclosure gap, no B-posts in Last 30) - Likely - Brand Safety section matches Last 30 B-posts
+- (Cakash04, HAS_YOUTUBE, NOT_APPLICABLE_ROSTER) - Likely - roster lists no channel, bio-linked channel not audited
+- (Cakash04, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - NOT APPLICABLE, no YT paid deal claimed
+- (Cakash04, has posting cadence, 30 feed posts, 2026-09-27 to 2026-11-30) - Verified - own feed post dates
+- (Cakash04, has top Last 30 post, https://www.instagram.com/reel/Dedb3Xrhnhg/) - Verified - own post with highest likes in Last 30
+- (Cakash04, has verified status, not verified) - Verified - live profile returned no verified marker
+
+## Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-1073",
+  "creator_name": "Cakash04",
+  "instagram_handle": "@nowitsprithvi",
+  "profile_url": "https://www.instagram.com/nowitsprithvi",
+  "location_city": "Noida",
+  "roster_instagram_followers_exact": 227158,
+  "roster_ig_er_percent": "0.03",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 0,
+  "instagram_last_30_C": 30,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "",
+  "youtube_audit": "NOT APPLICABLE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "NOT APPLICABLE",
+  "youtube_last_30_B": "NOT APPLICABLE",
+  "youtube_last_30_C": "NOT APPLICABLE",
+  "youtube_historical_paid_list": []
+}
+```
+
+## Brand Safety
+
+- No B-posts in Last 30, no disclosure gap in Last 30. Brand Safety matches Last 30: Yes - A=0, B=0.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only. Note: Content in this audit appears to feature a young / minor-presenting performer in lip-sync and dance reels, plus Diwali firework videos showing fireworks being lit and exploding at close range. Brands should do their own age, safety and suitability review before any use, and do not reuse firework content as safe-behaviour endorsement.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether any post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate. Also confirm the performer age / consent position for any commercial use.
+- YouTube Brand Safety: NOT APPLICABLE - no verified channel audit, no YT disclosure gap claimed.
+
+## Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/nowitsprithvi
+- Roster exact followers / IG ER / YouTube: non-exclusive-roster file dated 2026-11-16, row for @nowitsprithvi (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: none required - no single-brand demo candidate in Last 30, see A-posts above
+- YouTube: Roster lists no channel. Live bio website https://youtube.com/@AviChauhanVlogs2.0 is noted, not audited. No YouTube search-result URL is listed as proof of live exact counts.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.

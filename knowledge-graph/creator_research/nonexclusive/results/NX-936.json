@@ -1,0 +1,46 @@
+{
+ "id": "NX-936",
+ "name": "Shreya Jaiswal",
+ "reported_minor": false,
+ "identity_note": "Instagram and aggregator results for @the_unconventional_ca match the roster handle and bio.",
+ "summary": "Shreya Jaiswal (@the_unconventional_ca) is a finance, business and podcast creator on Instagram with about 351K followers. Her bio names her as founder of @fawkessolutions and promotes an exclusive podcast.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes her content as Finance, Business and Podcast.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/the_unconventional_ca/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Her Instagram bio names her as Founder of @fawkessolutions.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/the_unconventional_ca/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @the_unconventional_ca, about 351K followers and 918 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/the_unconventional_ca/"
+  }
+ ],
+ "not_found": [
+  "Socialveins lists her location as Delhi while the roster says Mumbai; location not recorded from the aggregator.",
+  "@the__unconventional_ca_ is a different small account.",
+  "No news, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

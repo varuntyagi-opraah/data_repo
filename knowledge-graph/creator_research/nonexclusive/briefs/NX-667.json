@@ -1,0 +1,36 @@
+{
+ "id": "NX-667",
+ "name": "Lolzzz Gaming",
+ "team": "UNKNOWN",
+ "city_on_roster": "Ahmedabad-Mumbai",
+ "instagram": {
+  "handle": "lolzzzgaming",
+  "followers": 645352,
+  "bio": "2.5M+ Fam on Youtube💥\nManaged by @team.apexgaming\nBusiness inquiry - workwithlolzzz@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2025-11-14",
+    "text": "LAN dream fulfilled, championship secured. Time to represent India on the big stage 🇮🇳⚡ . . . #wcg #winner #champions #lolzzz #instagood #ga",
+    "url": "https://www.instagram.com/p/DREIBrrj5-5/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-24",
+    "text": "Wahi jagah, wahi andaaz, wahi hum Bas ek saal ka safar aur dher saari yaadein ❤️🧿 . . . . . #anniversary #wedding",
+    "url": "https://www.instagram.com/p/DgHwuPspdCa/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/lolzzzgaming?igsh=MXR3bnplcDU2MXZh",
+  "instagram_followers": 620000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

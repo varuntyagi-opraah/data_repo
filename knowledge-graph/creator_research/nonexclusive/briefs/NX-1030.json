@@ -1,0 +1,46 @@
+{
+ "id": "NX-1030",
+ "name": "Piyush Rawat",
+ "team": "UNKNOWN",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "piyushxsthetic",
+  "followers": 14942,
+  "bio": "fitness creator | influencer 📷 |skincare \nmanaged by @grathentertainment\n@snitch.co.in"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@rawat_jionly",
+  "title": "only Piyush ",
+  "subscribers": 134000,
+  "description": "hey YouTube family I am here to entertain you. \nif you are interested in fashion related content\nyou should subscribe me. 😁\n\nYou definitely like my videos 🤝\n\nRegarding Business:- Contact \npiyushwork@grathentertainment.com"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-05-15",
+    "text": "FREE THINGS FOR A SILVER PLAY BUTTON",
+    "url": "https://www.youtube.com/watch?v=CQvUTLWS88A"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2025-10-24",
+    "text": "New bike le li 😎 #shorts",
+    "url": "https://www.youtube.com/watch?v=rVo7VZhClaM"
+   },
+   {
+    "date": "2025-10-22",
+    "text": "New bike lene gaye the 👀 #shorts",
+    "url": "https://www.youtube.com/watch?v=sBIwayPaIT4"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/piyushxsthetic?igsh=a21vZ3Q1Z2M4aWNm",
+  "instagram_followers": 14063,
+  "youtube_url": "https://www.youtube.com/@Rawat_jionly",
+  "youtube_subscribers": 124000
+ },
+ "possible_duplicate_roster_rows": []
+}

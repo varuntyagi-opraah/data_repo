@@ -1,0 +1,50 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Dehradun, Uttarakhand.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/whysotechie/reels/"
+  },
+  {
+   "date": "-",
+   "detail": "Focuses on technology, gadgets, unboxing, reviews, and comparisons.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/whysotechie"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @whysotechie with 18,000 followers.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/whysotechie/reels/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is https://www.youtube.com/@whysotechie with 269,000 subscribers.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/whysotechie"
+  }
+ ],
+ "not_found": [
+  "Full name confirmed as Hrithik Kaproowan via Instagram bio, but no other personal details found.",
+  "Business email listed in bio is WhySoTechie@gmail.com, but private contact details are excluded per rules."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-172",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

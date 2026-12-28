@@ -1,0 +1,36 @@
+{
+ "id": "NX-1108",
+ "name": "Nishcal",
+ "team": "OpenAI",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "codewithnishchal",
+  "followers": 326505,
+  "bio": "🧑‍💻SDE-3 @oracle ,ex- @flipkart \n🔥Helping people to get their dream Job\n📧 nishchalmuradia@gmail.com\nI’ll change the way you think about DSA & Design!!"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-01",
+    "text": "Your ego won’t survive the AI era. 💀 Stop worrying about the AI hype all the time. Start learning, crack those interviews, and become a bett",
+    "url": "https://www.instagram.com/p/DfOll3EpfWt/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-31",
+    "text": "💸 $6.3 billion in crypto stolen from Binance. Most funds moved in roughly 20 minutes. 🤯 Attackers abused wallet permissions and valid digita",
+    "url": "https://www.instagram.com/p/DfJu-RLxQLB/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/codewithnishchal/",
+  "instagram_followers": 326530,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,38 @@
+{
+ "id": "NX-852",
+ "name": "Shitijverma1234",
+ "reported_minor": false,
+ "identity_note": "The smfigure page and a Facebook page both use the handle shitijvermaaa_, matching the roster. The Instagram profile URL itself does not appear in the digest.",
+ "summary": "Shitij Verma (@shitijvermaaa_) is a Delhi NCR/Mumbai menswear, luxury lifestyle and travel creator with about 492K Instagram followers, managed by @flutch.in per his bio. A blog page describes his Instagram as covering trends, outfits, grooming and product reviews. A Facebook page under the same handle exists. No press coverage of brand deals or controversies was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "A blog profile says he runs the shitijvermaaa_ Instagram page with posts on trends, outfits, grooming accessories, style and product reviews.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.smfigure.com/news1/3391/-reality-behind-shitij-verma-viral-video-and-news/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Facebook page named shitijvermaaa_ (about 206 followers); not confirmed as run by him.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/p/shitijvermaaa_-100067582681080/"
+  }
+ ],
+ "not_found": [
+  "smfigure headline mentions a 'viral video' but the digest has no detail on it; nothing recorded.",
+  "No awards, brand campaigns or controversies found in the digest.",
+  "Instagram profile URL not present in digest; bio facts kept to summary."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

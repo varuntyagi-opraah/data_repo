@@ -1,0 +1,27 @@
+{
+ "id":"NX-598","name":"Elvish Yadav","reported_minor":false,
+ "identity_note":"Brief handle elvish_yadav and bio (social_half management, Namo Narayana, Derma Edge) match the Bigg Boss OTT 2 winner covered by ThePrint and Wikipedia; Eloelo and Noida police coverage name Elvish Yadav, YouTuber and Bigg Boss OTT 2 winner.",
+ "summary":"Elvish Yadav (b. 1997, Gurugram) is a YouTuber and actor who won Bigg Boss OTT 2 in 2023 as the first wild card winner. He runs a clothing brand and an NGO, appears in music videos, and was named Eloelo brand ambassador in November 2024. A Noida snake venom and rave case led to arrest in March 2024; the Supreme Court quashed the FIR and proceedings in March 2026. A gang claimed a shooting at his Gurugram home in August 2025 (claim unverified).",
+ "achievements":[
+ {"date":"2023-08","detail":"Won Bigg Boss OTT 2 as a wild card entrant, the first wild card to win.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"},
+ {"date":"2023","detail":"Youth Icon of the Year, BIG Impact Awards (Chandigarh and Haryana edition).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"},
+ {"date":"2024","detail":"OTT Star of the Year (Male), Creators United 2.0.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"},
+ {"date":"2026","detail":"Best Actor (Debut, Male) at e4m Play Streaming Media Awards for Aukaat Ke Bahar.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"}],
+ "background":[
+ {"date":"1997","detail":"Born 1997; from Wazirabad, Gurgaon, Haryana; Amity International School Gurgaon, then B.Com at Hansraj College, Delhi.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"},
+ {"date":"2022-2026","detail":"Featured in music videos including Bad Guy (2022), Systumm, Punja Daab, Rao Sahab (2023), Rao Sahab Rollin (2024) and Justin Bieber (2026, as singer and actor).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"},
+ {"date":"-","detail":"Founded Systumm Clothing and runs the Elvish Yadav Foundation (education support and free meals); Instagram bio also lists Namo Narayana, E Series Records and Derma Edge Clinic as founded businesses.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"}],
+ "family":[],
+ "vehicles":[],
+ "brand_press":[
+ {"date":"2024-11","detail":"Eloelo (live-entertainment platform) announced him as brand ambassador; he is to appear live on the platform.","confidence":"Unverified","checked":"search summary","url":"https://www.afaqs.com/news/advertising/elvish-yadav-joins-eloelo-as-brand-ambassador-7570829"}],
+ "controversies":[
+ {"date":"2024-03","detail":"Animal rights activist Gaurav Gupta complained that rave parties in Noida/Delhi-NCR involved snake venom. Noida police raided a venue in Nov 2023, arrested Yadav in March 2024 (bail five days later) and filed a 1,200-page chargesheet in April 2024. Yadav's side said the material was snake venom anti-bodies. On 19 March 2026 the Supreme Court quashed the FIR and proceedings (NDPS charges not made out, Wildlife Act complaint not filed by an authorised authority, invalid common chargesheet), though an authorised person may file a fresh Wildlife Act complaint.","confidence":"Likely","checked":"article read","url":"https://theprint.in/judiciary/anti-bodies-not-snake-venom-why-sc-quashed-case-against-youtuber-elvish-yadav/2883746"},
+ {"date":"2024-03-08","detail":"Reported assault on YouTuber Sagar Thakur (MaxTern) at a Gurgaon shop; dispute also with Manisha Rani in 2024. Outcome not checked.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"}],
+ "news":[
+ {"date":"2025-08-17","detail":"Shots reportedly fired at his Sector 57 Gurugram residence, no injuries; a gang claimed responsibility, claim unverified. Yadav was the target, not a wrongdoer.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"}],
+ "accounts":[
+ {"date":"-","detail":"Other YouTube channels: Elvish Yadav Vlogs (2019), Elvish Yadav Gaming (2023).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Elvish_Yadav"}],
+ "not_found":["No marriage or partner found.","No vehicle details found.","Brief has no YouTube; main channel stats not checked.","Eloelo deal seen only in search summary; page not opened."],
+ "searches_run":2
+}

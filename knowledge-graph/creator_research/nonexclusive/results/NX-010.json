@@ -1,0 +1,29 @@
+{
+ "id": "NX-010", "name": "Aishwarya Sharma", "reported_minor": false,
+ "identity_note": "Press names her as the Ghum Hai Kisikey Pyaar Meiin actress and Bigg Boss 17 contestant; her own YouTube channel (@aisharma812) posts wedding content and uses #aishwaryasharma. Handle match is by name and context, not an explicit link in the articles.",
+ "summary": "Aishwarya Sharma is an Indian TV actress known for Ghum Hai Kisikey Pyaar Meiin and a Bigg Boss 17 contestant with her husband, actor Neil Bhatt, whom she married in 2021. Through 2025 media reported marital trouble and a divorce filing; neither has confirmed. She has denied bullying allegations and asked people to stop misusing her name. She runs a YouTube channel (about 191K subscribers). No press-reported brand deals were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Actress from Ghum Hai Kisikey Pyaar Meiin; later a Bigg Boss 17 contestant.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/silence-doesnt-mean-i-am-wrong-aishwarya-sharma-breaks-silence-on-bullying-allegations-amid-divorce-rumours-with-neil-bhatt"}
+ ],
+ "family": [
+  {"date":"2021","detail":"Married to actor Neil Bhatt, a public figure and co-star; both appeared on Bigg Boss 17.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/silence-doesnt-mean-i-am-wrong-aishwarya-sharma-breaks-silence-on-bullying-allegations-amid-divorce-rumours-with-neil-bhatt"},
+  {"date":"2025","detail":"Media (citing News18) reported the couple filed for divorce; neither has publicly confirmed. Last joint post was Holi 2025.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/silence-doesnt-mean-i-am-wrong-aishwarya-sharma-breaks-silence-on-bullying-allegations-amid-divorce-rumours-with-neil-bhatt"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2025-11-17","detail":"Amid divorce rumours she faced online bullying/trolling claims; on Instagram Stories she said she has never bullied anyone and would protect her dignity. No named accuser or outcome in the article.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/silence-doesnt-mean-i-am-wrong-aishwarya-sharma-breaks-silence-on-bullying-allegations-amid-divorce-rumours-with-neil-bhatt"},
+  {"date":"2025","detail":"She said 'my life is not your content' and asked people to stop misusing her name over separation rumours.","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/amp/entertainment/my-life-is-not-your-content-aishwarya-sharma-shuts-down-separation-rumours-with-neil-bhatt-urges-people-to-stop-misusing-her-name"},
+  {"date":"2022","detail":"Search summary says she reportedly received death threats amid trolling tied to on-screen characters (she was the target).","confidence":"Unverified","checked":"search summary","url":"https://www.bollywoodlife.com/photos/ghum-hai-kisikey-pyaar-meiin-actors-neil-bhatt-aishwarya-to-karan-mehra-nisha-rawals-public-fallout-top-tv-shows-stars-who-were-embroiled-in-controversies-bollywood-galleries-2212145/"}
+ ],
+ "news": [
+  {"date":"2025-12-09","detail":"Her YouTube video 'Get Ready With Me... and the Accident That Still Haunts Me' discusses an accident (details not checked).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=7uhO1IA8QTQ"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube 'Aishwarya Sharma Unfiltered', about 191K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@aisharma812"},
+  {"date":"-","detail":"Instagram @aisharma812.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/aisharma812/"}
+ ],
+ "not_found": ["No brand deals, awards or birth year found in 2 searches and 1 fetch.","First search returned only unrelated Bhagya Lakshmi results (wrong person, excluded).","Divorce reports are tabloid-based and unconfirmed."],
+ "searches_run": 2
+}

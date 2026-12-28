@@ -1,0 +1,41 @@
+{
+ "id": "NX-663",
+ "name": "SPower Gaming",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "ig_spowergaming",
+  "followers": 292654,
+  "bio": "E - Athlete - @godlike.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-06-21",
+    "text": "C.H.A.M.P.I.O.N.S 💛 Some dreams are worth waiting for. 💛🏆 After all the highs, the lows, and the endless belief, GodLike have finally lifted",
+    "url": "https://www.instagram.com/p/DZ2lZAesJyQ/"
+   },
+   {
+    "date": "2026-03-24",
+    "text": "An incredible time at GENO – Pixels Play: Orange Awards 2026 in association with the Government of Maharashtra. Big congratulations to Spowe",
+    "url": "https://www.instagram.com/p/DWReFJnDOED/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-07-17",
+    "text": "There’s only one store for BGMI UC. Swag.gg has India’s best UC deals, Guaranteed! - Bonus UC - ⁠Additional discounts - ⁠Giveaways - ⁠Exclus",
+    "url": "https://www.instagram.com/p/Da5ZzRcJDSD/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ig_spowergaming/",
+  "instagram_followers": 246000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

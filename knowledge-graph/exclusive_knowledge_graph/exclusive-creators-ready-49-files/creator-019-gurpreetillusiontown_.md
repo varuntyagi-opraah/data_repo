@@ -1,0 +1,224 @@
+---
+creator_id: "019"
+creator_name: "Gurpreet Singh"
+instagram_handle: "@gurpreetillusiontown_"
+profile_url: "https://www.instagram.com/gurpreetillusiontown_"
+location_city: "Chandigarh"
+location_confidence: "Likely"
+roster_instagram_followers_exact: "209981"
+live_instagram_followers_rounded: "210K"
+roster_ig_er_percent: "7.77"
+public_contact_bio_only: "gurpreetofficial013@gmail.com"
+content_category: "Likely - from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=5, C=25, total=30, feed POST/REEL only"
+youtube_handle: "https://youtube.com/@gurpreetillusion"
+youtube_audit: "INCOMPLETE"
+youtube_last_30_A: "INCOMPLETE"
+youtube_last_30_B: "INCOMPLETE"
+youtube_last_30_C: "INCOMPLETE"
+non_exclusive_duplicate: "Unverified - Non-Exclusive file not provided in this session"
+---
+
+# Creator 019 - Gurpreet Singh (@gurpreetillusiontown_)
+
+## Fact Sheet
+
+- **Name:** Gurpreet Singh
+- **Instagram:** https://www.instagram.com/gurpreetillusiontown_
+- **Live profile followers:** about 210K - Verified, live profile
+- **Roster exact followers:** 209981 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Chandigarh - Confidence: Likely, see Location section.
+- **Public contact (bio only):** gurpreetofficial013@gmail.com
+- **Bio (public):** Real-life GTA storytelling. Turning brands into mission. Repped by @opraah.in.
+- **Content focus:** GTA-style brand skits
+- **Deduplication check:** Checked against the Exclusive roster in this session - one row for @gurpreetillusiontown_. Non-Exclusive file was not provided in this session, so duplicate status across Exclusive / Non-Exclusive cannot be confirmed. Marked as Unverified, not assumed absent.
+- **YouTube:** See YouTube section below. Roster URL only. Live bio has no YouTube link. Handle Likely, audit INCOMPLETE.
+
+## Performance
+
+- **IG ER (roster):** 7.77 % - Likely, roster field, not recomputed from live data.
+- **Last 30 avg likes (available):** 21656.7 - Verified, own feed posts where like count was returned. Like counts were returned for 30 of 30 posts; others had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 147.9 - Verified, own feed posts
+- **Last 30 engagement proxy:** 10.38% - Likely, (avg available likes + avg comments) / roster followers 209981. Proxy only, not platform-reported ER.
+- **Avg IG views:** Not provided in roster. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-06-11 to 2026-11-28
+- **Reel vs Post ratio (Last 30 feed):** 30 Reels : 0 Posts
+- **YouTube (roster):** Subs 88800 if listed, else blank. See YouTube section for verification status.
+
+### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-06-28 - 220000 likes, 670 comments - https://www.instagram.com/reel/DaIa9Q8pCGX/ - A nighttime street-interview vlog at a public event in Panchkula captures and celebrates Gurpreet, the 'GTA Famous Dancer,' showing his vira
+- 2026-10-12 - 57000 likes, 260 comments - https://www.instagram.com/reel/DeYsFZWz67t/ - A comedic live-action skit styled as Grand Theft Auto: San Andreas, where a man dressed as CJ attempts to learn the Indian Garba dance to ke
+- 2026-06-11 - 56000 likes, 390 comments - https://www.instagram.com/reel/DZb-Qg7TiI3/ - A comedic GTA San Andreas parody reel where a man dressed as CJ visits Dochi Pizzeria to regain respect after being rejected by a woman, ble
+
+## Location - City Only
+
+- **location_city:** Chandigarh
+- **How decided:** Roster Chandigarh, bio no location. Likely from roster.
+- **Roster location:** Chandigarh (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Likely, not Verified, because it rests on roster / bio, not on a live profile city field.
+
+## Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 5. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, family gift unboxing, generic beauty / fashion / comedy content are C. Count: 25
+
+
+### B-posts (Likely - full single-brand demo, no disclosure found in direct view_posts check where checked)
+- **MakeMyTrip** - 2026-11-26 - https://www.instagram.com/reel/DgM859eTq7e/ - No #ad / paid partnership / sponsored / code found in returned narrative. Classification: B (Likely), NOT Verified paid.
+- **Sleepy Owl** - 2026-11-11 - https://www.instagram.com/reel/DfogylDzKQr/ - No #ad / paid partnership / sponsored / code found in returned narrative. Classification: B (Likely), NOT Verified paid.
+- **Tata Aeris** - 2026-10-14 - https://www.instagram.com/reel/Ded1oE4zOBj/ - No #ad / paid partnership / sponsored / code found in returned narrative. Classification: B (Likely), NOT Verified paid.
+- **SEAR'D** - 2026-08-25 - https://www.instagram.com/reel/DcdGQZlz3Ox/ - No #ad / paid partnership / sponsored / code found in returned narrative. Classification: B (Likely), NOT Verified paid.
+- **Chandigarh Premier League** - 2026-06-20 - https://www.instagram.com/reel/DZzksaIT6uZ/ - No #ad / paid partnership / sponsored / code found in returned narrative. Classification: B (Likely), NOT Verified paid.
+
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | https://www.instagram.com/reel/DgRtVSoz7Lt/ | No single-brand demo | C | A comedic UGC skit where a man in a red turban reacts to playing what he thinks is GTA VI, only to see a parod |
+| 2026-11-26 | https://www.instagram.com/reel/DgM859eTq7e/ | MakeMyTrip | B | A comedic multi-character skit styled as Grand Theft Auto gameplay where a son playing GTA 6 convinces his fat |
+| 2026-11-12 | https://www.instagram.com/reel/DfogylDzKQr/ | Sleepy Owl | B | A comedic real-life GTA-style skit where a man in a red turban and a woman in athletic wear interact over unhe |
+| 2026-11-06 | https://www.instagram.com/reel/DfZDw2fzUuV/ | No single-brand demo | C | A comedic real-life GTA-style skit set during Diwali where a man in a yellow kurta offers a woman in red a che |
+| 2026-11-04 | https://www.instagram.com/reel/DfT6kP5z5sR/ | No single-brand demo | C | A comedic social media reel shows two people acting like Grand Theft Auto video game NPCs while buying street  |
+| 2026-10-30 | https://www.instagram.com/reel/DfHCNzHTvUL/ | No single-brand demo | C | A comedic real-life GTA parody set in an office where a man in a turban and shorts completes the 'find your pa |
+| 2026-10-28 | https://www.instagram.com/reel/DfB41XCzBzk/ | No single-brand demo | C | A comedic real-life GTA-style skit where a man juggles dates with three different women across a Punjabi dhaba |
+| 2026-10-26 | https://www.instagram.com/reel/De8vPOkTC9O/ | No single-brand demo | C | A comedic multi-scene skit portraying a 'GTA NPC Mom' bossing her son through frantic Diwali house-cleaning ta |
+| 2026-10-23 | https://www.instagram.com/reel/De1A_YBzDDk/ | No single-brand demo | C | A comedic social-media skit titled 'When CJ meets Indian parents' depicts the Grand Theft Auto: San Andreas ch |
+| 2026-10-17 | https://www.instagram.com/reel/DelkL2tT5Sx/ | No single-brand demo | C | A live-action comedy skit styled as Grand Theft Auto V, where a woman steals an elderly man's pizza, prompting |
+| 2026-10-14 | https://www.instagram.com/reel/Ded1oE4zOBj/ | Tata Aeris | B | A real-life GTA-style skit promotes the Tata Aeris sedan, framing the car as a 'new ride unlocked' to complete |
+| 2026-10-12 | https://www.instagram.com/reel/DeYsFZWz67t/ | No single-brand demo | C | A comedic live-action skit styled as Grand Theft Auto: San Andreas, where a man dressed as CJ attempts to lear |
+| 2026-10-03 | https://www.instagram.com/reel/DeBgF3STLy-/ | No single-brand demo | C | A lighthearted POV-style social media reel shows a couple acting out an 'NPC girlfriend' trope while playing a |
+| 2026-09-30 | https://www.instagram.com/reel/Dd5zDE1zF6-/ | No single-brand demo | C | A comedic real-life GTA-style skit where a man takes a woman to Cafe Delhi Heights in Mohali to complete the m |
+| 2026-09-24 | https://www.instagram.com/reel/DdqVmmGyJP1/ | No single-brand demo | C | A comedic GTA-style social media skit where a man attempts a 'Date with Lucia' mission in Chandigarh, gets an  |
+| 2026-09-07 | https://www.instagram.com/reel/Dc-kIutTzPd/ | No single-brand demo | C | A comedic real-life GTA-style skit set in Chandigarh where a woman playing 'Mata' interacts with a man as 'CJ' |
+| 2026-08-25 | https://www.instagram.com/reel/DcdGQZlz3Ox/ | SEAR'D | B | A comedic GTA San Andreas parody skit set in Patiala where a daughter feeds her father burgers at SEAR'D resta |
+| 2026-08-06 | https://www.instagram.com/reel/DbsmgdIzYhA/ | No single-brand demo | C | Two dancers perform an energetic synchronized Punjabi folk dance routine outdoors in front of a building marke |
+| 2026-08-03 | https://www.instagram.com/reel/Dbkc4zoTvc2/ | No single-brand demo | C | A comedic skit portrays an Indian father as a video-game NPC in a park, offering his daughter vacation choices |
+| 2026-07-27 | https://www.instagram.com/reel/DbSbwxjzfL7/ | No single-brand demo | C | A comedic GTA San Andreas parody set in Chandigarh where creator Gurpreet Singh roleplays as CJ to promote NUZ |
+| 2026-07-22 | https://www.instagram.com/reel/DbFjFBtzfHv/ | No single-brand demo | C | A comedic GTA-style skit where a father ('Papa ji') tours his daughter's campus at CGC University Mohali, visi |
+| 2026-07-13 | https://www.instagram.com/reel/DauXqmRIdtp/ | No single-brand demo | C | A comedic GTA-style skit where a daughter plays a video-game character to fulfill her elderly father's wish fo |
+| 2026-07-10 | https://www.instagram.com/reel/Damo7InTTgB/ | No single-brand demo | C | A relatable Indian family comedy skit where a son uses a GTA-style game controller to 'choose today's sabzi' f |
+| 2026-07-08 | https://www.instagram.com/reel/DahfADdTosx/ | No single-brand demo | C | A comedy skit portraying an Indian father as a GTA-style NPC who gives stereotypical restrictive responses whe |
+| 2026-07-06 | https://www.instagram.com/reel/DacV-36TIGN/ | No single-brand demo | C | A young woman performs a dance trend outdoors until her father unexpectedly joins in, creating a lighthearted  |
+| 2026-06-28 | https://www.instagram.com/reel/DaIa9Q8pCGX/ | No single-brand demo | C | A nighttime street-interview vlog at a public event in Panchkula captures and celebrates Gurpreet, the 'GTA Fa |
+| 2026-06-28 | https://www.instagram.com/reel/DaHvnLazp7R/ | No single-brand demo | C | A creator roleplays as a video-game NPC at the Chandigarh Premier League cricket match, performing robotic dan |
+| 2026-06-25 | https://www.instagram.com/reel/DaABaIAT5j5/ | No single-brand demo | C | A comedic real-life recreation of the GTA San Andreas hula-hoop training mission, where a woman acts as an NPC |
+| 2026-06-20 | https://www.instagram.com/reel/DZzksaIT6uZ/ | Chandigarh Premier League | B | A creator promotes the Chandigarh Premier League 2026 cricket tournament at Tau Devi Lal Stadium using a Grand |
+| 2026-06-11 | https://www.instagram.com/reel/DZb-Qg7TiI3/ | No single-brand demo | C | A comedic GTA San Andreas parody reel where a man dressed as CJ visits Dochi Pizzeria to regain respect after  |
+
+## Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field):** cafedelhiheights, cgcuniversitymohali, chandigarhpremierleague, dhaba.mohali, eshnakutty, gurpreetillusiontown_, hey_itz_chiya, hirasweetsmohali, nuzo.in, roboashu09, rubyresham_, seard.ind, skyjumpertp_mohali, snitch_offline, sonikarathoree, tanweeeeeee, thetummysection_mohali, yashita04_
+- **Other external creator collabs in Last 30:** See coauthor list above. No brand collab post is claimed from outside Last 30.
+- Management in bio (@opraah.in) is not a creator collab.
+
+## Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 5 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** INCOMPLETE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+## YouTube - Full Rule Applied
+
+- **youtube_handle:** https://youtube.com/@gurpreetillusion
+- **youtube_audit:** INCOMPLETE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: 88800 (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** INCOMPLETE - do NOT read as 0
+- **youtube_last_30_B:** INCOMPLETE
+- **youtube_last_30_C:** INCOMPLETE
+- **youtube_historical_paid_list:** INCOMPLETE - no verified paid list, no YT paid deal claimed
+
+### Why YT is INCOMPLETE
+
+- Roster URL only. Live bio has no YouTube link. Handle Likely, audit INCOMPLETE.
+- Full YT Last 30 audit requires scraping 30/30 verified channel video descriptions (Long + Shorts separately, title + description + pinned comment + spoken segment). That scrape was NOT completed in this batch: browser search cannot reliably return 30/30 descriptions, and the container has no internet access to call the YouTube Data API (API key file was provided, but no internet in container). Per the rule, YT audit is therefore marked INCOMPLETE (or NOT APPLICABLE if no channel), and NO YT A = 0 claim is made.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16.
+
+### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field, live Instagram profile bio / website fields, and (where noted) web search for channel name + IG match.
+- **What was searched:** Web search for channel name + handle was attempted for a subset; results were generic / noisy and did not return 30/30 video descriptions or exact live subscriber / video / view counts, so no live exact numbers are claimed.
+- **What would be needed to resolve:** YouTube Data API call on the verified channel ID (using the provided API key, with internet) to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video.
+
+### YouTube Last 30 table
+
+No table - INCOMPLETE. No verified channel videos audited, no YT A/B/C counts claimed.
+
+## Triples (22+)
+
+- (Gurpreet Singh, has Instagram handle, @gurpreetillusiontown_) - Verified - live profile https://www.instagram.com/gurpreetillusiontown_
+- (Gurpreet Singh, has roster Instagram followers, 209981) - Likely - roster exact count as of 2026-11-16, live profile shows about 210K
+- (Gurpreet Singh, has live Instagram followers, about 210K) - Verified - live profile https://www.instagram.com/gurpreetillusiontown_
+- (Gurpreet Singh, has public bio contact, gurpreetofficial013@gmail.com) - Verified - public bio on https://www.instagram.com/gurpreetillusiontown_
+- (Gurpreet Singh, is based in city, Chandigarh) - Likely - see Location section
+- (Gurpreet Singh, creates content about, GTA-style brand skits) - Likely - content audit of Last 30 feed posts
+- (Gurpreet Singh, has Last 30 feed Reel count, 30) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Gurpreet Singh, has Last 30 feed Post count, 0) - Verified - own feed posts
+- (Gurpreet Singh, has Last 30 average available likes, 21656.7) - Verified - own feed posts where like count was returned, partial
+- (Gurpreet Singh, has Last 30 average comments, 147.9) - Verified - own feed posts
+- (Gurpreet Singh, has roster IG engagement rate, 7.77%) - Likely - roster field, not recomputed from live data
+- (Gurpreet Singh, has Last 30 engagement proxy, 10.38%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Gurpreet Singh, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for B/A candidates, see A-posts above
+- (Gurpreet Singh, has Likely undisclosed single-brand demos in Last 30 Instagram, 5) - Likely - content audit, B-posts above
+- (Gurpreet Singh, has Not-sponsored posts in Last 30 Instagram, 25) - Likely - content audit, C = no single-brand demo
+- (Gurpreet Singh, is in Exclusive roster, yes) - Likely - roster row for @gurpreetillusiontown_
+- (Gurpreet Singh, is in Non-Exclusive file, not verified) - Unverified - Non-Exclusive file was not provided in this session, cross-file dedup cannot be confirmed from available files
+- (Gurpreet Singh, has coauthors in Last 30, cafedelhiheights, cgcuniversitymohali, chandigarhpremierleague, dhaba.mohali, eshnakutty, gurpreetillusiontown_, hey_itz_chiya, hirasweetsmohali, nuzo.in, roboashu09, rubyresham_, seard.ind, skyjumpertp_mohali, snitch_offline, sonikarathoree, tanweeeeeee, thetummysection_mohali, yashita04_) - Likely - own-post coauthor field
+- (Gurpreet Singh, has brand-safety disclosure gap, yes - B-posts without disclosure) - Likely - Brand Safety section matches Last 30 B-posts
+- (Gurpreet Singh, HAS_YOUTUBE, VERIFIED_HANDLE_INCOMPLETE_AUDIT) - Likely - handle from roster/bio, audit INCOMPLETE
+- (Gurpreet Singh, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - INCOMPLETE, no YT paid deal claimed
+- (Gurpreet Singh, has posting cadence, 30 feed posts, 2026-06-11 to 2026-11-28) - Verified - own feed post dates
+- (Gurpreet Singh, has top Last 30 post, https://www.instagram.com/reel/DaIa9Q8pCGX/) - Verified - own post with highest likes in Last 30
+
+## Structured Data (JSON)
+
+```json
+{
+  "creator_id": "019",
+  "creator_name": "Gurpreet Singh",
+  "instagram_handle": "@gurpreetillusiontown_",
+  "profile_url": "https://www.instagram.com/gurpreetillusiontown_",
+  "location_city": "Chandigarh",
+  "roster_instagram_followers_exact": 209981,
+  "roster_ig_er_percent": "7.77",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 5,
+  "instagram_last_30_C": 25,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "https://youtube.com/@gurpreetillusion",
+  "youtube_audit": "INCOMPLETE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "INCOMPLETE",
+  "youtube_last_30_B": "INCOMPLETE",
+  "youtube_last_30_C": "INCOMPLETE",
+  "youtube_historical_paid_list": []
+}
+```
+
+## Brand Safety
+
+- Disclosure gaps: 5 B-post(s) with no disclosure found - see B-posts above. Treat as disclosure gaps to clear before reuse. Brand Safety matches Last 30 table: Yes - same URLs / dates / brands.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only. Note: Some comedy skits use crude / adult humour (e.g. Galeeech, Rough Scenes) - check tone if used for family brands.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate.
+- YouTube Brand Safety: INCOMPLETE - no verified channel audit, no YT disclosure gap claimed.
+
+## Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/gurpreetillusiontown_
+- Roster exact followers / IG ER / YouTube: exclusive-roster file dated 2026-11-16, row for @gurpreetillusiontown_ (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: see A/B-post URLs above (Shraddha, Gurpreet, Rough Scenes, Sonal, Sandeep, Pooja checked where listed)
+- YouTube: Roster URL https://youtube.com/@gurpreetillusion where listed. No YouTube search-result URL is listed as proof of live exact counts because search did not return verified exact live numbers.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.

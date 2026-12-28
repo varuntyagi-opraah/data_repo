@@ -1,0 +1,35 @@
+{
+  "id": "NX-959",
+  "name": "Varun Babu",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @varunbabu_. Other Varun Babu accounts and biographies lack a firm match.",
+  "summary": "Varun Babu describes his roster-matched account as fashion and lifestyle content, based in Bangalore and Chennai. The bio names Monk Entertainment as his representative.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "His Instagram bio lists fashion and lifestyle content and Bangalore and Chennai.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/varunbabu_/"
+    },
+    {
+      "date": "-",
+      "detail": "The Instagram bio says he is represented by @monkentertainment.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/varunbabu_/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded the TikTok biography and the different @varunbabu._ account."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

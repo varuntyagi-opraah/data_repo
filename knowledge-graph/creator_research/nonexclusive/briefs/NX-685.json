@@ -1,0 +1,42 @@
+{
+ "id": "NX-685",
+ "name": "Aastha",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhil & Jaipur",
+ "instagram": {
+  "handle": "aasthaa.6",
+  "followers": 676575,
+  "bio": "@aasthafied_  \n  ✉️:- aasthacollabs.op@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-08-25",
+    "text": "Aai badi gaddi-shaadi wali",
+    "url": "https://www.instagram.com/p/DceC1YHSyCu/"
+   },
+   {
+    "date": "2026-08-18",
+    "text": "Ji Ab seedha shaadi mai milte hai",
+    "url": "https://www.instagram.com/p/DcLy287SBK7/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/aasthaa.6/",
+  "instagram_followers": 617000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-039",
+   "name": "Aastha Soni",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

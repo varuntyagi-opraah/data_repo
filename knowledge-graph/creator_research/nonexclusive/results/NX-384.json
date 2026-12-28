@@ -1,0 +1,17 @@
+{
+ "id": "NX-384", "name": "Jas wraich", "reported_minor": false,
+ "identity_note": "Instagram @jas_wraich matches the roster; the MarkMyAd influencer listing uses the same name and fashion/entertainment niche.",
+ "summary": "Jas Wraich posts on Instagram as @jas_wraich (about 105K followers, 1,093 posts). His bio lists actor, fashion and Bhangra, based between Chandigarh and Mumbai. An influencer marketplace (MarkMyAd) lists him for fashion and entertainment brands. No press coverage or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio lists him as an actor with fashion and Bhangra content, located in Chandigarh (CHD) and Mumbai (BOM).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/jas_wraich/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @jas_wraich, about 105K followers and 1,093 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/jas_wraich/"},
+  {"date":"-","detail":"Listed on influencer marketplace MarkMyAd as a marketing partner for fashion and entertainment brands.","confidence":"Unverified","checked":"biography site","url":"https://markmyad.com/digital/influencers/jas-wraich-cd47ea12-2f96-44ea-8d6b-24e841f4d0c2"}
+ ],
+ "not_found": ["Instagram @wraich.jas (15 followers) not linked to the creator; excluded.","No acting credits, brand campaigns, awards or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

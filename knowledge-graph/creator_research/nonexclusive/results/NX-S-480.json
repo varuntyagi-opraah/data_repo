@@ -1,0 +1,80 @@
+{
+ "id": "NX-S-480",
+ "name": "Nishant Chahar",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @nishantchahar11 appears in results; LinkedIn handle chaharnishant11 and personal site describe the same ex-Microsoft engineer and creator.",
+ "summary": "Nishant Chahar is an ex-Microsoft engineer turned founder and creator whose YouTube channel (@nishantchahar11, about 592K subscribers) covers coding, DSA, interview prep and AI tools. He founded AlgoPrep, which he says was sold to Sunstone in 2025; LinkedIn says he is AVP at Vedam School of Technology after the acquisition. He is building HeyTangent.Life and writes the Substack 'AI Simplified'.",
+ "achievements": [
+  {
+   "date": "2025",
+   "detail": "His website says he sold AlgoPrep to Sunstone (Series-C) in 2025.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.nishantchahar.com/"
+  },
+  {
+   "date": "-",
+   "detail": "LinkedIn says AlgoPrep helped 10,000+ students launch tech careers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.linkedin.com/in/chaharnishant11"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His website describes him as an ex-Microsoft engineer turned entrepreneur, currently building HeyTangent.Life.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.nishantchahar.com/"
+  },
+  {
+   "date": "-",
+   "detail": "LinkedIn says he is AVP at Vedam School of Technology after AlgoPrep was acquired.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.linkedin.com/in/chaharnishant11"
+  },
+  {
+   "date": "2026-09-01",
+   "detail": "Substack post 'How I Sold my First Company at 25' tells his path from student to engineer to founder.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://nishantchahar.substack.com/p/how-i-sold-my-first-company-at-25"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @nishantchahar11 covering ChatGPT/Codex, AI agents, DSA and interview prep.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@nishantchahar11"
+  },
+  {
+   "date": "-",
+   "detail": "Substack 'AI Simplified' with over 1,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://nishantchahar.substack.com/"
+  },
+  {
+   "date": "-",
+   "detail": "LinkedIn profile chaharnishant11.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.linkedin.com/in/chaharnishant11"
+  }
+ ],
+ "not_found": [
+  "Economic Times 'nishant chahar' topic pages show IPL cricket news; not about this creator.",
+  "No brand deals or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,13 @@
+{
+ "id":"NX-076","name":"Abraz Khan","reported_minor":false,
+ "identity_note":"Search results for the handle abraz.khan_91 describe a Mumbai content creator managed by Pranimedia, matching the brief bio (abraz@pranimedia.com). Only summaries and a handle-based profile page were seen; no press article found. Name is common, so name-only hits were discarded.",
+ "summary":"Abraz Khan (@abraz.khan_91) is a Mumbai-based Instagram content creator with roughly 18M followers, managed by Pranimedia per his bio. Directories describe him as a former TikTok creator who has appeared in music videos. No press coverage of brand deals, awards or controversies was found.",
+ "achievements":[],
+ "background":[
+ {"date":"-","detail":"Described by a profile directory as an Instagram influencer, former TikTok star, and actor/model with music video appearances (e.g. Mujhe Kyu Mara, Dil Toot Gya); details unconfirmed.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/abraz_khan_91"}],
+ "family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+ "accounts":[
+ {"date":"-","detail":"Instagram @abraz.khan_91 (about 18M followers); bio lists Pranimedia as business contact. A TikTok-era profile is listed on Qoruz.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/abraz_khan_91/instagram"}],
+ "not_found":["No press coverage, awards, brand campaigns or controversies found for this handle.","Name-only award/controversy search returned only other people named Khan; discarded.","IMDb page returned 403; not retried.","Instagram posts mention a relative's wedding; not recorded (private relative)."],
+ "searches_run":3
+}

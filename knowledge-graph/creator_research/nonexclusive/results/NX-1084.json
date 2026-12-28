@@ -1,0 +1,44 @@
+{
+ "id": "NX-1084",
+ "name": "Harpreet Suri",
+ "reported_minor": false,
+ "identity_note": "Instagram @momwearsprada (search snippet) shows name Harpreeth Suri with the roster bio; The CSR Journal interview names her as Momwearsprada.",
+ "summary": "Delhi mom influencer Harpreeth Suri (@momwearsprada, about 392K followers). Bio lists TEDx speaker, NDTV Mom Influencer, TOI Parent Voice and Mentor Mrs India, and says she co-founded @racksretail and @leagueofchampions_sv. The CSR Journal ran a Mother's Day interview with her in May 2023.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Bio lists TEDx Speaker, NDTV Mom Influencer, TOI Parent Voice and Mentor Mrs India.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/momwearsprada/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio says she is co-founder of @racksretail and @leagueofchampions_sv.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/momwearsprada/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-05-14",
+   "detail": "The CSR Journal published a Mother's Day piece in which Harpreeth Suri (Momwearsprada) shared her experiences as a mother and influencer.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://thecsrjournal.in/quirky-motherhood-momwearsprada-mother-influencer-mothers-day-interview-talk"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "No brand campaigns, controversies or family details found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

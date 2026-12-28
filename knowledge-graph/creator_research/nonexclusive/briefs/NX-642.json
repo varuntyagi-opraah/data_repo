@@ -1,0 +1,46 @@
+{
+ "id": "NX-642",
+ "name": "Play Like Incognito",
+ "team": "UNKNOWN",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "playlikeincognito",
+  "followers": 259964,
+  "bio": "📍Hyderabadi\nSoftware Engineer | Content Creator \nFor collaborations - tomailincognito@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-02-13",
+    "text": "One year of love and choosing each other every single day. Forever feels even more beautiful ❤️🧿 PC - @sachinaikq Edit - @teamartviewworks #",
+    "url": "https://www.instagram.com/p/DUuhJvcCBiR/"
+   },
+   {
+    "date": "2025-10-10",
+    "text": "Firsts are always special, but this one shines a little brighter under the moon ✨🌕🧿 #FirstKarwaChauth #NewBeginnings #KarwaChauthMagic #Love",
+    "url": "https://www.instagram.com/p/DPpEFE8E_bI/"
+   },
+   {
+    "date": "2025-02-15",
+    "text": "The entire universe has conspired to make this beautiful love story of ours turn into a together forever! Officially, Mrs. Aditya Dawar! 🧿 W",
+    "url": "https://www.instagram.com/p/DGFycjJN4fU/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-06-14",
+    "text": "Distance may have stolen your birthday hugs this year, but it can't take away how much I love you. HAPPY BIRTHDAY to the man who makes every",
+    "url": "https://www.instagram.com/p/DZk5nrwEpJl/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/playlikeincognito",
+  "instagram_followers": 220000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,67 @@
+{
+ "identity_note": "The primary account is @justgagan__ with ~1.2M followers. A secondary account @justgagan.2 exists with 1,254 followers, which promotes the primary account's content (specifically the series 'DUKANDAAR').",
+ "summary": "Gagan Porwal is an entertainment creator based in Lucknow and Noida, India. He maintains a primary Instagram account with over 1 million followers and a secondary account used for promotional content. His bio indicates he is managed by VP Media India.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has 1,209,205 followers on Instagram.",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/justgagan__/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Lucknow and Noida.",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/justgagan__/"
+  },
+  {
+   "date": "-",
+   "detail": "Managed by VP Media India.",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/justgagan__/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Released a 6-episode series titled 'DUKANDAAR'.",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/justgagan.2/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Primary Instagram handle is @justgagan__.",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/justgagan__/"
+  },
+  {
+   "date": "-",
+   "detail": "Secondary Instagram handle is @justgagan.2.",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/justgagan.2/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Full name confirmation beyond handle",
+  "Specific brand partnerships or ambassador roles"
+ ],
+ "reported_minor": false,
+ "id": "NX-1089",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

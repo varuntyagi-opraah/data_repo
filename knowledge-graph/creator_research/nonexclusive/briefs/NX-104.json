@@ -1,0 +1,29 @@
+{
+ "id": "NX-104",
+ "name": "Rajeev Rajguru",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "liveitupwithrajeev",
+  "followers": 64173,
+  "bio": "BELIEVE IN YOURSELF 🤍\nBuilding @believeentertainmentco ✨"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-11-05",
+    "text": "Gold Coin for just 1800₹ 😍 Sounds unbelievable right? But this is not a scam you can get gold and silver coins from as low as 1800₹ from @as",
+    "url": "https://www.instagram.com/p/DfXXG4ZM4cP/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/liveitupwithrajeev/",
+  "instagram_followers": 62000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

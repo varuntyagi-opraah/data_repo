@@ -1,0 +1,51 @@
+{
+ "id": "NX-868",
+ "name": "Rhythm Saxena",
+ "team": "UNKNOWN",
+ "city_on_roster": "Noida",
+ "instagram": {
+  "handle": "rhythmrsmd_official",
+  "followers": 24792,
+  "bio": "Fitness | Lifestyle | Self-growth \nI’m my own competition!\n🧬 @muscleblaze | @wrathxenergy  : RMB\n1:1 Fitness Coaching | Apply here ↓"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@rhythmicstudios",
+  "title": "Rhythm Saxena",
+  "subscribers": 4400,
+  "description": "Documenting the journey to my best physique\nFitness • Lifestyle • Self Growth\n\nNew videos every week. 🎥\n"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-08",
+    "text": "This Diwali feels extra special with a little more reason to celebrate. Happy Anniversary, Mom & Dad! ♥️🧿 #fyp #explore",
+    "url": "https://www.instagram.com/p/DffbVxfmRPo/"
+   },
+   {
+    "date": "2026-02-18",
+    "text": "Friend’s Sister Wedding Vlog | College Friends Reunion, Lucknow Trip & Work From Home Life",
+    "url": "https://www.youtube.com/watch?v=k3J9SDDMh5Y"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2026-11-06",
+    "text": "We Bought a New Car for Papa! ❤️",
+    "url": "https://www.youtube.com/watch?v=E8PzvuwQtBA"
+   },
+   {
+    "date": "2026-06-05",
+    "text": "We Bought a BMW ❤️ | A Day in the Life of a Software Engineer",
+    "url": "https://www.youtube.com/watch?v=TfUZOjHVVkI"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/rhythmrsmd_official?stkn=MTZrMnlnNzBtbWg3ag%3D%3D&utm_source=qr",
+  "instagram_followers": 24369,
+  "youtube_url": "https://youtube.com/@rhythmicstudios?si=lcld6saxziad7Shm",
+  "youtube_subscribers": 4390
+ },
+ "possible_duplicate_roster_rows": []
+}

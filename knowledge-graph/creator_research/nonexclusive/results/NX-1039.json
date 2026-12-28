@@ -1,0 +1,21 @@
+{
+ "id": "NX-1039", "name": "Hitesh", "reported_minor": false,
+ "identity_note": "Instagram @hiteshsbhayal_ (profile name 'Hitesh S') matches the roster; roster YouTube is @hiteshbhayal_. An eatmy.news interview with 'Hitesh Bhayal', a fitness-focused POV reel creator, matches the surname and niche but does not name the handle. Other 'Hitesh' results (Hitesh Oberoi, Hitesh Bhatia, Hitesh Basumatary, etc.) are namesakes.",
+ "summary": "Hitesh (Instagram @hiteshsbhayal_, about 101-102K followers) is a Bangalore creator posting on fitness, lifestyle and skin care, managed by @grathentertainment. The roster also lists YouTube @hiteshbhayal_ with about 2.7K subscribers. A February 2026 eatmy.news interview with Hitesh Bhayal describes him as a creator of emotionally resonant POV reels focused on fitness, self-discipline and personal growth. No brand deals or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio lists Bangalore and the niches fitness, lifestyle and skin care, with management by @grathentertainment.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/hiteshsbhayal_/"},
+  {"date":"2026-02-06","detail":"Interview profile describes Hitesh Bhayal as a digital creator of POV reels and understated storytelling focused on fitness, self-discipline and personal growth.","confidence":"Unverified","checked":"article read","url":"https://www.eatmy.news/2026/02/hitesh-bhayal-kindness-is-one-emotion.html"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date":"2026-02-06","detail":"eatmy.news published an interview, 'Hitesh Bhayal: Kindness Is the One Emotion I'd Want My...', on silence, vulnerability, masculinity and kindness.","confidence":"Unverified","checked":"article read","url":"https://www.eatmy.news/2026/02/hitesh-bhayal-kindness-is-one-emotion.html"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @hiteshsbhayal_, about 101-102K followers and 114 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/hiteshsbhayal_/"},
+  {"date":"-","detail":"YouTube channel @hiteshbhayal_ listed on the roster with about 2,680 subscribers.","confidence":"Likely","checked":"roster","url":"https://www.youtube.com/@hiteshbhayal_"}
+ ],
+ "not_found": ["Economic Times, NDTV and Indian Express 'Hitesh' results refer to namesakes and were excluded.","Instagram @hiteshbhayal2 (421 followers) not linked to the creator; excluded.","No brand campaigns, awards or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

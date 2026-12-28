@@ -1,0 +1,26 @@
+{
+ "id": "NX-1114",
+ "name": "Akshat",
+ "team": "OpenAI",
+ "city_on_roster": "Gorakhpur",
+ "instagram": {
+  "handle": "code.akshat.in",
+  "followers": 48321,
+  "bio": "🎓 Full Stack Dev | 21\n🧑‍💻 Interested in Coding, AI/ML & Web3\n✉️ info@akshatcodes.com\n⬇️ AI Agency"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@code.akshat",
+  "title": "Akshat Singh",
+  "subscribers": 31,
+  "description": "AIML student sharing AI/ML tools, dev roadmaps, and real projects for college students trying to build and get placed  part of Hexagons (45K+).\n\n"
+ },
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/code.akshat.in/",
+  "instagram_followers": 48376,
+  "youtube_url": "https://www.youtube.com/@code.akshat",
+  "youtube_subscribers": 28
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-482",
+ "name": "SREYANSH",
+ "team": "UNKNOWN",
+ "city_on_roster": "Kolkata / Mumbai",
+ "instagram": {
+  "handle": "sreyansh_jaiswal",
+  "followers": 45093,
+  "bio": "Master of Multitudes 🙋‍♂️\nFashion • Lifestyle • Storytelling \n📍Kolkata | Mumbai"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/sreyansh_jaiswal/?utm_source=ig_web_button_share_sheet",
+  "instagram_followers": 46400,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-787",
+   "name": "Shreyansh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

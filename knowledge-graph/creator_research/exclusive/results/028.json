@@ -1,0 +1,18 @@
+{
+ "id": "028",
+ "name": "Swapnil Chandrakar",
+ "reported_minor": false,
+ "identity_note": "Instagram swapsays_wtf bio promotes ideavo.ai; the Product Hunt makers page for ideavo.ai lists a Swapnil Chandrakar, a name and product match but not a confirmed same-person link. No age indicators suggest a minor.",
+ "summary": "AI-focused creator on Instagram (swapsays_wtf, about 153k followers, Bengaluru per roster) who promotes a free AI app builder, ideavo.ai, and posts prompt packs. A Swapnil Chandrakar is listed as one of three makers of ideavo.ai on Product Hunt, alongside the founder Siddhant Choudhary (ex-Microsoft). No press coverage, awards, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [{"date":"-","detail":"Listed as a maker of ideavo.ai on Product Hunt (tagline 'Building Something Cool !!'); ideavo.ai is also the product in his Instagram bio.","confidence":"Likely","checked":"article read","url":"https://www.producthunt.com/products/ideavo-ai/makers"}],
+ "family": [], "vehicles": [],
+ "brand_press": [{"date":"-","detail":"Promotes own/affiliated product ideavo.ai (free AI app builder) in Instagram bio; Product Hunt shows a launch around 4 June 2026.","confidence":"Likely","checked":"article read","url":"https://www.producthunt.com/products/ideavo-ai/makers"}],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram swapsays_wtf (about 153k followers), managed by Opraah per bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/swapsays_wtf/"},
+  {"date":"-","detail":"Company accounts for ideavo.ai: Instagram ideavo.ai, X ideavo_ai, LinkedIn company page (no personal links given).","confidence":"Likely","checked":"article read","url":"https://www.producthunt.com/products/ideavo-ai/makers"}
+ ],
+ "not_found": ["2 searches plus 1 page fetch (handle+product, name+AI creator) found no press, awards, brand deals, controversies or YouTube channel","The July 2026 post tagged as 'award' in the brief is a prompt-pack promotion, not an award","No personal X, Facebook or YouTube account found"],
+ "searches_run": 2
+}

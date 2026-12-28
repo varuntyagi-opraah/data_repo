@@ -1,0 +1,45 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Jaipur.",
+   "confidence": "Verified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/oyee_gudduuu/"
+  },
+  {
+   "date": "-",
+   "detail": "Creates comedy content with the stated goal of making people laugh.",
+   "confidence": "Verified",
+   "checked": "instagram; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/oyee_gudduuu/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @oyee_gudduuu with approximately 350,000 followers.",
+   "confidence": "Verified",
+   "checked": "instagram; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/oyee_gudduuu/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific brand partnerships or campaigns",
+  "Detailed professional background beyond comedy",
+  "Family details (results referred to a different Govind Singh)"
+ ],
+ "reported_minor": false,
+ "id": "NX-770",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "NX-839",
+ "name": "Apurva Bondre",
+ "team": "OpenAI",
+ "city_on_roster": "Maharashtra",
+ "instagram": {
+  "handle": "apurva.bondre",
+  "followers": 31251,
+  "bio": "21, too many hobbies⭐️\nbuilding @phoolishlyyours 🌱\n📍ngp, pune, bom\nmusic, vlogs & more⇩"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@apurvabondre",
+  "title": "Apurva Bondre",
+  "subscribers": 7420,
+  "description": "vlogs | music | dance | travel\na 21 year old girl with jethalal wali kismat and too many hobbies.\nI like to y'all my phools hehe.\n\n \n\nemail ~ apurvabondre1806@gmail.com\ninstagram ~ @apurva.bondre"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2025-07-28",
+    "text": "outfits I wore in my cousin’s wedding! #shorts #wedding #outfit #shadi",
+    "url": "https://www.youtube.com/watch?v=vO3jN0arQZ0"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-07-09",
+    "text": "we got scammed in Rishikesh!! (strangers trip)",
+    "url": "https://www.youtube.com/watch?v=7Ae7TU0HU88"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/apurva.bondre/",
+  "instagram_followers": 31512,
+  "youtube_url": "https://www.youtube.com/@ApurvaBondre",
+  "youtube_subscribers": 7410
+ },
+ "possible_duplicate_roster_rows": []
+}

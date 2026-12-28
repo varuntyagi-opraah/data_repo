@@ -1,0 +1,33 @@
+{
+ "id": "NX-025", "name": "Eisha Singh", "reported_minor": false,
+ "identity_note": "Wikipedia and profile sites list Instagram handle @eishasingh for the Hindi TV actress Eisha Singh; matches roster handle and name.",
+ "summary": "Eisha Singh is an Indian Hindi TV actress born in Bhopal in 1998, active since 2015 (Ishq Subhan Allah, Sirf Tum, Bekaaboo, Naagin 7). She was a finalist (5th/6th place, sources differ) on Bigg Boss 18 and joined Laughter Chefs season 3. She also works in music videos and web series. No press-reported brand deals were found; her Instagram shows paid posts (e.g. WildGlow, TRENDS).",
+ "achievements": [
+  {"date":"2016","detail":"Won Colors Golden Petal Award for Best Debutante Female.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Eisha_Singh"},
+  {"date":"2025","detail":"Finished as a finalist on Bigg Boss 18 (the Wikipedia article says both 5th runner-up and sixth).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Eisha_Singh"},
+  {"date":"2026","detail":"Wikipedia says she was listed in Variety India's 30 Under 30; not independently confirmed.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Eisha_Singh"}
+ ],
+ "background": [
+  {"date":"1998","detail":"Born in Bhopal, Madhya Pradesh; TV debut in 2015 on Ishq Ka Rang Safed (Colors).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Eisha_Singh"},
+  {"date":"2022-2026","detail":"Credits include Sirf Tum, Bekaaboo, film Middle Class Love, Naagin 7 (Dec 2025-Jan 2026) and Juhi Mui (2026).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Eisha_Singh"}
+ ],
+ "family": [
+  {"date":"2026-11-14","detail":"Her post about 'getting engaged' is a WildGlow foot peel ad, not a personal engagement announcement.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfulcLmRMCJ/"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-11-14","detail":"Paid-style Instagram post for WildGlow foot peel.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfulcLmRMCJ/"},
+  {"date":"2026-06-03","detail":"Instagram post for TRENDS wedding wear.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DZH9k9Ts80V/"}
+ ],
+ "controversies": [
+  {"date":"2025","detail":"Wikipedia says critics called her Bigg Boss 18 behaviour mean-spirited and she faced trolling; it also cites a headline alleging she paid for a finale spot (not detailed, no outcome) and a headline saying she quit Ishq Subhan Allah over differences with the production house.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Eisha_Singh"}
+ ],
+ "news": [
+  {"date":"2025-11","detail":"Joined Laughter Chefs season 3.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Eisha_Singh"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @eishasingh (bio lists a business email and YouTube channel link).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/eishasingh/"}
+ ],
+ "not_found": ["No press-reported brand ambassador deals found in 2 searches.","Search result about Ishita Singh is a different person, excluded.","Relationships not found."],
+ "searches_run": 2
+}

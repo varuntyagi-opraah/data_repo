@@ -1,0 +1,33 @@
+{
+ "id": "NX-460",
+ "name": "Binda Rawal",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-07-23",
+   "detail": "Headline (IMDb): Binda Rawal - IMDb",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DY3pvRm90UmFoVFB2VGtXcDJpbTNFSTAtN1ZUUEFPa3FfSi1VZDBqdUVvOHlyVFFCcE9KNlNoY3BKVjFZTVJjZzdYOFl3R3VWSnJsVUNkNE5OQW1tMU9nMjFSZUxkXy1fb19JV0dRNA?oc=5"
+  },
+  {
+   "date": "2023-09-26",
+   "detail": "Headline (Rotten Tomatoes): Binda Rawal Movies List - Rotten Tomatoes",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tOV9CR1JmaW5FVzY3N0Iwd0ZCZkFDZDVud01PMlVrVkZhRVpPQW56M2tIb29lOWxKMUVXUUZBM1BremZWUXdSc3FQZXhuNnUxaFVNOWtBT2NhTmRfektBb09R?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

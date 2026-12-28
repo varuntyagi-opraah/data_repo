@@ -1,0 +1,14 @@
+{
+ "id": "NX-710", "name": "Manhar Seth", "reported_minor": false,
+ "identity_note": "Only Instagram handle manharseth and analytics listings were found; no news articles clearly about this creator. Searches by name returned unrelated people (Suhel Seth, Vikram Seth), which were excluded.",
+ "summary": "Manhar Seth is an Instagram creator with about 2.7 to 2.9 million followers, listed by analytics sites as Mumbai-based. His bio business contact uses a Pocket Aces 'clout' email domain, which suggests management by that company's creator arm, though this is not confirmed. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [], "background": [
+  {"date":"2026-07","detail":"Qoruz lists the account as Mumbai-based with about 2.9M followers; content tagged mostly health/fitness. A second aggregator (Socialveins) lists Argentina, so location data conflicts.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/manharseth/instagram"}],
+ "family": [
+  {"date":"2026-07-21","detail":"Own post celebrating the wedding of a friend, tagged @tapangarg (friend, not family).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DbDgQiYk3hT/"}],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Bio business email is on a pocketaces.in 'clout' domain, suggesting a Pocket Aces creator-management link; not confirmed by any article.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/manharseth/instagram"}],
+ "not_found": ["No press articles, interviews, awards or brand-deal coverage found for this handle","No controversies found","No YouTube or other official accounts found","Pocket Aces affiliation unconfirmed","3 searches used; name searches returned namesakes only"],
+ "searches_run": 3
+}

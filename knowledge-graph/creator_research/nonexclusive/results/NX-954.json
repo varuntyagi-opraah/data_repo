@@ -1,0 +1,52 @@
+{
+ "id": "NX-954",
+ "name": "Jabir Muhammed",
+ "reported_minor": false,
+ "identity_note": "Instagram @jabir_mhmd_ (display name Jabir Muhammed) matches the roster handle and bio. Jabir Ould Mohamed (13-year-old US founder), athlete M.P. Jabir and @jabir_.mhmd are namesakes and were excluded.",
+ "summary": "Jabir Muhammed (@jabir_mhmd_, about 200K Instagram followers) is a Malayalam comedy creator based in Bangalore/Kochi with a YouTube channel of about 497K subscribers per roster. His bio presents the account as 'JABIR & SHAIMA' and tags Mazhavil Manorama TV, listing Made For Each Other S2, Mimicry Mahamela and Thagarpan Comedy. No press coverage, brand deals or controversies appeared in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His bio tags @mazhavilmanoramatv and lists Made For Each Other S2, Mimicry Mahamela and Thagarpan Comedy.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/jabir_mhmd_/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His bio presents the account for collaborations as the duo 'JABIR & SHAIMA'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/jabir_mhmd_/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @jabir_mhmd_, about 200K followers and 904 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/jabir_mhmd_/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @jabish listed on the roster (about 497K subscribers).",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@jabish"
+  }
+ ],
+ "not_found": [
+  "Jabir Ould Mohamed (jabirom.com), athlete M.P. Jabir and @jabir_.mhmd are namesakes; excluded.",
+  "No press coverage of his TV appearances found in the digest; relationship to Shaima not stated beyond the duo name."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

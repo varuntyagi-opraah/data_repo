@@ -1,0 +1,26 @@
+{
+ "id": "NX-642",
+ "name": "Play Like Incognito",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-10-04",
+   "detail": "Headline (SMEStreet): Revenant Esports Welcomes Pioneering Female Content Creator, Play Like Incognito - SMEStreet",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTG5DS3ZVZkgwblZ5LUlid0U4bnhoM1J2dS1MZ3RJeGh1STRxR0kxYmpacXhfU0lnWDJtVGpkOUJNREhfYWV3c1RSaFNqX0tlb0R2eC1ZSVhtUkFSQUpEUjAwLW5tUE5oWV9TS215dEVfUEpvZGVyV0ZOcEZqTm5RRm1ZcUtydXhZOURFakNEOFhmSmM3RzBmY2ktQTRFRmg5ZW1iOUJqQ1BXUkxhLS10QmdVa1Q1VjdBN1RZ0gG7AUFVX3lxTE1MbkNLdlVmSDBuVnktSWJ3RThueGgzUnZ1LUxndEl4aHVJNHFHSTFialpxeF9TSWdYMm1UamQ5Qk1ESF9hZXdzVFJoU2pfS2VvRHZ4LVlJWG1SQVJBSkRSMDAtbm1QTmhZX1NLbXl0RV9QSm9kZXJXRk5wRmpOblFGbVlxS3J1eFk5REVqQ0Q4WGZKYzdHMGZjaS1BNEVGaDllbWI5QmpDUFdSTGEtLXRCZ1VrVDVWN0E3VFk?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

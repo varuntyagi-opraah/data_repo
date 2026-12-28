@@ -1,0 +1,29 @@
+{
+ "id": "NX-925",
+ "name": "Collab Yourmitull",
+ "team": "UNKNOWN",
+ "city_on_roster": "Ahmedabad",
+ "instagram": {
+  "handle": "yourmitull",
+  "followers": 33665,
+  "bio": "Fashion. skincare. Ai. lifestyle.\nHelping you look & feel better !!😎\n📩 collab.yourmitull@gmail.com or DM"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-08-01",
+    "text": "Spidey 🕸️♥️ chale fir ? #spiderman #hair",
+    "url": "https://www.instagram.com/p/Dbfls4jIjqE/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://Instagram.com/yourmitull",
+  "instagram_followers": 33900,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

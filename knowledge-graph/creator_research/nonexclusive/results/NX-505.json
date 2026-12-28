@@ -1,0 +1,29 @@
+{
+ "id": "NX-505",
+ "name": "NYSA",
+ "reported_minor": false,
+ "identity_note": "Instagram account @nysa.goel, named Nysa Goel, matches the roster handle and bio. The Collabstr profile names the same handle. A Collabstr page describes her as a 'young influencer' and her age is not stated, so personal details are kept to a minimum.",
+ "summary": "Nysa Goel (@nysa.goel) is an Instagram creator with about 45K followers whose bio links India and Chicago and offers a brand portfolio. Her Collabstr profile says she reviews products and creates paid and social ads, and claims work with over 30 brands. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Collabstr profile says she reviews products and creates paid and social ads for businesses and brands across India.", "confidence": "Unverified", "checked": "biography site", "url": "https://collabstr.com/nysagoel"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date": "-", "detail": "Her Collabstr profile claims she has worked with over 30 brands, including multinationals; no brands are named in the digest.", "confidence": "Unverified", "checked": "biography site", "url": "https://collabstr.com/nysagoel"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @nysa.goel with about 45K followers and 114 posts; the bio offers a portfolio for brands.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nysa.goel/"},
+  {"date": "-", "detail": "Collabstr influencer-marketplace profile for @nysa.goel.", "confidence": "Unverified", "checked": "biography site", "url": "https://collabstr.com/nysagoel"}
+ ],
+ "not_found": [
+  "Age is not stated; a marketplace page calls her a 'young influencer', so personal details were not recorded.",
+  "No press, awards, named brand campaigns or controversies were found.",
+  "The work email in her bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,72 @@
+{
+ "identity_note": "The digest contains multiple distinct individuals named Shivam Trivedi. The target creator is the Indian YouTuber/Instagram user @shivam3vedi from Delhi. The PhD student at Ulm University and the Purdue University student are namesakes and have been excluded.",
+ "summary": "Shivam Trivedi is an Indian content creator based in New Delhi, known for his YouTube channel featuring roasts, rants, and reactions to the Bollywood film and TV industry. He has over 1.2 million YouTube subscribers and 52,000 Instagram followers. He completed his B.Tech at Amity University after studying at St. Angel’s Senior Secondary School.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His YouTube channel has gained more than 265 million views for his roasts of the Bollywood film and TV industry.",
+   "confidence": "Unverified",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://www.famousbirthdays.com/people/shivam-trivedi.html"
+  },
+  {
+   "date": "-",
+   "detail": "He has over 1.2 million subscribers on his YouTube channel.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/shivam3vedi/"
+  }
+ ],
+ "background": [
+  {
+   "date": "1997-01-13",
+   "detail": "Shivam Trivedi was born in New Delhi.",
+   "confidence": "Likely",
+   "checked": "aggregator site; machine-extracted (local Qwen), guarded",
+   "url": "https://nettv4u.com/celebrity/hindi/video-creator/shivam-trivedi"
+  },
+  {
+   "date": "-",
+   "detail": "He completed his education at St. Angel’s Senior Secondary School, New Delhi.",
+   "confidence": "Likely",
+   "checked": "aggregator site; machine-extracted (local Qwen), guarded",
+   "url": "https://nettv4u.com/celebrity/hindi/video-creator/shivam-trivedi"
+  },
+  {
+   "date": "-",
+   "detail": "He completed his B.Tech at Amity University.",
+   "confidence": "Likely",
+   "checked": "aggregator site; machine-extracted (local Qwen), guarded",
+   "url": "https://nettv4u.com/celebrity/hindi/video-creator/shivam-trivedi"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "His Instagram handle is @shivam3vedi with 52K followers.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/shivam3vedi/"
+  },
+  {
+   "date": "-",
+   "detail": "His YouTube channel is https://www.youtube.com/@shivam3vedi with 1.2M subscribers.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/shivam3vedi/"
+  }
+ ],
+ "not_found": [
+  "Dr. Shivam Trivedi (PhD at Ulm University) is a namesake and not the target creator.",
+  "Shivam Trivedi (Purdue University student) is a namesake and not the target creator."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-314",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "NX-S-293",
+ "name": "Jesus Mehta",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @jesusmehta (3.1M subscribers, Gujarat). Press pieces use the same handle (@jesusmehta) and describe a Gujarat beatboxer/rapper, matching the channel's beatbox covers. Roster has no Instagram; no duplicate rows. Appears to be an adult (worked a job, college, acting), age not stated.",
+ "summary": "Jesus Mehta is a Gujarat-based beatboxer, rapper and content creator, with about 3.1M YouTube subscribers. He began beatboxing in 2015 and became known for rap remixes, game-themed raps (BGMI, PUBG, Free Fire, Minecraft) and a '50 Songs 50 Weeks 50 Languages' series. Interviews report a video with A. R. Rahman and a Honey Singh repost of his 'Kalaastar' rap. Reported brand work includes Bold Care and a Spoyl billboard collaboration. No controversies found.",
+ "achievements": [
+  {"date":"2024","detail":"Said his 'Kalaastar' rap video went viral and was reposted by Honey Singh.","confidence":"Likely","checked":"article read","url":"https://socialnationnow.com/world-music-day-rap-sensation-jesus-mehta/amp"},
+  {"date":"2024","detail":"Said he made a video with A. R. Rahman playing piano while he beatboxed, and met beatboxer Tom Thum.","confidence":"Likely","checked":"article read","url":"https://socialnationnow.com/world-music-day-rap-sensation-jesus-mehta/amp"},
+  {"date":"2024-07-08","detail":"His PUBG tribute reel made after the game's India ban reached 1.2M views.","confidence":"Likely","checked":"article read","url":"https://buzzincontent.com/spotlight/creator-jesus-mehta-reveals-what-makes-content-more-relatable-and-scalable-5549396"}
+ ],
+ "background": [
+  {"date":"2015","detail":"Began beatboxing in 2015 in Gujarat, formed a beatboxing group and performed live; later left a 9-to-5 job for content creation.","confidence":"Likely","checked":"article read","url":"https://buzzincontent.com/spotlight/creator-jesus-mehta-reveals-what-makes-content-more-relatable-and-scalable-5549396"},
+  {"date":"2020","detail":"Says he has been in music since 2012-13 and has done rap remixes since 2020; runs a '50 Songs 50 Weeks 50 Languages' series starting with a Kutchi song.","confidence":"Likely","checked":"article read","url":"https://socialnationnow.com/world-music-day-rap-sensation-jesus-mehta/amp"},
+  {"date":"-","detail":"Search summary reports he is from Surat, has an engineering degree and appeared in the Gujarati comedy film Undhinapur; not confirmed on opened pages.","confidence":"Unverified","checked":"search summary","url":"https://www.tring.co.in/jesus-mehta"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2024-07-08","detail":"Discussed a reel promoting Bold Care; says his team handles brand scouting, negotiation and deliverables.","confidence":"Likely","checked":"article read","url":"https://buzzincontent.com/spotlight/creator-jesus-mehta-reveals-what-makes-content-more-relatable-and-scalable-5549396"},
+  {"date":"2024","detail":"Appeared on a billboard through a collaboration with Spoyl.","confidence":"Likely","checked":"article read","url":"https://socialnationnow.com/world-music-day-rap-sensation-jesus-mehta/amp"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @jesusmehta (about 1.1M in 2024 articles): candidate, not confirmed by the roster; two articles give the same handle as the YouTube channel and describe the same creator.","confidence":"Likely","checked":"article read","url":"https://socialnationnow.com/world-music-day-rap-sensation-jesus-mehta/amp"},
+  {"date":"-","detail":"YouTube @jesusmehta, about 3.1M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@jesusmehta"}
+ ],
+ "not_found": ["No controversies, legal matters or awards found in 1 search.","Hometown and education only from a low-reliability directory summary.","Second search not used; first search and two fetches covered the main sources."],
+ "searches_run": 1
+}

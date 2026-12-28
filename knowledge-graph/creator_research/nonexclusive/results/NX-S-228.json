@@ -1,0 +1,17 @@
+{
+ "id": "NX-S-228", "name": "Aarohi", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @Blingaarohi ('Bling aarohi'). The channel description (as captured in the brief) lists Instagram @blingaarohi and Facebook @Aarohisaini. No press or web pages found that clearly refer to this creator; search results were namesakes.",
+ "summary": "Aarohi runs the YouTube channel 'Bling aarohi' (about 114K subscribers on the roster, 175K in the brief's channel data), posting comedic and emotional relatable Shorts about women's lives, weddings, school and married life. The roster places her in Lucknow. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Channel posts comedy and relatable Shorts on women, marriage, weddings and school life (per own video titles).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=46VeiQ9zw9I"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Bling aarohi' (@blingaarohi), the roster channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@blingaarohi"},
+  {"date":"-","detail":"Instagram @blingaarohi, linked from the YouTube channel description per the brief; candidate, not confirmed by the roster.","confidence":"Likely","checked":"own post","url":"https://www.instagram.com/blingaarohi"},
+  {"date":"-","detail":"Facebook @Aarohisaini, linked from the YouTube channel description per the brief; candidate, not confirmed by the roster.","confidence":"Likely","checked":"own post","url":"https://www.facebook.com/share/1CNpAJgKq6/"}
+ ],
+ "not_found": ["Searches for 'Bling Aarohi' and 'blingaarohi'/'Aarohi Saini' Lucknow returned only namesakes (Arohi Khurana, Aarohi Sharma, Aarohi Singh, BLINGBABI); none attributed.", "YouTube about page fetch returned only the title, so links could not be re-confirmed directly.", "No press brand deals, awards, interviews or controversies found. Married-life skits are scripted content and not treated as personal facts."],
+ "searches_run": 2
+}

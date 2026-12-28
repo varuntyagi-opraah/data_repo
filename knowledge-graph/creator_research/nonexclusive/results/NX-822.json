@@ -1,0 +1,52 @@
+{
+ "id": "NX-822",
+ "name": "Chirag Nangru (P1NGu)",
+ "reported_minor": false,
+ "identity_note": "Instagram @pinguchirag shows display name 'Chirag Nangru (P1NGu)' with the roster bio; other 'Chirag' results (e.g. Chirag Paswan) are namesakes.",
+ "summary": "Chirag Nangru, known as P1NGu (@pinguchirag), is a Hyderabad-based gaming and fitness creator with about 83K Instagram followers. His bio says he won Playground Season 3 and has played FPS games since 2009, and he documents a 75 Hard challenge. The roster lists a YouTube channel @p1ngugaming with about 42K subscribers.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio states he is the winner of Playground Season 3.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/pinguchirag/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His bio describes him as a professional 'FIT' gamer playing FPS games since 2009, doing the 75 Hard challenge, based in Hyderabad.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/pinguchirag/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @pinguchirag (Chirag Nangru (P1NGu)), about 83K followers, 506 posts.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/pinguchirag/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @p1ngugaming listed on the roster with about 42K subscribers.",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@p1ngugaming"
+  }
+ ],
+ "not_found": [
+  "No news articles or brand campaigns found in the digest.",
+  "Times of India 'Chirag' topic pages and Chirag Paswan pages are namesakes."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

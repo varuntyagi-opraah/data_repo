@@ -1,0 +1,37 @@
+{
+ "id": "NX-1026",
+ "name": "Parash Gupta",
+ "reported_minor": false,
+ "identity_note": "Instagram handle @fashionnwalaa matches the roster; profile name Parash Gupta.",
+ "summary": "Parash Gupta (@fashionnwalaa) is a Lucknow-listed fashion, skincare, hair care and lifestyle creator with about 118-120K Instagram followers. The account is managed by @grathentertainment. The roster lists a YouTube channel @fashionnwala with about 170K subscribers.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes content as fashion, skin care, hair care and lifestyle, managed by @grathentertainment.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/fashionnwalaa/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Roster lists YouTube channel @fashionnwala (about 170K subscribers).",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@fashionnwala"
+  }
+ ],
+ "not_found": [
+  "No press coverage, awards, brand campaigns or controversies found in the digest.",
+  "YouTube channel only known from the roster; not confirmed by a search result."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,22 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "No information found for the roster creator @gurleensworld (Lifestyle/Beauty niche).",
+  "Search results for 'Gurleenzworld' refer to a different account (@gurleenzworld) with a different niche (Art) and significantly lower follower count (~200 vs 267k).",
+  "No YouTube channel information found.",
+  "No city confirmation found in search results (roster says Chandigarh, but search results do not specify location)."
+ ],
+ "reported_minor": false,
+ "id": "NX-885",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

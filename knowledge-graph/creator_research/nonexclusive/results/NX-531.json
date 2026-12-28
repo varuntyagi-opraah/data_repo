@@ -1,0 +1,13 @@
+{
+ "id": "NX-531", "name": "Vaishnavi Nagar", "reported_minor": false,
+ "identity_note": "Instagram profile @navinavi_vaishnavi (Vaishnavi Nagar | Education & Career Mentor) matches the roster handle.",
+ "summary": "Vaishnavi Nagar is an education and career mentor on Instagram (@navinavi_vaishnavi, ~79K followers). Her content covers career guidance, government exams, job alerts, upskilling, scholarships and AI tools. Her bio says the account is managed by @markenza.in, and the roster lists a YouTube channel with about 7K subscribers.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes career guidance, government exams, job alerts, upskilling, scholarships and AI tools content under the line 'Helping You Get Hired'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/navinavi_vaishnavi/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [], "accounts": [],
+ "not_found": ["The roster bio's management line (@markenza.in) is not visible in the truncated search snippets.", "No news, interviews or controversies in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

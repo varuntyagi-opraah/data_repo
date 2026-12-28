@@ -1,0 +1,10 @@
+{"id":"NX-S-455","name":"100 CRORE GUY","reported_minor":false,
+"identity_note":"The roster gives only the name '100 CRORE GUY' (Delhi, no handle). A YouTube channel titled '100 CRORE GUY | Naman Arora' matches the name exactly; the link to the roster row rests on the name alone.",
+"summary":"'100 CRORE GUY' appears to be the YouTube channel of Naman Arora, a forex trader and market educator who says he has been trading since 2017. The channel runs live XAUUSD (gold) trading sessions. No Instagram account was confirmed.",
+"achievements":[],
+"background":[{"date":"2017","detail":"The channel describes him as a trader and market educator since 2017 and calls itself 'the Forex College'.","confidence":"Likely","checked":"search summary","url":"https://www.youtube.com/@100CroreGuy"}],
+"family":[],"vehicles":[],"brand_press":[],"controversies":[],
+"news":[{"date":"2026-11-19","detail":"Ran a live XAUUSD New York session stream and said the team is building an AI trading companion for forex traders.","confidence":"Likely","checked":"search summary","url":"https://www.youtube.com/watch?v=IDz1XHu_Q6o"}],
+"accounts":[{"date":"-","detail":"YouTube channel '100 CRORE GUY | Naman Arora' (@100CroreGuy); matched to the roster name only.","confidence":"Likely","checked":"search summary","url":"https://www.youtube.com/@100CroreGuy"}],
+"not_found":["No Instagram handle found or confirmed.","No subscriber count, news coverage or brand press in the digest."],
+"searches_run": 0, "method": "digest (script-collected search results and page extracts)"}

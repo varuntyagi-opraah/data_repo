@@ -1,0 +1,17 @@
+{
+ "id": "NX-149", "name": "Mona Dhoke", "reported_minor": false,
+ "identity_note": "Instagram @mona_dhoke_ and an Instagram topic page naming the same handle match the roster.",
+ "summary": "Mona Dhoke (@mona_dhoke_) has about 36K Instagram followers; her bio lists Nagpur and Mumbai and describes her as a banker. An Instagram topic page describes her as a fashion creator. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her as a banker based between Nagpur and Mumbai.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mona_dhoke_/"},
+  {"date": "2025-12-14", "detail": "An Instagram topic page describes mona_dhoke_ as a fashion creator and summarises a carousel posted on 14 December 2025.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/popular/mona-dhoke/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @mona_dhoke_ with about 36K followers and 134 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mona_dhoke_/"}
+ ],
+ "not_found": ["No press, awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

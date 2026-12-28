@@ -1,0 +1,30 @@
+{
+ "id": "048", "name": "Abhinav Bisht", "reported_minor": false,
+ "identity_note": "Articles name Abhinav Bisht, Delhi creator, and several tie him to Instagram @issac1rl; ThePrint gives age 19, matching the bio '19'. Adult, so minor rule not applied.",
+ "summary": "Abhinav Bisht (@issac1rl, Issac IRL on YouTube) is a 19-year-old Delhi creator who went viral in July 2026 with TikTok-style reels filmed at the CJP/NEET protest at Jantar Mantar. Press reports say he grew from about 5,000 to over 635,000 Instagram followers within days. His Instagram account was suspended by Meta on 26 July 2026 without stated reason; he opened a new account the next day. He has begun taking brand deals, with a Beco collaboration reported. A right-leaning outlet criticised him for gaining fame off the protest; no misconduct finding was reported.",
+ "achievements": [
+  {"date":"2026-07","detail":"Reel filmed at the Jantar Mantar protest reached about 8.5 million Instagram views and aired on national TV, per ThePrint.","confidence":"Likely","checked":"article read","url":"https://theprint.in/opinion/viral-spiral/abhinav-bisht-cjp-protest-brand-tiktok-nostalgia/3009482/"},
+  {"date":"2026-07","detail":"Reported growth from about 5,000 to over 635,000 Instagram followers during the protest (follower figures vary by outlet).","confidence":"Likely","checked":"article read","url":"https://newsable.asianetnews.com/india/viral-cjp-protest-influencer-loses-635k-instagram-account-without-warning-bounces-back-in-hours-articleshow-z7aigig"},
+  {"date":"2026-08","detail":"Made reel collaborations with other media figures, including journalist Chitra Tripathi, after regaining access to his account.","confidence":"Unverified","checked":"search summary","url":"https://www.latestly.com/social-viral/abhinav-bisht-and-chitra-tripathis-teri-galiyon-mein-mohabbat-hogi-instagram-reel-goes-viral-video-7541974.html"}
+ ],
+ "background": [
+  {"date":"2026","detail":"Delhi-based content creator, aged 19 per ThePrint; said to have attended the protest mainly for entertainment and not expected the response.","confidence":"Unverified","checked":"search summary","url":"https://minutemirror.com.pk/social-media-influencer-abhinav-bisht-viral-style-gains-attention-604068/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-08","detail":"ThePrint says he has begun taking brand deals; latest video is a collaboration with Beco, a sustainable-goods brand.","confidence":"Likely","checked":"article read","url":"https://theprint.in/opinion/viral-spiral/abhinav-bisht-cjp-protest-brand-tiktok-nostalgia/3009482/"}
+ ],
+ "controversies": [
+  {"date":"2026-07-26","detail":"Meta suspended his Instagram account without notice; he said he had no explanation and Meta gave none. Notice allowed appeal within 180 days. He launched a new account on 27 July (about 130k followers within hours). Outlets differ on whether the original was restored (ThePrint and Newslaundry say restored; the Asianet article does not report it).","confidence":"Likely","checked":"article read","url":"https://newsable.asianetnews.com/india/viral-cjp-protest-influencer-loses-635k-instagram-account-without-warning-bounces-back-in-hours-articleshow-z7aigig"},
+  {"date":"2026-07-29","detail":"Organiser (WEBDESK) published a critical piece alleging he and other influencers used the protest for personal fame, quoting an X post by Sunaina Holey that claimed he earned money from reels mocking RAF. The article itself says this does not prove he monetised a specific video; no response from him was included.","confidence":"Likely","checked":"article read","url":"https://organiser.org/2026/07/29/372454/bharat/neet-students-used-as-pawns-how-abhinav-bisht-influencers-monetised-cjp-protest-for-followers-paydays/amp/"}
+ ],
+ "news": [
+  {"date":"2026-07-28","detail":"Newslaundry covered police action against 'offensive' protest posts and disappearing reels (context for the suspension; not confirmed as related).","confidence":"Unverified","checked":"headline only","url":"https://newslaundry.com/2026/07/28/as-cops-target-offensive-posts-jantar-mantar-reportage-and-reels-are-disappearing"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Issac IRL (@issacirl); he livestreamed there when he learned of the suspension.","confidence":"Likely","checked":"article read","url":"https://www.youtube.com/@issacirl"}
+ ],
+ "not_found": ["No awards found.","No family, vehicle or education details found.","Follower counts conflict across outlets (635k to 9.5 million); not relied on.","Searches covered handle, name, brand, controversy."],
+ "searches_run": 3
+}

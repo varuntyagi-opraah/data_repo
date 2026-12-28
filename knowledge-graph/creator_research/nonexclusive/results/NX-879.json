@@ -1,0 +1,13 @@
+{
+ "id": "NX-879", "name": "CARನಾಡು", "reported_minor": false,
+ "identity_note": "Instagram profile @carnadu (display name CARನಾಡು) matches the roster handle and the carnadu001 business contact name.",
+ "summary": "CARನಾಡು (@carnadu) is a Bangalore-listed automotive creator with about 80K Instagram followers. The bio describes POV and review content and points to the latest YouTube video; the roster lists a YouTube channel @carnadu with about 6K subscribers. The digest held no press coverage.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "The Instagram bio describes the account as automotive content, POV and reviews.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/carnadu/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [], "accounts": [],
+ "not_found": ["The creator's personal name, news, brand press and controversies did not appear in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

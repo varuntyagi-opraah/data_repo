@@ -1,0 +1,27 @@
+{
+ "id": "NX-775", "name": "RJ Praveen", "reported_minor": false,
+ "identity_note": "Roster city Kolkata and bio 'RJ | Content Creator | Podcaster' match the Kolkata Red FM radio jockey RJ Praveen (Praveen Sethia) described on Wikipedia and trade sites; Instagram handle itself was only confirmed by an aggregator.",
+ "summary": "RJ Praveen is a Kolkata radio jockey who has worked at Red FM since 2006 and hosts its Morning No.1 Show. His show Ek Kahani Aisi Bhi won Best Narrated Show at the New York Radio Festival in 2015 and 2016, per Wikipedia. He has fronted public-interest campaigns in Kolkata (voting, road safety, air pollution, hair donation). No controversies were found.",
+ "achievements": [
+  {"date":"2015","detail":"Ek Kahani Aisi Bhi (Red FM) reported to have won Best Narrated Show at the New York Radio Festival in 2015 and 2016.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/RJ_Praveen"}
+ ],
+ "background": [
+  {"date":"1985","detail":"Reported birth year 1985 in Kolkata (one source category tags say 1986); many Wikipedia details carry citation-needed tags.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/RJ_Praveen"},
+  {"date":"2006","detail":"Joined Red FM as RJ after earlier jobs in customer care at Shopper's Stop and as a voice quality analyst at Accenture; hosts Morning No.1 Show and Red Murga.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/RJ_Praveen"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Wikipedia says he has done commercials with Shah Rukh Khan and Sourav Ganguly; not independently confirmed.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/RJ_Praveen"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"-","detail":"Led the Zebra Crossing Solution pedestrian safety initiative in Kolkata.","confidence":"Unverified","checked":"search summary","url":"https://www.mediainfoline.com/radio/rj-praveen-showed-way-cross-road-rush-hour-traffic-signals-kolkata"},
+  {"date":"-","detail":"Named Kolkata youth ambassador by the Election Commission for a voter-turnout campaign (Dabaa ke Bajaa).","confidence":"Unverified","checked":"search summary","url":"https://www.media4growth.com/showcase/campaigns/red-fm-ec-urgekolkatans-to-vote-381-41029"},
+  {"date":"2019","detail":"Supported hair donation for cancer patients via Red FM.","confidence":"Unverified","checked":"headline only","url":"https://www.medianews4u.com/red-fms-rj-praveen-supports-hair-donation-for-cancer-patients-and-survivors/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @rjpraveen, about 2.6-2.7M followers per brief and aggregator.","confidence":"Likely","checked":"search summary","url":"https://qoruz.com/rjpraveen/instagram"}
+ ],
+ "not_found": ["No controversies, other official accounts or businesses found in 3 searches/fetches. Magzter Mint article refused (403), not retried."],
+ "searches_run": 2
+}

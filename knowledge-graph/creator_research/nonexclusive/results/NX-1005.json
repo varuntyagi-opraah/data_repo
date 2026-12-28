@@ -1,0 +1,29 @@
+{
+ "id": "NX-1005",
+ "name": "Ansil Khan",
+ "reported_minor": false,
+ "identity_note": "Only the Instagram profile @hiltopmeadia appears in the digest; the name Ansil Khan does not appear in any result, so identity rests on the roster.",
+ "summary": "Kerala self-improvement page @hiltopmeadia (about 200K followers) covering fashion, glow-up and hairstyle content. Bio links a personal account @anssssillll.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio links personal account @anssssillll.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/hiltopmeadia/"
+  }
+ ],
+ "not_found": [
+  "The name Ansil Khan was not found in any source in the digest.",
+  "No news, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

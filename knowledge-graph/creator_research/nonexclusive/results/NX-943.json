@@ -1,0 +1,37 @@
+{
+ "id": "NX-943",
+ "name": "Nani & Sachu",
+ "reported_minor": false,
+ "identity_note": "Instagram @naniandsachu (NaniSachu) matches the roster handle and bio.",
+ "summary": "Nani & Sachu is a couple account (@naniandsachu) about love, laughter and adventures, with about 478K Instagram followers and about 525 posts, based between Bangalore and Kerala. The bio links the individual profiles @nanis.memoir and @lijohnjohnj. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio: 'Love. Laughter. Adventures', located Bangalore and Kerala.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/naniandsachu/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @naniandsachu, about 478K followers; bio lists individual profiles @nanis.memoir and @lijohnjohnj.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/naniandsachu/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, brand campaigns, awards or controversies found in the digest.",
+  "Individual profiles named in bio but no URLs in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

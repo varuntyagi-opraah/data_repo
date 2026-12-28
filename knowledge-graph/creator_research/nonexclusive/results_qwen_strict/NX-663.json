@@ -1,0 +1,45 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Rudra B is based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/ig_spowergaming/"
+  },
+  {
+   "date": "-",
+   "detail": "Rudra B identifies as an athlete in his Instagram bio.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/ig_spowergaming/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Rudra B's Instagram handle is @ig_spowergaming with 290,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/ig_spowergaming/"
+  }
+ ],
+ "not_found": [
+  "Team affiliation",
+  "YouTube channel details",
+  "Specific gaming category or niche beyond 'athlete'",
+  "Full name beyond 'Rudra B'"
+ ],
+ "reported_minor": false,
+ "id": "NX-663",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "NX-1149",
+ "name": "Ankit Kumar",
+ "team": "Samsung",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "brr.4u",
+  "followers": 861252,
+  "bio": "कॉमेडी सेवाओ के लिये follow दबाये 😊 🇮🇳\nMeerut 📍\nDM for paid promotion"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@brr4u",
+  "title": "BRR4u",
+  "subscribers": 274000,
+  "description": "BRR4u channel is a funny Video Based Channel.\nFor any business inquires please contact to our email id---  ankitthakur.brr@gmail.com\nor you can contact to our mobile number- +917206860813"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2024-10-24",
+    "text": "Shadi mat krna 😜😂 #comedy #funny #comedyshorts #shortsfeed #shortvideos #shorts",
+    "url": "https://www.youtube.com/watch?v=YR35qDMz-s4"
+   },
+   {
+    "date": "2024-09-25",
+    "text": "Shadi kr lete h 😜😂 #shorts #shortsfeed #comedy #youtubeshorts #funny #comedyshorts",
+    "url": "https://www.youtube.com/watch?v=3dRIwjOpimA"
+   },
+   {
+    "date": "2024-08-23",
+    "text": "Najim krwa le shadi 😂 #shortsfeed #comedy #comedyvideos #youtubeshorts #shorts",
+    "url": "https://www.youtube.com/watch?v=WnCqE0GCkg0"
+   },
+   {
+    "date": "2024-07-30",
+    "text": "Shadi ke bad ladko ki halat 😂 #shortsfeed #comedy #funny #youtubeshorts",
+    "url": "https://www.youtube.com/watch?v=bC_DV8zBwqU"
+   },
+   {
+    "date": "2024-07-02",
+    "text": "Shadi krugi to sarkari nokri wale se 😂 #shortsfeed #comedy #shorts #youtubeshorts #ajakitchen",
+    "url": "https://www.youtube.com/watch?v=O40wwmzipWI"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2024-11-19",
+    "text": "Accident होने से बच गया 😜😂 #comedy #comedyshorts #funny #shortsfeed #shorts",
+    "url": "https://www.youtube.com/watch?v=zvpHHu9fiaU"
+   },
+   {
+    "date": "2024-08-25",
+    "text": "Setting ka accident 😂 #shortsfeed #comedy #comedyvideos #youtubeshorts",
+    "url": "https://www.youtube.com/watch?v=XUvWRKdezPw"
+   },
+   {
+    "date": "2024-07-26",
+    "text": "Accident ho gya 😭 #shorts #shortsfeed #comedy #funny #ytshorts #youtubeshorts",
+    "url": "https://www.youtube.com/watch?v=D1XBH0YrqXM"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/brr.4u?igsi=MXd6enc2MnNjOHRwcw%3D%3D&utm_source=qr",
+  "instagram_followers": 859647,
+  "youtube_url": "https://youtube.com/@brr4u?si=di_f4uQQfCv9tEr2",
+  "youtube_subscribers": 274000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-008",
+   "name": "Ankit Kumar",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

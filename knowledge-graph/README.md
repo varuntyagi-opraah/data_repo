@@ -73,3 +73,20 @@ Join brands to evidence on the exact brand label. The count measures distinct cr
 Creator profiles include entries with a public Instagram handle or a source-linked disclosed post. Several people can share a display name or handle. Use the platform profile and linked post to check an identity before combining records. Sector labels follow the source taxonomy, with XYXX (xyxxcrew) classified as Lifestyle per the team's December 28 correction.
 
 For a refresh, project the same columns from the current creator and brand masters, preserve the original post dates, update the counts above, and check that every evidence row resolves to a brand.
+
+
+## Source files
+
+The folder names below mirror the local `knowledge_graphs/` directory. The top-level CSVs above are curated extracts. Open the original folders below for full dossiers, source records, and evidence.
+
+| Collection | Browse |
+| --- | --- |
+| Non-exclusive | [Source profiles](nonexclusive_knowledge_graph/source/) · [Final dossiers](nonexclusive_knowledge_graph/creators_final/) · [Graph](nonexclusive_knowledge_graph/knowledge_graph/) |
+| Exclusive | [Sources and enrichment stages](exclusive_knowledge_graph/) · [Final dossiers](exclusive_knowledge_graph/creators_final/) · [Graph](exclusive_knowledge_graph/knowledge_graph/) |
+| Super-exclusive | [Source profiles](superexclusive_knowledge_graph/source/) · [Dossiers](superexclusive_knowledge_graph/creators/) · [Graph](superexclusive_knowledge_graph/knowledge_graph/) |
+| Cross-tier knowledge base | [Creator and brand masters, indexes and reference documentation](opraah_knowledge_base/) |
+| Supporting research | [Creator research](creator_research/) · [Older file versions](archive-history/) · [Archive member index](archive-members.csv) |
+
+For creator NX-001, compare the [Mister Tikku source profile](nonexclusive_knowledge_graph/source/nonexclusive-nx-001-mistertikku.md) with the [Gurpreet Singh Tikku final dossier](nonexclusive_knowledge_graph/creators_final/creator-nx-001-gurpreet-singh-tikku.md).
+
+Archived members appear in the index with their original names, repository paths and SHA-256 checksums. Identical archived files share a repository path. One scraped video description has a credential-like string redacted in the published copy. Runtime environments, caches, execution logs, and lock files are excluded.

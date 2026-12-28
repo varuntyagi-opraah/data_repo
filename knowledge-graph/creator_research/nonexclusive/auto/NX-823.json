@@ -1,0 +1,34 @@
+{
+ "id": "NX-823",
+ "name": "Hemal Soni",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "2025-10-21",
+   "detail": "Headline (Campaign Middle East): Hemal Soni - Campaign Middle East",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmV6ZkN6d0NpZnhQMmhFNXBYMzlJeHhPUkU3b0pCbGlydVRrVnhvMFlOZi05TzN4c0ZTb3JLbERTVzhIcmRWYlNJc2N3REs2WWNoQ2dyLV94WFdBZTZRNG96WVRobklUWDhsYk9lZUYtdi1YR0lUUjlaOEkwcVp2U3VVcmdGbVpRWTh2RmpTaUFKcl9kWGNRTklQanhZQlJYcERIRXY3QQ?oc=5"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-06-26",
+   "detail": "Headline (Manoramaonline): Hemal Soni - Manoramaonline",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTTZNN3FXaFBsX1RoUEFnQk45T0YwOWhXbklQaldQTlNIQUVRT2dTNjREQ3ZWZnF4QXE5YlNtNWFHVjFEMWlQMzBVZVJaVmdWaEJFM0VuQmNzSW1PejBaUDdZU0hnYkRfQUFCMjM0Tkczcm8wNEVGb3g1TDNpa1M3SGxFXzF5U1FsLUVXUGhYQTRMSHpkeThWSUUtc3JfbjFlUnZWY9IBpAFBVV95cUxQTTZNN3FXaFBsX1RoUEFnQk45T0YwOWhXbklQaldQTlNIQUVRT2dTNjREQ3ZWZnF4QXE5YlNtNWFHVjFEMWlQMzBVZVJaVmdWaEJFM0VuQmNzSW1PejBaUDdZU0hnYkRfQUFCMjM0Tkczcm8wNEVGb3g1TDNpa1M3SGxFXzF5U1FsLUVXUGhYQTRMSHpkeThWSUUtc3JfbjFlUnZWYw?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

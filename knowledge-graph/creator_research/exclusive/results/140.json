@@ -1,0 +1,12 @@
+{
+ "id": "140", "name": "Navi Deswal", "reported_minor": false,
+ "identity_note": "Matched by exact handle @deswal_navii on an aggregator listing; the brief bio was empty, the listing shows a later bio. No press found.",
+ "summary": "Delhi-based fashion, lifestyle and skincare creator on Instagram (@deswal_navii). An aggregator listing says she is founder of a brand, yulolife.in. No press coverage, awards, brand deals or controversies were found. No age evidence found, so minor status is unknown.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @deswal_navii; listing bio reads 'Fashion | Lifestyle | Skincare, Delhi, Founder: @yulolife.in'","confidence":"Unverified","checked":"biography site","url":"https://socialveins.com/influencer/instagram/deswal_navii"},
+  {"date":"-","detail":"Possible business: Yulo (yulolife.in, Instagram @yulolife.in), claimed founder; not independently confirmed","confidence":"Unverified","checked":"biography site","url":"https://socialveins.com/influencer/instagram/deswal_navii"}
+ ],
+ "not_found": ["3 searches (name, handle, brand collaboration) returned only the aggregator listing; no news, awards, controversies, YouTube channel, or brand deals.","Aggregator reports no detected promotional content."],
+ "searches_run": 3
+}

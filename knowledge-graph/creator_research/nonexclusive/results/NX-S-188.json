@@ -1,0 +1,41 @@
+{
+  "id": "NX-S-188",
+  "name": "Saurav Anuraj",
+  "reported_minor": false,
+  "identity_note": "The roster YouTube channel is @sauravanuraj. Facebook and Instagram results use that same handle and name, and both describe photography content; these signals support the Instagram match.",
+  "summary": "Saurav Anuraj presents himself as a photographer and filmmaker. Sony Alpha Community also lists a photography influencer with his full name, consistent with the matched social profiles.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The matched Instagram bio describes Saurav Anuraj as a photographer and filmmaker.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/sauravanuraj/"
+    },
+    {
+      "date": "-",
+      "detail": "Sony Alpha Community presents Saurav Anuraj as a photography influencer.",
+      "confidence": "Likely",
+      "checked": "search summary",
+      "url": "https://alphacommunity.in/member/alpha-1029/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "Candidate Instagram @sauravanuraj matches the roster YouTube handle and a Facebook profile that names both Instagram and YouTube @sauravanuraj.",
+      "confidence": "Likely",
+      "checked": "search summary",
+      "url": "https://www.facebook.com/sauravanuraj1/"
+    }
+  ],
+  "not_found": [],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

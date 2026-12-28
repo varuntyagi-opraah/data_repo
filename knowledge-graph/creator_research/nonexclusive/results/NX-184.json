@@ -1,0 +1,14 @@
+{"id":"NX-184","name":"Sahana","reported_minor":false,
+"identity_note":"Anchored on Instagram handle @sahanasarvesh (profile name Sahana Sarvesh, Chennai). FilmiBeat lists a Tamil-film actor named Sahana Sarvesh; full-name and region match but the handle is not named, so it is Unverified. Times of India 'sahana' topic page refers to other people.",
+"summary":"Sahana Sarvesh (@sahanasarvesh) is a Chennai-based Instagram creator with about 233K followers and 989 posts. Her bio describes her as an architect by degree and an artist by soul, and links @thesangeetstory. FilmiBeat lists a Sahana Sarvesh as an actor in Tamil films, most recently 'Gift', but this is not confirmed as the same person.",
+"achievements":[],
+"background":[
+{"date":"-","detail":"Instagram bio says she is an architect by degree and an artist by soul, and links @thesangeetstory.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/sahanasarvesh/"},
+{"date":"-","detail":"FilmiBeat lists Sahana Sarvesh as an actor working mainly in Tamil films, with 'Gift' as the most recent film.","confidence":"Unverified","checked":"biography site","url":"https://www.filmibeat.com/celebs/sahana-sarvesh.html"}
+],
+"family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[
+{"date":"-","detail":"Instagram account @sahanasarvesh (about 233K followers, 989 posts).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/sahanasarvesh/"}
+],
+"not_found":["Times of India 'sahana' topic page refers to other people (e.g. cricketer Sahana Pawar); excluded.","FilmiBeat biography page uses male pronoun templates and mentions 'MR. Bhaarath'; details not recorded.","No brand campaigns, awards or controversies found."],
+"searches_run":0,"method":"digest (script-collected search results and page extracts)"}

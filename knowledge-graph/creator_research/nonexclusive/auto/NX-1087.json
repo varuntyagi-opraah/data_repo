@@ -1,0 +1,26 @@
+{
+ "id": "NX-1087",
+ "name": "Swati Vatsa",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-04-13",
+   "detail": "Headline (IMDb): Swati Vatsa - IMDb",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13WjF6RXNZa3M1c2Vxb1pLVjVDdUgzQXZNOHhscWhlSk0wSEotZlNhSDR2MjRydWt1bGE2OTJ3VmFiaHpoM3R2YS1lSkpLT1hEZE9VZjQ3Vzl5eUtsZWh0TVdRSEI2NE5CdTNLejhn?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

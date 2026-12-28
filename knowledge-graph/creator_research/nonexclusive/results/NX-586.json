@@ -1,0 +1,24 @@
+{
+ "id": "NX-586", "name": "Monsoon", "reported_minor": false,
+ "identity_note": "Instagram results for @monsoon.dey (MONSY) match the roster handle and bio ('monsoon is my real name', Bangalore). Times of India, Economic Times and Moneycontrol name Bengaluru-based content creator Monsoon Dey, matching name, city and niche.",
+ "summary": "Monsoon Dey (@monsoon.dey) is a 22-year-old Bengaluru-based video creator with about 89K Instagram followers who is building @thesocialmediaschool_. In late November 2026 Times of India, Economic Times and Moneycontrol covered her post about a record freelance month in October with 16 brand collaborations and more than 30 videos. The coverage credited Durga Puja campaigns, Bengali content and quick delivery.",
+ "achievements": [
+  {"date": "2026-11-27", "detail": "Times of India reported that Bengaluru-based creator Monsoon Dey reached a milestone month in October 2026 through 16 brand collaborations, Durga Puja campaigns and more than 30 videos.", "confidence": "Likely", "checked": "article read", "url": "https://timesofindia.indiatimes.com/life-style/people/bengaluru-content-creator-says-i-crossed-rs-10-lakh-in-october-revealing-how-16-brand-deals-durga-puja-campaigns-and-30-videos-helped-her-earn-over-rs-10-lakh-in-a-month/articleshow/136187780.cms"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio says Monsoon is her real name, that she makes videos for a living, gives her age as 22, and lists Bangalore.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/monsoon.dey/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date": "2026-11-28", "detail": "Economic Times covered her account of a month of 16 brand collaborations, noting she said she did the same the previous year and plans to repeat it.", "confidence": "Likely", "checked": "article read", "url": "https://economictimes.indiatimes.com/news/new-updates/bengaluru-woman-earns-more-than-rs-10-lakh-in-october-she-did-this-last-year-repeated-it-this-year-says-she-will-do-it-every-year-if-i-can-you-can-too/articleshow/136240731.cms"},
+  {"date": "2026-11-25", "detail": "Moneycontrol reported on her post about brand deals in one month, presenting it as a look into the creator economy.", "confidence": "Likely", "checked": "search summary", "url": "https://www.moneycontrol.com/news/trends/i-crossed-rs-10-lakh-bengaluru-content-creator-reveals-earnings-from-16-brand-deals-in-1-month-14088668.html"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @monsoon.dey (MONSY), about 89K followers and 270 posts at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/monsoon.dey/"},
+  {"date": "-", "detail": "Her Instagram bio says she is building @thesocialmediaschool_.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/monsoon.dey/"}
+ ],
+ "not_found": ["Earnings figures reported in the press are omitted per the no-income rule.", "The individual brands in her 16 collaborations are not named in the digest, so no brand_press rows.", "No controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

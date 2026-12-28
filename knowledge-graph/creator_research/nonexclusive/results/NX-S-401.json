@@ -1,0 +1,15 @@
+{
+ "id": "NX-S-401", "name": "Sakkshi Mhadolkar", "reported_minor": false,
+ "identity_note": "Roster has no handle or niche, only the name and 86.3K followers. One Telugu film-news article names an actress Sakkshi Mhadolkar; the spelling is distinctive but the link to the roster row is not confirmed.",
+ "summary": "The roster lists Sakkshi Mhadolkar with about 86.3K followers and no handle. An NTV Telugu article (Nov 2026) describes an actress of the same name appearing in Sree Vishnu's film Family Pack, her second film. This match rests on the name alone.",
+ "achievements": [],
+ "background": [],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date": "2026-11-24", "detail": "NTV Telugu reports that actress Sakkshi Mhadolkar has dialogues and dance sequences in Sree Vishnu's film Family Pack, unlike her debut film.", "confidence": "Unverified", "checked": "article read", "url": "https://ntvtelugu.com/movie-news/cinema-news/sakkshi-mhadolkar-family-pack-actress-promises-full-entertainment-this-sankranti-1038394.html"}
+ ],
+ "accounts": [],
+ "not_found": ["No Instagram or YouTube account for this name appeared in the digest to confirm the roster row."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

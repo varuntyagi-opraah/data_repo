@@ -1,0 +1,26 @@
+{
+ "id": "NX-981",
+ "name": "DIVYANSH VERMA",
+ "reported_minor": false,
+ "identity_note": "Roster Instagram @divyansh_siuu; bio says 'My ball knowledge varies', co-founder @chaosclub.uh, managed by @official.unseenhours, and '450,000+ YouTube'. No YouTube channel is on the roster. Searches for 'Divyansh Verma' only returned unrelated namesakes (developers, students), which are excluded.",
+ "summary": "Divyansh Verma posts football content on Instagram as @divyansh_siuu (about 195K followers). His bio says he co-founded @chaosclub.uh, is managed by @official.unseenhours, and has more than 450,000 YouTube subscribers. A plausible but unconfirmed YouTube channel is the Indian football channel @DivyanshCR7 (about 478K subscribers). No press coverage, brand deals or controversies were found.",
+ "achievements": [
+  {"date":"-","detail":"Instagram bio claims 450,000+ YouTube subscribers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/divyansh_siuu/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Instagram bio lists him as co-founder of @chaosclub.uh.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/divyansh_siuu/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Instagram bio says he is managed by @official.unseenhours.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/divyansh_siuu/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @divyansh_siuu, on the roster.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/divyansh_siuu/"},
+  {"date":"2026-12","detail":"Candidate, not confirmed by the roster: YouTube channel 'Divyansh' (@DivyanshCR7), an Indian football channel with about 478K subscribers, which fits the bio's 450,000+ YouTube claim and the Ronaldo 'siuu' handle theme; no direct link between the two accounts was seen.","confidence":"Unverified","checked":"search summary","url":"https://www.nexlev.io/youtube-stats/@divyanshcr7"}
+ ],
+ "not_found": ["Searches for 'Divyansh Verma' and 'Divyansh Siuu' found no press, interviews, awards or brand deals for this creator; other Divyansh namesakes (GitHub developers, a UC San Diego student, Technical Divyansh) were excluded","Could not confirm the YouTube channel: the YouTube About page and the stats page did not show an Instagram link","No controversies found","Hometown not found"],
+ "searches_run": 2
+}

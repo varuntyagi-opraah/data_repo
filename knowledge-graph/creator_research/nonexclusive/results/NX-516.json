@@ -1,0 +1,28 @@
+{
+ "id":"NX-516","name":"Ajey Nagar (CarryMinati)","reported_minor":false,
+ "identity_note":"Brief handle carryminati and YouTube @carryminati match the CarryMinati subject of Wikipedia, LiveLaw and trade press; LiveLaw names Ajey Nagar / Carry Minati.",
+ "summary":"Ajey Nagar (b. 1999, Faridabad) is a YouTuber, gamer, roaster and rapper behind CarryMinati (about 45M subscribers). He was on Time's 10 Next Generation Leaders list (2019) and Forbes 30 Under 30 Asia (2020). Press-reported brand work includes WinZO and Arctic Fox. Controversies are the 2020 removal of his YouTube vs TikTok video and a February 2026 Mumbai court interim order in a Karan Johar defamation suit.",
+ "achievements":[
+ {"date":"2019","detail":"Listed No. 10 in Time's 10 Next Generation Leaders.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/CarryMinati"},
+ {"date":"2020","detail":"Named in Forbes 30 Under 30 Asia.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/CarryMinati"},
+ {"date":"2022","detail":"Won Lokmat Stylish Award; also on India Today High & Mighty list (2021).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/CarryMinati"}],
+ "background":[
+ {"date":"1999","detail":"Born in Faridabad, Haryana; attended Delhi Public School Faridabad and left to pursue YouTube, finishing school by distance learning.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/CarryMinati"},
+ {"date":"2023-02","detail":"Bought a 10% stake in esports firm Big Bang Esports with manager Deepak Char.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/CarryMinati"},
+ {"date":"2019-2023","detail":"Music releases include Bye PewDiePie, Yalgaar (used in The Big Bull), Date Kar Le with Salim-Sulaiman, Vardaan, Jalwa; cameo in Runway 34 (2022); mentor on gaming show Playground.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/CarryMinati"}],
+ "family":[
+ {"date":"-","detail":"Elder brother Yash (Wily Frenzy) is a music producer who has collaborated with him.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/CarryMinati"}],
+ "vehicles":[],
+ "brand_press":[
+ {"date":"2022-01","detail":"WinZO named him brand ambassador, with a multilingual campaign; he creates gaming content for his Carryislive channel (search summary of trade coverage; page fetch refused).","confidence":"Unverified","checked":"search summary","url":"https://www.exchange4media.com/marketing-news/winzo-names-carryminati-as-its-brand-ambassador-117942.html"},
+ {"date":"-","detail":"Arctic Fox made him ambassador for The Gamer Backpack with a roast-style ad by agency Humour Me; date unconfirmed (page fetch refused).","confidence":"Unverified","checked":"search summary","url":"https://www.exchange4media.com/marketing-news/carryminati-stars-in-arctic-foxs-roast-esque-campaign-for-the-gamer-backpack-108056.html"}],
+ "controversies":[
+ {"date":"2020-05","detail":"YouTube removed his video YouTube vs TikTok: The End after harassment/bullying complaints (YouTube said it breached its harassment policy). Fans campaigned for reinstatement.","confidence":"Unverified","checked":"search summary","url":"https://www.tribuneindia.com/news/entertainment/carryminati-pens-emotional-message-after-his-viral-youtube-vs-tiktok-video-gets-taken-down-86003"},
+ {"date":"2026-02-09","detail":"Karan Johar sued Nagar, manager Deepak Char and others for defamation over a roast video, Coffee With Jalan. A Mumbai court issued an ad-interim order restraining defamatory content and directing takedown of URLs. Nagar said he had already deleted the video and that the suit was filed hurriedly. Outcome beyond the interim order not found.","confidence":"Likely","checked":"article read","url":"https://www.livelaw.in/news-updates/mumbai-court-restrains-youtuber-carry-minati-others-from-making-defamatory-content-against-karan-johar-522621"}],
+ "news":[],
+ "accounts":[
+ {"date":"-","detail":"Other YouTube channels: CarryisLive (gaming/live, since 2017), CarryMinati Productions Official (2023), CarryMinati Shorts.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/CarryMinati"},
+ {"date":"-","detail":"Channel description lists Facebook (CarryDeol), Twitter/X (CarryMinati), Snapchat (heyAjey) and a WhatsApp channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@carryminati"}],
+ "not_found":["No marriage confirmed by a press source (video titles only suggest it); not recorded.","exchange4media pages returned 403; not retried by other means.","No reported awards in 2024-2026 found."],
+ "searches_run":2
+}

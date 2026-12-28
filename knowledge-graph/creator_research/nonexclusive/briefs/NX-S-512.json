@@ -1,0 +1,34 @@
+{
+ "id": "NX-S-512",
+ "name": "Kavya",
+ "team": "UNKNOWN",
+ "city_on_roster": "Kerala",
+ "instagram": {
+  "handle": "",
+  "followers": 87077,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@kavya_official-123",
+  "title": "My_Beauty_Journey ",
+  "subscribers": 6160,
+  "description": "𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐭𝐨 𝐦𝐲 𝐂𝐇𝐀𝐍N𝐄𝐋🩷\n\n𝗶𝗻𝘀𝘁𝗮 𝗶𝗱 : @_.kavya_official_\nvideo creator 📽\nCosmetologist 🩺💄"
+ },
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 87077,
+  "youtube_url": "https://www.youtube.com/@Kavya_official-123",
+  "youtube_subscribers": 5700
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-504",
+   "name": "KAVYA",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

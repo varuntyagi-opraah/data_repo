@@ -1,0 +1,82 @@
+{
+ "id": "NX-S-400",
+ "name": "AKANSHA RANJAN KAPOOR",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the distinctive full name 'AKANSHA RANJAN KAPOOR' and about 1M followers, with no handle or channel. All search results concern the Hindi film actress of that exact name and no namesake appeared, so facts are attributed to her; because the roster has no handle to confirm the match, outlet rows are Likely at most and Wikipedia rows Unverified.",
+ "summary": "Akansha Ranjan Kapoor is a Hindi film and streaming actress (reported birth year 1993) who debuted in Guilty (2020), earning a Filmfare OTT Awards nomination, and later appeared in Netflix's Ray (2021) and Monica, O My Darling. In 2026 entertainment outlets covered her wedding to Sharan Sharma and her holidays with close friend Alia Bhatt. The Economic Times reported online discussion about her citizenship after she voted in the 2024 US presidential election. No brand partnerships were found in the digest.",
+ "achievements": [
+  {
+   "date": "2020",
+   "detail": "Received a Filmfare OTT Awards nomination for Best Supporting Actor (Female) for her debut film Guilty.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Akansha_Ranjan_Kapoor"
+  }
+ ],
+ "background": [
+  {
+   "date": "1993",
+   "detail": "Wikipedia describes her as an American actress of Indian origin, born in 1993, who works mainly in Hindi films.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Akansha_Ranjan_Kapoor"
+  },
+  {
+   "date": "2021",
+   "detail": "Made her web debut in the Netflix series Ray opposite Harshvardhan Kapoor, appeared in the music video 'Hum Hi Hum The', and acted in Monica, O My Darling with Rajkummar Rao, Radhika Apte and Huma Qureshi.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Akansha_Ranjan_Kapoor"
+  }
+ ],
+ "family": [
+  {
+   "date": "2026",
+   "detail": "Hindustan Times reports she exchanged vows with Sharan Sharma; Bollywood Hungama later quoted her calling marriage the best chapter of her life.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.hindustantimes.com/topic/akansha-ranjan-kapoor"
+  },
+  {
+   "date": "2026-07-22",
+   "detail": "Bollywood Hungama quotes her saying husband Sharan Sharma's 'tough love' keeps her grounded.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.bollywoodhungama.com/tag/akansha-ranjan-kapoor/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026",
+   "detail": "Economic Times summary says she voted in the 2024 US presidential election, which sparked online discussion about her citizenship status.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://economictimes.indiatimes.com/topic/akansha-ranjan-kapoor"
+  },
+  {
+   "date": "2026-10-09",
+   "detail": "Bollywood Hungama reports a Mallorca holiday with Alia Bhatt and friends; Hindustan Times also covered a Spain trip with 'BFF' Alia Bhatt.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.bollywoodhungama.com/tag/akansha-ranjan-kapoor/"
+  },
+  {
+   "date": "2026-08-14",
+   "detail": "Bollywood Hungama interview headline describes 2026 as a packed year of work, releases and marriage for her.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.bollywoodhungama.com/tag/akansha-ranjan-kapoor/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Roster has no handle; her Instagram account was not in the digest.",
+  "No press-reported brand partnerships or ambassadorships found.",
+  "Full birth date and details of nieces not recorded per rules."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

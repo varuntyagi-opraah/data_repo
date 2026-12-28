@@ -1,0 +1,29 @@
+{
+ "id": "NX-621",
+ "name": "Fukra Insan",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "fukra_insaan",
+  "followers": 12802840,
+  "bio": "🐼 Gang\nMgmt- @iamnitisharora & @tyagibhavya05"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/fukra_insaan?igsi=MWdyYTBocTg5YWZqOQ==",
+  "instagram_followers": 12800000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-215",
+   "name": "Fukra Insaan",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

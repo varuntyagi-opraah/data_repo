@@ -1,0 +1,16 @@
+{
+ "id": "NX-913", "name": "Teamhiringdev", "reported_minor": false,
+ "identity_note": "Instagram search results for @hiring.dev (display name 'Sumit Kumar') match the roster handle and bio exactly.",
+ "summary": "@hiring.dev is a Hyderabad-listed tech and careers Instagram page run under the name Sumit Kumar, with about 94K followers. The bio states the creator is a software engineer at Google and posts tech/AI/finance news, career guidance and developer job alerts. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "The Instagram bio states 'SWE @google' and describes the page as covering tech, AI and finance news, career guidance and daily developer job alerts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/hiring.dev/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @hiring.dev, display name Sumit Kumar, about 93-94K followers and 204 posts at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/hiring.dev/"}
+ ],
+ "not_found": ["No news articles, interviews, awards, brand campaigns or controversies about @hiring.dev or Sumit Kumar in this niche found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

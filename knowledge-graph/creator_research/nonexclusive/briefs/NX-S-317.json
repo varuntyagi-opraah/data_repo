@@ -1,0 +1,66 @@
+{
+ "id": "NX-S-317",
+ "name": "Bhupinder",
+ "team": "UNKNOWN",
+ "city_on_roster": "Punjab",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@bhupinderkaur4063",
+  "title": "Bhupinder Kaur",
+  "subscribers": 6700000,
+  "description": "businesswithbhupi@gmail.com\nInstagram- Bhupinder_19\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2024-11-02",
+    "text": "Golden play button aa gyaa🕺",
+    "url": "https://www.youtube.com/watch?v=8B_-QAaWeoI"
+   },
+   {
+    "date": "2024-06-29",
+    "text": "Finally India won world cup 🇮🇳🏆 #shorts #youtubeshorts #viral",
+    "url": "https://www.youtube.com/watch?v=Sa5iMwgo7kg"
+   }
+  ],
+  "family": [
+   {
+    "date": "2025-03-02",
+    "text": "90’s wedding album🌹",
+    "url": "https://www.youtube.com/watch?v=5MwvbhL8rxs"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2025-03-27",
+    "text": "I got scammed 😨",
+    "url": "https://www.youtube.com/watch?v=sAKH-bfxSzg"
+   },
+   {
+    "date": "2023-07-11",
+    "text": "Ye soft toy vala game scam hai 😭 #youtubeshorts #shorts #viral",
+    "url": "https://www.youtube.com/watch?v=b5RH50rYoa4"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@bhupinderkaur4063/",
+  "youtube_subscribers": 5210000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-087",
+   "name": "Bhupinder Kaur",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

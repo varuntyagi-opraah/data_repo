@@ -1,0 +1,35 @@
+{
+ "id": "NX-S-206", "name": "Vivek suri", "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @borncreator (Born Creator), whose description names Vivek Suri. A ThoughtLeaders listing for the separate 'Born Creator Gaming' channel also names Vivek Suri as owner. No duplicate roster rows.",
+ "summary": "Vivek Suri runs the Born Creator YouTube channel (about 1.4 to 1.7M subscribers), which covers tech unboxings and reviews, with additional channels for gaming and other content. His own videos cover cars, superbikes, consumer scam and traffic-law explainers, and a hair transplant series. He posted about a Silver Play Button in 2019 and about not yet receiving a Gold Play Button in 2024. Press coverage, brand deals reported in the news, and controversies were not found.",
+ "achievements": [
+  {"date":"2019-02-02","detail":"Posted a Silver Play Button unboxing at 100k subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=gfnjJq4Mnu0"},
+  {"date":"2024-09-08","detail":"Short noting he had not received a Gold Play Button despite passing 1 million subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=NjdK63Iuom8"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel description: makes tech unboxing videos, runs other channels for gaming, hair transplant and shorts, and manages business himself. Roster city is Delhi.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@borncreator"},
+  {"date":"-","detail":"Listing says Born Creator Gaming is the official channel of Vivek Suri, focused on live streams and gaming.","confidence":"Unverified","checked":"search summary","url":"https://app.thoughtleaders.io/youtube/born-creator-gaming"}
+ ],
+ "family": [
+  {"date":"2019-11-03","detail":"Own video telling the story of his love marriage; spouse and parents appear in his content (names not recorded).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=DY1Rdi8RUww"}
+ ],
+ "vehicles": [
+  {"date":"2018-07-08","detail":"Own video on buying a Mercedes B Class.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=J9zCHWixziU"},
+  {"date":"2019-10-17","detail":"Own video on taking delivery of a new Tata car.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=akFsJeeBKl0"},
+  {"date":"2018-01-11","detail":"Own video on buying a Mercedes SLK 200 and Suzuki Hayabusa, mentioning a fraud dealer in Delhi (he was the buyer).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=StzTUz6bjsg"}
+ ],
+ "brand_press": [
+  {"date":"2026-03-23","detail":"Own video on the Samsung 12 KG Bespoke AI Washer Dryer; sponsorship status not stated in the title.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=lVwe7JahdsA"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2020-01-14","detail":"Own video about a road accident in his Tata Nexon.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=4GEsBUcFpW0"},
+  {"date":"2024-11-09","detail":"Own short asking whether Duracell is scamming people (his claim, not independently checked).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=COdx2toAWsE"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Main YouTube channel Born Creator.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@borncreator"},
+  {"date":"-","detail":"Born Creator Gaming YouTube channel.","confidence":"Unverified","checked":"search summary","url":"https://app.thoughtleaders.io/youtube/born-creator-gaming"}
+ ],
+ "not_found": ["No press articles, awards, brand-deal reports or controversies found in two searches","Instagram handle not found; no two-signal match, so none recorded","Second search returned only unrelated hair transplant content"],
+ "searches_run": 2
+}

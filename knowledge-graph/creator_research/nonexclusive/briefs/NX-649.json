@@ -1,0 +1,21 @@
+{
+ "id": "NX-649",
+ "name": "Ankii Bot",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "ankiiibot",
+  "followers": 142939,
+  "bio": "Living my Dreams 💭\nCaster/Host Esports\nContent Creator of @godlike.in \nIf you believe in it, it’s gonna happen for sure⚡️\n📍HYD"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ankiiibot/",
+  "instagram_followers": 134000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

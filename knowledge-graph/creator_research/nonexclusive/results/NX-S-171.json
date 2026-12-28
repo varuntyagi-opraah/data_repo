@@ -1,0 +1,37 @@
+{
+ "id": "NX-S-171",
+ "name": "Tech unboxing",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @techunboxing007 (1.08M subs, Mumbai). A Facebook page at facebook.com/TechUnboxing007 matches the channel handle. The site tech-unboxing.in posts TV reviews under the 'Tech Unboxing' name but is not confirmed as linked. 'Tech Unboxing Videos' (host Gil Davis) is a different channel.",
+ "summary": "Tech Unboxing is a Mumbai-based tech review channel with about 1.08M YouTube subscribers. A matching Facebook page TechUnboxing007 exists. A same-named website posts budget TV reviews, possibly connected but not confirmed.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Facebook page TechUnboxing007, matching the roster YouTube handle; candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/TechUnboxing007/"
+  },
+  {
+   "date": "-",
+   "detail": "Website tech-unboxing.in publishes TV reviews under the 'Tech Unboxing' name; link to the channel not confirmed.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://tech-unboxing.in/"
+  }
+ ],
+ "not_found": [
+  "A snippet about test-driving a Hyundai Bayon was mixed with other results (including Instagram @unboxing953), so it is unclear whose post it is; not recorded.",
+  "No press coverage, creator name or controversies found.",
+  "Namesake: 'Tech Unboxing Videos' channel hosted by Gil Davis excluded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

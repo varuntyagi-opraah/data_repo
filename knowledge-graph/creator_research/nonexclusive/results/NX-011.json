@@ -1,0 +1,33 @@
+{
+ "id": "NX-011", "name": "Shivangi Joshi", "reported_minor": false,
+ "identity_note": "Brief gives Instagram shivangijoshi18 (about 10.1M followers). Press and Wikipedia describe the TV actress Shivangi Joshi as one of the most-followed Indian TV actresses on Instagram; handle was not shown on the pages, so identity rests on name and prominence. Born 1998, so adult.",
+ "summary": "Shivangi Joshi is an Indian television actress best known as Naira in Yeh Rishta Kya Kehlata Hai (2016-2021). She later led Balika Vadhu 2, Barsatein and Bade Achhe Lagte Hain 4, competed on Khatron Ke Khiladi 12 (2022) and was first runner-up on Lock Upp 2 (2026) per Wikipedia. She has won several television awards, including an ITA award in 2019. Wikipedia lists endorsements for TRESemme, Cadbury, Pepsi and others, and a 2024 Kohira Diamonds ambassador role. No controversies of her own were found.",
+ "achievements": [
+  {"date":"2019","detail":"Won ITA Award for Best Actress Drama (Popular); also Gold Awards in 2017-2019 and Asiavision Award in 2018.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"},
+  {"date":"2025","detail":"Won Lions Gold Award Best Actress Popular and Indian Telly Award Outstanding Performer of the Year for Bade Achhe Lagte Hain 4.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"},
+  {"date":"2022","detail":"Finished 12th on Fear Factor: Khatron Ke Khiladi 12.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"},
+  {"date":"2026","detail":"First runner-up on Lock Upp 2; listed in Variety India's 30 Under 30.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"}
+ ],
+ "background": [
+  {"date":"1998","detail":"Born in 1998 in Pune per Wikipedia (FilmiBeat says Dehradun); schooled in Dehradun, has a BA and is a trained Kathak dancer.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"},
+  {"date":"2013","detail":"TV debut in Khelti Hai Zindagi Aankh Micholi, then Beintehaa and Begusarai before Yeh Rishta Kya Kehlata Hai in 2016.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"},
+  {"date":"2021-2025","detail":"Balika Vadhu 2 (2021-22), Barsatein (2023-24), web series Jab We Matched and Heartbeats, Bade Achhe Lagte Hain 4 (2025).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"}
+ ],
+ "family": [
+  {"date":"2023","detail":"Reported to have dated actor Kushal Tandon after meeting on Barsatein; Wikipedia says Tandon confirmed a breakup in 2025.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"},
+  {"date":"-","detail":"Press covers her past relationship with co-star Mohsin Khan; he got engaged in 2026 and outlets reported fan reaction to her post. Press reports only.","confidence":"Likely","checked":"headline only","url":"https://www.bollywoodshaadis.com/articles/shivangi-joshi-ex-mohsin-khan-engaged-to-tamanna-split-from-yrkkh-co-star-83654"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Wikipedia lists endorsements for TRESemme, Gionee, Cadbury, Pepsi and FoxTales.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"},
+  {"date":"2024","detail":"Named brand ambassador of synthetic jewellery brand Kohira Diamonds per Wikipedia; a separate news search found no coverage.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2026","detail":"Reported as first runner-up on Netflix reality show Lock Upp 2.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shivangi_Joshi"},
+  {"date":"-","detail":"A report said she and Mohsin Khan might reunite on-screen in Jhanak; unconfirmed.","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/entertainment/shivangi-joshi-mohsin-khan-to-reunite-after-4-years-is-she-leaving-bade-achche-lagte-hain-phir-se-with-harshad-chopda"}
+ ],
+ "accounts": [],
+ "not_found": ["No controversies found; Wikipedia lists none.","Kohira Diamonds deal not found in any news outlet.","No vehicles, other official accounts or business ownership found.","Her family members are not named (private)."],
+ "searches_run": 2
+}

@@ -1,0 +1,64 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Silpa works as a Data Engineer.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/silpa.ns/"
+  },
+  {
+   "date": "-",
+   "detail": "Silpa is based in Kochi.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/silpa.ns/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @silpa.ns has 222,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/silpa.ns/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @silpans has 165,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@silpans"
+  },
+  {
+   "date": "-",
+   "detail": "Silpa operates a dedicated travel page at @travel_tales_by_silpa.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/silpa.ns/"
+  },
+  {
+   "date": "-",
+   "detail": "Silpa maintains a personal account at @silpa.ns.2.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/silpa.ns/"
+  }
+ ],
+ "not_found": [
+  "The Instagram account @silpa_ns_ (98 followers) is a namesake and not the primary creator.",
+  "No specific brand partnerships, controversies, or recent news articles were found in the provided digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-827",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

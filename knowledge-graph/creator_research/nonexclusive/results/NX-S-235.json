@@ -1,0 +1,39 @@
+{
+ "id": "NX-S-235",
+ "name": "Prafull",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @mai_prafull ('Mai prafull hun'). Instagram @mai_prafull_hun (Prafull Varshney) uses the same channel name and the same 'Pagal Ananya' tag as the channel description.",
+ "summary": "Prafull runs the YouTube comedy channel 'Mai prafull hun' (@mai_prafull), with about 514K subscribers and about 590M total views per an analytics site. His Instagram appears to be @mai_prafull_hun under the name Prafull Varshney (about 142K followers). Both accounts reference the 'Pagal Ananya' character or series.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Analytics site lists the channel 'Mai prafull hun' at about 514,000 subscribers, about 590M views and 578 videos.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://reachranking.com/youtube/UCKI5lT9jjIcJM1kNoREajbA"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @mai_prafull_hun (Prafull Varshney, about 142K followers, bio mentions 'Pagal Ananya'); candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/mai_prafull_hun/"
+  }
+ ],
+ "not_found": [
+  "MBA Chai Wala founder Prafull Billore and ABP author Prafull Billore are namesakes; left out.",
+  "Facebook page 'Mai prafull hun' has only one signal (name and 'UP ka chokra' tagline); not recorded.",
+  "Roster city Noida not confirmed by digest.",
+  "No news, brand deals or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

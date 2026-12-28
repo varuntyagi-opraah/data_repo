@@ -1,4 +1,4 @@
-# Track the published extracts and their documentation.
+# Track the data collections, published extracts and documentation.
 *
 !*/
 !/.gitignore
@@ -14,3 +14,51 @@
 !/knowledge-graph/brands.csv
 !/knowledge-graph/creator-profiles.csv
 !/knowledge-graph/disclosed-brand-posts.csv
+
+# Source data mirrors
+!/knowledge-graph/nonexclusive_knowledge_graph/**/*.md
+!/knowledge-graph/nonexclusive_knowledge_graph/**/*.json
+!/knowledge-graph/nonexclusive_knowledge_graph/**/*.csv
+!/knowledge-graph/nonexclusive_knowledge_graph/**/*.graphml
+!/knowledge-graph/nonexclusive_knowledge_graph/**/*.txt
+!/knowledge-graph/nonexclusive_knowledge_graph/**/*.py
+!/knowledge-graph/nonexclusive_knowledge_graph/**/*.sh
+!/knowledge-graph/exclusive_knowledge_graph/**/*.md
+!/knowledge-graph/exclusive_knowledge_graph/**/*.json
+!/knowledge-graph/exclusive_knowledge_graph/**/*.csv
+!/knowledge-graph/exclusive_knowledge_graph/**/*.graphml
+!/knowledge-graph/exclusive_knowledge_graph/**/*.txt
+!/knowledge-graph/exclusive_knowledge_graph/**/*.py
+!/knowledge-graph/exclusive_knowledge_graph/**/*.sh
+!/knowledge-graph/superexclusive_knowledge_graph/**/*.md
+!/knowledge-graph/superexclusive_knowledge_graph/**/*.json
+!/knowledge-graph/superexclusive_knowledge_graph/**/*.csv
+!/knowledge-graph/superexclusive_knowledge_graph/**/*.graphml
+!/knowledge-graph/superexclusive_knowledge_graph/**/*.txt
+!/knowledge-graph/superexclusive_knowledge_graph/**/*.py
+!/knowledge-graph/superexclusive_knowledge_graph/**/*.sh
+!/knowledge-graph/opraah_knowledge_base/**/*.md
+!/knowledge-graph/opraah_knowledge_base/**/*.json
+!/knowledge-graph/opraah_knowledge_base/**/*.csv
+!/knowledge-graph/opraah_knowledge_base/**/*.graphml
+!/knowledge-graph/opraah_knowledge_base/**/*.txt
+!/knowledge-graph/opraah_knowledge_base/**/*.py
+!/knowledge-graph/opraah_knowledge_base/**/*.sh
+!/knowledge-graph/creator_research/**/*.md
+!/knowledge-graph/creator_research/**/*.json
+!/knowledge-graph/creator_research/**/*.csv
+!/knowledge-graph/creator_research/**/*.graphml
+!/knowledge-graph/creator_research/**/*.txt
+!/knowledge-graph/creator_research/**/*.py
+!/knowledge-graph/creator_research/**/*.sh
+!/knowledge-graph/archive-history/**/*.md
+!/knowledge-graph/archive-history/**/*.json
+!/knowledge-graph/archive-history/**/*.csv
+!/knowledge-graph/archive-history/**/*.graphml
+!/knowledge-graph/archive-history/**/*.txt
+!/knowledge-graph/archive-history/**/*.py
+!/knowledge-graph/archive-history/**/*.sh
+!/knowledge-graph/archive-members.csv
+!/whatsapp/cs-tm/*.json
+!/whatsapp/cs-tm/*.jsonl
+!/whatsapp/cs-tm/search.sqlite

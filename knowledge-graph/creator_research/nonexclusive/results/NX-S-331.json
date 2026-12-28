@@ -1,0 +1,45 @@
+{
+ "id": "NX-S-331",
+ "name": "Anaika",
+ "reported_minor": false,
+ "identity_note": "Roster lists name Anaika, Mumbai and 975K followers. Socialveins and Creator Graph list Instagram @ianaikaa as 'Anaika', Mumbai, about 1M followers (verified): name, city and follower size agree. Actress Anaika Soti is a separate person in the results and was not merged.",
+ "summary": "Anaika (@ianaikaa, candidate) is a Mumbai-based lifestyle, fashion and entertainment creator with about 1M Instagram followers and a verified profile, listed for wedding and celebration content. The digest held no press coverage tied to this account.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Aggregator lists Anaika (@ianaikaa) in Lifestyle, Fashion and style, Actor and Entertainment categories, located in Mumbai.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://socialveins.com/influencer/instagram/ianaikaa"
+  },
+  {
+   "date": "-",
+   "detail": "Creator directory lists her as a Lifestyle & Vlogs creator known for weddings and celebrations content.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://creatorgraph.sparkonomy.com/SPRK-00026527/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram candidate @ianaikaa (Anaika), about 1M followers, marked verified, Mumbai; candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://socialveins.com/influencer/instagram/ianaikaa"
+  }
+ ],
+ "not_found": [
+  "Actress Anaika Soti (Wikipedia, news topic pages) could not be tied to @ianaikaa or the roster row; not recorded.",
+  "@adorableanaika (child account) and anaikacreates.com are unrelated.",
+  "No news, brand deals, awards or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

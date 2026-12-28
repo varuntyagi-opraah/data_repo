@@ -1,0 +1,29 @@
+{
+ "id": "NX-901",
+ "name": "Priyanshi Jatwa (Mankhush Pihu)",
+ "reported_minor": true,
+ "identity_note": "Instagram @priyanshi_vlogs07 (display name Mankhush Pihu, bio name Priyanshi Jatwa) matches the roster. The bio says the account is managed by parents, so the minor rule is applied.",
+ "summary": "@priyanshi_vlogs07 (display name Mankhush Pihu) is an Instagram account with about 586K followers. The bio says it is managed by parents and by @scrappy_rao. Because the creator may be under 18, only channel facts are recorded.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @priyanshi_vlogs07, about 586K followers, 242 posts; bio says it is managed by parents.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/priyanshi_vlogs07/"
+  }
+ ],
+ "not_found": [
+  "Creator may be a minor (account managed by parents); personal, family, location and school details deliberately not recorded.",
+  "Search on 'Rao' returned only namesakes; no press found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

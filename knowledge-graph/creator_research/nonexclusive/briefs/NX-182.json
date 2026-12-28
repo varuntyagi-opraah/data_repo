@@ -1,0 +1,44 @@
+{
+ "id": "NX-182",
+ "name": "Ankita Mestry",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "glow_girl__",
+  "followers": 179603,
+  "bio": "🇮🇳\nLabel | @shadesxglowgirl \ncollabwithglowgirl@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2024-04-22",
+    "text": "I wanted to take a moment to express my deepest gratitude for your support on my journey and for subscribing to my YouTube channel. I am tru",
+    "url": "https://www.instagram.com/p/C6FwmkKMer3/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2024-04-22",
+    "text": "I wanted to take a moment to express my deepest gratitude for your support on my journey and for subscribing to my YouTube channel. I am tru",
+    "url": "https://www.instagram.com/p/C6FwmkKMer3/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/glow_girl__/",
+  "instagram_followers": 175000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-074",
+   "name": "Ankita Mestry",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

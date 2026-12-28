@@ -1,0 +1,60 @@
+{
+ "identity_note": "The search results primarily refer to Gautam Gulati, the Indian actor and Bigg Boss 8 winner (born 1987, Delhi-based). The roster lists a creator in Mumbai with 1.2M IG followers, but no specific Instagram handle is provided in the digest to confirm if the actor is the intended creator or if this is a namesake. The actor is based in Delhi, not Mumbai, creating a potential mismatch. Facts are attributed to the actor Gautam Gulati as he is the only prominent public figure matching the name in the results.",
+ "summary": "Gautam Gulati is an Indian actor and reality television personality known for winning Bigg Boss 8 in 2015. He has appeared in films like Azhar and Radhe and recently participated in the Prime Video series Rise and Fall 2. He was born in Delhi into a Punjabi family.",
+ "achievements": [
+  {
+   "date": "2015",
+   "detail": "Won the reality television series Bigg Boss 8.",
+   "confidence": "Likely",
+   "checked": "Wikipedia; machine-extracted (local Qwen), guarded",
+   "url": "https://en.wikipedia.org/wiki/Gautam_Gulati"
+  },
+  {
+   "date": "2026-09",
+   "detail": "Joined the competitive reality streaming series Rise and Fall 2 on Prime Video.",
+   "confidence": "Likely",
+   "checked": "Wikipedia; machine-extracted (local Qwen), guarded",
+   "url": "https://en.wikipedia.org/wiki/Gautam_Gulati"
+  }
+ ],
+ "background": [
+  {
+   "date": "1987-11-27",
+   "detail": "Born in Delhi, India, into a Punjabi family.",
+   "confidence": "Likely",
+   "checked": "Wikipedia; machine-extracted (local Qwen), guarded",
+   "url": "https://en.wikipedia.org/wiki/Gautam_Gulati"
+  },
+  {
+   "date": "-",
+   "detail": "Graduated from Hansraj College under the University of Delhi.",
+   "confidence": "Likely",
+   "checked": "Wikipedia; machine-extracted (local Qwen), guarded",
+   "url": "https://en.wikipedia.org/wiki/Gautam_Gulati"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-11-07",
+   "detail": "Shared thoughts after missing out on the winner's trophy in Rise and Fall 2, stating that winning is not everything.",
+   "confidence": "Likely",
+   "checked": "Times of India; machine-extracted (local Qwen), guarded",
+   "url": "https://timesofindia.indiatimes.com/tv/news/hindi/gautam-gulati-reacts-after-losing-rise-and-fall-2-tells-fans-winning-isnt-everything-and-one-result-can-never-define-our-worth/articleshow/135629168.cms"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Instagram handle",
+  "YouTube channel",
+  "Mumbai residency (Wikipedia states Delhi)",
+  "Specific social media follower count verification for the actor"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-343",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

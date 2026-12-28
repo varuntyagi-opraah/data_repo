@@ -1,0 +1,36 @@
+{
+ "id": "NX-S-414",
+ "name": "ABIJEETH DUDDALA",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name and about 1M followers. The distinctive name matches Telugu actor Abijeet (Abijeeth) Duddala; a talent listing quoted in the Filmibeat search snippet describes Abijeet Duddala as an entertainment creator with about 1.2M followers in Hyderabad. No official account URL appeared.",
+ "summary": "Abijeeth (Abijeet) Duddala is a Telugu film actor who debuted as a lead in Sekhar Kammula's Life Is Beautiful (2012) and later starred in the web series Pelli Gola. A talent listing describes him as an entertainment creator in Hyderabad with about 1.2M followers. The digest had little detail beyond this.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "2012",
+   "detail": "India Herald topic page says he debuted as a main lead in Sekhar Kammula's 'Life Is Beautiful' (2012) and later starred in the web series 'Pelli Gola'.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.indiaherald.com/showtopic?id=abijeeth+duddala"
+  },
+  {
+   "date": "-",
+   "detail": "Filmibeat hosts a biography page on him; search snippet also quotes a listing calling him an entertainment creator in Hyderabad with about 1.2M followers.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.filmibeat.com/celebs/abijeeth-duddala/biography.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Only 2 of 13 results mentioned him; no official Instagram or YouTube URL found.",
+  "No brand campaigns, awards, controversies or press interviews in the digest; biography-site personal and net worth details not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

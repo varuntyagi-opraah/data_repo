@@ -1,0 +1,17 @@
+{
+ "id": "NX-S-287", "name": "Shaurya Gupta", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @shauryaguptaa_ (about 228K subscribers, Lucknow). Instagram @shauryaguptaa_ uses the same handle, lists Lucknow in its bio and has a similar audience size (about 217K followers). This Instagram account is roster row NX-421, a probable duplicate of this row. The investor, the teenage coder and the Toronto builder named Shaurya Gupta are namesakes.",
+ "summary": "Shaurya Gupta runs the YouTube channel @shauryaguptaa_ (about 228K subscribers on the roster, Lucknow). The matching Instagram @shauryaguptaa_ (about 217K followers) lists Mumbai, Delhi and Lucknow and says he is managed by @tgbtroop. This row is probably the same creator as NX-421. No press coverage that clearly refers to him was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "The matching Instagram bio says he is managed by @tgbtroop and lists Mumbai, Delhi and Lucknow.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/shauryaguptaa_/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel @shauryaguptaa_ listed on the roster with about 228K subscribers.", "confidence": "Likely", "checked": "roster listing", "url": "https://www.youtube.com/@shauryaguptaa_"},
+  {"date": "-", "detail": "Candidate Instagram @shauryaguptaa_ (about 217K followers), not confirmed by the roster for this row; it has the same handle as the YouTube channel and lists Lucknow.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/shauryaguptaa_/"}
+ ],
+ "not_found": ["Good Investing interviews (Gupta Partnership investor), a Times of India story on a 13-year-old coder meeting Tim Cook, and shauryag.com (a 15-year-old builder in Toronto) are about namesakes and were not attributed.", "A LinkedIn profile of a Shaurya Gupta, content creator and co-founder of Elysian Studios, could not be tied to this channel and was not attributed.", "No awards, brand press or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

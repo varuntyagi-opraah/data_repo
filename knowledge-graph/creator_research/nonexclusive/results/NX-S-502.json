@@ -1,0 +1,90 @@
+{
+ "id": "NX-S-502",
+ "name": "Pankhuri Awasthy",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and 826K followers. Results consistently describe Hindi TV actress Pankhuri Awasthy; tied to the roster on the distinctive full name.",
+ "summary": "Pankhuri Awasthy is a Hindi TV actress who debuted in 2014 and is known for the title role in Razia Sultan, Draupadi in Suryaputra Karn, Vedika in Yeh Rishta Kya Kehlata Hai and ASI Mira in Maddam Sir. Her film debut was Shubh Mangal Zyada Saavdhan (2020), and she appeared in the web series PNP Junction. She is married to actor Gautam Rode; a wiki-style site reports they had twins in 2023.",
+ "achievements": [
+  {
+   "date": "2014",
+   "detail": "Wikipedia says she made her acting debut in 2014 with Yeh Hai Aashiqui, playing Saima.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Pankhuri_Awasthy"
+  },
+  {
+   "date": "2015",
+   "detail": "Wiki-style site says she earned acclaim for the title role in Razia Sultan and played Draupadi in Suryaputra Karn (2015-2016).",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://grokipedia.com/page/pankhuri_awasthy"
+  },
+  {
+   "date": "2017",
+   "detail": "Biography site says she won the Nayi Soch award at the Star Parivaar Awards.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/pankhuri-awasthy.html"
+  },
+  {
+   "date": "2020",
+   "detail": "Wikipedia references describe her film debut in Shubh Mangal Zyada Saavdhan after Yeh Rishta Kya Kehlata Hai.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Pankhuri_Awasthy"
+  },
+  {
+   "date": "-",
+   "detail": "Wikipedia references describe her role as ASI Mira in Maddam Sir and her web series debut PNP Junction with Piyush Gupta.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Pankhuri_Awasthy"
+  }
+ ],
+ "background": [
+  {
+   "date": "1991",
+   "detail": "Wiki-style site says she was born in 1991 in Lucknow, grew up in Delhi and moved to Bengaluru for a marketing job before acting full-time in Mumbai.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://grokipedia.com/page/pankhuri_awasthy"
+  }
+ ],
+ "family": [
+  {
+   "date": "2018",
+   "detail": "Wikipedia references report she married actor Gautam Rode.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Pankhuri_Awasthy"
+  },
+  {
+   "date": "2023",
+   "detail": "Wiki-style site reports she and Gautam Rode had twins in July 2023.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://grokipedia.com/page/pankhuri_awasthy"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "News18 reports she was last seen in a cameo in Dhakkad Beera.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.news18.com/topics/pankhuri-awasthy/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "No Instagram handle in the digest to confirm the roster row.",
+  "Children's names not recorded (private).",
+  "Full date of birth not recorded.",
+  "No press-reported brand deals or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

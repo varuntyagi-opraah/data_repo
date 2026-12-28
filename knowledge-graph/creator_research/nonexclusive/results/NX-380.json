@@ -1,0 +1,17 @@
+{
+ "id": "NX-380", "name": "Viraj Phadte", "reported_minor": false,
+ "identity_note": "Instagram handle @_we_raj_ matches the roster; profile name shows 'Viraj Vinayak Phadte | Goa'. A second account @weraj.irl names @_we_raj_ as its main account.",
+ "summary": "Viraj Vinayak Phadte is a Goa-based Instagram creator (@_we_raj_, about 107K followers, 873 posts). His bio describes him as a 'Guy Who Speaks Tambdi Hindi Language' and says 'Influencer nahi bol Creator'. He runs a small secondary account @weraj.irl for fitness, chatter and humour. No press coverage, brand deals or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram profile lists him as Viraj Vinayak Phadte from Goa, describing himself as a 'Guy Who Speaks Tambdi Hindi Language'.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/_we_raj_/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @_we_raj_, about 107K followers and 873 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/_we_raj_/"},
+  {"date":"-","detail":"Secondary Instagram @weraj.irl (about 171 followers) for fitness, yapping and humour, naming @_we_raj_ as main account.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/weraj.irl/"}
+ ],
+ "not_found": ["No news articles, awards, brand campaigns or controversies found in the digest.","Bio mentions a YouTube channel and @im.madman.ig but no URL or details were in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

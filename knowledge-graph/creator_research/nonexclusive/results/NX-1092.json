@@ -1,0 +1,32 @@
+{
+ "id": "NX-1092", "name": "Prerna Malhan", "reported_minor": false,
+ "identity_note": "Brief gives Instagram prernamalhan and YouTube @wanderershub (Wanderers Hub, co-run with Harsh). Press and bio pages match this channel name and her brothers' channels.",
+ "summary": "Prerna Malhan is a Delhi-area travel and lifestyle YouTuber who runs the Wanderers Hub channel with her husband Harsh, with about 11.7M subscribers per the brief. She is the elder sister of creators Abhishek Malhan (Fukra Insaan) and Nischay Malhan (Triggered Insaan). Her own channel posts show a new house, a new Mercedes and a second wedding ceremony in China in 2026. No brand-deal press, awards or controversies were found in reputable outlets; most biography detail comes from low-reliability bio sites.",
+ "achievements": [
+  {"date":"2024","detail":"One biography site says she received a YouTube Diamond Play Button for passing 10 million subscribers; not confirmed by an outlet.","confidence":"Unverified","checked":"biography site","url":"https://www.thecityceleb.com/biography/personality/content-creator/prerna-malhan-biography-net-worth-youtube-age-parents-siblings-husband-children-instagram/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Bio sites say she was born in New Delhi, studied journalism and mass communication, and worked as a content writer before becoming a full-time creator.","confidence":"Unverified","checked":"biography site","url":"https://www.thecityceleb.com/biography/personality/content-creator/prerna-malhan-biography-net-worth-youtube-age-parents-siblings-husband-children-instagram/"},
+  {"date":"2016","detail":"Bio sites say the Wanderers Hub channel was started in 2016; its description says it is a travel and food channel run by Prerna and Harsh.","confidence":"Unverified","checked":"biography site","url":"https://www.thecityceleb.com/biography/personality/content-creator/prerna-malhan-biography-net-worth-youtube-age-parents-siblings-husband-children-instagram/"}
+ ],
+ "family": [
+  {"date":"-","detail":"Husband Harsh (also listed as Harsh Gupta or Harsh Malhan) co-runs Wanderers Hub; bio sites say they married in 2015.","confidence":"Unverified","checked":"biography site","url":"https://www.thecityceleb.com/biography/personality/content-creator/prerna-malhan-biography-net-worth-youtube-age-parents-siblings-husband-children-instagram/"},
+  {"date":"-","detail":"Brothers are the creators Abhishek Malhan (Fukra Insaan) and Nischay Malhan (Triggered Insaan).","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/amp/entertainment/youtuber-nischay-malhan-aka-triggered-insaan-engaged-to-ruchika-rathore-see-photos"},
+  {"date":"2026-10-02","detail":"Her channel posted a video titled 'Our SECOND WEDDING in China'.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=HZZsyml06TA"},
+  {"date":"2025-10-09","detail":"Channel video about a new family house; parents and siblings appear in her vlogs.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=dzway_uZBS0"}
+ ],
+ "vehicles": [
+  {"date":"2025-10-31","detail":"Channel video says they bought a dream car from YouTube earnings; a follow-up family road trip video calls it a new Mercedes.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=9xVNAoI8ukg"}
+ ],
+ "brand_press": [], "controversies": [
+  {"date":"2024-02-04","detail":"Channel posted a video titled 'WE GOT HACKED', describing a hack of their account; she is the affected party.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=3h0_XIZ3x1M"},
+  {"date":"2022-05-21","detail":"Channel posted a video titled 'WE GOT SCAMMED' about a scam in Turkey; she is the victim.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=2nWaXYLcMZ0"}
+ ],
+ "news": [], 
+ "accounts": [
+  {"date":"-","detail":"Main YouTube channel Wanderers Hub; bio sites also list Wanderers Hub Shorts and Wanderers Live channels.","confidence":"Unverified","checked":"biography site","url":"https://www.thecityceleb.com/biography/personality/content-creator/prerna-malhan-biography-net-worth-youtube-age-parents-siblings-husband-children-instagram/"},
+  {"date":"-","detail":"Wanderers Hub YouTube channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@wanderershub"}
+ ],
+ "not_found": ["No brand deals, ambassador roles or press awards found; the 'award' items in the brief are video titles, not awards.","No controversy coverage found in news outlets.","Birth year, education and employer details come only from bio sites and are not recorded as facts.","Her child is not named (private)."],
+ "searches_run": 3
+}

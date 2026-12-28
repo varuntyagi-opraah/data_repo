@@ -1,0 +1,49 @@
+{
+ "id": "tage-tunia",
+ "name": "Tage Tunia",
+ "reported_minor": false,
+ "instagram": [
+  {
+   "handle": "tuniaa___",
+   "followers": 245467,
+   "bio": "Fashion • Beauty • Affordable Finds\n@savana Discount Code- tage25\nNot on TikTok"
+  }
+ ],
+ "youtube": [
+  {
+   "handle": "@tunia18",
+   "title": "tuniaa___",
+   "subscribers": "69300"
+  }
+ ],
+ "already_known": {
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "controversies": []
+ },
+ "row_format_of_already_known": "date, detail, confidence, how checked, url",
+ "news_already_known": [],
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-25",
+    "text": "@AmazonInOfficial Festive kurta set haul, wedding guest kurta set haul",
+    "url": "https://www.youtube.com/watch?v=vFElyG7JEqo"
+   },
+   {
+    "date": "2026-02-19",
+    "text": "@myntra Y2K Bollywood style kurta set hault #myntra #wedding #meeshofinds #myntrahaul #kurtaset",
+    "url": "https://www.youtube.com/watch?v=VRm_apu2AOI"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-07-22",
+    "text": "🚨Scammers 2nd Account details: Name- BISHNU PRASAD BHATTARAI Account no.- 55512541435 Bank name- Siddhartha Bank 2nd Phone no. - +977 970068",
+    "url": "https://www.instagram.com/p/DbFopztHUQS/"
+   }
+  ]
+ }
+}

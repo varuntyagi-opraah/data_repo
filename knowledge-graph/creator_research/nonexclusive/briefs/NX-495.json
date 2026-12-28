@@ -1,0 +1,39 @@
+{
+ "id": "NX-495",
+ "name": "SUBOJEET",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "subojeetttt",
+  "followers": 85833,
+  "bio": "Doin all kinds of Fashion\nContent Creator / I style people \nAlso direct sometimes \n📍Mumbai"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-01",
+    "text": "Zindagi meri DANCE DANCE 🕺🏾 (Gala night) . . . . #wedding #mensfashion #explorepage",
+    "url": "https://www.instagram.com/p/Dd87M2MiN_f/"
+   },
+   {
+    "date": "2026-09-28",
+    "text": "Walked for @twamev.official at @orry wedding . . . . . . #orrywedding #orry #explorepage #mensfashion",
+    "url": "https://www.instagram.com/p/Dd1duLVoezX/"
+   },
+   {
+    "date": "2026-09-28",
+    "text": "Sufi night outfit ✨🎶 . Wearing @twamev.official . . . . . . #wedding #weddingoutfit #mensfashion #explorepage",
+    "url": "https://www.instagram.com/p/Dd1KcVyiA8t/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/subojeetttt",
+  "instagram_followers": 63300,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": "NX-S-251",
+ "name": "Dharani Gudla",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @dharanigudla; Instagram @dharanigudla has the same name and its bio mentions Visakhapatnam, matching the roster city.",
+ "summary": "Visakhapatnam-based Telugu creator Dharani Gudla with YouTube channel @dharanigudla (about 376K subscribers, People & Blogs). A matching Instagram account @dharanigudla has about 479K followers.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "AskNaveen lists the channel at about 373K subscribers and 266.9M views in People & Blogs.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://asknaveen.com/channel/@dharanigudla"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @dharanigudla (about 479K followers), candidate, not confirmed by the roster; same name and bio mentions Visakhapatnam.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/dharanigudla/"
+  }
+ ],
+ "not_found": [
+  "Snapchat @gudladharani not confirmed as hers; left out.",
+  "No news, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

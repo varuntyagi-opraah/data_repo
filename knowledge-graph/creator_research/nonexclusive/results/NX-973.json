@@ -1,0 +1,26 @@
+{
+ "id": "NX-973",
+ "name": "HANS GUPTA",
+ "reported_minor": false,
+ "identity_note": "Instagram @hansgupta_ matches the roster bio; Threads @hansgupta_ uses the same handle and football theme. @hansgupta5 is a different account.",
+ "summary": "Hans Gupta posts football content as @hansgupta_ (about 61K Instagram followers, 671 posts). His Threads bio gives his age as 20 and his location as Delhi. His Instagram bio links an opinions account (@hansontheball), a jersey seller with a discount code, and a work account (@official.unseenhours).",
+ "achievements": [],
+ "background": [
+  {"date": "2026-08", "detail": "Threads bio states he is 20 and based in Delhi, and that football is not just a 90-minute game.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@hansgupta_"},
+  {"date": "-", "detail": "Instagram bio describes the account as everything related to football and links a work account @official.unseenhours.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/hansgupta_/"},
+  {"date": "-", "detail": "Instagram bio lists jersey account @parkthebus.in with code HANS20 (the nature of the arrangement is not stated).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/hansgupta_/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @hansgupta_ (Hans Gupta), about 61K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/hansgupta_/"},
+  {"date": "-", "detail": "Threads @hansgupta_, about 3.1K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@hansgupta_"},
+  {"date": "-", "detail": "Instagram bio lists a separate football opinions account @hansontheball.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/hansgupta_/"}
+ ],
+ "not_found": ["YouTube channel URL not in the digest.", "No news, press brand campaigns, awards or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

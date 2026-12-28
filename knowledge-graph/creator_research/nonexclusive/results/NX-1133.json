@@ -1,0 +1,16 @@
+{
+ "id": "NX-1133", "name": "Kanishk", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @the.hybrid.consultant under the name Kanishk Singh with the same bio. Kanishk Consultancy Services (Hyderabad recruitment firm) is unrelated and was left out.",
+ "summary": "Kanishk Singh (@the.hybrid.consultant) is a Gurugram-listed creator with about 57K Instagram followers covering careers, health and wellness, and personal finance. His bio says he is an ISB 2019 graduate with 7 years in MBB consulting. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio lists 'ISB'19 | 7Y in MBB consulting' and content on careers, health and wellness, and personal finance.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/the.hybrid.consultant/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @the.hybrid.consultant (Kanishk Singh), about 57K followers and 88 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/the.hybrid.consultant/"}
+ ],
+ "not_found": ["Kanishk Consultancy Services is an unrelated namesake business.", "Consulting firm employer not named in the digest.", "No news, awards or brand campaigns found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

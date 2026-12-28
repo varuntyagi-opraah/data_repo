@@ -1,0 +1,36 @@
+{
+ "id": "NX-906",
+ "name": "Sreyawork16",
+ "team": "UNKNOWN",
+ "city_on_roster": "Kolkata",
+ "instagram": {
+  "handle": "be_sreya",
+  "followers": 2495,
+  "bio": "KOLKATA 📍\nMail- sreyawork16@gmail.com\nYouTube- ScriptwithSreya"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-07",
+    "text": "Diwali Saree Options #diwalioutfits #diwalioutfitideas #diwalisaree #trending #saree Diwalioutfit diwalioutfitideas diwalifit diwalisaree di",
+    "url": "https://www.instagram.com/p/DfeFHO-zu_X/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-08",
+    "text": "On* the internet! It’s better to know the roots and then make a comment!✨ #durgapujanonveg #durgapuja #nonvegfood #durgapujacontroversy #tre",
+    "url": "https://www.instagram.com/p/DePK6fnT9Sy/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/be_sreya?stkn=ZjRvYWl3Z2k0dmR1&utm_source=qr",
+  "instagram_followers": 2495,
+  "youtube_url": "https://youtube.com/@sreyabiswas16?si=NKhPQ3HHUZgHfs_0",
+  "youtube_subscribers": 441
+ },
+ "possible_duplicate_roster_rows": []
+}

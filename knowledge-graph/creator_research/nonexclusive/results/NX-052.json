@@ -1,0 +1,27 @@
+{
+ "id": "NX-052",
+ "name": "Varun Soni",
+ "reported_minor": false,
+ "identity_note": "Roster Instagram @varun.sonis; bio lists Founder @v_one_jewellery, Aburoad/Ahmedabad/Mumbai, Mr. Rajasthan, Mr. India Dellywood and Mr. Jaipur. 2018 press-release coverage names a Varun Soni from Mount Abu, Rajasthan as Dellywood Mr India 2018 winner. The name, the Dellywood title and the Abu area all match, but the release pages could not be opened, so the link is noted as unverified.",
+ "summary": "Varun Soni (@varun.sonis, about 193K Instagram followers) is a model and creator whose bio lists Abu Road, Ahmedabad and Mumbai. He says he founded the brand @v_one_jewellery. His bio lists the pageant titles Mr. Rajasthan, Mr. India (Dellywood) and Mr. Jaipur. 2018 press-release coverage reports that a Varun Soni from Mount Abu, Rajasthan won Dellywood Mr India 2018 at a finale in New Delhi. No brand campaigns or controversies were found in the press.",
+ "achievements": [
+  {"date":"-","detail":"Instagram bio lists the titles Mr. Rajasthan, Mr. INDIA Dellywood and Mr. Jaipur.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/varun.sonis/"},
+  {"date":"2018","detail":"Press-release coverage reports that Varun Soni from Mount Abu, Rajasthan was declared winner of Dellywood Mr India 2018 at the grand finale at Crowne Plaza Rohini, New Delhi.","confidence":"Unverified","checked":"search summary","url":"https://www.punekarnews.in/?p=25509"}
+ ],
+ "background": [
+  {"date":"-","detail":"Instagram bio lists Abu Road, Ahmedabad and Mumbai as his locations.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/varun.sonis/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Instagram bio says he is founder of the jewellery brand @v_one_jewellery.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/varun.sonis/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @varun.sonis, on the roster.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/varun.sonis/"},
+  {"date":"-","detail":"Business Instagram @v_one_jewellery, linked from his bio as his brand.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/v_one_jewellery/"}
+ ],
+ "not_found": ["Business Standard (ANI) and Lokmat Times pages returned 403 and were not retried; the Business Wire India page loaded without the release text","Coverage of Mr Rajasthan 2022 (Season 1) names Surya Raj Singh as winner, so his Mr. Rajasthan title is probably from another edition or organiser; year not found","No press source found for the Mr. Jaipur title or for V One Jewellery","No brand campaigns, controversies or YouTube channel found"],
+ "searches_run": 2
+}

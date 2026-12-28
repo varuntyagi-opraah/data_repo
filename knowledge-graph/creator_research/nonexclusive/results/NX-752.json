@@ -1,0 +1,34 @@
+{
+ "id": "NX-752",
+ "name": "Soham",
+ "reported_minor": false,
+ "identity_note": "Instagram @rj_soham (roster) bio: 'Marathi Commentator: @jiohotstar @iplt20', 'YouTube: 500K+', 'RJ', 'Roasting'. Free Press Journal (May 2026) profiles Soham Shahane, 'popularly known as RJ Soham', a former radio jockey doing Marathi IPL commentary on JioHotstar who runs YouTube and Instagram channels with ~900K combined followers (consistent with ~340K IG + 500K+ YouTube). Match is strong. The article does not name his handle. He began commentating about 15 years before 2026, so he is an adult.",
+ "summary": "Soham Shahane ('RJ Soham', @rj_soham, about 339K Instagram followers) is a Marathi creator, former radio jockey and cricket commentator who calls IPL matches in Marathi on JioHotstar. Free Press Journal reported in May 2026 that he started commentating at the Nashik Premier League at age 11 and has called nearly 500 local matches. In IPL 2026 he commentated alongside former India cricketers Kiran More and Dhawal Kulkarni. His bio also lists roasting content and a YouTube channel of 500K+ subscribers. No brand deals or controversies were found.",
+ "achievements": [
+  {"date": "2026-05", "detail": "Provided live Marathi commentary for the IPL on JioHotstar alongside former India cricketers Kiran More and Dhawal Kulkarni.", "confidence": "Likely", "checked": "article read", "url": "https://www.freepressjournal.in/pune/nashik-from-npl-to-ipl-soham-shahane-makes-his-mark-in-marathi-commentary-on-jiohotstar"},
+  {"date": "-", "detail": "Instagram bio lists him as Marathi commentator for @jiohotstar and @iplt20.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rj_soham/"},
+  {"date": "-", "detail": "Has commentated on nearly 500 local cricket matches, starting with the Nashik Premier League (NPL) at age 11.", "confidence": "Likely", "checked": "article read", "url": "https://www.freepressjournal.in/pune/nashik-from-npl-to-ipl-soham-shahane-makes-his-mark-in-marathi-commentary-on-jiohotstar"}
+ ],
+ "background": [
+  {"date": "-", "detail": "From Nashik, Maharashtra (roster lists Pune).", "confidence": "Likely", "checked": "article read", "url": "https://www.freepressjournal.in/pune/nashik-from-npl-to-ipl-soham-shahane-makes-his-mark-in-marathi-commentary-on-jiohotstar"},
+  {"date": "-", "detail": "Worked as a radio jockey for some time (station not named); says he received guidance from Harsha Bhogle and Sandeep Patil.", "confidence": "Likely", "checked": "article read", "url": "https://www.freepressjournal.in/pune/nashik-from-npl-to-ipl-soham-shahane-makes-his-mark-in-marathi-commentary-on-jiohotstar"},
+  {"date": "-", "detail": "Bio lists interests in books, cricket, MMA, movies, history and science, and content as RJ, roasting and commentary.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rj_soham/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date": "2026-05-11", "detail": "Free Press Journal profile: 'Nashik: From NPL To IPL, Soham Shahane Makes His Mark In Marathi Commentary On JioHotstar'.", "confidence": "Likely", "checked": "article read", "url": "https://www.freepressjournal.in/pune/nashik-from-npl-to-ipl-soham-shahane-makes-his-mark-in-marathi-commentary-on-jiohotstar"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @rj_soham, about 339K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rj_soham/"},
+  {"date": "-", "detail": "YouTube channel 'rj_ soham' (@rj_soham); bio claims 500K+ subscribers; page fetch showed only the title, so the link to the Instagram account is not confirmed on-page.", "confidence": "Unverified", "checked": "headline only", "url": "https://www.youtube.com/@rj_soham"}
+ ],
+ "not_found": [
+  "Other IPL 2026 Marathi panel lists (Udaipur Times, Mykhel, SportsDunia) do not name him; only Free Press Journal does.",
+  "No brand deals, awards or controversies found in one search.",
+  "Radio station name and education not found."
+ ],
+ "searches_run": 1
+}

@@ -1,0 +1,33 @@
+{
+ "id": "NX-1012",
+ "name": "Aditya Gautam",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-02-18",
+   "detail": "Headline (Nasdaq): Aditya Gautam, Machine Learning Lead - Nasdaq",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTElnQ0VMakU4VzgyTGdJMlFwSFVyT0U1blZMRHI4cEQ5UktyZDVSTHc1R0dyUXdFdTVjSHNUTklZbkJtVUxEVUp5NmQ1YW9YWktOV2h4LURXQklTVkFielRBeW14SmE3OHpaaGJpWkFoWlk?oc=5"
+  },
+  {
+   "date": "2024-07-18",
+   "detail": "Headline (Indian Link): Aditya Gautam: Bringing people together through comedy - Indian Link",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWjcxeGVSS3BzR1JGZE5Ia3hZLWNKZlJWOUVUVFp1aTJHUkVhOTN3ZUktVUhUYUZsSUxqTUdJX0FwbDY0YVQxYld3RVhrR1llOE1PbzNNV2ZjN19xOFM5SlowYVRVQmhsWFRUalozR1lLcEZPaE1YY25VVUNoRC1Xc2RlM0YyMmtkU0pwVA?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

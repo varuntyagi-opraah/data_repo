@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-363",
+ "name": "Sevengers",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and 3.1M Instagram followers. Anchored on the Sevengers comedy YouTube channel (@sevengersofficial), whose channel description, as reproduced by Qoruz, links Instagram @sevengersofficial (about 3.2M followers, close to the roster 3.1M). No duplicate roster rows. Members' ages unknown; content is adult comedy sketches and nothing suggests a minor, but this is not confirmed.",
+ "summary": "Sevengers is an Indian Hindi comedy and sketch team on YouTube and Instagram, with about 18M YouTube subscribers and about 3.2M Instagram followers according to Qoruz. Per an Outlook India spotlight piece (seen only as a search summary), the team has five members, started on YouTube in January 2021, and centres on relatable common-man scenarios. The channel is listed as managed by Sociopool India Pvt Ltd. No awards, press-reported brand deals or controversies were found.",
+ "achievements": [
+  {"date":"-","detail":"YouTube channel at about 18M subscribers (aggregator figure, Dec 2026).","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/SEVENGERS/youtube"}
+ ],
+ "background": [
+  {"date":"2021-01","detail":"Outlook India spotlight says the team began its YouTube journey in January 2021, has five members, and names Mohd Asif (Master Ji) and Nadeem (Bunny) among them; the page returned HTTP 410 on fetch, so this is a search summary and possibly sponsored content.","confidence":"Unverified","checked":"search summary","url":"https://www.outlookindia.com/outlook-spotlight/with-over-6-6-million-subscribers-trending-youtube-channel-sevengers-is-creating-a-storm-on-internet-news-192372"},
+  {"date":"-","detail":"Channel is listed as managed by Sociopool India Pvt Ltd, with Fatafat Digital Pvt Ltd as digital partner.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/SEVENGERS/youtube"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @sevengersofficial: candidate, not confirmed by the roster. Signals: the YouTube channel description links it, and follower count (about 3.2M) is close to the roster 3.1M.","confidence":"Likely","checked":"article read","url":"https://qoruz.com/sevengersofficial/instagram"},
+  {"date":"-","detail":"YouTube channel @sevengersofficial, about 18M subscribers.","confidence":"Likely","checked":"article read","url":"https://qoruz.com/SEVENGERS/youtube"},
+  {"date":"-","detail":"Facebook page 'Sevengersofficial' listed on the channel.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/SEVENGERS/youtube"}
+ ],
+ "not_found": ["Outlook article fetch returned HTTP 410; not retried.","No awards, press brand deals or controversies found in 2 searches.","Qoruz location of Agar, Madhya Pradesh is unconfirmed and not recorded."],
+ "searches_run": 2
+}

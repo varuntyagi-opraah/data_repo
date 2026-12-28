@@ -1,0 +1,27 @@
+{
+ "id": "NX-549",
+ "name": "Shailesh Patel",
+ "reported_minor": false,
+ "identity_note": "Instagram account @shaileshpatel.official matches the roster handle and bio, which describes him as an actor and comedian with a YouTube channel named Shailesh Patel. The roster gives the YouTube channel @shaileshpatel.7777. News results name other people called Shailesh Patel.",
+ "summary": "Shailesh Patel (@shaileshpatel.official) is a Surat-based Gujarati actor and comedian with about 68K Instagram followers and a YouTube channel with about 27,900 subscribers. His bio includes the Gujarati line 'હું નહિ આપણે'. The digest has no press coverage that can be tied to him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as an actor and comedian and points to his YouTube channel, Shailesh Patel.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shaileshpatel.official/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @shaileshpatel.official with about 68K followers and 268 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shaileshpatel.official/"},
+  {"date": "-", "detail": "YouTube channel @shaileshpatel.7777 with about 27,900 subscribers, as listed on the roster.", "confidence": "Verified", "checked": "roster data", "url": "https://www.youtube.com/@shaileshpatel.7777"}
+ ],
+ "not_found": [
+  "A September 2024 Times of India report on Gujarati film director Shailesh Patel was left out because nothing ties the director to this creator.",
+  "Other namesakes left out: obituaries, a BJP leader in Vapi, a Michigan court case, a hospitality columnist, and the account @shaileshpatel__official.",
+  "No awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

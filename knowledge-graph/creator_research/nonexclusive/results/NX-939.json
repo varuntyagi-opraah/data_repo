@@ -1,0 +1,36 @@
+{
+  "id": "NX-939",
+  "name": "Arjun Vaidya",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @abvaidya. The NDTV story names Mumbai entrepreneur Arjun Vaidya, consistent with the matched account’s entrepreneurship and consumer-investment bio.",
+  "summary": "Arjun Vaidya says he built and sold the D2C Ayurveda brand Dr. Vaidya’s and now invests through V3 Ventures. NDTV reported a November 2026 debate prompted by his post about pollution in India.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "His Instagram bio says he built and sold Dr. Vaidya’s and now works as a consumer investor with @V3Ventures.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/abvaidya/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [
+    {
+      "date": "2026-11-23",
+      "detail": "NDTV reported that a post by Mumbai entrepreneur Arjun Vaidya about pollution in India prompted online debate.",
+      "confidence": "Likely",
+      "checked": "search summary",
+      "url": "https://www.ndtv.com/india-news/why-mumbai-entrepreneur-gets-triggered-by-nris-praising-indias-quality-of-life-12364657"
+    }
+  ],
+  "accounts": [],
+  "not_found": [
+    "The unrelated @arjun__vaidya profile was excluded."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

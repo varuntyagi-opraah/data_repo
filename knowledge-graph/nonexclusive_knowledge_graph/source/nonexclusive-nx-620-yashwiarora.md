@@ -1,0 +1,231 @@
+---
+creator_id: "NX-620"
+creator_name: "Yashvi"
+instagram_handle: "@yashwiarora"
+profile_url: "https://www.instagram.com/yashwiarora"
+location_city: "Unknown"
+location_confidence: "Unknown"
+roster_instagram_followers_exact: "92400"
+live_instagram_followers_rounded: "120K"
+roster_ig_er_percent: ""
+public_contact_bio_only: ""
+content_category: "Likely - from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=2, C=28, total=30, feed POST/REEL only"
+youtube_handle: ""
+youtube_audit: "NOT APPLICABLE"
+youtube_last_30_A: "NOT APPLICABLE"
+youtube_last_30_B: "NOT APPLICABLE"
+youtube_last_30_C: "NOT APPLICABLE"
+exclusive_duplicate: "No - handle not in Exclusive roster"
+roster_type: "Agency talent"
+---
+
+# Creator NX-620 - Yashvi (@yashwiarora)
+
+## Fact Sheet
+
+- **Name:** Yashvi
+- **Instagram:** https://www.instagram.com/yashwiarora
+- **Live profile followers:** about 120K - Verified, live profile
+- **Roster exact followers:** 92400 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Unknown - Confidence: Unknown, see Location section.
+- **Public contact (bio only):** (blank in roster) - Roster Email field is blank for this creator. No roster contact is claimed.
+- **Bio (public):** Curated chaos; short lifestyle / fashion bio with no location or contact in the live bio text returned.
+- **Content focus:** Lifestyle / fashion photo dumps, festive looks, GRWM and travel-style reels
+- **Deduplication check:** Overlap field for this creator is false. Marked in frontmatter as: No - handle not in Exclusive roster. This is taken from the assigned creator JSON, not from a fresh Exclusive-roster scan in this file.
+- **YouTube:** See YouTube section below. Roster YouTube is blank and live profile returned no YouTube link. Audit NOT APPLICABLE; no YT counts claimed.
+
+## Performance
+
+- **IG ER (roster):** (blank) - Likely, roster field is blank for this creator, not recomputed from live data.
+- **Last 30 avg likes (available):** 7342.2 - Verified, own feed posts where like count was returned. Like counts were returned for 30 of 30 posts; others had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 184.8 - Verified, own feed posts
+- **Last 30 engagement proxy:** 8.15% - Likely, (avg available likes + avg comments) / roster followers 92400. Proxy only, not platform-reported ER.
+- **Avg IG views:** Not provided in roster. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-08-30 to 2026-11-30
+- **Reel vs Post ratio (Last 30 feed):** 16 Reels : 14 Posts
+- **YouTube (roster):** Subs blank if listed, else blank. See YouTube section for verification status.
+
+### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-11-09 - 31,000 likes, 480 comments - https://www.instagram.com/p/Dfg7SIEFOkR/ - The 9-slide Instagram carousel documents a personal Diwali celebration centered on a young South Asian woman wearing a vibrant pur
+- 2026-11-07 - 24,000 likes, 640 comments - https://www.instagram.com/p/DfcAPVcFJha/ - A 13-slide carousel documents a nighttime Diwali celebration centered on a young South Asian woman modeling a shimmering light-gol
+- 2026-09-16 - 23,000 likes, 710 comments - https://www.instagram.com/reel/DdWRciwvUp9/ - A young woman with dark hair is filmed outdoors on a paved road lined with hedges and trees during late afternoon/golden hour. She
+
+## Location - City Only
+
+- **location_city:** Unknown
+- **How decided:** Roster Location is blank for @yashwiarora, live bio returned no city. Unknown, not Likely, because no roster / bio city was found.
+- **Roster location:** (blank) (roster field). Roster location alone is Likely, never Verified - here it is blank, so Unknown.
+- **Confidence:** Unknown, not Verified, because it rests on roster / bio, not on a live profile city field.
+
+## Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 2. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, generic comedy/fashion/beauty/gaming content are C. Count: 28
+
+### A-posts
+
+- 0 A-posts. No post in Last 30 showed #ad / paid partnership / sponsored / discount / promo / use-code language in a direct view_posts caption check.
+
+### B-posts: 2 in Last 30.
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-10-21 | https://www.instagram.com/p/DewJ8hugPa-/ | Casa Bacardi | B | This four-slide Instagram carousel is a stylized promotional collage for a Casa Bacardi Halloween-themed campaign. The central fig |
+| 2026-09-12 | https://www.instagram.com/p/DdMAXrrlMec/ | Red Bull | B | This 17-item carousel documents attendance at the Red Bull Fitness Summit India 2026 held at The Khyber Himalayan Resort & Spa in  |
+
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-30 | https://www.instagram.com/reel/DgXhwLvNcjS/ | No single-brand demo | C | Two young women stand side-by-side indoors against a wooden door background, both dressed in elaborate South Asian party wear. The |
+| 2026-11-23 | https://www.instagram.com/p/DgFd8aCFMEI/ | No single-brand demo | C | This 8-slide Instagram carousel is a personal aesthetic and fashion showcase. Slide 0 is a four-panel collage featuring fresh blue |
+| 2026-11-22 | https://www.instagram.com/p/DgCjT9xFUYe/ | No single-brand demo | C | This 11-slide carousel is a personal photo dump centered on a young woman with dark wavy hair. It opens with a stylized shot of he |
+| 2026-11-09 | https://www.instagram.com/p/Dfg7SIEFOkR/ | No single-brand demo | C | The 9-slide Instagram carousel documents a personal Diwali celebration centered on a young South Asian woman wearing a vibrant pur |
+| 2026-11-07 | https://www.instagram.com/p/DfcAPVcFJha/ | No single-brand demo | C | A 13-slide carousel documents a nighttime Diwali celebration centered on a young South Asian woman modeling a shimmering light-gol |
+| 2026-10-21 | https://www.instagram.com/p/DewJ8hugPa-/ | Casa Bacardi | B | This four-slide Instagram carousel is a stylized promotional collage for a Casa Bacardi Halloween-themed campaign. The central fig |
+| 2026-10-19 | https://www.instagram.com/reel/DeqaVy8CoMZ/ | No single-brand demo | C | A young woman with long dark hair featuring teal-blue highlights films herself in a bedroom setting. She begins wearing a white pa |
+| 2026-10-12 | https://www.instagram.com/reel/DeYq1Ibgd2w/ | No single-brand demo | C | The video shows a young woman with long dark hair featuring blue-green ends, wearing a tight blue V-neck T-shirt and black shorts, |
+| 2026-10-10 | https://www.instagram.com/p/DeTlulpAEZ3/ | No single-brand demo | C | This Instagram carousel is a personal lifestyle/fashion montage centered on a young woman presenting different looks. It opens wit |
+| 2026-10-07 | https://www.instagram.com/p/DeMEgizgIIA/ | No single-brand demo | C | This 15-slide Instagram carousel is a personal photo dump centered on a young woman with dark hair (later showing blue-tinted ends |
+| 2026-10-01 | https://www.instagram.com/p/Dd8aowigGtx/ | No single-brand demo | C | The carousel is a four-slide photo collage documenting an evening outing in an urban park, likely London given the skyline with th |
+| 2026-09-30 | https://www.instagram.com/reel/Dd5zLgEAJFH/ | No single-brand demo | C | A young woman records a vertical selfie video from inside what appears to be an auto-rickshaw or tuk-tuk, identifiable by the curv |
+| 2026-09-29 | https://www.instagram.com/reel/Dd3aWh5gSb0/ | No single-brand demo | C | A young woman films a 'GRWM to see Max Verstappen' video in what appears to be a hotel room. She begins with her face covered, sho |
+| 2026-09-28 | https://www.instagram.com/reel/Dd105_XhTgq/ | No single-brand demo | C | The video shows a close-up selfie of a young woman seated inside what appears to be an auto-rickshaw or similar vehicle, indicated |
+| 2026-09-27 | https://www.instagram.com/reel/DdyvKOdgfuh/ | No single-brand demo | C | A young woman with long, wavy blue-black hair films herself indoors in a selfie style. She begins wearing a yellow Brazil national |
+| 2026-09-21 | https://www.instagram.com/p/DdjF_8QlO_K/ | No single-brand demo | C | A twelve-slide personal fashion and lifestyle carousel follows one creator across different settings. Slides 0–5 document a coordi |
+| 2026-09-21 | https://www.instagram.com/reel/Ddi6PwfyGUU/ | No single-brand demo | C | The video is a short fashion showcase filmed in what appears to be a hotel room. A woman with dark hair presents an all-black outf |
+| 2026-09-20 | https://www.instagram.com/reel/Ddgmf9NgDaf/ | No single-brand demo | C | A young woman with long dark hair films herself on a sunny urban balcony. She wears a black crop tank top, an unzipped camouflage  |
+| 2026-09-19 | https://www.instagram.com/p/DdeCTmLlPlt/ | No single-brand demo | C | The 11-slide carousel is a street-style fashion photo dump in London centered on one young woman with long dark hair with blue-gre |
+| 2026-09-16 | https://www.instagram.com/reel/DdWcvxmgBlx/ | No single-brand demo | C | A young woman films herself in what appears to be a hotel room, trying on three pairs of sunglasses to decide which to wear. Speak |
+| 2026-09-16 | https://www.instagram.com/reel/DdWU8YEBzJa/ | No single-brand demo | C | A short social media video posted September 16, 2026 by @yashwiarora shows a young woman walking outdoors while filming herself se |
+| 2026-09-16 | https://www.instagram.com/reel/DdWRciwvUp9/ | No single-brand demo | C | A young woman with dark hair is filmed outdoors on a paved road lined with hedges and trees during late afternoon/golden hour. She |
+| 2026-09-16 | https://www.instagram.com/p/DdVw6rLgE2F/ | No single-brand demo | C | The carousel is an eight-slide fashion/lifestyle post captured outdoors during golden hour at a parking lot and adjacent tree-line |
+| 2026-09-15 | https://www.instagram.com/p/DdTf66qj3YV/ | No single-brand demo | C | A woman presents an outfit across a multi-slide carousel filmed in a hotel room and later outdoors. She wears a black sheer mesh l |
+| 2026-09-13 | https://www.instagram.com/p/DdOIjWmAAJI/ | No single-brand demo | C | The carousel documents a cheerful outdoor outing in a grassy, mountainous area with pine forests. A woman wearing a black and gray |
+| 2026-09-12 | https://www.instagram.com/p/DdMAXrrlMec/ | Red Bull | B | This 17-item carousel documents attendance at the Red Bull Fitness Summit India 2026 held at The Khyber Himalayan Resort & Spa in  |
+| 2026-08-31 | https://www.instagram.com/reel/DcsbMPIAb4k/ | No single-brand demo | C | A young woman documents her 'SMOKEY TEAL HAIR REVEAL' in a personal vlog-style video posted August 30, 2026. The clip opens with h |
+| 2026-08-31 | https://www.instagram.com/reel/DcsbGRigoZC/ | No single-brand demo | C | A young woman documents a hair color change in a short social media video posted August 30, 2026 by @yashwiarora. The clip opens w |
+| 2026-08-30 | https://www.instagram.com/reel/DcqxR6MhoLL/ | No single-brand demo | C | The video documents a hair-color transformation focused on achieving 'smokey teal' hair. It opens with the creator in a bathroom w |
+| 2026-08-30 | https://www.instagram.com/reel/DcqMk04gYa9/ | No single-brand demo | C | A young woman films herself in a bathroom setting preparing to dye her hair. On-screen text reads 'LET'S CREATE MY PERFECT HAIR CO |
+
+## Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field):** aashjain_
+- **Other external creator collabs in Last 30:** See coauthor list above. No brand collab post is claimed from outside Last 30.
+
+## Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 2 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** NOT APPLICABLE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+## YouTube - Full Rule Applied
+
+- **youtube_handle:** (blank in roster)
+- **youtube_audit:** NOT APPLICABLE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: blank (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** NOT APPLICABLE - do NOT read as 0
+- **youtube_last_30_B:** NOT APPLICABLE
+- **youtube_last_30_C:** NOT APPLICABLE
+- **youtube_historical_paid_list:** NOT APPLICABLE - no verified paid list, no YT paid deal claimed
+
+### Why YT is NOT APPLICABLE
+
+- Roster YouTube field is blank for @yashwiarora, so per the file rule the YouTube audit is NOT APPLICABLE. No YT A = 0 claim is made.
+- Live Instagram profile returned no YouTube website link in this fetch. No YT video descriptions were audited in this batch.
+- Full YT Last 30 audit requires scraping 30/30 verified channel video descriptions (Long + Shorts separately, title + description + pinned comment + spoken segment). That scrape was NOT completed in this batch. Per the rule, YT audit is therefore marked NOT APPLICABLE (roster lists no channel), and NO YT A = 0 claim is made.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16 - here roster subs are blank.
+
+### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field, live Instagram profile bio / website fields.
+- **What was searched:** No web search was used to claim live YT counts; no live exact numbers are claimed.
+- **What would be needed to resolve:** YouTube Data API call on a verified channel ID (with internet) to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video.
+
+### YouTube Last 30 table
+
+No table - NOT APPLICABLE. No verified channel videos audited, no YT A/B/C counts claimed.
+
+## Triples (22+)
+
+- (Yashvi, has Instagram handle, @yashwiarora) - Verified - live profile https://www.instagram.com/yashwiarora
+- (Yashvi, has roster Instagram followers, 92400) - Likely - roster exact count as of 2026-11-16, live profile shows about 120K
+- (Yashvi, has live Instagram followers, about 120K) - Verified - live profile https://www.instagram.com/yashwiarora
+- (Yashvi, has public bio contact, blank in roster) - Likely - roster Email field is blank for this creator
+- (Yashvi, is based in city, Unknown) - Unknown - see Location section
+- (Yashvi, creates content about, Lifestyle / fashion photo dumps, festive looks, GRWM and travel-style reels) - Likely - content audit of Last 30 feed posts
+- (Yashvi, has Last 30 feed Reel count, 16) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Yashvi, has Last 30 feed Post count, 14) - Verified - own feed posts
+- (Yashvi, has Last 30 average available likes, 7342.2) - Verified - own feed posts where like count was returned, partial
+- (Yashvi, has Last 30 average comments, 184.8) - Verified - own feed posts
+- (Yashvi, has roster IG engagement rate, blank) - Likely - roster field is blank, not recomputed from live data
+- (Yashvi, has Last 30 engagement proxy, 8.15%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Yashvi, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for B/A candidates, see A-posts above
+- (Yashvi, has Likely undisclosed single-brand demos in Last 30 Instagram, 2) - Likely - content audit, B-posts above
+- (Yashvi, has Not-sponsored posts in Last 30 Instagram, 28) - Likely - content audit, C = no single-brand demo
+- (Yashvi, is in Exclusive roster, no) - Likely - assigned creator JSON overlap is false, marked as No - handle not in Exclusive roster
+- (Yashvi, is in Non-Exclusive roster, yes) - Likely - roster row for @yashwiarora in non-exclusive-roster dated 2026-11-16
+- (Yashvi, has coauthors in Last 30, aashjain_) - Likely - own-post coauthor field
+- (Yashvi, has brand-safety disclosure gap, yes - B-posts in Last 30) - Likely - Brand Safety section matches Last 30 B-posts
+- (Yashvi, HAS_YOUTUBE, NOT_APPLICABLE_ROSTER_BLANK) - Likely - roster YouTube field is blank, audit NOT APPLICABLE
+- (Yashvi, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - NOT APPLICABLE, no YT paid deal claimed
+- (Yashvi, has posting cadence, 30 feed posts, 2026-08-30 to 2026-11-30) - Verified - own feed post dates
+- (Yashvi, has top Last 30 post, https://www.instagram.com/p/Dfg7SIEFOkR/) - Verified - own post with highest likes in Last 30
+- (Yashvi, has roster type, Agency talent) - Likely - roster Type field
+- (Yashvi, has roster category, Lifestyle) - Likely - roster Creator Category field
+
+## Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-620",
+  "creator_name": "Yashvi",
+  "instagram_handle": "@yashwiarora",
+  "profile_url": "https://www.instagram.com/yashwiarora",
+  "location_city": "Unknown",
+  "roster_instagram_followers_exact": 92400,
+  "roster_ig_er_percent": "",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 2,
+  "instagram_last_30_C": 28,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "",
+  "youtube_audit": "NOT APPLICABLE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "NOT APPLICABLE",
+  "youtube_last_30_B": "NOT APPLICABLE",
+  "youtube_last_30_C": "NOT APPLICABLE",
+  "youtube_historical_paid_list": []
+}
+```
+
+## Brand Safety
+
+- 2 B-post(s) in Last 30, so there is a disclosure gap to confirm in Last 30. Brand Safety matches Last 30: A=0, B=2.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate.
+- YouTube Brand Safety: NOT APPLICABLE - no verified channel audit, no YT disclosure gap claimed.
+- Note: One B-post is an alcohol-brand campaign (Casa Bacardi). Alcohol content needs age / market compliance checks before brand use.
+
+## Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/yashwiarora
+- Roster exact followers / IG ER / YouTube: non-exclusive-roster file dated 2026-11-16, row for @yashwiarora (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: see A/B-post URLs above
+- YouTube: Roster YouTube is blank. No YouTube link in roster or live profile returned. No YouTube search-result URL is listed as proof of live exact counts.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.

@@ -1,0 +1,16 @@
+{
+ "id": "NX-1177", "name": "Abhishek Upadhayay", "reported_minor": false,
+ "identity_note": "Instagram results for @cinematic_saharanpur match the roster handle and bio. The page name is 'Cinematic Saharanpur'; the digest does not show the name Abhishek Upadhayay on any page.",
+ "summary": "@cinematic_saharanpur is a Saharanpur city page with about 90K Instagram followers and over 1,700 posts. It presents cinematic photography and film of Saharanpur, and the bio describes the creator as a filmmaker, photographer and cinematographer. The bio points to a YouTube channel that is not named in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "The Instagram bio describes the page as 'Capturing Saharanpur in a cinematic way' and the creator as a filmmaker, photographer and cinematographer.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/cinematic_saharanpur/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @cinematic_saharanpur (Cinematic Saharanpur), about 89-90K followers and roughly 1,735 posts at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/cinematic_saharanpur/"}
+ ],
+ "not_found": ["The YouTube channel referenced in the bio is not named in the digest.", "No news, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

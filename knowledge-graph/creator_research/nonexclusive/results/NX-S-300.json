@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-300",
+ "name": "Nitin Gupta",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @nitingupta, which TubeGrade lists as 'Nitin Guptaa (The Classique Affair)'. The channel description (quoted on TubeGrade) points to Instagram @theclassiqueaffair_, and a LinkedIn profile says he founded The Classique Affair with about 60K YouTube subscribers. NFRA/CBDT chairman Nitin Gupta, IIT Kanpur professor Nitin Gupta and the GK notes site nitin-gupta.com are namesakes.",
+ "summary": "Nitin Guptaa runs the YouTube channel The Classique Affair (@nitingupta), with about 60.3K subscribers, about 49 million views and 342 videos as of December 2026. He describes himself as a Delhi-based men's lifestyle and menswear creator and founder of The Classique Affair. His Instagram is very likely @theclassiqueaffair_, which LinkedIn puts at about 245K followers.",
+ "achievements": [
+  {"date": "2026-12-10", "detail": "Channel had 60,300 subscribers, 49,085,219 total views and 342 videos per TubeGrade.", "confidence": "Unverified", "checked": "biography site", "url": "https://www.tubegrade.com/@nitingupta"}
+ ],
+ "background": [
+  {"date": "-", "detail": "LinkedIn profile describes him as a Delhi-based digital content creator and men's lifestyle influencer who founded The Classique Affair.", "confidence": "Unverified", "checked": "search summary", "url": "https://in.linkedin.com/in/theclassiqueaffair"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel Nitin Guptaa (The Classique Affair), @nitingupta.", "confidence": "Verified", "checked": "search summary", "url": "https://www.tubegrade.com/@nitingupta"},
+  {"date": "-", "detail": "Instagram @theclassiqueaffair_ (candidate, not confirmed by the roster): named in the channel description and matched by the LinkedIn profile.", "confidence": "Likely", "checked": "search summary", "url": "https://www.pixnoy.com/profile/theclassiqueaffair_/"},
+  {"date": "-", "detail": "LinkedIn profile under 'theclassiqueaffair'.", "confidence": "Unverified", "checked": "search summary", "url": "https://in.linkedin.com/in/theclassiqueaffair"}
+ ],
+ "not_found": ["Namesakes excluded: NFRA chairperson and former CBDT chairman Nitin Gupta (Economic Times), IIT Kanpur professor Nitin Gupta (Times of India, Mint), GK notes site nitin-gupta.com.", "An Instagram post mirrored on pixnoy features a Valmont by Britime London watch, but no source calls it a partnership; not recorded as a brand deal.", "No news, awards or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

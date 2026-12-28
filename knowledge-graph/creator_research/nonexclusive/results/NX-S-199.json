@@ -1,0 +1,30 @@
+{
+ "id": "NX-S-199",
+ "name": "Geeky Ranjit",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @geekyranjit (about 3.3M subscribers, Hyderabad). The Qoruz profile lists the same channel and subscriber count. No duplicate roster rows.",
+ "summary": "Geeky Ranjit (Ranjit) is a Hyderabad-based English-language tech YouTuber who has posted gadget and smartphone reviews since 2011. His channel describes itself as the biggest English tech channel in India, with about 3.3M subscribers. He received the Silver Play Button in 2014 and the Gold Play Button in 2017 per his own videos. No press-reported brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2014-10-10","detail":"Received the YouTube Silver Play Button (his own video).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=TqLmuP7NdDY"},
+  {"date":"2017-12-16","detail":"Received the YouTube Gold Play Button for one million subscribers (his own video).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=SGNBvo0mX00"},
+  {"date":"2021-01-15","detail":"Posted results of the Indian Gadgets Awards 2020 (an awards video he published; not clear he won anything).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=drFYuuwCTiw"}
+ ],
+ "background": [
+  {"date":"2011","detail":"Channel says it has posted videos since 2011 and that he has worked with computers for over 30 years.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@geekyranjit"},
+  {"date":"-","detail":"Based in Hyderabad, Telangana; content is 98% tech and gadgets per an analytics aggregator.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/geekyranjit"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date":"2021-10-29","detail":"Posted initial impressions of a Honda H'ness CB 350 described as his new bike.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=uDoP9bASZ-M"}
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2021-03-23","detail":"Published a video questioning Xiaomi Mi Store pricing (his own commentary, not a controversy involving him).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=-WFL4zFE_GQ"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Candidate Instagram @geekyranjitofficial (about 46k followers per Qoruz). Candidate, not confirmed by the roster; only one signal (aggregator), so not treated as confirmed.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/geekyranjit"}
+ ],
+ "not_found": ["No press-reported brand deals, controversies or interviews found in 2 searches.","Qoruz brand collaborations section was locked.","Searches for controversy returned only unrelated creators."],
+ "searches_run": 2
+}

@@ -1,0 +1,16 @@
+{
+ "id": "NX-S-402", "name": "VARSHA BOLLAMMA", "reported_minor": false,
+ "identity_note": "Roster has only a name and 1.7M Instagram followers. Assumed to be the South Indian actress of that name; follower count of her Instagram was not checked.",
+ "summary": "Varsha Bollamma is an Indian actress from Coorg, raised in Bengaluru, working mainly in Tamil and Telugu films with some Malayalam work. She began with Dubsmash videos and debuted in the Tamil film Sathuran (2015). Her notable films include 96 (2018), Bigil (2019) and Ooru Peru Bhairavakona (2024). No awards, brand deals or controversies were found in the pages checked.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Born in Coorg, Karnataka, raised in Bengaluru; studied microbiology at Mount Carmel College, Bangalore.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Varsha_Bollamma"},
+  {"date":"2015","detail":"Began with Dubsmash videos and debuted in Tamil film Sathuran; later films include 96 (2018), Bigil (2019, her highest grossing) and Ooru Peru Bhairavakona (2024); TV series include Meet Cute and Constable Kanakam.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Varsha_Bollamma"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @varshabollamma, candidate, not confirmed by the roster; only one signal (Wikipedia link), follower count not checked.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Varsha_Bollamma"}
+ ],
+ "not_found": ["Search for brand deals, awards, controversy returned only an unrelated endorsement row","Birth year, awards, brand deals not found"],
+ "searches_run": 1
+}

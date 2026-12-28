@@ -1,0 +1,23 @@
+{
+ "id": "122", "name": "Pratham Kohli", "reported_minor": false,
+ "identity_note": "Only the creator's own Instagram bio and YouTube channel description (from the brief) were used; no press page about him was found.",
+ "summary": "Pratham Kohli (prathamkohliyt) is a tech-career creator who describes himself as a Senior AI Engineer at Salesforce and says he has cracked interviews at Google, Meta (London), Amazon and Microsoft (twice). He has about 394K Instagram followers and a small YouTube channel (about 2.8K subscribers) aimed at job seekers. No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Says in his own bio and channel description that he is a Senior AI Engineer (Salesforce) and an ex-FAANG employee who cracked Google, Meta (London), Amazon, Microsoft (twice), ServiceNow, Salesforce and Oracle interviews; self-reported, not independently confirmed.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@prathamkohliyt"}
+ ],
+ "family": [], "vehicles": [
+  {"date":"2026-10-28","detail":"Own Instagram post celebrating a long-manifested milestone; the brief tags it as vehicle-related but the caption excerpt does not name a vehicle, so unclear.","confidence":"Unverified","checked":"own post","url":"https://www.instagram.com/p/DfCWlachEmI/"}
+ ],
+ "brand_press": [
+  {"date":"2026-02-04","detail":"YouTube video part 12/30 of a series titled 'Save 5 lacs on a new Car through this company', appears to be a promotion of a car-buying service; sponsor not confirmed.","confidence":"Unverified","checked":"own post","url":"https://www.youtube.com/watch?v=u2e8bxxqxaM"}
+ ],
+ "controversies": [], "news": [
+  {"date":"2025-12-28","detail":"Posted a YouTube video titled 'Certificates are A Scam' (opinion content; no backlash found).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ipD8HuqEt08"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @prathamkohliyt, about 2,780 subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@prathamkohliyt"}
+ ],
+ "not_found": ["Two name searches and one name+employer search returned only namesakes (e.g. Pratham Shankar, Pratham Gohil); no press, awards or controversies found.","Fetch of a YouTube video page failed (parse error); not retried."],
+ "searches_run": 3
+}

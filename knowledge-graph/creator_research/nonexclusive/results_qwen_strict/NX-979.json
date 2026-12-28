@@ -1,0 +1,47 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Creator content focuses on football, F1, GTA VI, and lifestyle.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/kannav_bhardwaj/"
+  },
+  {
+   "date": "-",
+   "detail": "Identifies as a fan of FC Bayern Munich.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/kannav_bhardwaj/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @kannav_bhardwaj with 370,324 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/kannav_bhardwaj/"
+  }
+ ],
+ "not_found": [
+  "City",
+  "YouTube channel",
+  "Team affiliation",
+  "Age",
+  "Specific brand partnerships",
+  "Controversies"
+ ],
+ "reported_minor": false,
+ "id": "NX-979",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

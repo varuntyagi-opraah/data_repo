@@ -1,0 +1,76 @@
+{
+ "id": "NX-S-284",
+ "name": "Sakshi Sharma",
+ "team": "UNKNOWN",
+ "city_on_roster": "UP",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@sakshisharmavlogs",
+  "title": "SakshiSharmaVLOGS",
+  "subscribers": 3740,
+  "description": "As you know my name is Sakshi Sharma because you can obviously read.\n\nOn this share I’ll share my VLOGS (may be you’ll find me saying most Depressing stuff in funny way).\n\nPlease hit the SUBSCRIBE button if you have come this far\n\n#vlogs #Uttarpradesh #Bulandshahr #Noida"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2025-06-10",
+    "text": "Daily vlog of newly married bahu",
+    "url": "https://www.youtube.com/watch?v=8WFjAThvdkk"
+   },
+   {
+    "date": "2025-03-28",
+    "text": "Shadi kar leti hun ✨#comedy",
+    "url": "https://www.youtube.com/watch?v=BPjgE7u4Y5U"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2025-11-03",
+    "text": "Full kalesh mein banayi Meggie | New CAR reveal",
+    "url": "https://www.youtube.com/watch?v=OZ0eKXqDo3A"
+   },
+   {
+    "date": "2025-08-01",
+    "text": "First Drive in Our New Car",
+    "url": "https://www.youtube.com/watch?v=_si56g6zmU0"
+   },
+   {
+    "date": "2024-01-03",
+    "text": "Got a NEW CAR on NEW YEAR ll Sakshi Sharma VLOGS #dailyvlog #newyear2024 #uttarpadesh",
+    "url": "https://www.youtube.com/watch?v=H_fQOTPNT4U"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-11-25",
+    "text": "Test drive went wrong | FRONT of POLICE || Sakshi Sharma VLOGS #uttarpadesh #dailyvlog",
+    "url": "https://www.youtube.com/watch?v=zpRevknyZZ4"
+   },
+   {
+    "date": "2023-09-23",
+    "text": "GYM SCAM ⚠️ || Sakshi Sharma VLOGS || #vlogs #dailyvlog #newchannel #uttarpradesh",
+    "url": "https://www.youtube.com/watch?v=E0wgQwBu4UA"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@SakshiSharmaVLOGS",
+  "youtube_subscribers": 2700
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-125",
+   "name": "Sakshi sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

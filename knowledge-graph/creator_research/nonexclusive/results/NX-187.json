@@ -1,0 +1,9 @@
+{
+ "id": "NX-187", "name": "Aarohi Khurana", "reported_minor": false,
+ "identity_note": "Age unknown, so the minor rule was applied (professional facts only). Search surfaced an Outlook India sponsored-style feature on a creator spelled 'Arohi Khurana' with a YouTube channel, but the page could not be opened (HTTP 410), so it is not confirmed to be the same person as @arohikhurana_.",
+ "summary": "Roster lists Aarohi Khurana as agency talent (Mumbai) with the Instagram account @arohikhurana_ at about 1.4M followers. Searches found no press confirming brand deals, awards or controversies attributable to this account. Age is unknown, so no personal details were recorded.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [{"date":"-","detail":"Instagram @arohikhurana_, about 1.4M followers per roster; a Qoruz profile page exists for handle 'arohikhurana' (content not readable).","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/arohikhurana/instagram"}],
+ "not_found": ["Search 'Aarohi Khurana' Instagram Mumbai returned only generic influencer directories.","Search with brand/controversy/award terms returned unrelated India's Got Latent coverage.","Outlook India feature on 'Arohi Khurana' returned HTTP 410; not retried.","No brand deals, awards, controversies or other official accounts found."],
+ "searches_run": 2
+}

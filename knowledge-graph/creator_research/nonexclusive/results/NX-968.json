@@ -1,0 +1,29 @@
+{
+ "id": "NX-968",
+ "name": "HARSH SHARMA",
+ "reported_minor": false,
+ "identity_note": "Matched on the roster Instagram handle @thesharmafootball; the Instagram profile and reel results carry this handle. All news headlines about 'Harsh Sharma' (a Canberra road death, a Strongmetrics/AdsShare founder, a Bliss GVS Pharma MD, a UW-Madison faculty member, a Delhi wedding) are namesakes and were excluded. Age not reported.",
+ "summary": "Harsh Sharma runs the football content account @thesharmafootball on Instagram, with about 108K followers and 353 posts. His bio says he is 'Making you fall in love with football', has 220k+ on YouTube (210k+ on the roster copy of the bio) and is a '2x National Footballer'. His content includes football challenge reels, such as an October 2026 3-touch finish challenge that drew about 12K likes. The bio also tags @official.unseenhours.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio describes him as a '2x National Footballer' (his own claim, not independently confirmed).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/thesharmafootball/"},
+  {"date": "-", "detail": "The Instagram account @thesharmafootball showed about 108K followers and 353 posts, and the bio claims 220k+ on YouTube.", "confidence": "Verified", "checked": "search summary", "url": "https://www.instagram.com/thesharmafootball/"}
+ ],
+ "background": [
+  {"date": "2026-10-12", "detail": "He posted a reel titled 'I TRIED THE IMPOSSIBLE 3-TOUCH FINISH CHALLENGE', which had about 12K likes and 80 comments.", "confidence": "Verified", "checked": "search summary", "url": "https://www.instagram.com/thesharmafootball/reel/Deayy-_MBPZ/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "The digest does not give the YouTube channel name or URL behind the bio's '220k+ on YouTube' claim.",
+  "The bio tags @official.unseenhours, but the digest does not explain the relationship, so it was not recorded as a business or partnership.",
+  "The Canberra Times, Desi Australia and Indian Weekender reports on a Harsh Sharma who died in Canberra are about a namesake, so they were excluded.",
+  "The Exchange4Media/Adgully (Strongmetrics–AdsShare), scanx/Indian Chemical News (Bliss GVS Pharma), UW-Madison and Times of India wedding headlines are about namesakes, so they were excluded.",
+  "The digest shows no press coverage of the national-footballer claim, and no brand campaigns or controversies."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

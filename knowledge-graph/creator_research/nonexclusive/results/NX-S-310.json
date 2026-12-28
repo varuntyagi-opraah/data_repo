@@ -1,0 +1,25 @@
+{"id":"NX-S-310","name":"Paayal & Tena Jain","reported_minor":false,
+"identity_note":"Roster YouTube channel Paayal Tena Short Videos; its description says it is a spin-off of 'The Paayal Jain'. Press (Filmibeat) names the sisters as running both channels. No Instagram on roster; none confirmed.",
+"summary":"Paayal Jain and Tena Jaiin are sisters who make comedy and relatable sketches on YouTube. Their shorts channel has about 15M subscribers and the main channel The Paayal Jain is a separate, older channel. They did a Netflix India collaboration in 2023 and, per a detection site, sponsored videos for Duolingo, Himalaya and Mamaearth. Their own posts report a Govt. of Goa award (2024) and an Entertainment Creator of the Year award (2026). No controversies found.",
+"achievements":[
+{"date":"2026-02-21","detail":"Channel post says they won Entertainment Creator Of The Year.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=1HtA_nd9bhI"},
+{"date":"2024-03-05","detail":"Channel post says they received an award from the Govt. of Goa (Treasure of North).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=rWRqmc39l9s"},
+{"date":"2024-02-01","detail":"Channel post about their first award.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=tE5LvYZmZEU"},
+{"date":"2023-12-22","detail":"Channel post unboxing a Diamond Play Button (10M subscribers).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=z3cehXsv3-I"}],
+"background":[
+{"date":"2023-03-16","detail":"Interview says they are sisters running more than four YouTube channels, known for observational comedy; city and education not stated.","confidence":"Likely","checked":"article read","url":"https://www.womenfitness.org/?p=54479"}],
+"family":[
+{"date":"2023-03-16","detail":"The two creators are sisters and appear together on the channels.","confidence":"Likely","checked":"article read","url":"https://www.womenfitness.org/?p=54479"}],
+"vehicles":[
+{"date":"2025-04-25","detail":"Channel post about buying a new car.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=dsGSUXWk-6M"},
+{"date":"2023-06-21","detail":"Channel post about buying their first car.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ALgcReWsiDI"}],
+"brand_press":[
+{"date":"2023-03-13","detail":"Netflix India collaboration video 'Kaun Jeetega Netflix ki Kitty?' on The Paayal Jain, described as their first with Netflix.","confidence":"Likely","checked":"article read","url":"https://filmibeat.com/promotions/paayal-jain-and-tena-jaiin-collaboration-with-netflix-is-taking-the-internet-by-storm-348975.html"},
+{"date":"-","detail":"Sponsor-detection site lists Duolingo (2 videos), Himalaya (2), Mamaearth (1) on the main channel; inferred from video content, not confirmed.","confidence":"Unverified","checked":"article read","url":"https://sponsorradar.com/channels/thepaayaljain"}],
+"controversies":[],
+"news":[],
+"accounts":[
+{"date":"-","detail":"Main channel The Paayal Jain (youtube.com/@thepaayaljain), separate from the roster shorts channel.","confidence":"Likely","checked":"article read","url":"https://sponsorradar.com/channels/thepaayaljain"},
+{"date":"-","detail":"Roster shorts channel Paayal Tena Short Videos, about 15M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@paayaltenashortvideos"}],
+"not_found":["Official Instagram not confirmed (no channel link seen)","No controversies found","Favikon page returned 404","Birth year, city and education not found; Startup Summit award listing seen only in search summary, not recorded"],
+"searches_run":1}

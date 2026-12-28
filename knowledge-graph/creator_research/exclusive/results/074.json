@@ -1,0 +1,17 @@
+{
+ "id": "074", "name": "Ankita Mestry", "reported_minor": false,
+ "identity_note": "Name and handle (glow_girl__) match a Tring booking listing and a Socialveins directory listing for Ankita Mestry in Mumbai. Tring shows the handle as glow_girl_ (one underscore), a minor discrepancy.",
+ "summary": "Ankita Mestry posts beauty, styling and lip-sync content on Instagram as glow_girl__ (about 180K followers per the brief). She is based in Mumbai per listings and runs a label called Shades x Glow Girl per her bio. A 2024-04-22 post of hers thanks followers for subscribing to her YouTube channel, but no channel was identified. No press coverage, awards or controversies were found. Nothing suggests she is under 18.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "controversies": [], "news": [],
+ "brand_press": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram bio names a label, @shadesxglowgirl, run alongside the account.","confidence":"Verified","checked":"own post (bio data in brief)","url":"https://www.instagram.com/glow_girl__/"},
+  {"date":"2024-04-22","detail":"Instagram post thanks followers for supporting her and subscribing to her YouTube channel; channel name or URL not found.","confidence":"Verified","checked":"own post (text from brief, page not opened)","url":"https://www.instagram.com/p/C6FwmkKMer3/"},
+  {"date":"-","detail":"Listed on the Tring creator-booking site as a beauty, cosmetics, personal care and lifestyle creator who makes lip-sync and styling videos.","confidence":"Unverified","checked":"search summary","url":"https://www.tring.co.in/a-n-k-i-t-a"}
+ ],
+ "background": [
+  {"date":"-","detail":"Directory listing places her in Mumbai, with entertainment/beauty content categories.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/glow_girl__"}
+ ],
+ "not_found": ["2 searches run (name plus handle plus Mumbai; name plus label, collaboration, YouTube, interview). Only creator-directory listings found, no news articles.","No brand deals in press, no awards, no controversies found. The brief's 2024-04-22 'award' and 'family' items are a thank-you post for YouTube subscribers, not an award or family news.","YouTube channel mentioned in her post was not identified."],
+ "searches_run": 2
+}

@@ -1,0 +1,44 @@
+{
+ "id": "NX-610",
+ "name": "Harshit",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "harshitguleria",
+  "followers": 101419,
+  "bio": "Men’s Fashion | Grooming | Lifestyle \n✨ Helping men look sharp & live better  \n📍 Delhi NCR\n🏡 Himachal Pradesh"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-08-18",
+    "text": "I’m giving away 3 Denver fragrances to my Top 3 followers! 🖤 🏆 #1 — Royal Oud 🥈 #2 — Golden Sands 🥉 #3 — GOAT How to participate: ❤️ Like th",
+    "url": "https://www.instagram.com/p/DcLuHskTtCl/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/harshitguleria?igsh=MTd6d3p0bTBxcGVndQ==",
+  "instagram_followers": 101000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1197",
+   "name": "Harshit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-976",
+   "name": "HARSHIT",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

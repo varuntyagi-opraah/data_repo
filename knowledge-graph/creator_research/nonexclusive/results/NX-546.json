@@ -1,0 +1,13 @@
+{
+ "id": "NX-546", "name": "isha", "reported_minor": false,
+ "identity_note": "Search result shows the roster handle @isha_varadwala (profile name Ishu) with the same bio. Possible weak duplicates NX-1034 and NX-476 share only the single-word name and were not merged.",
+ "summary": "Isha (@isha_varadwala, profile name Ishu) is a Surat-listed Instagram creator with about 55K followers. Her bio points to a separate professional account, @ishavaradwalaofficial, and invites paid collaborations. No press coverage was found in the digest.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @isha_varadwala, about 55K followers and 195 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/isha_varadwala/"},
+  {"date": "-", "detail": "Bio names @ishavaradwalaofficial as her 'professional side' account.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/isha_varadwala/"}
+ ],
+ "not_found": ["Only one result mentioned the creator; no news, awards or brand campaigns found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

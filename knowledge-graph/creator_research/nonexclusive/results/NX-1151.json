@@ -1,0 +1,17 @@
+{
+ "id":"NX-1151","name":"Isa Khan","reported_minor":false,
+ "identity_note":"Sources are the creator's own Instagram bio and posts (khan.isa) and his YouTube channel @khan-isa from the brief; one third-party profile (Qoruz) for khan.isa. Not a minor: ex-teacher of 8 years and married.",
+ "summary":"Isa Khan is a Delhi-based travel and lifestyle creator with about 2.0M Instagram followers and about 167K YouTube subscribers. He says he taught economics for 8 years before moving into travel content. His Instagram bio claims a place in the Forbes Top 100 Creators 2024, which I could not confirm on the Forbes India list page. No press-reported brand deals or controversies were found.",
+ "achievements":[
+ {"date":"2024","detail":"Instagram bio says he is in Forbes Top 100 Creators 2024; the Forbes India list page I opened did not show the ranking, so this is unconfirmed independently.","confidence":"Unverified","checked":"own post","url":"https://qoruz.com/khan.isa_1/instagram"}],
+ "background":[
+ {"date":"-","detail":"YouTube channel description says he is an ex-Economics teacher (taught 8 years) turned travel creator, planning Himalaya vlogs and Photoshop/Lightroom tutorials.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@khan-isa"}],
+ "family":[
+ {"date":"2026-11-10","detail":"Marked a 4th wedding anniversary with his wife, Instagram @mariyadarakshan; the post mentions they have a child (not named).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfkDFiSEl4x/"}],
+ "vehicles":[],"brand_press":[],"controversies":[],
+ "news":[],
+ "accounts":[
+ {"date":"-","detail":"Instagram @khan.isa, about 2.0M followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/khan.isa/"},
+ {"date":"-","detail":"YouTube channel @khan-isa, about 167K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@khan-isa"}],
+ "not_found":["Three searches (name, brand/interview, Forbes India list) returned no press coverage, interviews, brand deals or controversies for this creator.","Forbes India 2024 list page fetched but did not show names; award not verified."],
+ "searches_run":3}

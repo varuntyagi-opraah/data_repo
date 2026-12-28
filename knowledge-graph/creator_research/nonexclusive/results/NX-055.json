@@ -1,0 +1,30 @@
+{
+ "id": "NX-055",
+ "name": "Simran Sharma",
+ "reported_minor": false,
+ "identity_note": "Only an influencer directory page names the roster handle @simisharma.5; no Instagram profile result for the handle itself.",
+ "summary": "Simran Sharma (@simisharma.5) is listed on an influencer directory with about 352K followers. No other source in the digest refers to this creator.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Influencer directory Socialveins lists Instagram @simisharma.5 as Simran Sharma with about 352.3K followers.",
+   "confidence": "Unverified",
+   "checked": "aggregator listing",
+   "url": "https://socialveins.com/influencer/instagram/simisharma.5"
+  }
+ ],
+ "not_found": [
+  "Para shooter Simran Sharma (Faridabad) in TOI and ET is a namesake; left out.",
+  "@simisharma_.5 and @simransharma_.5 are different accounts; not attributed.",
+  "No news, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

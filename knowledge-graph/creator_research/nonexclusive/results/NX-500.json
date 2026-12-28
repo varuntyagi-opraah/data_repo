@@ -1,0 +1,23 @@
+{
+ "id": "NX-500",
+ "name": "VEER",
+ "reported_minor": false,
+ "identity_note": "Instagram results for @veerrrrrr1 (display name Veer Subedi) match the roster bio.",
+ "summary": "Veer Subedi posts as @veerrrrrr1 (about 60K Instagram followers, 179 posts) on men's classic and 'old money' fashion. The roster places him in Delhi. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio describes his content as men's classic fashion and old money fashion.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/veerrrrrr1/"},
+  {"date": "2026-11-03", "detail": "Posts men's fashion reels captioned 'Man with taste'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/reel/DfR5pQQqTHi/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @veerrrrrr1 (Veer Subedi), about 60K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/veerrrrrr1/"}
+ ],
+ "not_found": ["No news, brand campaigns, awards or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

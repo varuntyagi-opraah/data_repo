@@ -1,0 +1,21 @@
+{
+ "id": "NX-705",
+ "name": "Alisha Maria",
+ "reported_minor": false,
+ "identity_note": "No external page found that mentions @alishamaria7. Only the roster Instagram account and its bio are tied to this creator. US YouTuber Alisha Marie and Chennai singer Alisha Thomas are different people and were excluded.",
+ "summary": "Alisha Maria (@alishamaria7) is an Instagram creator with about 184k followers who splits her time between Bangalore and Chennai, per her bio. Her bio lists @circuitmgmt for brand contact. Web searches found no press coverage, awards, brand-deal reports or controversies.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio gives her locations as Bangalore and Chennai and lists @circuitmgmt for management/brand contact.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/alishamaria7/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @alishamaria7 (roster account).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/alishamaria7/"}
+ ],
+ "not_found": [
+  "Handle and name searches returned only namesakes: Alisha Marie (US YouTuber), Alisha Thomas (Chennai singer), Alisha Mathew Thayil (vocal coach).",
+  "A 2026-04-27 own post says her photos are 'going directly on billboards'. This may refer to a campaign, but no brand was identified and it is not recorded as family news.",
+  "No press-reported brand deals, awards, interviews or controversies found."
+ ],
+ "searches_run": 2
+}

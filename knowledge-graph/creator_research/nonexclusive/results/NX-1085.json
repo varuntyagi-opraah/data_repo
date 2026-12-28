@@ -1,0 +1,70 @@
+{
+ "id": "NX-1085",
+ "name": "Kaira",
+ "reported_minor": false,
+ "identity_note": "Roster handle @heyitskairaaaa matches the Instagram bio ('Splitsvilla X6 Winner'); the Daily Jagran article credits an image to Instagram/@heyitskairaaaa and names her Kaira Anu. kaira.in is an unrelated clothing brand.",
+ "summary": "Kaira (also reported as Kaira Anu) is a Mumbai and Toronto based creator with about 637K Instagram followers, known as a winner of MTV Splitsvilla X6 (Season 16). Her bio also lists Rise and Fall Season 2 and a Biotech & Dentistry degree. Press reports she won Splitsvilla 16 alongside Kushal Tanwar aka Gullu, with whom she was paired on the show. She runs a YouTube channel @heyitskairaa (about 88K subscribers per roster).",
+ "achievements": [
+  {
+   "date": "2026",
+   "detail": "Won MTV Splitsvilla 16 (X6) together with Kushal Tanwar aka Gullu.",
+   "confidence": "Verified",
+   "checked": "article read",
+   "url": "https://www.thedailyjagran.com/entertainment/news/was-kushal-tanwar-aka-gullu-married-while-dating-kaira-anu-on-splitsvilla-16-see-full-timeline-10330164"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram bio lists 'Splitsvilla X6 Winner' and 'Rise and Fall S2'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/heyitskairaaaa/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes her as a Biotech & Dentistry graduate based in Mumbai and Toronto.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/heyitskairaaaa/"
+  }
+ ],
+ "family": [
+  {
+   "date": "2026",
+   "detail": "She and Kushal Tanwar aka Gullu were paired as a couple on Splitsvilla 16 and became one of the season's most talked-about couples.",
+   "confidence": "Verified",
+   "checked": "article read",
+   "url": "https://www.thedailyjagran.com/entertainment/news/was-kushal-tanwar-aka-gullu-married-while-dating-kaira-anu-on-splitsvilla-16-see-full-timeline-10330164"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-09-23",
+   "detail": "After Gullu said on Bigg Boss 20 that he had been married for about five months and divorced in 2024, the Daily Jagran reported the timeline showed no overlap with his Splitsvilla relationship with Kaira.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.thedailyjagran.com/entertainment/news/was-kushal-tanwar-aka-gullu-married-while-dating-kaira-anu-on-splitsvilla-16-see-full-timeline-10330164"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @heyitskairaa (about 88,200 subscribers per roster).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@heyitskairaa"
+  }
+ ],
+ "not_found": [
+  "Biography site newsinbollywood.com (name given as Anu Kaira) not used beyond identity; it lists caste/age details that are not recorded.",
+  "kaira.in is an unrelated clothing brand (namesake).",
+  "No press-reported brand partnerships or controversies involving her found.",
+  "Business email in bio not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

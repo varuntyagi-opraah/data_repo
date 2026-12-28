@@ -1,0 +1,52 @@
+{
+ "id": "NX-849",
+ "name": "Ashish Kumar (AshishBuilds)",
+ "reported_minor": false,
+ "identity_note": "Roster name is 'Team'; handle @ashishbuilds matches. An Instagram reel by @ashishbuilds and a LinkedIn profile at /in/ashishbuilds name him Ashish Kumar.",
+ "summary": "AshishBuilds (@ashishbuilds) is a Gurugram-listed creator run by Ashish Kumar, with about 265K Instagram followers, covering digital products, affiliate income, apps and AI. His bio describes him as ex-Google and ex-Accenture. A LinkedIn post said the team was seeking a marketing agency to help grow AshishBuilds to 1 million Instagram followers.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "LinkedIn profile 'Ashish Kumar - Ex-Google, Ex-Accenture' at /in/ashishbuilds, citing 250K+ Instagram followers.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/in/ashishbuilds"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "On LinkedIn the team said it was looking for a marketing agency to help take AshishBuilds to 1 million Instagram followers.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/in/ashishbuilds"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "2026-12-07",
+   "detail": "Instagram reel posted by @ashishbuilds under the name Ashish Kumar.",
+   "confidence": "Verified",
+   "checked": "own post (search summary)",
+   "url": "https://www.instagram.com/reel/DgpkZaPIgF8/"
+  },
+  {
+   "date": "-",
+   "detail": "LinkedIn profile /in/ashishbuilds.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/in/ashishbuilds"
+  }
+ ],
+ "not_found": [
+  "@team_of_ashish (50 followers) not confirmed as related.",
+  "No press coverage, awards, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "NX-S-246", "name": "Viishu Bhandari", "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @viishubhandari (about 4.4M subscribers; roster row shows 2.94M). Age is unknown, so the minor rule is applied: only professional channel facts are recorded. No duplicate roster rows.",
+ "summary": "Viishu Bhandari runs a YouTube channel of Hindi comedy Shorts: character sketches, relatable skits and reaction videos, with about 4.4M subscribers. The channel posted a Gold Play Button unboxing in July 2025. No press coverage, brand deals or controversies were found. Because his age is unknown, personal details are left out.",
+ "achievements": [
+  {"date":"2025-07-06","detail":"Posted a YouTube Gold Play Button unboxing video (1M subscriber milestone).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=s7yrNVwXpeY"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel describes itself as daily funny Shorts with character sketches, relatable content and reaction videos.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@viishubhandari"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Viishu Bhandari (@viishubhandari), roster account.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@viishubhandari"}
+ ],
+ "not_found": ["Official Instagram not found; searches returned only similar-name accounts, none recorded","No press articles, interviews, brand deals or controversies found","Age unknown, so family, location and personal content omitted per minor rule"],
+ "searches_run": 2
+}

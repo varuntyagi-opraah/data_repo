@@ -1,0 +1,53 @@
+{
+ "id": "NX-1194",
+ "name": "Mansi Negi",
+ "reported_minor": false,
+ "identity_note": "Instagram handle @mansi__negi488 matches the roster; profile name 'MANSI NEGI' with ~291K followers.",
+ "summary": "Mansi Negi (@mansi__negi488) is an Instagram digital creator with about 291K followers. Her bio lists 'DED | PNQ' and names a second account, @mansifiedd. Collaboration inquiries are routed via @withh.aayush. An aggregator lists her location as Dehradun and marks the account as verified.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists 'DED | PNQ', suggesting a Dehradun and Pune base.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/mansi__negi488/"
+  },
+  {
+   "date": "-",
+   "detail": "Socialveins lists her profile location as Dehradun, India and category Digital creator, and records the account as Instagram verified.",
+   "confidence": "Unverified",
+   "checked": "aggregator site",
+   "url": "https://socialveins.com/influencer/instagram/mansi__negi488"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio names a second Instagram account, @mansifiedd ('Messier here').",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/mansi__negi488/"
+  },
+  {
+   "date": "-",
+   "detail": "Bio routes collab inquiries through @withh.aayush.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/mansi__negi488/"
+  }
+ ],
+ "not_found": [
+  "News about an athlete named Mansi Negi (World Athletics profile, Uttarakhand CM award 2022, medal in China 2023) is a namesake and was left out.",
+  "Publicbiography 'viral video' page could not be tied to this creator; left out.",
+  "Small accounts @_mansi_negi_ and @mansi_negi.488 not linked to this creator.",
+  "No press coverage, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-856",
+ "name": "Himani Jangid",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads accounts @himanijangid20 match the roster handle and bio; the roster also lists YouTube @himanijangid20.",
+ "summary": "Himani Jangid (@himanijangid20) is a Mumbai-based fashion, beauty and lifestyle creator with about 61K Instagram followers and a YouTube channel with about 34,600 subscribers. An ads-tracking site says she shares skincare routines, product reviews and haircare tips. Her bio tags a second account, @glimpse.with.us.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes fashion, beauty and lifestyle content and gives Mumbai as her location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/himanijangid20/"},
+  {"date": "-", "detail": "An ads-tracking site says she shares skincare routines, product reviews and haircare tips on Instagram and TikTok.", "confidence": "Unverified", "checked": "biography site", "url": "https://motionapp.com/creator/himanijangid20/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @himanijangid20 with about 61K followers and 368 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/himanijangid20/"},
+  {"date": "-", "detail": "YouTube channel @himanijangid20 with about 34,600 subscribers, as listed on the roster.", "confidence": "Verified", "checked": "roster data", "url": "https://www.youtube.com/@himanijangid20"},
+  {"date": "-", "detail": "Threads account @himanijangid20.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@himanijangid20/post/CukNEjnqzd4"},
+  {"date": "-", "detail": "Her bio tags a second Instagram account, @glimpse.with.us.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/himanijangid20/"}
+ ],
+ "not_found": [
+  "No press, awards, brand campaigns or controversies were found.",
+  "The work email in her bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

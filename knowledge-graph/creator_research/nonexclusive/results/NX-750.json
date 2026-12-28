@@ -1,0 +1,21 @@
+{
+ "id": "NX-750",
+ "name": "Rishabh Puri",
+ "reported_minor": false,
+ "identity_note": "No external page found that mentions the handle @rishxpress. Only the roster Instagram account and posts mined in the brief are tied to this creator.",
+ "summary": "Rishabh Puri (@rishxpress) is a Delhi-listed Instagram creator with about 184k followers. His own posts from January 2026 mark a third anniversary with his partner, including a Goa anniversary trip. No press coverage, brand deals, awards or controversies were found in web searches.",
+ "achievements": [], "background": [],
+ "family": [
+  {"date":"2026-01-21","detail":"Own post marks a three-year anniversary ('teen saal beet gaye'); the partner is not named in the brief excerpt.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DTzd-BRjWY0/"},
+  {"date":"2026-01-25","detail":"Own post describes an anniversary vacation to Goa.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DT7seghDXUY/"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @rishxpress (roster account).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/rishxpress/"}
+ ],
+ "not_found": [
+  "Searches for the handle and name returned no news, interviews, brand press, awards or controversies.",
+  "Namesakes excluded: author Rishabh Puri (Audible/Goodreads, Qoruz @AuthorRPuri), Instagram 'rishixpress' (a different handle), and Rishabh Shukla (viral Delhi pollution wedding reel)."
+ ],
+ "searches_run": 2
+}

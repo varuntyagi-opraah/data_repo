@@ -1,0 +1,23 @@
+{
+ "id": "NX-597", "name": "Shefali bagga", "reported_minor": false,
+ "identity_note": "Instagram bio says TV host and actor; press describes Bigg Boss 13 contestant and former TV anchor Shefali Bagga, which matches. Namesake Shefali Jariwala excluded.",
+ "summary": "Shefali Bagga is an Indian TV host, actor and social media creator with about 5.4M Instagram followers. Press describes her as a Bigg Boss 13 contestant and former TV news anchor. She is linked in the press to cricket-related content and a podcast. Press coverage of her is mostly dating rumours, and she publicly objected to AI-generated posters linking her to a cricketer.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Described as a former TV news anchor (Aaj Tak) who later appeared in Bigg Boss 13; one profile says she hosts the Unfiltered Podcast with Shefali Bagga.","confidence":"Unverified","checked":"search summary","url":"https://www.bollywoodshaadis.com/articles/sohail-khan-girlfriend-shefali-bagga-bio-watched-ipl-education-tv-anchor-divorce-seema-sajdeh-62446"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"-","detail":"After she was photographed with cricketer Yuzvendra Chahal in Mumbai, AI-generated 'Kis Kisko Pyaar Karoon' posters linking her to him circulated, made by a graphic designer. She called them 'disgusting' on Instagram Stories; Chahal replied sarcastically; posters were deleted; neither confirmed a relationship. She is treated as the target of trolling.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/this-is-disgusting-bigg-boss-13-shefali-bagga-reacts-to-kis-kisko-pyaar-karoon-posters-linking-her-to-yuzvendra-chahal-days-after-being-spotted-together-in-mumbai"}
+ ],
+ "news": [
+  {"date":"-","detail":"Dating speculation after being seen at a cricket stadium with actor-producer Sohail Khan; unconfirmed.","confidence":"Unverified","checked":"headline only","url":"https://www.bollywoodshaadis.com/articles/sohail-khan-girlfriend-shefali-bagga-bio-watched-ipl-education-tv-anchor-divorce-seema-sajdeh-62446"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @shefalibaggaofficial (about 5.4M); bio also lists a second account @shefalibaggaofficial1.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/shefalibaggaofficial/"}
+ ],
+ "not_found": ["No press-reported brand deals or awards found.", "IBTimes interview page returned 403; not retried.", "Hometown and education only on low-quality bio sites; omitted."],
+ "searches_run": 1
+}

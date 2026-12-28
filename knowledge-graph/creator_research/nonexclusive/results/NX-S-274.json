@@ -1,0 +1,43 @@
+{
+ "id": "NX-S-274",
+ "name": "Udaan Creatorz",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @udaan_creators matches the 'Udaan Creatorz' channel result; the Facebook page 'Udaan Creators' matches by name only.",
+ "summary": "Udaan Creatorz (@udaan_creators) is a Mumbai-listed YouTube channel with about 122K subscribers making short films and comedy sketches, often about family dynamics and social themes. A Facebook page named 'Udaan Creators' has about 182K likes. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "ThoughtLeaders describes the channel as entertainment and comedy with short films and sketches about family dynamics and social themes.",
+   "confidence": "Unverified",
+   "checked": "aggregator site",
+   "url": "https://app.thoughtleaders.io/youtube/udaan-creators"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel 'Udaan Creatorz' (@udaan_creators), about 122K subscribers per roster.",
+   "confidence": "Verified",
+   "checked": "own channel",
+   "url": "https://www.youtube.com/@udaan_creators"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page 'Udaan Creators', about 182,370 likes (matched by name only).",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/p/Udaan-Creators-61556289430874/"
+  }
+ ],
+ "not_found": [
+  "No news, awards, people behind the channel or brand campaigns found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

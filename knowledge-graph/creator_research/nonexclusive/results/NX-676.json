@@ -1,0 +1,28 @@
+{
+ "id": "NX-676",
+ "name": "Bhumi Bundela",
+ "reported_minor": false,
+ "identity_note": "Instagram @bundela.shivi from the roster; bio lists Khajuraho and Greater Noida and '1 million+ YouTube family'. The YouTube channel 'Shivi Bundela' (@bundelashivi) is a candidate match: channel name mirrors the Instagram handle, its description business email contains the name 'bhumibundela', it links to an Instagram account, and its ~1.6M subscribers fit the '1 million+' bio claim. Roster row EX-037 (Bhumi Singh Bundela, same Instagram handle) is a strong duplicate; no facts merged.",
+ "summary": "Bhumi Bundela posts as 'Shivi Bundela' on Instagram (@bundela.shivi, about 360K followers) and is managed by Opraah / OP Entertainment per her bio, which lists Khajuraho and Greater Noida. A YouTube channel named Shivi Bundela (@bundelashivi), joined October 2021, shows about 1.6M subscribers and about 800M views on a third-party tracker and is very likely hers (candidate, not confirmed by the roster). No press coverage, brand deals or controversies were found.",
+ "achievements": [
+  {"date": "2026-12", "detail": "YouTube channel Shivi Bundela (@bundelashivi) reported at about 1.59M subscribers and 802.7M total views (third-party tracker; candidate channel).", "confidence": "Unverified", "checked": "article read", "url": "https://www.nexlev.io/youtube-stats/@bundelashivi"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists Khajuraho and Greater Noida as her locations.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bundela.shivi/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @bundela.shivi, about 360K followers, managed by Opraah per bio.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bundela.shivi/"},
+  {"date": "2021-10-12", "detail": "YouTube channel 'Shivi Bundela' (@bundelashivi), joined Oct 2021, about 1.6M subscribers; candidate, not confirmed by the roster (name matches handle, description email contains 'bhumibundela', size matches bio claim).", "confidence": "Likely", "checked": "article read", "url": "https://www.youtube.com/@bundelashivi"}
+ ],
+ "not_found": [
+  "Search for Bhumi/Shivi Bundela with Khajuraho found no news, interviews, awards, brand deals or controversies.",
+  "YouTube page fetch returned no description or links; channel details taken from nexlev tracker.",
+  "Own posts about a Jeep and a wedding are captions only; not recorded as vehicle ownership or marriage."
+ ],
+ "searches_run": 1
+}

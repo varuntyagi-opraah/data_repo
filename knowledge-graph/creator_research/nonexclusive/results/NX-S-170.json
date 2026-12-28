@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-170", "name": "Tech Therapy", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel https://www.youtube.com/@techtherapy7 (title 'Tech Therapy', about 156K subscribers, roster city Delhi). Facts below come from the channel's own video titles listed in the brief; the silver-play-button video title was confirmed on the YouTube page. No duplicate roster rows.",
+ "summary": "Tech Therapy is a Hindi/English consumer-tech YouTube channel (about 156K subscribers) covering smartphone comparisons, reviews and unboxings, with uploads going back to at least 2020. The channel posted a 'Silver Play Button Unboxing' video in June 2024 marking 100K subscribers, followed by a subscriber giveaway in July 2024. The creator behind the channel is not named on the roster and was not identified. No press coverage, brand-deal reporting or controversies were found.",
+ "achievements": [
+  {"date": "2024-06-26", "detail": "Channel posted '0 to 100K Subscribers Journey - Silver Play Button Unboxing', marking YouTube's 100K-subscriber Silver Creator Award.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=Hl8_p40TxmY"},
+  {"date": "2024-07-23", "detail": "Channel ran a subscriber giveaway and announced the winners in a live stream.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=nZ1ZB5F3AzY"}
+ ],
+ "background": [
+  {"date": "2020-09-13", "detail": "Channel was posting smartphone comparison videos by September 2020 (Samsung Galaxy M51 vs OnePlus Nord).", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=AG9qnlQPob8"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date": "2021-05-31", "detail": "Channel posted a video titled 'My Youtube Channel And PC Hacked ? Need To Talk About This...', in which the creator appears to describe being the victim of a hack. Details were not checked.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=Hh7SCgHiiCc"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Official YouTube channel @techtherapy7 ('Tech Therapy'), as listed on the roster.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@techtherapy7"}
+ ],
+ "not_found": [
+  "Searched '\"Tech Therapy\" techtherapy7 YouTube channel India': no press coverage, interviews, brand-deal reporting, awards or controversies found; results were other channels (Gyan Therapy, Unbox Therapy), which were excluded.",
+  "The YouTube About page fetch returned no description or links, so no Instagram was confirmed; roster shows about 9.5K Instagram followers but no handle.",
+  "Creator's real name not identified.",
+  "Videos about 'OEM keys scam' and a water-cartridge 'scam' warning are consumer-advice content, not incidents involving the creator; not recorded as controversies."
+ ],
+ "searches_run": 1
+}

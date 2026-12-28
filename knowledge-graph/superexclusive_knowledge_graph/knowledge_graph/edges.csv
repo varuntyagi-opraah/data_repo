@@ -1,0 +1,501 @@
+﻿source,relation,target,confidence,basis,count,evidence_urls
+creator:sourav-joshi,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:sourav-joshi,IN_CATEGORY,category:lifestyle,Likely,content review,1,
+creator:sourav-joshi,IN_CATEGORY,category:travel,Likely,content review,1,
+creator:sourav-joshi,IN_CATEGORY,category:art-design,Likely,content review,1,
+creator:sourav-joshi,IN_CATEGORY,category:family-entertainment,Likely,content review,1,
+creator:sourav-joshi,HAS_TAG,tag:daily-vlogs,Likely,content review,1,
+creator:sourav-joshi,HAS_TAG,tag:family,Likely,content review,1,
+creator:sourav-joshi,HAS_TAG,tag:travel,Likely,content review,1,
+creator:sourav-joshi,HAS_TAG,tag:cars,Likely,content review,1,
+creator:sourav-joshi,HAS_TAG,tag:sketch-art,Likely,content review,1,
+creator:sourav-joshi,BASED_IN,city:haldwani,Likely,news report,1,
+creator:sourav-joshi,HAS_ACCOUNT,instagram:souravjoshivlogs,Verified,live profile,1,https://www.instagram.com/souravjoshivlogs/
+creator:sourav-joshi,HAS_CHANNEL,youtube:UCjvgGbPPn-FgYeguc5nxG4A,Verified,own video description names the roster Instagram handle @souravjoshivlogs: https://www.youtube.com/watch?v=dBV6HHx2Qtk,1,https://www.youtube.com/channel/UCjvgGbPPn-FgYeguc5nxG4A
+creator:sourav-joshi,HAS_CHANNEL,youtube:UCb4AW4DtF_iS4_eNuTgEgRA,Verified,channel name/handle contains roster name 'Sourav Joshi',1,https://www.youtube.com/channel/UCb4AW4DtF_iS4_eNuTgEgRA
+creator:sourav-joshi,PROMOTES,brand:samsung,Verified,"A=2 B=4, latest 2026-11-03",6,https://www.youtube.com/watch?v=GDxNQLlDRaM https://www.instagram.com/p/DeJpaw-ycRT/ https://www.instagram.com/p/DdtQh7xKf0p/ https://www.instagram.com/p/DcS76bkKSY4/ https://www.instagram.com/p/DcA0NGmKDPK/
+creator:sourav-joshi,PROMOTES,brand:himalaya,Verified,"A=2 B=0, latest 2026-10-22",2,https://www.youtube.com/watch?v=6EX1SvZAuxI https://www.youtube.com/watch?v=mChZ06vPtps
+creator:sourav-joshi,PROMOTES,brand:iqoo,Verified,"A=2 B=0, latest 2026-07-30",2,https://www.youtube.com/watch?v=g9H14QjVtR8 https://www.youtube.com/watch?v=-Inn4-M0MY0
+creator:sourav-joshi,PROMOTES,brand:amazon,Verified,"A=1 B=0, latest 2019-08-12",1,https://www.youtube.com/watch?v=zVctA_koXNs
+creator:sourav-joshi,PROMOTES,brand:curiousjr,Verified,"A=1 B=0, latest 2026-07-19",1,https://www.youtube.com/watch?v=awYJWalvK_0
+creator:sourav-joshi,PROMOTES,brand:duolingo,Verified,"A=1 B=0, latest 2026-02-06",1,https://www.youtube.com/watch?v=JNtci92wmHA
+creator:sourav-joshi,PROMOTES,brand:gritzo,Verified,"A=1 B=0, latest 2026-07-28",1,https://www.youtube.com/watch?v=sCazYROKfxY
+creator:sourav-joshi,LIKELY_PROMOTES,brand:flipkart,Likely,"A=0 B=1, latest 2026-08-10",1,https://www.instagram.com/p/Db3Joa7Kksd/
+creator:sourav-joshi,LIKELY_PROMOTES,brand:youtube,Likely,"A=0 B=1, latest 2026-11-13",1,https://www.instagram.com/p/Dfq7jFvF_i1/
+creator:sourav-joshi,LIKELY_PROMOTES,brand:realme,Likely,"A=0 B=1, latest 2026-09-21",1,https://www.instagram.com/p/Ddi1X0eqI-w/
+creator:sourav-joshi,APPEARS_WITH,creator:avantika-bhatt,Verified,co-post or tag,3,https://www.instagram.com/p/DgJ8JiBmYxB/ https://www.instagram.com/p/Dds35a4mem4/ https://www.instagram.com/p/DdqDTWIqLTA/
+creator:sourav-joshi,APPEARS_WITH,creator:mythpat,Verified,co-post or tag,1,https://www.youtube.com/watch?v=9s-NB7qAvqs
+creator:sourav-joshi,MENTIONED_IN_NEWS,news:sourav-joshi:0,Likely,news report,1,https://www.indianretailer.com/brandlicense/archives/news/sourav-joshi-joins-lava-international-brand-ambassador-new-campaign.n3094
+creator:techno-gamerz,IN_CATEGORY,category:gaming,Likely,content review,1,
+creator:techno-gamerz,IN_CATEGORY,category:entertainment,Likely,content review,1,
+creator:techno-gamerz,IN_CATEGORY,category:technology-ai,Likely,content review,1,
+creator:techno-gamerz,HAS_TAG,tag:gta-storylines,Likely,content review,1,
+creator:techno-gamerz,HAS_TAG,tag:mobile-gaming,Likely,content review,1,
+creator:techno-gamerz,HAS_TAG,tag:gaming-skits,Likely,content review,1,
+creator:techno-gamerz,HAS_TAG,tag:phone-and-pc-tech,Likely,content review,1,
+creator:techno-gamerz,HAS_ACCOUNT,instagram:ujjwalgamer,Verified,live profile,1,https://www.instagram.com/ujjwalgamer/
+creator:techno-gamerz,HAS_ACCOUNT,instagram:techno_gamerz,Verified,live profile,1,https://www.instagram.com/techno_gamerz/
+creator:techno-gamerz,HAS_CHANNEL,youtube:UCX8pnu3DYUnx8qy8V_c6oHg,Verified,own video description names the roster Instagram handle @ujjwalgamer: https://www.youtube.com/watch?v=whXWL5cEWbI,1,https://www.youtube.com/channel/UCX8pnu3DYUnx8qy8V_c6oHg
+creator:techno-gamerz,PROMOTES,brand:samsung,Verified,"A=13 B=7, latest 2026-11-04",20,https://www.youtube.com/watch?v=OVgNvkHGOlE https://www.instagram.com/p/Deg32xFOs1n/ https://www.instagram.com/p/DeHWO0ITR5h/ https://www.instagram.com/p/DdREHtSOIXO/ https://www.instagram.com/p/DbqEjqou_VC/
+creator:techno-gamerz,PROMOTES,brand:world-of-tanks-warships,Verified,"A=3 B=0, latest 2025-07-19",3,https://www.youtube.com/watch?v=qRZNvP5eH3o https://www.youtube.com/watch?v=mdq9nf2Hg8s https://www.youtube.com/watch?v=zMyvTBYmOVQ
+creator:techno-gamerz,PROMOTES,brand:netflix,Verified,"A=1 B=1, latest 2025-03-01",2,https://www.youtube.com/watch?v=78zUjUKrwlU https://www.instagram.com/p/DEO3o0KyoD4/
+creator:techno-gamerz,PROMOTES,brand:bgmi,Verified,"A=1 B=0, latest 2026-11-25",1,https://www.youtube.com/watch?v=LKbrJuH919I
+creator:techno-gamerz,PROMOTES,brand:genshin-impact,Verified,"A=1 B=0, latest 2025-07-17",1,https://www.youtube.com/watch?v=CBumbanNHDw
+creator:techno-gamerz,PROMOTES,brand:google-gemini,Verified,"A=1 B=0, latest 2026-01-24",1,https://www.youtube.com/watch?v=2NvGtCWvsBM
+creator:techno-gamerz,PROMOTES,brand:moba-game,Verified,"A=1 B=0, latest 2025-03-14",1,https://www.youtube.com/watch?v=8EVR3ol_Blc
+creator:techno-gamerz,PROMOTES,brand:neuro,Verified,"A=1 B=0, latest 2026-10-27",1,https://www.youtube.com/watch?v=lqNFrFPX8jg
+creator:techno-gamerz,LIKELY_PROMOTES,brand:gangstar-mirage-city,Likely,"A=0 B=4, latest 2026-08-30",4,https://www.youtube.com/watch?v=EO9G3ggR-UE https://www.youtube.com/watch?v=8UE7nLyHooc https://www.instagram.com/p/DcV0dO-HROy/ https://www.instagram.com/p/DcQvB69s9mq/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:android,Likely,"A=0 B=1, latest 2026-01-17",1,https://www.instagram.com/p/DTmphIvgmBV/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:gap-india,Likely,"A=0 B=1, latest 2026-06-26",1,https://www.instagram.com/p/DaDQqbNKnPV/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:give-into-the-cravings,Likely,"A=0 B=1, latest 2026-06-26",1,https://www.instagram.com/p/DaDQqbNKnPV/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:good-game-india,Likely,"A=0 B=1, latest 2026-01-20",1,https://www.instagram.com/p/DTvD5bZkfO5/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:hp,Likely,"A=0 B=1, latest 2025-11-14",1,https://www.instagram.com/p/DRCvr6XkuFi/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:oneplus,Likely,"A=0 B=1, latest 2025-12-19",1,https://www.instagram.com/p/DSc6xq3kkTS/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:red-bull,Likely,"A=0 B=1, latest 2026-10-21",1,https://www.instagram.com/p/DewU-SjiLQd/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:royal-enfield,Likely,"A=0 B=1, latest 2026-09-28",1,https://www.instagram.com/p/Dd1ONFZTXor/
+creator:techno-gamerz,LIKELY_PROMOTES,brand:youtube,Likely,"A=0 B=1, latest 2025-08-29",1,https://www.instagram.com/p/DN8Tnjuk5gI/
+creator:techno-gamerz,MENTIONED_IN_NEWS,news:techno-gamerz:0,Likely,news report,1,https://adtechtoday.com/techno-gamerz-hits-50m-subscribers-in-asia/
+creator:techno-gamerz,MENTIONED_IN_NEWS,news:techno-gamerz:1,Likely,news report,1,https://www.instagram.com/p/DTvD5bZkfO5/
+creator:mythpat,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:mythpat,IN_CATEGORY,category:comedy,Likely,content review,1,
+creator:mythpat,IN_CATEGORY,category:gaming,Likely,content review,1,
+creator:mythpat,IN_CATEGORY,category:entertainment,Likely,content review,1,
+creator:mythpat,HAS_TAG,tag:meme-commentary,Likely,content review,1,
+creator:mythpat,HAS_TAG,tag:gaming-videos,Likely,content review,1,
+creator:mythpat,HAS_TAG,tag:reaction-comedy,Likely,content review,1,
+creator:mythpat,HAS_TAG,tag:tech,Likely,content review,1,
+creator:mythpat,HAS_ACCOUNT,instagram:mythpat,Verified,live profile,1,https://www.instagram.com/mythpat/
+creator:mythpat,HAS_CHANNEL,youtube:UCx6F-rETGiz7xf_vkMmX2yQ,Verified,own video description names the roster Instagram handle @mythpat: https://www.youtube.com/watch?v=G2zWy0REu2c,1,https://www.youtube.com/channel/UCx6F-rETGiz7xf_vkMmX2yQ
+creator:mythpat,HAS_CHANNEL,youtube:UCuqv5whXhwpDoO8Jpu8Ro0w,Verified,own video description names the roster Instagram handle @mythpat: https://www.youtube.com/watch?v=zfvfW6N8MvU,1,https://www.youtube.com/channel/UCuqv5whXhwpDoO8Jpu8Ro0w
+creator:mythpat,PROMOTES,brand:intel,Verified,"A=5 B=0, latest 2025-01-18",5,https://www.youtube.com/watch?v=m0Lqr9N1PHM https://www.youtube.com/watch?v=pAVr2StddSE https://www.youtube.com/watch?v=pQLFUUYIC0k https://www.youtube.com/watch?v=UKWv1yZD8gM https://www.youtube.com/watch?v=YPUmoLIN-cM
+creator:mythpat,PROMOTES,brand:call-of-duty,Verified,"A=2 B=0, latest 2022-11-24",2,https://www.youtube.com/watch?v=8Ba7umFwnFI https://www.youtube.com/watch?v=TevC6dunVVQ
+creator:mythpat,PROMOTES,brand:free-fire,Verified,"A=2 B=0, latest 2021-09-28",2,https://www.youtube.com/watch?v=KL4Sg2JwpM0 https://www.youtube.com/watch?v=v_gufWeowgg
+creator:mythpat,PROMOTES,brand:samsung,Verified,"A=2 B=0, latest 2026-10-12",2,https://www.instagram.com/p/DeZgrDANsZe/ https://www.instagram.com/p/DdRF5ByBVkQ/
+creator:mythpat,PROMOTES,brand:brawl-stars,Verified,"A=1 B=0, latest 2021-11-03",1,https://www.youtube.com/watch?v=kvgXX-uuJJY
+creator:mythpat,PROMOTES,brand:buywow,Verified,"A=1 B=0, latest 2020-08-26",1,https://www.youtube.com/watch?v=478e2sKoPlA
+creator:mythpat,PROMOTES,brand:clash-of-titans,Verified,"A=1 B=0, latest 2022-01-13",1,https://www.youtube.com/watch?v=PCi6_9dmK3Q
+creator:mythpat,PROMOTES,brand:crash-bandicoot-on-the-run,Verified,"A=1 B=0, latest 2021-03-25",1,https://www.youtube.com/watch?v=YDitKct_29w
+creator:mythpat,PROMOTES,brand:fampay-fyp,Verified,"A=1 B=0, latest 2022-01-05",1,https://www.youtube.com/watch?v=Qv7QuRuFj-E
+creator:mythpat,PROMOTES,brand:farlight-84,Verified,"A=1 B=0, latest 2021-09-24",1,https://www.youtube.com/watch?v=Vc__9ZmwDyk
+creator:mythpat,PROMOTES,brand:lenovo,Verified,"A=1 B=0, latest 2024-07-05",1,https://www.youtube.com/watch?v=pQLFUUYIC0k
+creator:mythpat,PROMOTES,brand:oneplus,Verified,"A=1 B=0, latest 2021-04-15",1,https://www.youtube.com/watch?v=hNldVHmFefw
+creator:mythpat,PROMOTES,brand:public-app,Verified,"A=1 B=0, latest 2022-06-04",1,https://www.youtube.com/watch?v=fnQMgCqgrOw
+creator:mythpat,PROMOTES,brand:wwe-2k,Verified,"A=1 B=0, latest 2022-04-16",1,https://www.youtube.com/watch?v=wICBMaBkMSk
+creator:mythpat,PROMOTES,brand:world-of-tanks-warships,Verified,"A=1 B=0, latest 2022-07-28",1,https://www.youtube.com/watch?v=ToMj3F4bRA4
+creator:mythpat,LIKELY_PROMOTES,brand:rockstar-games-gta-merchandise,Likely,"A=0 B=1, latest 2026-10-27",1,https://www.instagram.com/p/De_49sSMGoS/
+creator:mythpat,APPEARS_WITH,creator:urmila-lawekar,Verified,co-post or tag,1,https://www.instagram.com/p/DWmN12vgdp9/
+creator:mythpat,APPEARS_WITH,creator:gautami-kawale,Verified,co-post or tag,1,https://www.youtube.com/watch?v=dr9prjhHlRg
+creator:mythpat,APPEARS_WITH,creator:abhyudaya-mohan,Verified,co-post or tag,1,https://www.youtube.com/watch?v=dr9prjhHlRg
+creator:mythpat,MENTIONED_IN_NEWS,news:mythpat:0,Likely,news report,1,https://www.adgully.com/post/17667/opraah-executes-strategic-promotional-tie-up-between-mythpat-and-alia-bhatt-for-alpha
+creator:mythpat,MENTIONED_IN_NEWS,news:mythpat:1,Likely,news report,1,https://www.marcamoney.com/lenovo-onboards-jasprit-bumrah-and-mythpat-as-brand-ambassadors/
+creator:gamerfleet,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:gamerfleet,IN_CATEGORY,category:gaming,Likely,content review,1,
+creator:gamerfleet,IN_CATEGORY,category:lifestyle,Likely,content review,1,
+creator:gamerfleet,IN_CATEGORY,category:automotive,Likely,content review,1,
+creator:gamerfleet,HAS_TAG,tag:minecraft,Likely,content review,1,
+creator:gamerfleet,HAS_TAG,tag:livestreams,Likely,content review,1,
+creator:gamerfleet,HAS_TAG,tag:gaming-vlogs,Likely,content review,1,
+creator:gamerfleet,HAS_TAG,tag:cars,Likely,content review,1,
+creator:gamerfleet,FROM,city:haldwani,Verified,creator's own caption: from Haldwani to the Pokemon World Championships,1,
+creator:gamerfleet,HAS_ACCOUNT,instagram:gamerfleetog,Verified,live profile,1,https://www.instagram.com/gamerfleetog/
+creator:gamerfleet,HAS_CHANNEL,youtube:UCPjaNv8GlIamrxCbqincG_g,Verified,own video description names the roster Instagram handle @gamerfleetog: https://www.youtube.com/watch?v=EC57gVVCYyI,1,https://www.youtube.com/channel/UCPjaNv8GlIamrxCbqincG_g
+creator:gamerfleet,HAS_CHANNEL,youtube:UCWxcAUWjF3B_S6fFLqOh7Rw,Verified,own video description names the roster Instagram handle @gamerfleetog: https://www.youtube.com/watch?v=myfBrWkJnBY,1,https://www.youtube.com/channel/UCWxcAUWjF3B_S6fFLqOh7Rw
+creator:gamerfleet,HAS_CHANNEL,youtube:UCHciekxM6H6F3OTPrHs6B5g,Verified,own video description names the roster Instagram handle @gamerfleetog: https://www.youtube.com/watch?v=9LT7AKYvAis,1,https://www.youtube.com/channel/UCHciekxM6H6F3OTPrHs6B5g
+creator:gamerfleet,HAS_CHANNEL,youtube:UCjgR3eFc12cbn5UeIDm8Acg,Likely,channel handle @gamerfleetshortsog partly matches roster Instagram handle @gamerfleetog,1,https://www.youtube.com/channel/UCjgR3eFc12cbn5UeIDm8Acg
+creator:gamerfleet,PROMOTES,brand:samsung,Verified,"A=8 B=1, latest 2026-10-18",9,https://www.instagram.com/p/DeopzBlJ9fO/ https://www.instagram.com/p/DeO6poVJN85/ https://www.instagram.com/p/DeHQYPyp_T6/ https://www.youtube.com/watch?v=egfQyS_tn1M https://www.youtube.com/watch?v=7Mz-AQGx_KQ
+creator:gamerfleet,PROMOTES,brand:stumble-guys,Verified,"A=5 B=0, latest 2024-04-13",5,https://www.youtube.com/watch?v=5lpEeR9VAeQ https://www.youtube.com/watch?v=fo1HZgkhS4I https://www.youtube.com/watch?v=t4KvaIXRvKY https://www.youtube.com/watch?v=S3midqYaKGU https://www.youtube.com/watch?v=UtJrWhiHdSM
+creator:gamerfleet,PROMOTES,brand:amazon-minitv,Verified,"A=4 B=0, latest 2023-02-16",4,https://www.youtube.com/watch?v=YQBLt9Pu89I https://www.youtube.com/watch?v=W5T-3IibGCc https://www.youtube.com/watch?v=GqVz-h4qeOU https://www.youtube.com/watch?v=0_2EA9X3pSg
+creator:gamerfleet,PROMOTES,brand:call-of-duty,Verified,"A=4 B=0, latest 2023-12-17",4,https://www.youtube.com/watch?v=bva7DFQp8ig https://www.youtube.com/watch?v=prN67-Yh7EY https://www.youtube.com/watch?v=8z49aIX74Bg https://www.youtube.com/watch?v=4wKgD7ssvsU
+creator:gamerfleet,PROMOTES,brand:hyundai,Verified,"A=3 B=0, latest 2025-05-12",3,https://www.youtube.com/watch?v=o5vwI_PYass https://www.youtube.com/watch?v=e2LsRV5EpjU https://www.youtube.com/watch?v=vkzIP1BHp7c
+creator:gamerfleet,PROMOTES,brand:world-of-tanks-warships,Verified,"A=3 B=0, latest 2024-04-05",3,https://www.youtube.com/watch?v=IV5_RIgMWxE https://www.youtube.com/watch?v=RQTTfCnc_nE https://www.youtube.com/watch?v=XpNJcfEzMqE
+creator:gamerfleet,PROMOTES,brand:amazon,Verified,"A=2 B=0, latest 2024-09-05",2,https://www.youtube.com/watch?v=iTaJFkuEwAY https://www.youtube.com/watch?v=pH0SGzRqsRs
+creator:gamerfleet,PROMOTES,brand:asphalt-legends,Verified,"A=2 B=0, latest 2025-12-12",2,https://www.youtube.com/watch?v=biB0z0bD-5M https://www.youtube.com/watch?v=o5vwI_PYass
+creator:gamerfleet,PROMOTES,brand:cadbury,Verified,"A=2 B=0, latest 2023-03-13",2,https://www.youtube.com/watch?v=VpvY0OLZLt8 https://www.youtube.com/watch?v=GKJaeNdFD2M
+creator:gamerfleet,PROMOTES,brand:hero-motocorp,Verified,"A=2 B=0, latest 2024-04-28",2,https://www.youtube.com/watch?v=kkDDEfbzbfk https://www.youtube.com/watch?v=mk8fqq5cHcQ
+creator:gamerfleet,PROMOTES,brand:lenovo,Verified,"A=2 B=0, latest 2026-10-12",2,https://www.instagram.com/p/DeZIkL6JjzH/ https://www.youtube.com/watch?v=aq5LqgXTwpI
+creator:gamerfleet,PROMOTES,brand:mamaearth,Verified,"A=2 B=0, latest 2021-08-05",2,https://www.youtube.com/watch?v=uPfaHu5P0eI https://www.youtube.com/watch?v=6h0UdGg0Hws
+creator:gamerfleet,PROMOTES,brand:simsim,Verified,"A=2 B=0, latest 2022-12-31",2,https://www.youtube.com/watch?v=EF-nI7LWNz4 https://www.youtube.com/watch?v=1hDvhSH1DWs
+creator:gamerfleet,PROMOTES,brand:acer,Verified,"A=1 B=0, latest 2025-03-20",1,https://www.youtube.com/watch?v=aq5LqgXTwpI
+creator:gamerfleet,PROMOTES,brand:audible,Verified,"A=1 B=0, latest 2023-07-03",1,https://www.youtube.com/watch?v=ushSJdmEGKk
+creator:gamerfleet,PROMOTES,brand:bingo,Verified,"A=1 B=0, latest 2023-06-03",1,https://www.youtube.com/watch?v=N_4-Y0NCPis
+creator:gamerfleet,PROMOTES,brand:cookie-run,Verified,"A=1 B=0, latest 2024-12-15",1,https://www.youtube.com/watch?v=tyt7y8F9xU4
+creator:gamerfleet,PROMOTES,brand:google-gemini,Verified,"A=1 B=0, latest 2025-12-20",1,https://www.youtube.com/watch?v=egfQyS_tn1M
+creator:gamerfleet,PROMOTES,brand:hp,Verified,"A=1 B=0, latest 2025-03-20",1,https://www.youtube.com/watch?v=aq5LqgXTwpI
+creator:gamerfleet,PROMOTES,brand:indus-battle-royale,Verified,"A=1 B=0, latest 2024-08-16",1,https://www.youtube.com/watch?v=QZ8LeWheMdE
+creator:gamerfleet,PROMOTES,brand:mpl,Verified,"A=1 B=0, latest 2021-08-14",1,https://www.youtube.com/watch?v=IXd5aX4ZJxY
+creator:gamerfleet,PROMOTES,brand:oneplus,Verified,"A=1 B=0, latest 2023-10-16",1,https://www.youtube.com/watch?v=WszJzdHdkIE
+creator:gamerfleet,PROMOTES,brand:efootball,Verified,"A=1 B=0, latest 2025-03-06",1,https://www.youtube.com/watch?v=MKQZkB_F3pg
+creator:gamerfleet,PROMOTES,brand:slice,Verified,"A=1 B=0, latest 2021-08-30",1,https://www.youtube.com/watch?v=Bd4GTuaXLq8
+creator:gamerfleet,LIKELY_PROMOTES,brand:pokemon,Likely,"A=0 B=2, latest 2026-09-30",2,https://www.instagram.com/p/Dd6YnFypfDK/ https://www.instagram.com/p/Dd1Hfwdpt1V/
+creator:gamerfleet,LIKELY_PROMOTES,brand:chatgpt,Likely,"A=0 B=1, latest 2026-11-17",1,https://www.instagram.com/p/Df191w6pKOQ/
+creator:gamerfleet,LIKELY_PROMOTES,brand:elitehubs,Likely,"A=0 B=1, latest 2026-06-07",1,https://www.youtube.com/watch?v=k9s8AiA9GJ4
+creator:gamerfleet,APPEARS_WITH,creator:sourav-joshi,Verified,co-post or tag,1,https://www.instagram.com/p/DgCd5Pvz5fL/
+creator:gamerfleet,APPEARS_WITH,creator:mythpat,Verified,co-post or tag,3,https://www.youtube.com/watch?v=v9iRIZ1Z63A https://www.youtube.com/watch?v=oT2AFXPBtu0 https://www.youtube.com/watch?v=IV5_RIgMWxE
+creator:gamerfleet,APPEARS_WITH,creator:techno-gamerz,Verified,co-post or tag,1,https://www.youtube.com/watch?v=xq1Y3j5Wn_M
+creator:gamerfleet,MENTIONED_IN_NEWS,news:gamerfleet:0,Likely,news report,1,https://www.brandinginasia.com/gamerfleet-wins-pc-gaming-creator-of-the-year-at-india-rising/
+creator:slayy-point,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:slayy-point,IN_CATEGORY,category:comedy,Likely,content review,1,
+creator:slayy-point,IN_CATEGORY,category:entertainment,Likely,content review,1,
+creator:slayy-point,IN_CATEGORY,category:travel,Likely,content review,1,
+creator:slayy-point,IN_CATEGORY,category:gaming,Likely,content review,1,
+creator:slayy-point,HAS_TAG,tag:commentary-comedy,Likely,content review,1,
+creator:slayy-point,HAS_TAG,tag:challenges,Likely,content review,1,
+creator:slayy-point,HAS_TAG,tag:desi-trends,Likely,content review,1,
+creator:slayy-point,HAS_TAG,tag:travel-vlogs,Likely,content review,1,
+creator:slayy-point,HAS_ACCOUNT,instagram:slayypoint,Verified,live profile,1,https://www.instagram.com/slayypoint/
+creator:slayy-point,HAS_CHANNEL,youtube:UCtgGOdTlM-NdJ9rPKIYN8UQ,Verified,own video description names the roster Instagram handle @slayypoint: https://www.youtube.com/watch?v=Q3od_NLycB4,1,https://www.youtube.com/channel/UCtgGOdTlM-NdJ9rPKIYN8UQ
+creator:slayy-point,HAS_CHANNEL,youtube:UCSfxFZFzcpYMbOB3A1rWHAg,Verified,own video description names the roster Instagram handle @slayypoint: https://www.youtube.com/watch?v=7Gxrkb5nqhU,1,https://www.youtube.com/channel/UCSfxFZFzcpYMbOB3A1rWHAg
+creator:slayy-point,HAS_CHANNEL,youtube:UCH1Szt3S6JJDhtzsHlnUeRg,Likely,only part of the roster name ('slayy') appears in the channel name/handle,1,https://www.youtube.com/channel/UCH1Szt3S6JJDhtzsHlnUeRg
+creator:slayy-point,PROMOTES,brand:samsung,Verified,"A=11 B=0, latest 2026-10-18",11,https://www.instagram.com/p/Deo5QpFsQ0j/ https://www.instagram.com/p/DeHRU2fM39x/ https://www.instagram.com/p/DdeHmGHp_Rp/ https://www.youtube.com/watch?v=CYkxEe65ldw https://www.youtube.com/watch?v=5_TJZOEAljs
+creator:slayy-point,PROMOTES,brand:odoo,Verified,"A=5 B=0, latest 2026-01-06",5,https://www.youtube.com/watch?v=tZ_k-SfcENc https://www.youtube.com/watch?v=tBPPEmexsBs https://www.youtube.com/watch?v=OGe5213vCjI https://www.youtube.com/watch?v=wOLkkvH4z84 https://www.youtube.com/watch?v=3pCDMXuurVM
+creator:slayy-point,PROMOTES,brand:duolingo,Verified,"A=4 B=0, latest 2026-11-28",4,https://www.youtube.com/watch?v=mcS7K2K9Lpc https://www.youtube.com/watch?v=QPlIpbvfZiA https://www.youtube.com/watch?v=CvEDpurv-mA https://www.youtube.com/watch?v=4ZQ0cTAefdA
+creator:slayy-point,PROMOTES,brand:google-youtube-campaign,Verified,"A=4 B=0, latest 2026-05-21",4,https://www.youtube.com/watch?v=SJwrbp6wssc https://www.youtube.com/watch?v=3V_ZLp6LCpw https://www.youtube.com/watch?v=g8bXFtET4DE https://www.youtube.com/watch?v=x2LVhpxvK54
+creator:slayy-point,PROMOTES,brand:buywow,Verified,"A=3 B=0, latest 2021-01-24",3,https://www.youtube.com/watch?v=S_AOUiB0I7M https://www.youtube.com/watch?v=n4LbVGfHeGM https://www.youtube.com/watch?v=xWTauUYtvRQ
+creator:slayy-point,PROMOTES,brand:airtel,Verified,"A=2 B=0, latest 2026-04-02",2,https://www.youtube.com/watch?v=Vh0zM2F1soY https://www.youtube.com/watch?v=whBpNPVRM_A
+creator:slayy-point,PROMOTES,brand:amazon,Verified,"A=2 B=0, latest 2024-11-04",2,https://www.youtube.com/watch?v=XMgEvXwKQwg https://www.youtube.com/watch?v=TLEwrEwxayQ
+creator:slayy-point,PROMOTES,brand:cadbury,Verified,"A=2 B=0, latest 2024-12-24",2,https://www.youtube.com/watch?v=NZEMn8f7HBo https://www.youtube.com/watch?v=Webe-og_jUI
+creator:slayy-point,PROMOTES,brand:coinswitch,Verified,"A=2 B=0, latest 2022-01-28",2,https://www.youtube.com/watch?v=kn35wPQT3Hw https://www.youtube.com/watch?v=NW8Aa9AfpR0
+creator:slayy-point,PROMOTES,brand:google-gemini,Verified,"A=2 B=0, latest 2026-01-18",2,https://www.youtube.com/watch?v=5_TJZOEAljs https://www.youtube.com/watch?v=168Dy9BQg_A
+creator:slayy-point,PROMOTES,brand:headout,Verified,"A=2 B=0, latest 2024-05-17",2,https://www.youtube.com/watch?v=0o2NCc_0F64 https://www.youtube.com/watch?v=z1h5gWuxX_Q
+creator:slayy-point,PROMOTES,brand:jiohotstar-sports18,Verified,"A=2 B=0, latest 2024-05-19",2,https://www.youtube.com/watch?v=_w3_0654CQA https://www.youtube.com/watch?v=BnOf3P7WKQA
+creator:slayy-point,PROMOTES,brand:onecard,Verified,"A=2 B=0, latest 2023-01-31",2,https://www.youtube.com/watch?v=HTmecL8s3Do https://www.youtube.com/watch?v=vNyU9xuz6ic
+creator:slayy-point,PROMOTES,brand:prime-video,Verified,"A=2 B=0, latest 2026-10-26",2,https://www.youtube.com/watch?v=WA-0S0joSbg https://www.youtube.com/watch?v=BJ3Z_exO4qg
+creator:slayy-point,PROMOTES,brand:realme,Verified,"A=2 B=0, latest 2026-01-29",2,https://www.youtube.com/watch?v=FJL-N0srAVU https://www.youtube.com/watch?v=IlgEefKSh0g
+creator:slayy-point,PROMOTES,brand:amazon-minitv,Verified,"A=1 B=0, latest 2023-07-02",1,https://www.youtube.com/watch?v=wd203Sa6EMk
+creator:slayy-point,PROMOTES,brand:asphalt-legends,Verified,"A=1 B=0, latest 2025-12-14",1,https://www.youtube.com/watch?v=vlZ3iakwen8
+creator:slayy-point,PROMOTES,brand:ather,Verified,"A=1 B=0, latest 2025-09-07",1,https://www.youtube.com/watch?v=zKeiBz23DRo
+creator:slayy-point,PROMOTES,brand:crash-bandicoot-on-the-run,Verified,"A=1 B=0, latest 2021-03-29",1,https://www.youtube.com/watch?v=ed7TefuSKjY
+creator:slayy-point,PROMOTES,brand:fampay-fyp,Verified,"A=1 B=0, latest 2022-01-09",1,https://www.youtube.com/watch?v=_O61acnMrcU
+creator:slayy-point,PROMOTES,brand:groww,Verified,"A=1 B=0, latest 2022-06-15",1,https://www.youtube.com/watch?v=DyHS2H05AQc
+creator:slayy-point,PROMOTES,brand:highway-love-amazon-minitv,Verified,"A=1 B=0, latest 2023-07-02",1,https://www.youtube.com/watch?v=wd203Sa6EMk
+creator:slayy-point,PROMOTES,brand:himalaya,Verified,"A=1 B=0, latest 2025-06-06",1,https://www.youtube.com/watch?v=6Cc_u0y1Jw8
+creator:slayy-point,PROMOTES,brand:kayak,Verified,"A=1 B=0, latest 2023-06-19",1,https://www.youtube.com/watch?v=OFjfmJNjvcM
+creator:slayy-point,PROMOTES,brand:kwality-wall-s,Verified,"A=1 B=0, latest 2022-06-13",1,https://www.youtube.com/watch?v=T7ulHOJzYcs
+creator:slayy-point,PROMOTES,brand:ludo-star,Verified,"A=1 B=0, latest 2020-04-04",1,https://www.youtube.com/watch?v=zQECpILd4_E
+creator:slayy-point,PROMOTES,brand:match-masters,Verified,"A=1 B=0, latest 2026-01-31",1,https://www.youtube.com/watch?v=-i97wWLSoAk
+creator:slayy-point,PROMOTES,brand:netflix,Verified,"A=1 B=0, latest 2025-07-16",1,https://www.youtube.com/watch?v=dItCVr0wbJU
+creator:slayy-point,PROMOTES,brand:oneplus,Verified,"A=1 B=0, latest 2026-04-09",1,https://www.youtube.com/watch?v=BvBcHnZstDU
+creator:slayy-point,PROMOTES,brand:popclub,Verified,"A=1 B=0, latest 2024-10-13",1,https://www.youtube.com/watch?v=fRxxNAMsZcg
+creator:slayy-point,PROMOTES,brand:playstation,Verified,"A=1 B=0, latest 2023-11-16",1,https://www.youtube.com/watch?v=vqZi4IP494c
+creator:slayy-point,PROMOTES,brand:public-app,Verified,"A=1 B=0, latest 2022-05-25",1,https://www.youtube.com/watch?v=D6qo8kSDlvE
+creator:slayy-point,PROMOTES,brand:red-bull,Verified,"A=1 B=0, latest 2024-02-09",1,https://www.youtube.com/watch?v=sJvfvPu0tas
+creator:slayy-point,PROMOTES,brand:relevel,Verified,"A=1 B=0, latest 2022-03-11",1,https://www.youtube.com/watch?v=rj_oaAq_d0Q
+creator:slayy-point,PROMOTES,brand:scaler,Verified,"A=1 B=0, latest 2022-08-10",1,https://www.youtube.com/watch?v=FV9y0RR0bHo
+creator:slayy-point,PROMOTES,brand:skyscanner,Verified,"A=1 B=0, latest 2026-10-16",1,https://www.youtube.com/watch?v=wYbDxLp0dao
+creator:slayy-point,PROMOTES,brand:wwe-2k,Verified,"A=1 B=0, latest 2023-04-21",1,https://www.youtube.com/watch?v=7sIxIFC06DQ
+creator:slayy-point,PROMOTES,brand:world-of-tanks-warships,Verified,"A=1 B=0, latest 2023-09-30",1,https://www.youtube.com/watch?v=7Gxrkb5nqhU
+creator:slayy-point,PROMOTES,brand:magicpin,Verified,"A=1 B=0, latest 2022-01-30",1,https://www.youtube.com/watch?v=blGj0RXal0A
+creator:slayy-point,PROMOTES,brand:upgrad,Verified,"A=1 B=0, latest 2021-03-02",1,https://www.youtube.com/watch?v=wJE1tirJ9Lc
+creator:slayy-point,APPEARS_WITH,creator:gautami-kawale,Verified,co-post or tag,510,https://www.instagram.com/p/Dcu-bJNkVHz/ https://www.youtube.com/watch?v=Q3od_NLycB4 https://www.youtube.com/watch?v=wYbDxLp0dao https://www.youtube.com/watch?v=fcNZLrscEBQ https://www.youtube.com/watch?v=vZPrueCgLSk
+creator:slayy-point,APPEARS_WITH,creator:abhyudaya-mohan,Verified,co-post or tag,509,https://www.instagram.com/p/Dcu-bJNkVHz/ https://www.youtube.com/watch?v=Q3od_NLycB4 https://www.youtube.com/watch?v=wYbDxLp0dao https://www.youtube.com/watch?v=fcNZLrscEBQ https://www.youtube.com/watch?v=vZPrueCgLSk
+creator:slayy-point,APPEARS_WITH,creator:mythpat,Verified,co-post or tag,21,https://www.youtube.com/watch?v=3rfErh6jqlg https://www.youtube.com/watch?v=nF3N1j57jLQ https://www.youtube.com/watch?v=Q_quvGiBv2s https://www.youtube.com/watch?v=OFjfmJNjvcM https://www.youtube.com/watch?v=7NgNnaLlsaw
+creator:slayy-point,MENTIONED_IN_NEWS,news:slayy-point:0,Likely,news report,1,https://sigmastory.in/slayy-point-creators-discuss-navigating-cyberbullying-and-fake-hope/
+creator:slayy-point,MENTIONED_IN_NEWS,news:slayy-point:1,Likely,news report,1,https://www.latestly.com/social-viral/who-is-gautami-kawale-slayy-point-co-creators-morphed-photos-circulated-online-after-elvish-yadav-fans-attack-her-over-youtube-channels-roast-video-6521990.html
+creator:gautami-kawale,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:gautami-kawale,IN_CATEGORY,category:lifestyle,Likely,content review,1,
+creator:gautami-kawale,IN_CATEGORY,category:comedy,Likely,content review,1,
+creator:gautami-kawale,IN_CATEGORY,category:beauty,Likely,content review,1,
+creator:gautami-kawale,IN_CATEGORY,category:travel,Likely,content review,1,
+creator:gautami-kawale,HAS_TAG,tag:storytelling,Likely,content review,1,
+creator:gautami-kawale,HAS_TAG,tag:hair-care,Likely,content review,1,
+creator:gautami-kawale,HAS_TAG,tag:skincare,Likely,content review,1,
+creator:gautami-kawale,HAS_TAG,tag:travel-diaries,Likely,content review,1,
+creator:gautami-kawale,HAS_ACCOUNT,instagram:gautamikawale,Verified,live profile,1,https://www.instagram.com/gautamikawale/
+creator:gautami-kawale,PROMOTES,brand:whoop,Verified,"A=1 B=0, latest 2026-10-10",1,https://www.instagram.com/p/DeUZvmnjZez/
+creator:gautami-kawale,LIKELY_PROMOTES,brand:dove,Likely,"A=0 B=1, latest 2026-11-24",1,https://www.instagram.com/p/DgIFG_sS9YS/
+creator:gautami-kawale,LIKELY_PROMOTES,brand:love-beauty-and-planet,Likely,"A=0 B=1, latest 2026-11-24",1,https://www.instagram.com/p/DgIFG_sS9YS/
+creator:gautami-kawale,LIKELY_PROMOTES,brand:redken,Likely,"A=0 B=1, latest 2026-11-24",1,https://www.instagram.com/p/DgIFG_sS9YS/
+creator:gautami-kawale,APPEARS_WITH,creator:mythpat,Verified,co-post or tag,2,https://www.instagram.com/p/DfFXBs6DS7F/ https://www.instagram.com/p/DdJsyKHDWCR/
+creator:gautami-kawale,APPEARS_WITH,creator:abhyudaya-mohan,Verified,co-post or tag,2,https://www.instagram.com/p/DfFXBs6DS7F/ https://www.instagram.com/p/DdJsyKHDWCR/
+creator:gautami-kawale,APPEARS_WITH,creator:urmila-lawekar,Verified,co-post or tag,3,https://www.instagram.com/p/DfFXBs6DS7F/ https://www.instagram.com/p/DdJsyKHDWCR/ https://www.instagram.com/p/Dcv_bnNCaHR/
+creator:gautami-kawale,MENTIONED_IN_NEWS,news:gautami-kawale:0,Likely,news report,1,https://www.socialketchup.in/sk-magazine/gautami-kawale-on-growing-with-the-internet-12763698
+creator:abhyudaya-mohan,IN_CATEGORY,category:comedy,Likely,content review,1,
+creator:abhyudaya-mohan,IN_CATEGORY,category:lifestyle,Likely,content review,1,
+creator:abhyudaya-mohan,IN_CATEGORY,category:travel,Likely,content review,1,
+creator:abhyudaya-mohan,HAS_TAG,tag:short-comedy,Likely,content review,1,
+creator:abhyudaya-mohan,HAS_TAG,tag:travel-vlogs,Likely,content review,1,
+creator:abhyudaya-mohan,HAS_TAG,tag:football,Likely,content review,1,
+creator:abhyudaya-mohan,HAS_ACCOUNT,instagram:abhyudaya_mohan,Verified,live profile,1,https://www.instagram.com/abhyudaya_mohan/
+creator:sahil-joshi,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:sahil-joshi,IN_CATEGORY,category:lifestyle,Likely,content review,1,
+creator:sahil-joshi,IN_CATEGORY,category:travel,Likely,content review,1,
+creator:sahil-joshi,IN_CATEGORY,category:fitness,Likely,content review,1,
+creator:sahil-joshi,IN_CATEGORY,category:automotive,Likely,content review,1,
+creator:sahil-joshi,HAS_TAG,tag:family-vlogs,Likely,content review,1,
+creator:sahil-joshi,HAS_TAG,tag:travel,Likely,content review,1,
+creator:sahil-joshi,HAS_TAG,tag:gym,Likely,content review,1,
+creator:sahil-joshi,HAS_TAG,tag:suv-and-road-trips,Likely,content review,1,
+creator:sahil-joshi,HAS_ACCOUNT,instagram:official_sahiljoshi,Verified,live profile,1,https://www.instagram.com/official_sahiljoshi/
+creator:sahil-joshi,HAS_CHANNEL,youtube:UC49EgySW0Guwy5ThcN11ehQ,Verified,own video description names the roster Instagram handle @official_sahiljoshi: https://www.youtube.com/watch?v=m0Q2YzO0QF0,1,https://www.youtube.com/channel/UC49EgySW0Guwy5ThcN11ehQ
+creator:sahil-joshi,HAS_CHANNEL,youtube:UC2_hz7YF66SNjhsf45xRdgA,Verified,own video description names the roster Instagram handle @official_sahiljoshi: https://www.youtube.com/watch?v=1jM2W1X84pQ,1,https://www.youtube.com/channel/UC2_hz7YF66SNjhsf45xRdgA
+creator:sahil-joshi,PROMOTES,brand:samsung,Verified,"A=2 B=0, latest 2025-10-10",2,https://www.youtube.com/watch?v=IJJEbI6yd4k https://www.youtube.com/watch?v=J0OFzJ-yoZc
+creator:sahil-joshi,PROMOTES,brand:realme,Verified,"A=2 B=0, latest 2025-09-25",2,https://www.youtube.com/watch?v=5oQ_TW8NiBg https://www.youtube.com/watch?v=QDTZNAQFNN0
+creator:sahil-joshi,PROMOTES,brand:duolingo,Verified,"A=1 B=0, latest 2024-11-10",1,https://www.youtube.com/watch?v=g5LOvdjeGf0
+creator:sahil-joshi,PROMOTES,brand:gritzo,Verified,"A=1 B=0, latest 2026-06-10",1,https://www.youtube.com/watch?v=eFkSfI9PTrI
+creator:sahil-joshi,PROMOTES,brand:himalaya,Verified,"A=1 B=0, latest 2026-11-27",1,https://www.youtube.com/watch?v=m0Q2YzO0QF0
+creator:sahil-joshi,PROMOTES,brand:lenskart,Verified,"A=1 B=0, latest 2025-03-12",1,https://www.youtube.com/watch?v=8XXk11QIsVo
+creator:sahil-joshi,PROMOTES,brand:quizlet,Verified,"A=1 B=0, latest 2024-11-27",1,https://www.youtube.com/watch?v=weN1AA7--oo
+creator:sahil-joshi,PROMOTES,brand:swiggy-instamart,Verified,"A=1 B=0, latest 2026-03-15",1,https://www.youtube.com/watch?v=wopD2Z861dQ
+creator:sahil-joshi,PROMOTES,brand:terra,Verified,"A=1 B=0, latest 2024-11-30",1,https://www.youtube.com/watch?v=DYc_kI8RwxQ
+creator:sahil-joshi,PROMOTES,brand:the-man-company,Verified,"A=1 B=0, latest 2025-08-24",1,https://www.youtube.com/watch?v=xftj_7hPYNk
+creator:sahil-joshi,LIKELY_PROMOTES,brand:chatgpt,Likely,"A=0 B=1, latest 2026-11-08",1,https://www.instagram.com/p/DfePm7uR2i2/
+creator:piyush-joshi,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:piyush-joshi,IN_CATEGORY,category:gaming,Likely,content review,1,
+creator:piyush-joshi,IN_CATEGORY,category:technology-ai,Likely,content review,1,
+creator:piyush-joshi,HAS_TAG,tag:battle-royale-livestreams,Likely,content review,1,
+creator:piyush-joshi,HAS_TAG,tag:gaming-gear,Likely,content review,1,
+creator:piyush-joshi,HAS_TAG,tag:phones,Likely,content review,1,
+creator:piyush-joshi,HAS_ACCOUNT,instagram:piyushjoshi_gaming,Verified,live profile,1,https://www.instagram.com/piyushjoshi_gaming/
+creator:piyush-joshi,HAS_CHANNEL,youtube:UCKPDKDddJgtFoZz_XvqP1VQ,Verified,own video description names the roster Instagram handle @piyushjoshi_gaming: https://www.youtube.com/watch?v=RjjynfWtLMw,1,https://www.youtube.com/channel/UCKPDKDddJgtFoZz_XvqP1VQ
+creator:piyush-joshi,PROMOTES,brand:indus-battle-royale,Verified,"A=4 B=0, latest 2024-11-25",4,https://www.youtube.com/watch?v=nl85jp_gE-M https://www.youtube.com/watch?v=b4RYDqNf0C0 https://www.youtube.com/watch?v=N2wa600bieo https://www.youtube.com/watch?v=QYuFK8zd8YU
+creator:piyush-joshi,PROMOTES,brand:amd,Verified,"A=1 B=0, latest 2026-10-26",1,https://www.instagram.com/p/De8_KY6ymmA/
+creator:piyush-joshi,PROMOTES,brand:alienware,Verified,"A=1 B=0, latest 2026-10-26",1,https://www.instagram.com/p/De8_KY6ymmA/
+creator:piyush-joshi,PROMOTES,brand:intel,Verified,"A=1 B=0, latest 2026-10-19",1,https://www.youtube.com/watch?v=82W5Hczi5zk
+creator:piyush-joshi,PROMOTES,brand:lenovo,Verified,"A=1 B=0, latest 2026-10-19",1,https://www.youtube.com/watch?v=82W5Hczi5zk
+creator:piyush-joshi,PROMOTES,brand:lenskart,Verified,"A=1 B=0, latest 2025-03-15",1,https://www.youtube.com/watch?v=rmkJYRXemCI
+creator:piyush-joshi,PROMOTES,brand:reliance-digital,Verified,"A=1 B=0, latest 2026-10-26",1,https://www.instagram.com/p/De8_KY6ymmA/
+creator:piyush-joshi,LIKELY_PROMOTES,brand:samsung,Likely,"A=0 B=3, latest 2026-05-06",3,https://www.instagram.com/p/DX_D6ZMye_S/ https://www.instagram.com/p/DU29AP8ks8r/ https://www.instagram.com/p/DTnJp8tklNM/
+creator:piyush-joshi,LIKELY_PROMOTES,brand:google-gemini,Likely,"A=0 B=2, latest 2026-02-17",2,https://www.instagram.com/p/DU29AP8ks8r/ https://www.instagram.com/p/DTnJp8tklNM/
+creator:piyush-joshi,LIKELY_PROMOTES,brand:cosmic-byte,Likely,"A=0 B=1, latest 2026-11-23",1,https://www.youtube.com/watch?v=5kiNrxTuM1Q
+creator:piyush-joshi,APPEARS_WITH,creator:sahil-joshi,Verified,co-post or tag,2,https://www.instagram.com/p/DT9s07WkmTF/ https://www.instagram.com/p/DTuw3A0kpiB/
+creator:avantika-bhatt,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:avantika-bhatt,IN_CATEGORY,category:lifestyle,Likely,content review,1,
+creator:avantika-bhatt,IN_CATEGORY,category:fashion,Likely,content review,1,
+creator:avantika-bhatt,IN_CATEGORY,category:beauty,Likely,content review,1,
+creator:avantika-bhatt,HAS_TAG,tag:get-ready-with-me,Likely,content review,1,
+creator:avantika-bhatt,HAS_TAG,tag:festive-fashion,Likely,content review,1,
+creator:avantika-bhatt,HAS_TAG,tag:couple-moments,Likely,content review,1,
+creator:avantika-bhatt,HAS_TAG,tag:travel,Likely,content review,1,
+creator:avantika-bhatt,BASED_IN,city:haldwani,Verified,written in the creator's Instagram bio,1,
+creator:avantika-bhatt,BASED_IN,city:delhi,Verified,written in the creator's Instagram bio,1,
+creator:avantika-bhatt,HAS_ACCOUNT,instagram:avantikabhhatt,Verified,live profile,1,https://www.instagram.com/avantikabhhatt/
+creator:avantika-bhatt,PROMOTES,brand:ai-smartphone,Verified,"A=1 B=0, latest 2026-10-07",1,https://www.instagram.com/p/DeMWSKgTWB5/
+creator:avantika-bhatt,PROMOTES,brand:flipkart,Verified,"A=1 B=0, latest 2026-10-07",1,https://www.instagram.com/p/DeMWSKgTWB5/
+creator:avantika-bhatt,PROMOTES,brand:himalaya,Verified,"A=1 B=0, latest 2026-11-30",1,https://www.instagram.com/p/DgXqXehTGFY/
+creator:avantika-bhatt,LIKELY_PROMOTES,brand:dot-key,Likely,"A=0 B=1, latest 2026-09-29",1,https://www.instagram.com/p/Dd3QFrEzW7K/
+creator:avantika-bhatt,LIKELY_PROMOTES,brand:labelshey,Likely,"A=0 B=1, latest 2026-11-08",1,https://www.instagram.com/p/Dfe-xfczl7Q/
+creator:avantika-bhatt,APPEARS_WITH,creator:sourav-joshi,Verified,co-post or tag,1,https://www.instagram.com/p/DdLpDCVEx_k/
+creator:urmila-lawekar,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:urmila-lawekar,IN_CATEGORY,category:lifestyle,Likely,content review,1,
+creator:urmila-lawekar,IN_CATEGORY,category:food,Likely,content review,1,
+creator:urmila-lawekar,IN_CATEGORY,category:travel,Likely,content review,1,
+creator:urmila-lawekar,HAS_TAG,tag:mini-vlogs,Likely,content review,1,
+creator:urmila-lawekar,HAS_TAG,tag:food-tasting,Likely,content review,1,
+creator:urmila-lawekar,HAS_TAG,tag:fitness-and-travel,Likely,content review,1,
+creator:urmila-lawekar,HAS_TAG,tag:festive,Likely,content review,1,
+creator:urmila-lawekar,HAS_ACCOUNT,instagram:urmilawekar,Verified,live profile,1,https://www.instagram.com/urmilawekar/
+creator:urmila-lawekar,HAS_CHANNEL,youtube:UCF-Ii5VJY__HHkz3qdM78cQ,Verified,own video description names the roster Instagram handle @urmilawekar: https://www.youtube.com/watch?v=NnDZ6afnuKo,1,https://www.youtube.com/channel/UCF-Ii5VJY__HHkz3qdM78cQ
+creator:urmila-lawekar,PROMOTES,brand:samsung,Verified,"A=2 B=0, latest 2026-10-18",2,https://www.instagram.com/p/DeobF6fxefd/ https://www.instagram.com/p/DeHW-LZAavv/
+creator:urmila-lawekar,PROMOTES,brand:buywow,Verified,"A=1 B=0, latest 2022-11-08",1,https://www.youtube.com/watch?v=TeAw04vZemw
+creator:urmila-lawekar,PROMOTES,brand:garnier,Verified,"A=1 B=0, latest 2024-05-06",1,https://www.youtube.com/watch?v=Is_9b5w_0D0
+creator:urmila-lawekar,LIKELY_PROMOTES,brand:chatgpt,Likely,"A=0 B=1, latest 2026-11-05",1,https://www.instagram.com/p/DfXQBdcR5f0/
+creator:urmila-lawekar,LIKELY_PROMOTES,brand:emergent,Likely,"A=0 B=1, latest 2026-10-21",1,https://www.instagram.com/p/DewdyVSArCp/
+creator:urmila-lawekar,APPEARS_WITH,creator:mythpat,Verified,co-post or tag,62,https://www.instagram.com/p/DdOtrfTBcDu/ https://www.instagram.com/p/DcqeRiMgKnO/ https://www.youtube.com/watch?v=HCt09Mn2zAg https://www.youtube.com/watch?v=NnDZ6afnuKo https://www.youtube.com/watch?v=BPi-vzsNwRE
+creator:mahi-deswal,MANAGED_BY,org:opraah,Verified,Instagram bio,1,
+creator:mahi-deswal,ON_TEAM,team:glam,Likely,roster,1,
+creator:mahi-deswal,IN_CATEGORY,category:beauty,Likely,content review,1,
+creator:mahi-deswal,HAS_TAG,tag:skincare-reviews,Likely,content review,1,
+creator:mahi-deswal,HAS_TAG,tag:makeup-demos,Likely,content review,1,
+creator:mahi-deswal,HAS_TAG,tag:product-round-ups,Likely,content review,1,
+creator:mahi-deswal,BASED_IN,city:delhi,Likely,Opraah roster,1,
+creator:mahi-deswal,HAS_ACCOUNT,instagram:mahideswall,Verified,live profile,1,https://www.instagram.com/mahideswall/
+creator:mahi-deswal,HAS_CHANNEL,youtube:UCk6FAmlNcM0kM71BP1B60ow,Verified,Instagram profile of @mahideswall links to this channel (observed 2026-12-01),1,https://www.youtube.com/channel/UCk6FAmlNcM0kM71BP1B60ow
+creator:mahi-deswal,PROMOTES,brand:yes-madam,Verified,"A=1 B=1, latest 2026-09-28",2,https://www.instagram.com/p/Dd1hymgSJmM/ https://www.instagram.com/p/Dcl5Lz_hZML/
+creator:mahi-deswal,PROMOTES,brand:portronics,Verified,"A=1 B=0, latest 2026-08-28",1,https://www.instagram.com/p/Dck9WDytXk_/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:bioderma,Likely,"A=0 B=1, latest 2026-11-26",1,https://www.instagram.com/p/DgNOYVUPJwe/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:care-n-class,Likely,"A=0 B=1, latest 2026-08-25",1,https://www.instagram.com/p/Dcb6bz-IR17/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:dot-key,Likely,"A=0 B=1, latest 2026-10-18",1,https://www.instagram.com/p/DeokU2Tv3eI/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:flicka,Likely,"A=0 B=1, latest 2026-09-30",1,https://www.instagram.com/p/Dd67Hb6Sxb0/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:house-of-makeup,Likely,"A=0 B=1, latest 2026-11-20",1,https://www.instagram.com/p/Df-Bymhub4X/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:minimalist,Likely,"A=0 B=1, latest 2026-11-02",1,https://www.instagram.com/p/DfPdlCXu7lV/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:nykaa,Likely,"A=0 B=1, latest 2026-11-25",1,https://www.instagram.com/p/DgKe0qiPmQO/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:pac-cosmetics,Likely,"A=0 B=1, latest 2026-09-30",1,https://www.instagram.com/p/Dd4hrckzt4b/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:the-pink-foundry,Likely,"A=0 B=1, latest 2026-11-30",1,https://www.instagram.com/p/DgXeim0BSBM/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:celimax,Likely,"A=0 B=1, latest 2026-11-25",1,https://www.instagram.com/p/DgKe0qiPmQO/
+creator:mahi-deswal,LIKELY_PROMOTES,brand:little-knits1313,Likely,"A=0 B=1, latest 2026-11-18",1,https://www.instagram.com/p/Df20SwoThWY/
+creator:suhana-grover,ON_TEAM,team:glam,Likely,roster,1,
+creator:suhana-grover,IN_CATEGORY,category:beauty,Likely,content review,1,
+creator:suhana-grover,IN_CATEGORY,category:fashion,Likely,content review,1,
+creator:suhana-grover,IN_CATEGORY,category:lifestyle,Likely,content review,1,
+creator:suhana-grover,HAS_TAG,tag:ethnic-wear,Likely,content review,1,
+creator:suhana-grover,HAS_TAG,tag:personal-care,Likely,content review,1,
+creator:suhana-grover,HAS_TAG,tag:makeup-tutorials,Likely,content review,1,
+creator:suhana-grover,BASED_IN,city:delhi,Verified,written in the creator's Instagram bio,1,
+creator:suhana-grover,BASED_IN,city:jaipur,Verified,written in the creator's Instagram bio,1,
+creator:suhana-grover,BASED_IN,city:mumbai,Verified,written in the creator's Instagram bio,1,
+creator:suhana-grover,HAS_ACCOUNT,instagram:beautifulicious_ori,Verified,live profile,1,https://www.instagram.com/beautifulicious_ori/
+creator:suhana-grover,PROMOTES,brand:himalaya,Verified,"A=1 B=0, latest 2026-09-14",1,https://www.instagram.com/p/DdRWu6Hvv_O/
+creator:suhana-grover,PROMOTES,brand:indulekha,Verified,"A=1 B=0, latest 2026-11-12",1,https://www.instagram.com/p/DfpLcGvyPoc/
+creator:suhana-grover,PROMOTES,brand:pears,Verified,"A=1 B=0, latest 2026-10-16",1,https://www.instagram.com/p/DejquTWyFsh/
+creator:suhana-grover,PROMOTES,brand:v-wash,Verified,"A=1 B=0, latest 2026-09-25",1,https://www.instagram.com/p/DdtxHlvypIr/
+creator:suhana-grover,LIKELY_PROMOTES,brand:radhika-boutique,Likely,"A=0 B=2, latest 2026-10-12",2,https://www.instagram.com/p/DeZFgCKyUUY/ https://www.instagram.com/p/DcgIXM5SaTJ/
+creator:suhana-grover,LIKELY_PROMOTES,brand:aarla-milano,Likely,"A=0 B=1, latest 2026-09-13",1,https://www.instagram.com/p/DdOHtyOyTjE/
+creator:suhana-grover,LIKELY_PROMOTES,brand:amazon,Likely,"A=0 B=1, latest 2026-10-16",1,https://www.instagram.com/p/DejlCxOy6OI/
+creator:suhana-grover,LIKELY_PROMOTES,brand:evereve,Likely,"A=0 B=1, latest 2026-08-28",1,https://www.instagram.com/p/DclYU7KyPY4/
+creator:suhana-grover,LIKELY_PROMOTES,brand:fiorra-lifestyle,Likely,"A=0 B=1, latest 2026-09-15",1,https://www.instagram.com/p/DdUPBDgSJpJ/
+creator:suhana-grover,LIKELY_PROMOTES,brand:flipkart,Likely,"A=0 B=1, latest 2026-10-15",1,https://www.instagram.com/p/Deg7rIZSd7F/
+creator:suhana-grover,LIKELY_PROMOTES,brand:swiss-beauty,Likely,"A=0 B=1, latest 2026-09-10",1,https://www.instagram.com/p/DdHHzOMycQM/
+creator:suhana-grover,LIKELY_PROMOTES,brand:vox-interior-india,Likely,"A=0 B=1, latest 2026-10-13",1,https://www.instagram.com/p/Deb64f6vSYR/
+creator:suhana-grover,LIKELY_PROMOTES,brand:everteen,Likely,"A=0 B=1, latest 2026-10-27",1,https://www.instagram.com/p/De970ytyGs-/
+creator:tage-tunia,ON_TEAM,team:cap,Likely,roster,1,
+creator:tage-tunia,IN_CATEGORY,category:fashion,Likely,content review,1,
+creator:tage-tunia,IN_CATEGORY,category:beauty,Likely,content review,1,
+creator:tage-tunia,HAS_TAG,tag:affordable-hauls,Likely,content review,1,
+creator:tage-tunia,HAS_TAG,tag:try-ons,Likely,content review,1,
+creator:tage-tunia,HAS_TAG,tag:retail-finds,Likely,content review,1,
+creator:tage-tunia,BASED_IN,city:itanagar,Likely,Opraah roster,1,
+creator:tage-tunia,HAS_ACCOUNT,instagram:tuniaa___,Verified,live profile,1,https://www.instagram.com/tuniaa___/
+creator:tage-tunia,HAS_CHANNEL,youtube:UC38j34Z3Z7jx7pNYbhu2Hdw,Verified,Instagram profile of @tuniaa___ links to this channel (observed 2026-12-01),1,https://www.youtube.com/channel/UC38j34Z3Z7jx7pNYbhu2Hdw
+creator:tage-tunia,PROMOTES,brand:savana,Verified,"A=3 B=2, latest 2026-11-27",5,https://www.instagram.com/p/DgPzqGKBE9w/ https://www.instagram.com/p/DgAnOMQtjG0/ https://www.instagram.com/p/DfXF85PPYav/ https://www.youtube.com/watch?v=qM7EG-_WorE https://www.youtube.com/watch?v=DwNhR0bfRrY
+creator:tage-tunia,LIKELY_PROMOTES,brand:hypd,Likely,"A=0 B=3, latest 2026-11-30",3,https://www.instagram.com/p/DgXZCjDS9vM/ https://www.instagram.com/p/DgUM-Y5BpFu/ https://www.instagram.com/p/DfUgsoWBlIF/
+creator:tage-tunia,LIKELY_PROMOTES,brand:meesho,Likely,"A=0 B=2, latest 2026-11-30",2,https://www.instagram.com/p/DgXZCjDS9vM/ https://www.instagram.com/p/DgUM-Y5BpFu/
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:0,Verified,official YouTube page,1,https://www.youtube.com/@souravjvlogs
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:1,Verified,official YouTube page,1,https://www.youtube.com/@souravjoshiarts
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:2,Unverified,not readable; carried from brief,1,https://www.instagram.com/p/DfOemBajag8/
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:3,Unverified,article read (fan blog),1,https://souravjoshivlogs.in/sourav-joshi-uttarakhand-ke-sitare-award/
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:4,Likely,article read,1,https://www.filmibeat.com/bollywood/viral/2026/sourav-joshi-crosses-40-million-subscribers-on-youtube-reinforcing-the-power-of-everyday-storytelli-513025.html
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:5,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:6,Likely,article read,1,https://exhibit.social/socio-talks/sourav-joshi-influencex-interview-2024/
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:7,Likely,article read,1,https://www.exhibit.tech/interviews/creators/sourav-joshi-vlogger-of-the-year-male/
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:8,Likely,article read,1,https://www.exhibit.tech/interviews/creators/sourav-joshi-vlogger-of-the-year-male/
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:9,Likely,article read,1,https://www.forbesindia.com/lists/2023-digital-stars/profile/sourav-joshi/6
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:10,Unverified,biography site,1,https://moneymint.com/sourav-joshi-net-worth/
+creator:sourav-joshi,ACHIEVED,achievements:sourav-joshi:11,Unverified,biography site,1,https://starsunfolded.com/saurav-joshi-youtuber/
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:0,Likely,article read,1,https://filmibeat.com/bollywood/viral/2026/sourav-joshi-trolled-for-including-wife-avantika-bhatt-transparent-dress-clip-goa-vlog-netizens-reac-537275.html
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:1,Likely,article read,1,https://www.hindustantimes.com/entertainment/web-series/youtuber-sourav-joshi-faces-backlash-for-asking-his-wife-to-drink-water-from-their-dogs-bowl-in-truth-and-dare-game-avantika-bhatt-101792037727349.html
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:2,Likely,article read,1,https://udaipurkiran.com/sourav-joshi-responds-to-trolls-after-asking-wife-to-drink-water-from-pet-dogs-bowl/
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:3,Likely,article read,1,https://www.patrika.com/entertainment-news/sourav-joshi-haldwani-abuse-incident-family-car-chase-police-complaint-uttarakhand-20953454
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:4,Likely,article read,1,https://filmibeat.com/bollywood/viral/2026/sourav-joshi-trolled-for-including-wife-avantika-bhatt-transparent-dress-clip-goa-vlog-netizens-reac-537275.html
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:5,Likely,article read,1,https://www.patrika.com/entertainment-news/youtuber-sourav-joshi-e20-petrol-controversy-mercedes-mileage-apology-engine-fault-whole-story-20759879
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:6,Likely,article read,1,https://www.newsgram.com/india/2026/07/15/mercedes-engine-fault-not-e20-sourav-joshi-revises-claim
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:7,Verified,own post (official X embed),1,https://x.com/souravjoshi_art/status/2076582617638387750
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:8,Likely,article read,1,https://www.aajtak.in/entertainment/news/story/indias-most-popular-vlogger-sourav-joshi-slams-ethanol-blended-e20-petrol-nitin-gadkari-tmovg-dskc-2599692-2026-07-12
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:9,Likely,article read,1,https://www.hindustantimes.com/entertainment/web-series/youtuber-sourav-joshi-faces-backlash-for-asking-his-wife-to-drink-water-from-their-dogs-bowl-in-truth-and-dare-game-avantika-bhatt-101792037727349.html
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:10,Likely,article read,1,https://sigmastory.in/sourav-joshi-vs-salman-ansari-lookalike-apologizes-after-mass-report-call/
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:11,Unverified,article read (single blog),1,https://www.altbollywood.com/post/sourav-joshi-wedding-controversy-avantika-bhatt-bullying-allegations
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:12,Likely,article read,1,https://www.hindustantimes.com/entertainment/web-series/youtuber-sourav-joshi-faces-backlash-for-asking-his-wife-to-drink-water-from-their-dogs-bowl-in-truth-and-dare-game-avantika-bhatt-101792037727349.html
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:13,Likely,article read,1,https://www.buzzincontent.com/news/youtuber-saurabh-joshi-faces-rs-5-crore-extortion-threat-ahead-of-wedding-10492902
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:14,Likely,article read,1,https://www.etvbharat.com/hi/!state/accused-who-threatened-youtuber-saurabh-joshi-got-bail-in-haldwani-uttarakhand-news-uts24121700887
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:15,Likely,article read,1,https://www.etvbharat.com/en/!state/uttarakhand-famous-youtuber-saurabh-joshi-receives-death-threat-from-bishnoi-gang-extortion-demand-of-rs-2-crore-enn24111803300
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:16,Likely,article read,1,https://www.patrika.com/lucknow-news/youtuber-saurabh-joshi-gets-notice-from-ifso-his-father-gives-this-big-statement-19040111
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:17,Likely,article read,1,https://www.tribuneindia.com/news/delhi/rs-500-cr-scam-related-to-investment-app-unearthed-mastermind-held/
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:18,Likely,article read,1,https://thehillpost.com/at-last-youtuber-sourav-joshi-apologized-to-the-people-of-uttarakhand-said-if-someones-heart-is-hurt-then-i-apologize/
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:19,Unverified,biography site,1,https://starsunfolded.com/saurav-joshi-youtuber/
+creator:sourav-joshi,INVOLVED_IN,controversies:sourav-joshi:20,Unverified,article read (passing mention),1,https://www.buzzincontent.com/news/youtuber-saurabh-joshi-faces-rs-5-crore-extortion-threat-ahead-of-wedding-10492902
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:0,Likely,article read,1,https://adtechtoday.com/techno-gamerz-hits-50m-subscribers-in-asia/
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:1,Likely,article read,1,https://respawn.outlookindia.com/gaming/gaming-news/techno-gamerz-becomes-first-asian-gamer-to-hit-50m-youtube-subs
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:2,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:3,Likely,article read,1,https://technosports.co.in/techno-gamerz-wins-playgalaxy-cup-2025/
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:4,Likely,article read,1,https://en.wikipedia.org/wiki/The_Game_Awards_2024
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:5,Likely,article read,1,https://www.dnaindia.com/gaming/report-meet-ujjwal-chaurasia-20-year-old-delhi-youtuber-who-created-india-s-most-trending-gaming-video-3008480
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:6,Likely,article read,1,https://archive.adgully.com/aged-19-techno-gamerz-becomes-the-youngest-gamer-to-cross-20m-milestone-107868.html
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:7,Likely,article read,1,https://sportskeeda.com/esports/news-total-gaming-techno-gamerz-as-gaming-among-top-5-youtube-india-creators-2021
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:8,Likely,article read,1,https://respawn.outlookindia.com/gaming/gaming-news/techno-gamerz-becomes-first-asian-gamer-to-hit-50m-youtube-subs
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:9,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:10,Likely,article read,1,https://www.socialketchup.in/in-conversation-with-techno-gamerz-aka-ujjwal-chaurasia/
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:11,Verified,own post,1,https://www.instagram.com/p/CCgNrIaJEUo/
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:12,Verified,own post,1,https://www.instagram.com/p/CB3Pw4NnWVM/
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:13,Likely,article read,1,https://technosports.co.in/exclusive-youtuber-ujjwal-chaurasia-a-k-a-technogamerz-tells-us-about-his-success-story-and-the-way-forward/
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:14,Unverified,biography site,1,https://starsunfolded.com/ujjwal-chaurasia/
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:15,Likely,article read,1,https://respawn.outlookindia.com/gaming/gaming-news/techno-gamerz-becomes-first-asian-gamer-to-hit-50m-youtube-subs
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:16,Unverified,article read; link did not open on re-check,1,https://www.redbull.com/in-en/athlete/ujjwal-chaurasia-techno-gamerz
+creator:techno-gamerz,ACHIEVED,achievements:techno-gamerz:17,Likely,article read,1,https://respawn.outlookindia.com/gaming/gaming-news/techno-gamerz-becomes-first-asian-gamer-to-hit-50m-youtube-subs
+creator:techno-gamerz,INVOLVED_IN,controversies:techno-gamerz:0,Unverified,biography site,1,https://newsdatafacts.com/ujjwal-chaurasia/
+creator:mythpat,ACHIEVED,achievements:mythpat:0,Likely,article read,1,https://www.socialketchup.in/creators/mythpat-gta-livestream-12827044
+creator:mythpat,ACHIEVED,achievements:mythpat:1,Likely,article read,1,https://newskarnataka.com/gaming/mythpats-gta-6-livestream-crosses-1-5-crore-views/20112026/
+creator:mythpat,ACHIEVED,achievements:mythpat:2,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:mythpat,ACHIEVED,achievements:mythpat:3,Unverified,search summary,1,https://sansadtv.nic.in/?p=45201
+creator:mythpat,ACHIEVED,achievements:mythpat:4,Unverified,biography site,1,https://www.sarkarinaukriexams.com/mythpat-mithilesh-patankar-net-worth-bio-ak
+creator:mythpat,ACHIEVED,achievements:mythpat:5,Likely,article read (press release),1,https://theprint.in/ani-press-releases/mythpat-makes-history-the-only-indian-nominated-for-the-streamy-awards-twice/1249073/
+creator:mythpat,ACHIEVED,achievements:mythpat:6,Likely,article read,1,https://www.socialketchup.in/mythpat-becomes-the-only-indian-to-win-internationally-acclaimed-the-streamy-awards-2021/
+creator:mythpat,ACHIEVED,achievements:mythpat:7,Verified,official awards page read,1,https://streamys.org/years/2021/
+creator:mythpat,ACHIEVED,achievements:mythpat:8,Likely,article read,1,https://www.animationxpress.com/games/mythpat-crosses-10m-subscribers-on-youtube/
+creator:mythpat,ACHIEVED,achievements:mythpat:9,Likely,article read,1,https://www.animationxpress.com/games/mythpat-crosses-10m-subscribers-on-youtube/
+creator:mythpat,ACHIEVED,achievements:mythpat:10,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:mythpat,ACHIEVED,achievements:mythpat:11,Unverified,biography site,1,https://grokipedia.com/page/Mithilesh_Patankar
+creator:mythpat,INVOLVED_IN,controversies:mythpat:0,Verified,official platform data (channel feed),1,https://www.youtube.com/feeds/videos.xml?channel_id=UCx6F-rETGiz7xf_vkMmX2yQ
+creator:mythpat,INVOLVED_IN,controversies:mythpat:1,Unverified,video page description read (fan channel),1,https://www.youtube.com/watch?v=kAfo9zT0x8w
+creator:mythpat,INVOLVED_IN,controversies:mythpat:2,Likely,video page description read (third-party channel),1,https://www.youtube.com/watch?v=V2bPEDWUNhg
+creator:mythpat,INVOLVED_IN,controversies:mythpat:3,Likely,article read,1,https://www.freepressjournal.in/entertainment/social-media-couples-are-fake-content-creator-mythpat-faces-backlash-after-gta-6-livestream-shows-him-snapping-at-wife-netizens-ask-mithilesh-patankar-to-apologise-video
+creator:mythpat,INVOLVED_IN,controversies:mythpat:4,Unverified,search summary,1,https://x.com/Tejashyy/status/2124080808348750305
+creator:mythpat,INVOLVED_IN,controversies:mythpat:5,Unverified,search summary,1,https://gta6bible.com/indian-gta-6-streamer-mythpat-sparks-controversy-after/
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:0,Verified,official platform data,1,https://www.youtube.com/@anshubisht
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:1,Verified,own post,1,https://www.instagram.com/p/DfOzWLICZMd/
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:2,Likely,article read,1,https://digitalterminal.in/gaming/anshu-bisht-gamerfleet-wins-pc-gaming-creator-of-the-year-honour
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:3,Likely,article read,1,https://www.tribuneindia.com/news/india/pm-modi-meets-gamers-says-not-ideal-to-regulate-industry-610510
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:4,Likely,article read,1,https://www.sportskeeda.com/esports/news-triggered-insaan-wins-national-gaming-creator-award-2024
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:5,Unverified,biography site,1,https://starsunfolded.com/anshu-bisht-gamer/
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:6,Unverified,biography site,1,https://starsunfolded.com/anshu-bisht-gamer/
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:7,Verified,own post,1,https://www.youtube.com/watch?v=ZCPTGpyUB50
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:8,Likely,article read,1,https://www.sportskeeda.com/among-us/my-biggest-hurdle-explaining-parents-i-wanted-i-can-make-career-it-anshu-gamerfleet-bisht
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:9,Likely,article read,1,https://exhibit.social/socio-talks/gamerfleet-gamer-male-influencex-interview-2024/
+creator:gamerfleet,ACHIEVED,achievements:gamerfleet:10,Likely,article read,1,https://exhibit.social/socio-talks/gamerfleet-gamer-male-influencex-interview-2024/
+creator:gamerfleet,INVOLVED_IN,controversies:gamerfleet:0,Verified,own post,1,https://www.youtube.com/watch?v=WSQuoyhDONk
+creator:gamerfleet,INVOLVED_IN,controversies:gamerfleet:1,Unverified,biography site,1,https://celebcars.in/anshu-bisht-gamerfleet-income-girlfriend-biography/
+creator:gamerfleet,INVOLVED_IN,controversies:gamerfleet:2,Unverified,biography site,1,https://celebcars.in/anshu-bisht-gamerfleet-income-girlfriend-biography/
+creator:slayy-point,ACHIEVED,achievements:slayy-point:0,Verified,own post,1,https://www.youtube.com/@slayypointofficial/about
+creator:slayy-point,ACHIEVED,achievements:slayy-point:1,Verified,own post,1,https://www.youtube.com/@slayypop/about
+creator:slayy-point,ACHIEVED,achievements:slayy-point:2,Verified,own post,1,https://www.youtube.com/@slayyshorts/about
+creator:slayy-point,ACHIEVED,achievements:slayy-point:3,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:slayy-point,ACHIEVED,achievements:slayy-point:4,Likely,article read,1,https://www.socialketchup.in/sk-magazine/gautami-kawale-on-growing-with-the-internet-12763698
+creator:slayy-point,ACHIEVED,achievements:slayy-point:5,Likely,article read,1,https://www.youtube.com/watch?v=6CNNUu7sjak
+creator:slayy-point,ACHIEVED,achievements:slayy-point:6,Likely,article read,1,https://www.youtube.com/watch?v=XOlx-KxitSk
+creator:slayy-point,ACHIEVED,achievements:slayy-point:7,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:slayy-point,ACHIEVED,achievements:slayy-point:8,Likely,article read,1,https://www.socialketchup.in/slayy-point-internet-binod-ified/
+creator:slayy-point,ACHIEVED,achievements:slayy-point:9,Verified,own post,1,https://www.youtube.com/watch?v=O3jqMhCghHE
+creator:slayy-point,ACHIEVED,achievements:slayy-point:10,Verified,own post,1,https://www.youtube.com/watch?v=TMrmOkMuv5I
+creator:slayy-point,INVOLVED_IN,controversies:slayy-point:0,Likely,article read,1,https://www.livelawbiz.com/ipr/delhi-high-court-ipr-personality-rights-slayy-point-youtube-channel-creators-sue-against-ai-generated-deepfake-content-518584
+creator:slayy-point,INVOLVED_IN,controversies:slayy-point:1,Likely,article read,1,https://www.freepressjournal.in/entertainment/its-not-funny-elvish-yadav-slams-youtubers-for-involving-his-mother-in-roast-video-threatens-legal-action
+creator:slayy-point,INVOLVED_IN,controversies:slayy-point:2,Likely,article read,1,https://news24online.com/entertainment/elvish-yadav-seeks-revenge-urges-fans-to-attack-without-restrictions-after-mother-gets-targeted-in-a-roast-by-fellow-creators/407913/
+creator:slayy-point,INVOLVED_IN,controversies:slayy-point:3,Unverified,article read,1,https://www.thereelstars.com/entertainment/slayy-point-slaying-the-multilingual-content-game/
+creator:gautami-kawale,ACHIEVED,achievements:gautami-kawale:0,Likely,article read,1,https://www.socialnationnow.com/creatorverse-from-global-awards-to-big-launches-creators-ruled-the-feed
+creator:gautami-kawale,ACHIEVED,achievements:gautami-kawale:1,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:gautami-kawale,ACHIEVED,achievements:gautami-kawale:2,Likely,article read,1,https://www.socialketchup.in/sk-magazine/gautami-kawale-on-growing-with-the-internet-12763698
+creator:gautami-kawale,ACHIEVED,achievements:gautami-kawale:3,Likely,article read,1,https://www.socialketchup.in/slayy-point-speak-at-vidcon/
+creator:gautami-kawale,ACHIEVED,achievements:gautami-kawale:4,Unverified,biography site,1,https://starsunfolded.com/gautami-kawale/
+creator:gautami-kawale,ACHIEVED,achievements:gautami-kawale:5,Unverified,biography site,1,https://starsunfolded.com/gautami-kawale/
+creator:gautami-kawale,INVOLVED_IN,controversies:gautami-kawale:0,Likely,article read,1,https://news24online.com/entertainment/elvish-yadav-seeks-revenge-urges-fans-to-attack-without-restrictions-after-mother-gets-targeted-in-a-roast-by-fellow-creators/407913/
+creator:gautami-kawale,INVOLVED_IN,controversies:gautami-kawale:1,Unverified,search summary,1,https://www.latestly.com/social-viral/who-is-gautami-kawale-slayy-point-co-creators-morphed-photos-circulated-online-after-elvish-yadav-fans-attack-her-over-youtube-channels-roast-video-6521990.html
+creator:abhyudaya-mohan,ACHIEVED,achievements:abhyudaya-mohan:0,Likely,article read,1,https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators
+creator:abhyudaya-mohan,ACHIEVED,achievements:abhyudaya-mohan:1,Verified,own post,1,https://www.instagram.com/reel/DPUIzpnDyG-/
+creator:abhyudaya-mohan,ACHIEVED,achievements:abhyudaya-mohan:2,Likely,article read,1,https://indiantelevision.com/news-headline/covid-relief-indian-youtubers-team-up-to-raise-rs-50-lakh
+creator:abhyudaya-mohan,ACHIEVED,achievements:abhyudaya-mohan:3,Unverified,biography site,1,https://starsunfolded.com/abhyudaya-mohan/
+creator:abhyudaya-mohan,ACHIEVED,achievements:abhyudaya-mohan:4,Unverified,biography site,1,https://starsunfolded.com/abhyudaya-mohan/
+creator:abhyudaya-mohan,INVOLVED_IN,controversies:abhyudaya-mohan:0,Likely,article read,1,https://news24online.com/entertainment/elvish-yadav-seeks-revenge-urges-fans-to-attack-without-restrictions-after-mother-gets-targeted-in-a-roast-by-fellow-creators/407913/
+creator:abhyudaya-mohan,INVOLVED_IN,controversies:abhyudaya-mohan:1,Likely,article read,1,https://www.freepressjournal.in/entertainment/its-not-funny-elvish-yadav-slams-youtubers-for-involving-his-mother-in-roast-video-threatens-legal-action
+creator:sahil-joshi,ACHIEVED,achievements:sahil-joshi:0,Verified,official platform data,1,https://www.youtube.com/@sahiljoshivlogs7376/about
+creator:sahil-joshi,ACHIEVED,achievements:sahil-joshi:1,Verified,own video and description,1,https://www.youtube.com/watch?v=AK5UwbqZ13c
+creator:sahil-joshi,ACHIEVED,achievements:sahil-joshi:2,Verified,own post,1,https://www.youtube.com/watch?v=qHfW6xdZJrk
+creator:sahil-joshi,ACHIEVED,achievements:sahil-joshi:3,Verified,own post,1,https://www.youtube.com/watch?v=rNBwPt0dh94
+creator:sahil-joshi,ACHIEVED,achievements:sahil-joshi:4,Verified,own post,1,https://www.youtube.com/watch?v=r_4F4APKG1g
+creator:sahil-joshi,INVOLVED_IN,controversies:sahil-joshi:0,Unverified,headline only,1,https://www.msn.com/en-in/family-and-relationships/marriage/aapka-koi-bf-hai-sourav-joshi-s-brother-sahil-joshi-faces-backlash-for-asking-woman-bizarre-question-in-new-video/ar-AA25itpJ
+creator:sahil-joshi,INVOLVED_IN,controversies:sahil-joshi:1,Unverified,headline only,1,https://news.google.com/rss/articles/CBMitgFBVV95cUxNVThmeDIyeExxQkQxaGFLODJ5bnZUSTB2Rlh1SDdIb0Q0YU1mdVZmNm8xb2lGemNDQUdIZ0tPcTdfZTJNNndKMlo1ZzdlWFFwVVJCdjFmSUl5eE9kVE9KVENDRFdKUUlSQkF6YmRsb1lybGJ6Q05URk1zTzkwR1lZQklpUEY4cVc3cm1RdEcxTWxlVkJMSkkwMDB0UmV1RmpwUkdOT3pVWE43Mm16VmhUU3lNcHZOZ9IBuwFBVV95cUxOa0NhSms0Wkx6Y2U0VUFKSEF1Rk1OZ1dRMm9SRlRodkRObmI1VmlLdDlFWkp4ejhHM0pmcm96YjV1VnpTNGl0R3QwbUFHYVUzcExWYWZHdWctLV9heTA1SDM3ekNFSzVwTU1Vb3NPdnJPa0treWlQemZycHl2WW9JeHZ1MTgwanl1S29SZWtoOUgtX0E4cmxPbWJhNzY0bURYdWlzcHU5MFZMYlMzU2VnaHpzTVMyaTd5YWpV?oc=5
+creator:piyush-joshi,ACHIEVED,achievements:piyush-joshi:0,Likely,article read,1,https://vidiq.com/youtube-stats/channel/@piyushjocgaming/
+creator:piyush-joshi,ACHIEVED,achievements:piyush-joshi:1,Likely,article read,1,https://www.sportskeeda.com/esports/piyush-joshi-gaming-net-worth-minecraft-world-record
+creator:piyush-joshi,ACHIEVED,achievements:piyush-joshi:2,Unverified,article read,1,https://www.sportskeeda.com/esports/piyush-joshi-gaming-net-worth-minecraft-world-record
+creator:avantika-bhatt,ACHIEVED,achievements:avantika-bhatt:0,Verified,own post,1,https://www.youtube.com/watch?v=et9Bvf_pjqk
+creator:avantika-bhatt,ACHIEVED,achievements:avantika-bhatt:1,Likely,article read,1,https://www.freepressjournal.in/entertainment/youtuber-sourav-joshi-marries-avantika-bhatt-in-rishikesh-shares-first-photos-from-dreamy-wedding-pavitra-bandhan-ganga-kinare
+creator:avantika-bhatt,INVOLVED_IN,controversies:avantika-bhatt:0,Likely,article read,1,https://filmibeat.com/bollywood/viral/2026/sourav-joshi-trolled-for-including-wife-avantika-bhatt-transparent-dress-clip-goa-vlog-netizens-reac-537275.html
+creator:avantika-bhatt,INVOLVED_IN,controversies:avantika-bhatt:1,Likely,article read,1,https://www.aajtak.in/entertainment/bollywood-news/story/youtuber-sourav-joshi-makes-wife-avantika-bhatt-drink-from-dog-bowl-tmovg-dskc-2671444-2026-10-15
+creator:avantika-bhatt,INVOLVED_IN,controversies:avantika-bhatt:2,Unverified,headline only,1,https://www.hindustantimes.com/entertainment/web-series/youtuber-sourav-joshi-faces-backlash-for-asking-his-wife-to-drink-water-from-their-dogs-bowl-in-truth-and-dare-game-avantika-bhatt-101792037727349.html
+creator:avantika-bhatt,INVOLVED_IN,controversies:avantika-bhatt:3,Likely,article read,1,https://deccanchronicle.com/entertainment/bullying-allegations-shadow-sourav-joshis-wedding-video-1922123
+creator:avantika-bhatt,INVOLVED_IN,controversies:avantika-bhatt:4,Unverified,article read; link did not open on re-check,1,https://www.dnaindia.com/viral/report-sourav-joshi-s-to-be-wife-avantika-bhatt-was-a-high-school-bully-content-creator-makes-shocking-allegations-netizens-says-tea-khud-aa-jaati-hai-3191850
+creator:urmila-lawekar,ACHIEVED,achievements:urmila-lawekar:0,Verified,channel page,1,https://www.youtube.com/@urmilaaa/about
+creator:urmila-lawekar,ACHIEVED,achievements:urmila-lawekar:1,Verified,own post,1,https://www.youtube.com/post/UgkxpSFpGr3RDNvyFtUU6u1YJqyA-g6Z4jKw
+creator:urmila-lawekar,ACHIEVED,achievements:urmila-lawekar:2,Verified,own video and channel listing,1,https://www.youtube.com/watch?v=qSzsKFPjaT4
+creator:urmila-lawekar,ACHIEVED,achievements:urmila-lawekar:3,Verified,own video,1,https://www.youtube.com/watch?v=ZJZB_QE4K3c
+creator:urmila-lawekar,ACHIEVED,achievements:urmila-lawekar:4,Verified,own video and channel listing,1,https://www.youtube.com/watch?v=LFw4jciJRYQ
+creator:urmila-lawekar,ACHIEVED,achievements:urmila-lawekar:5,Verified,own video,1,https://www.youtube.com/watch?v=s4cbEAcWFt4
+creator:urmila-lawekar,INVOLVED_IN,controversies:urmila-lawekar:0,Unverified,third-party video description,1,https://www.youtube.com/watch?v=V2bPEDWUNhg
+creator:urmila-lawekar,INVOLVED_IN,controversies:urmila-lawekar:1,Likely,article read,1,https://www.freepressjournal.in/entertainment/social-media-couples-are-fake-content-creator-mythpat-faces-backlash-after-gta-6-livestream-shows-him-snapping-at-wife-netizens-ask-mithilesh-patankar-to-apologise-video
+creator:mahi-deswal,ACHIEVED,achievements:mahi-deswal:0,Verified,official platform data,1,https://www.youtube.com/@mahi.deswal/about
+creator:suhana-grover,ACHIEVED,achievements:suhana-grover:0,Verified,own post,1,https://www.instagram.com/beautifulicious_ori/
+creator:tage-tunia,ACHIEVED,achievements:tage-tunia:0,Verified,official platform data,1,https://www.instagram.com/tuniaa___/
+creator:tage-tunia,ACHIEVED,achievements:tage-tunia:1,Verified,official platform data,1,https://www.youtube.com/@tunia18/about
+creator:tage-tunia,ACHIEVED,achievements:tage-tunia:2,Verified,official platform data,1,https://www.youtube.com/watch?v=wQqTuiBgfrg
+creator:tage-tunia,INVOLVED_IN,controversies:tage-tunia:0,Verified,own post,1,https://www.instagram.com/p/DbFopztHUQS/
+creator:sourav-joshi,MARRIED_TO,creator:avantika-bhatt,Verified,own posts,1,https://www.instagram.com/p/DgJ8JiBmYxB/
+creator:mythpat,MARRIED_TO,creator:urmila-lawekar,Verified,own posts,1,https://www.youtube.com/watch?v=KxTHOXrwLxE
+creator:sahil-joshi,FAMILY_OF,creator:sourav-joshi,Unverified,biography sites,1,https://worthreader.com/sourav-joshi-family-tree/
+creator:gautami-kawale,MEMBER_OF,creator:slayy-point,Verified,Instagram bio of the duo and channel description,1,
+creator:abhyudaya-mohan,MEMBER_OF,creator:slayy-point,Verified,Instagram bio of the duo and channel description,1,

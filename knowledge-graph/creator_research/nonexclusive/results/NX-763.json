@@ -1,0 +1,15 @@
+{
+ "id": "NX-763", "name": "Shivani", "reported_minor": false,
+ "identity_note": "Instagram profile @kshivani5 matches the roster handle. Possible duplicate roster rows (NX-040, NX-1106, NX-278, NX-523, NX-S-080) share only a common first name and were not merged.",
+ "summary": "Shivani posts on Instagram as @kshivani5 (~84K followers, 2,100+ posts) under the name Swagger Shivani vlog. Her bio states a YouTube audience of 2.7 million and names Gola Gokarannath as her location. The digest held no press coverage of her.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio states a YouTube audience of 2.7 million under the name Swagger Shivani vlog.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kshivani5/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio names Gola Gokarannath as her location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kshivani5/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [], "accounts": [],
+ "not_found": ["News topic pages for 'Shivani' (Times of India, Live Hindustan, NDTV, News18, Times Now author page) concern namesakes.", "@shivani__kumari321 is a different UP YouTuber and was left out."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

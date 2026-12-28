@@ -1,0 +1,90 @@
+{
+ "id": "NX-S-216",
+ "name": "Jahanvi Tiwari",
+ "reported_minor": false,
+ "identity_note": "Roster gives name and Surat / Mumbai only. Instagram @thebrowndaughter is a candidate, not confirmed by the roster: display name Jahanvi Tiwari, bio location 'Mumbai/Surat', beauty and lifestyle niche, and multiple independent pages (Eastern Eye, Famous Birthdays, creator aggregator) tie the name to The Brown Daughter. The IISc PhD researcher Jahanvi Tiwari is a namesake and was excluded.",
+ "summary": "Jahanvi Tiwari runs 'The Brown Daughter' (@thebrowndaughter), a beauty, skincare, fashion and lifestyle brand across YouTube and Instagram, based between Mumbai and Surat. Her Instagram has about 286K followers and her bio refers to 1 million+ subscribers ('Brownies') on YouTube. Eastern Eye profiled her in December 2025 for celebrating brown skin and for height inclusivity in body positivity. Biography sites say she started YouTube around 2018 and report a birth year of 2001.",
+ "achievements": [
+  {
+   "date": "2025-12-05",
+   "detail": "Eastern Eye profiled her as a creator reshaping beauty standards by celebrating brown skin and widening representation online.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.easterneye.biz/jahanvi-tiwari-creator-brown-beauty/"
+  },
+  {
+   "date": "2026-08-31",
+   "detail": "Interview video title describes her as a 1M+ creator and covers building The Brown Daughter from early blogs and beauty content.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.youtube.com/watch?v=_zbqRu5YB5g"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Mumbai/Surat and Beauty, Skincare, Fashion & Lifestyle content.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/thebrowndaughter/"
+  },
+  {
+   "date": "2025-12-05",
+   "detail": "Eastern Eye reports she faced criticism early on, and her audience grew when she began sharing everyday life; she also advocates visibility for short women.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.easterneye.biz/jahanvi-tiwari-creator-brown-beauty/"
+  },
+  {
+   "date": "2018",
+   "detail": "Biography site says she started her YouTube journey in 2018 (spelled 'Janhavi Tiwari').",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsunfolded.com/janhavi-tiwari/"
+  },
+  {
+   "date": "2001",
+   "detail": "Famous Birthdays lists her birth year as 2001 and describes lifestyle and shopping vlogs on her thebrowndaughter YouTube channel.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/jahanvi-tiwari.html"
+  }
+ ],
+ "family": [
+  {
+   "date": "2026-08-31",
+   "detail": "Interview description says she works alongside her sister on her content.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.youtube.com/watch?v=_zbqRu5YB5g"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @thebrowndaughter (about 286K followers) - candidate, not confirmed by the roster; name, Mumbai/Surat location and niche match, and several sources link the name to this handle.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/thebrowndaughter/"
+  },
+  {
+   "date": "-",
+   "detail": "Creator aggregator states she publishes on YouTube and Instagram as @thebrowndaughter.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://creatorgraph.sparkonomy.com/SPRK-00021422/"
+  }
+ ],
+ "not_found": [
+  "IISc PhD researcher Jahanvi Tiwari (jahanvitiwari.weebly.com, TEE Lab) is a namesake; excluded.",
+  "An aggregator notes recent posts tagged #ad, #collab and #infalliblesettingspray, but no source describes a partnership or campaign, so no brand deal recorded.",
+  "YouTube channel URL not in the digest.",
+  "Full birth date and personal relationship details deliberately not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

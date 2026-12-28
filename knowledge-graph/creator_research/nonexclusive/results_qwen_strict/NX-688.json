@@ -1,0 +1,51 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "2025-09",
+   "detail": "Contested on the reality show 'The Society'.",
+   "confidence": "Likely",
+   "checked": "News outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://matlabinews.com/2025/09/who-is-noorin-sha/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/noorinsha/"
+  },
+  {
+   "date": "-",
+   "detail": "Works as a fashion and lifestyle influencer on YouTube.",
+   "confidence": "Likely",
+   "checked": "News outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://matlabinews.com/2025/09/who-is-noorin-sha/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @noorinsha with approximately 280,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/noorinsha/"
+  }
+ ],
+ "not_found": [
+  "The actress Noorin Sha who debuted in 'Tsunami 81' (2007) is likely a namesake or a different person, as the current influencer is associated with 2025 reality shows and a distinct social media presence.",
+  "The Instagram account @noorin__sha___ (99 followers) is a namesake and not the primary creator account."
+ ],
+ "reported_minor": false,
+ "id": "NX-688",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

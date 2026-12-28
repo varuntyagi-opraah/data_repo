@@ -1,0 +1,28 @@
+{
+ "id": "NX-345",
+ "name": "Nehal Deshmukh",
+ "reported_minor": false,
+ "identity_note": "Instagram account @nehalitycheck (display name Nehal Deshmukh) matches the roster handle, bio and Mumbai location.",
+ "summary": "Nehal Deshmukh (@nehalitycheck) is a Mumbai-based creator with about 99K-101K Instagram followers. Her bio opens with a Marathi line, says she has a YouTube channel with 25K+ subscribers, and names a second account, @nehal.unfiltered. The digest has no press coverage of her.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio says her YouTube channel has passed 25K subscribers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nehalitycheck/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio gives Mumbai as her location and opens with a Marathi line ('Mummy atta kashala marla').", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nehalitycheck/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @nehalitycheck with about 99K-101K followers and 704 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nehalitycheck/"},
+  {"date": "-", "detail": "Her bio names a second Instagram account, @nehal.unfiltered.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nehalitycheck/"}
+ ],
+ "not_found": [
+  "The YouTube channel's URL or name does not appear in the digest.",
+  "No press, awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

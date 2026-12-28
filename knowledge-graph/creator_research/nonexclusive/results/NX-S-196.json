@@ -1,0 +1,44 @@
+{
+ "id": "NX-S-196",
+ "name": "D4U tamil",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @d4utamil matches the YouTube result. An Instagram @d4utamil with the same name, tech niche and about 179K followers (roster 180K) appears; recorded as a candidate.",
+ "summary": "D4U Tamil is a Tamil tech channel on YouTube (@d4utamil, about 184K subscribers per the roster). The matching Instagram account describes its content as tech, auto, gadgets and AI reviews, tips and unboxings, and says it is represented by @exifmedia.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes the content as Tech, Auto, Gadgets and AI reviews, tips and unboxings, represented by @exifmedia.",
+   "confidence": "Likely",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/d4utamil/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @d4utamil.",
+   "confidence": "Verified",
+   "checked": "own channel (search result)",
+   "url": "https://www.youtube.com/@d4utamil"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @d4utamil, about 179K followers; candidate, not confirmed by the roster (matching name, niche and follower size).",
+   "confidence": "Likely",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/d4utamil/"
+  }
+ ],
+ "not_found": [
+  "Famous Birthdays profile is a biography site; personal details not used.",
+  "No news, awards or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

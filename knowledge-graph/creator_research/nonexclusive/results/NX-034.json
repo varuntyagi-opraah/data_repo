@@ -1,0 +1,38 @@
+{
+ "id": "NX-034",
+ "name": "Shoaib Ibrahim",
+ "reported_minor": false,
+ "identity_note": "Handle shoaib2087 and YouTube @shoaibibrahimofficial; own vlogs reference wife Dipika Kakar Ibrahim, matching Wikipedia and press coverage of TV actor Shoaib Ibrahim.",
+ "summary": "Shoaib Ibrahim is an Indian TV actor, born 1987 per Wikipedia, best known as Prem Bharadwaj in Sasural Simar Ka (2011-13). He appeared on Nach Baliye 8 (4th place) and was a runner-up on Jhalak Dikhhla Jaa 11 (2023-24). He is married to TV actor Dipika Kakar and the couple run a family vlog channel (about 3.7M subscribers) with Silver and Gold Play Buttons. In April 2025 he faced online backlash over a vlog teaser posted on the day of the Pahalgam attack.",
+ "achievements": [
+  {"date":"2020-09-23","detail":"Unboxed YouTube Silver Play Button in a vlog.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ItxF6bNUKfw"},
+  {"date":"2021-06-17","detail":"Unboxed Gold Play Button in a vlog.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=3UzZDVgemnQ"},
+  {"date":"2023","detail":"Contestant and runner-up on Jhalak Dikhhla Jaa 11 (2023-24).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shoaib_Ibrahim"},
+  {"date":"2017","detail":"Finished 4th on Nach Baliye 8 with wife Dipika Kakar.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shoaib_Ibrahim"},
+  {"date":"2018","detail":"A Gold Award for Most Fit Actor (Male) listed by a search summary; sources conflict on the awarding body.","confidence":"Unverified","checked":"search summary","url":"https://filmibeat.com/celebs/shoaib-ibrahim/biography.html"}
+ ],
+ "background": [
+  {"date":"1987","detail":"Born in Bhopal, per a search summary of Wikipedia/IMDb-style profiles.","confidence":"Unverified","checked":"search summary","url":"https://filmibeat.com/celebs/shoaib-ibrahim/biography.html"},
+  {"date":"2011-2013","detail":"Played Prem Bharadwaj, a lead role, in Sasural Simar Ka on Colors TV; later roles include Koi Laut Ke Aaya Hai (2017), Jeet Gayi Toh Piya Morey (2018), Ishq Mein Marjawan (2018-19), Ajooni (2022-23); film debut Battalion 609 (2019).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shoaib_Ibrahim"}
+ ],
+ "family": [
+  {"date":"2018-02-22","detail":"Married TV actor Dipika Kakar, his Sasural Simar Ka co-star; they have a son, born 2023. Family members appear in their vlogs; his sister Saba Ibrahim is also a YouTuber per press.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shoaib_Ibrahim"}
+ ],
+ "vehicles": [
+  {"date":"2022-03-16","detail":"Vlog of delivery of a Mercedes GLS.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=R8uOTcEoBJE"},
+  {"date":"2025-12-19","detail":"Vlog of delivery of another new car (model not checked).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ZcmQ1BuBk4A"}
+ ],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2025-04-27","detail":"Trolled for posting a 'new vlog coming soon' update on the day of the 22 April 2025 Pahalgam attack. He said in a YouTube video he was unaware of the attack until landing in Delhi and forgot to delete the post, and asked why he and Dipika were singled out. No further outcome reported.","confidence":"Likely","checked":"article read","url":"https://www.india.com/entertainment/shoaib-ibrahim-breaks-silence-on-backlash-over-his-new-vlog-update-after-pahalgam-attack-kya-main-aur-dipika-7781761/"}
+ ],
+ "news": [
+  {"date":"2026-05-03","detail":"Per search summary, he said reports of him and Dipika shutting their YouTube channels were false and planned two videos a week.","confidence":"Unverified","checked":"search summary","url":"https://www.bollywoodshaadis.com/amp-articles/dipika-kakar-and-shoaib-ibrahim-not-quitting-youtube-78689"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube Shoaib Ibrahim Official, about 3.72M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@shoaibibrahimofficial"},
+  {"date":"-","detail":"Instagram shoaib2087, about 3.18M followers; bio lists talent agency account @webrangerstalent for brands.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/shoaib2087/"}
+ ],
+ "not_found": ["No press-reported brand deals or businesses found.","Health items about family omitted (not creator-disclosed per rules).","Wikipedia has no awards section."],
+ "searches_run": 2
+}

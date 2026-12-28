@@ -1,0 +1,133 @@
+{
+  "batch_id": "nonexclusive-2026-12-02-continuation-16",
+  "checked_on": "2026-12-02",
+  "before_result_files": 75,
+  "after_result_files": 87,
+  "evidence_rows": 63,
+  "searches_this_pass": 80,
+  "archive": "/Users/varuntyagi/Downloads/creator_research/nonexclusive/history/continuation-20261202T110848Z",
+  "installed": [
+    {
+      "id": "NX-603",
+      "name": "Reenu Debnath",
+      "status": "retry",
+      "rows": 5,
+      "sha256": "aff3e2150a35f225791f9945a18823785ee2ccd6c372f5774010276c0c046837"
+    },
+    {
+      "id": "NX-074",
+      "name": "Abhishek Kumar",
+      "status": "retry",
+      "rows": 6,
+      "sha256": "58bc46f3207b14d3e7c12e1e57278ba68c5db32261f97103e10a4d89ba41dce2"
+    },
+    {
+      "id": "NX-735",
+      "name": "Ekta Sandhir",
+      "status": "retry",
+      "rows": 4,
+      "sha256": "2df609b71732ce0d493060a1b774cde21faa744c6a0aa2841555675871691a08"
+    },
+    {
+      "id": "NX-773",
+      "name": "William Patrick",
+      "status": "retry",
+      "rows": 4,
+      "sha256": "a1757141236e1c66694df55d4782eb98c8db46efdcd21283dc5ea71c3a165739"
+    },
+    {
+      "id": "NX-012",
+      "name": "Gaurav Khanna",
+      "status": "new",
+      "rows": 5,
+      "sha256": "adecbaedb72fdd1ed92ac3993e2527124a0e91c2f4257eab456efa541d50bf27"
+    },
+    {
+      "id": "NX-960",
+      "name": "Nisha Ravindra",
+      "status": "new",
+      "rows": 2,
+      "sha256": "20bf187d4dafbcc4d7c1d6e04aa8ca771611dde4681da19ebb563b8a89141df4"
+    },
+    {
+      "id": "NX-020",
+      "name": "Ruhaanika Dhawan",
+      "status": "new",
+      "rows": 3,
+      "sha256": "f59252de9131c1cdb200469d3cf3dc762c09a687da243fea56ffc9cbc7704050"
+    },
+    {
+      "id": "NX-615",
+      "name": "Vaishnavi Rao",
+      "status": "new",
+      "rows": 4,
+      "sha256": "3e4acd96dbc7c81ab010d47b8fafa6af97c8dd64b2fed40fd518711f89462000"
+    },
+    {
+      "id": "NX-660",
+      "name": "Riya Verma (Bachu)",
+      "status": "new",
+      "rows": 4,
+      "sha256": "f5b3e52f2b970e90442b996363f7e7905efe85292ea876a04d5ca5cf605900ae"
+    },
+    {
+      "id": "NX-481",
+      "name": "Ashi Singh",
+      "status": "new",
+      "rows": 4,
+      "sha256": "dc1630c40ecaa219f9ede789a2cd6af8a275fe2e05472cfe935c227e843d0f13"
+    },
+    {
+      "id": "NX-070",
+      "name": "Pankaj Joshi (PJ)",
+      "status": "new",
+      "rows": 2,
+      "sha256": "e3e2110944dec335c476045a2e58d45c1cc3774e0f5c69999889d38d20f58310"
+    },
+    {
+      "id": "NX-965",
+      "name": "Varun Aradhya / Varun Aradya",
+      "status": "new",
+      "rows": 4,
+      "sha256": "e50bc1ee222489d8ab8b7b0c02c8f3c2a331590a4e9e86781d5a1ce105ed7637"
+    },
+    {
+      "id": "NX-758",
+      "name": "The Asstag",
+      "status": "new",
+      "rows": 4,
+      "sha256": "692f6ced0c083510b432d09c416490c92e1089a373ec0dc2cedf78e83e890d3b"
+    },
+    {
+      "id": "NX-605",
+      "name": "Shreya Kalra",
+      "status": "new",
+      "rows": 4,
+      "sha256": "26db95c4db032b8ebd67d1bc87f8f3fc301581278dfe140644423389c5f1ce0a"
+    },
+    {
+      "id": "NX-537",
+      "name": "Deepika Pilli",
+      "status": "new",
+      "rows": 3,
+      "sha256": "ccacd94bf66e415741a664cfac2d38436a4eef6b18dac006f30fb9f56b8d9643"
+    },
+    {
+      "id": "NX-962",
+      "name": "Madhu Gowda",
+      "status": "new",
+      "rows": 5,
+      "sha256": "019aa53515097abfaac0e00b221bc10f2318ca5e47d89f131f34714430d9f4f7"
+    }
+  ],
+  "rebuilds": [
+    "build_final.py",
+    "build_graph.py",
+    "kb_master.py"
+  ],
+  "limitations": [
+    "Press-only campaign rows remain in dossier/graph research evidence; no automatic promotion into paid A counts.",
+    "Instagram scraper was already active; no second scraper started.",
+    "No live YouTube API calls performed."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-398",
+ "name": "Vanshika Singh",
+ "team": "UNKNOWN",
+ "city_on_roster": "Gurgaon",
+ "instagram": {
+  "handle": "vanshika12singh",
+  "followers": 205053,
+  "bio": "Lifestyle | entertainment \nVanshika.singh.online@gmail.com\n📍Ggn"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/vanshika12singh/",
+  "instagram_followers": 128000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-134",
+   "name": "Vanshika Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

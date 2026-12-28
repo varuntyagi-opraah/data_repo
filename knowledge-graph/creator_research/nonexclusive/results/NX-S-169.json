@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-169",
+ "name": "Tech nova",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @_technova_ (119K, Delhi). Results show a 'TECHNOVA CREATOR' YouTube channel (listed by channel ID), a Tech Nova Instagram @tnovacreator with 8.5K followers and a tech blog; none can be tied to the roster channel.",
+ "summary": "The digest has no source that clearly refers to this creator. Only the roster data (YouTube @_technova_, about 119K subscribers, Delhi) is known.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @_technova_ listed on the roster with about 119K subscribers.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@_technova_"
+  }
+ ],
+ "not_found": [
+  "'TECHNOVA CREATOR' YouTube channel and @tnovacreator (8.5K) not confirmed as this creator; excluded.",
+  "technovaio.in blog is unrelated."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

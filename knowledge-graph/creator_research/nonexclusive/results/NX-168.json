@@ -1,0 +1,18 @@
+{
+ "id": "NX-168", "name": "Rasika Dhobale", "reported_minor": false,
+ "identity_note": "Instagram profile @rasikadhobale (name Rasika Dhobale; roster spells it Rasika Dobale) matches the roster handle; the backup account names this handle as its main page.",
+ "summary": "Rasika Dhobale is a Mumbai-based creator and actor with about 86K Instagram followers (@rasikadhobale). Her bio says she was a finalist on Zee Marathi / ZEE5's \"Jau Bai Gavat\" and plays Manva in Pushpa Impossible. She also keeps a backup account @rasikaadhobale.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio says she was a finalist on \"Jau Bai Gavat\" on Zee Marathi and ZEE5.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rasikadhobale/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio says she plays Manva in the show Pushpa Impossible.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rasikadhobale/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Backup Instagram account @rasikaadhobale, whose bio directs followers to her main page @rasikadhobale.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rasikaadhobale/"}
+ ],
+ "not_found": ["No news articles, interviews or controversies in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

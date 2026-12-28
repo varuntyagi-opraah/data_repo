@@ -1,0 +1,51 @@
+{
+ "id": "NX-433",
+ "name": "Mohan Ugale",
+ "reported_minor": false,
+ "identity_note": "Instagram @mr.monu_ugale (search snippet) shows name Mohan Ugale with the roster bio; nettv4u profile says Mohan Ugale is also known as Monu Ugale, matching the handle.",
+ "summary": "Pune/Beed-based Marathi Instagram creator @mr.monu_ugale with about 399K followers. Bio says he is managed by @d__talent and open to collabs and promotions. A biography site lists a Marathi TV actor Mohan Ugale, also known as Monu Ugale.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio gives Pune and Beed as his locations.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/mr.monu_ugale/"
+  },
+  {
+   "date": "-",
+   "detail": "nettv4u lists Mohan Ugale, also known as Monu Ugale, as a Marathi TV actor.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/marathi/tv-actor/mohan-ugale"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio says the account is managed by @d__talent.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/mr.monu_ugale/"
+  },
+  {
+   "date": "-",
+   "detail": "Secondary account @mr.monu_ugale__ (about 12K followers) uses the same name, bio and contact email.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/mr.monu_ugale__/"
+  }
+ ],
+ "not_found": [
+  "No news articles, brand campaigns, awards or controversies found in the digest.",
+  "TV credits not listed on the nettv4u page extract."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

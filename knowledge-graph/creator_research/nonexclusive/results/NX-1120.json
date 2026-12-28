@@ -1,0 +1,23 @@
+{
+ "id": "NX-1120", "name": "Varsha", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @letsgovarsha and YouTube @letsgovarsha; facts below come only from the creator's own bio, channel description and video titles in the brief. No third-party page referring to this creator was found.",
+ "summary": "Varsha (@letsgovarsha) is a travel and lifestyle creator from Jodhpur, Rajasthan, with about 184K Instagram followers and a smaller YouTube channel (about 6.2K subscribers). Her bio lists Rajasthan, Delhi and Mumbai and says she is building @balaji_holidays_jodhpur, a travel business; her channel also promotes car rental and vintage wedding cars in Jodhpur. No press coverage, brand-deal reporting, awards or controversies were found in web searches.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"YouTube channel description says she is Varsha from Jodhpur, Rajasthan, aiming to be a travel content creator.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@letsgovarsha"},
+  {"date":"-","detail":"Instagram bio says she is building @balaji_holidays_jodhpur; channel videos promote a car rental service and vintage wedding cars in Jodhpur.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=pzrB06gKIbk"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2026-04-09","detail":"Own vlog title says she met with an accident while travelling to Alleppey (Kerala); details not reported elsewhere.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=V77wHg2aX2c"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Letsgovarsha' (about 6.2K subscribers).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@letsgovarsha"},
+  {"date":"-","detail":"Business account @balaji_holidays_jodhpur linked from her Instagram bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/letsgovarsha"}
+ ],
+ "not_found": ["Searched the handle 'letsgovarsha' and 'Varsha Rajpurohit' with Jodhpur/Balaji Holidays: no press, interviews, awards, brand-deal reporting or controversies found. Influencer-list pages returned only other Varshas (namesakes, not used).", "Surname 'Rajpurohit' appears only in one 2020 own video title; not confirmed by any other source, so not used as her name."],
+ "searches_run": 2
+}

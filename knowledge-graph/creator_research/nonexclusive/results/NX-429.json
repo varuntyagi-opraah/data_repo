@@ -1,0 +1,38 @@
+{
+ "id": "NX-429",
+ "name": "Samar Azam",
+ "reported_minor": false,
+ "identity_note": "Instagram @samar_ajaz matches the roster handle; the profile's display name is 'Samar Ajaz' while the roster says Samar Azam. @azamsamar (217 followers) is a different account.",
+ "summary": "Samar Ajaz (@samar_ajaz) is a comedy content creator from Uttar Pradesh with about 303K Instagram followers. The bio invites paid promotions and points to a YouTube channel. No press coverage, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes a comedy content creator open to paid promotions.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/samar_ajaz/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @samar_ajaz (Samar Ajaz), about 303K followers and 413 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/samar_ajaz/"
+  }
+ ],
+ "not_found": [
+  "Display name on Instagram is 'Samar Ajaz', roster says 'Samar Azam'.",
+  "YouTube channel URL not in the digest.",
+  "No press, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "NX-231",
+ "name": "Karan Dhanwani",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "dhanwanikaran",
+  "followers": 26466,
+  "bio": "What you know is a drop,what you don’t know is an ocean."
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-08-29",
+    "text": "Honest brother😭 @simran_dhanwani @dhanwanikaran #comedy #scam #funny #reels #relatable",
+    "url": "https://www.instagram.com/p/Dcn66dQM0ub/"
+   },
+   {
+    "date": "2026-08-21",
+    "text": "RakshaBandhan scam 2026 #RakhiScam #BrokeBrother #FunnyReels #DesiSiblings #RakshaBandhan ChequeBounce Comedy",
+    "url": "https://www.instagram.com/p/DcTQ_YVvfwL/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/dhanwanikaran/",
+  "instagram_followers": 19000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

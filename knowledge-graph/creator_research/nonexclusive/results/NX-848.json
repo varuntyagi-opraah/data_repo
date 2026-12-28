@@ -1,0 +1,43 @@
+{
+ "id": "NX-848",
+ "name": "Krishdev Biswas",
+ "reported_minor": false,
+ "identity_note": "Instagram @krevis.16 shows display name 'Krishdev Biswas' with the roster bio (collab4krish contact).",
+ "summary": "Krishdev Biswas (@krevis.16) is a New Delhi-listed Instagram creator with about 120K followers who describes his content as family-friendly humour. The roster also lists a YouTube channel @krevis444 with about 3.3K subscribers. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio says he crafts high-quality, family-friendly humour.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/krevis.16/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @krevis.16 (Krishdev Biswas), about 120K followers, 324 posts.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/krevis.16/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @krevis444 listed on the roster with about 3.3K subscribers.",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@krevis444"
+  }
+ ],
+ "not_found": [
+  "No news, awards or brand campaigns found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

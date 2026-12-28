@@ -1,0 +1,84 @@
+{
+ "id": "NX-518",
+ "name": "Anuj",
+ "team": "Entertainment",
+ "city_on_roster": "Noida",
+ "instagram": {
+  "handle": "rathoreanuj_",
+  "followers": 457899,
+  "bio": "Content Creator\nDelhi / Mumbai📍\nDM / Mail for Collaboration\nBuy Bajaj Life Insurance👇"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@rathore_anuj",
+  "title": "Anuj Rathore",
+  "subscribers": 83100,
+  "description": ""
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-27",
+    "text": "Nahi karni Shadi🙂 #instagood #reels #explore #love #explorepage",
+    "url": "https://www.instagram.com/p/De_6Y9oyPx2/"
+   },
+   {
+    "date": "2026-10-27",
+    "text": "Nahi Karni Shadi🫠 #shorts #youtubeshorts #youtube #relatable #reels #comedy #funny #funnyvideo",
+    "url": "https://www.youtube.com/watch?v=c3NnjuGgClc"
+   },
+   {
+    "date": "2026-08-23",
+    "text": "Kahani Har Ghar Ki !!! #family #reels #shaadi #vines #funnymemes",
+    "url": "https://www.instagram.com/p/DcYnVrGIWZQ/"
+   },
+   {
+    "date": "2026-04-13",
+    "text": "Nhi Karni Shadi🫠 #comedy #funny #youtubeshorts #love #shortvideos #shorts #romantic #youtube",
+    "url": "https://www.youtube.com/watch?v=_s0opq5ClAU"
+   },
+   {
+    "date": "2025-12-06",
+    "text": "Shadi Karke Fass Gya🥵🤷🏼‍♂️ #shortvideos #funny #youtubeshorts #shorts #wedding",
+    "url": "https://www.youtube.com/watch?v=Ov6W2JvHszk"
+   },
+   {
+    "date": "2025-12-05",
+    "text": "Kya Karu Eska??🥲🤦‍♂️ #shortvideos #shorts #wedding",
+    "url": "https://www.youtube.com/watch?v=M0mZu5jeYzs"
+   },
+   {
+    "date": "2025-06-20",
+    "text": "Shaadi ke side effects | Part -2 | #shorts",
+    "url": "https://www.youtube.com/watch?v=4-6lr3c_8Xc"
+   },
+   {
+    "date": "2025-06-19",
+    "text": "Shaadi ke side effects | Part -1 | #shorts #marriage #shaadi #youtubeshorts",
+    "url": "https://www.youtube.com/watch?v=NMCaSy3GicU"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-12-08",
+    "text": "6 Mahine Bad Fir Hawa Hawaii😎 #reels #shorts #comedy",
+    "url": "https://www.youtube.com/watch?v=px1KhOpySQk"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/rathoreanuj_?cplk=czAxMm5lOXVnMGRn&utm_source=qr",
+  "instagram_followers": 449106,
+  "youtube_url": "https://www.youtube.com/@Rathore_Anuj",
+  "youtube_subscribers": 78500
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-038",
+   "name": "Anuj",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

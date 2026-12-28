@@ -1,0 +1,49 @@
+{
+ "id": "NX-410",
+ "name": "Lovish Pahuja",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi/NCR",
+ "instagram": {
+  "handle": "lov.ish20",
+  "followers": 243465,
+  "bio": "Love me or hate me either way I am gonna shine ✨\nFor work and queries mail us at lovishpahujabusiness@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-20",
+    "text": "Presenting - THE URBAN PANCHAYAT Where opinions clash, perspectives collide, and voices create an impact Get ready to witness your favourite",
+    "url": "https://www.instagram.com/p/DeteAdGmWwo/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-16",
+    "text": "Rom rom bhaiyo🙌🏻 You Know Whom To Tag🫡 Yaha se sidha ab ghar jaunga kyuki kal gauna hona mera, shadi toh 2 saal pehle ho gayi thii…",
+    "url": "https://www.instagram.com/p/Df1LR3AoIUU/"
+   },
+   {
+    "date": "2026-10-31",
+    "text": "Ladkiyo ko kabhi kabhi apni baat sahi se samjhaani nahi aati phir bolti hai communication issue hai 🙂 Pooja agar dahej laa rahi hai toh shad",
+    "url": "https://www.instagram.com/p/DfL-Yv0It2V/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/lov.ish20/",
+  "instagram_followers": 148000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-141",
+   "name": "Lovish Pahuja",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

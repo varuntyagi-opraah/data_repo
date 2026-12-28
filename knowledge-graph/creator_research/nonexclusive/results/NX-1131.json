@@ -1,0 +1,27 @@
+{
+ "id": "NX-1131",
+ "name": "Kalpesh Bharwad",
+ "reported_minor": false,
+ "identity_note": "The roster handle @crazygando_official matches the 'Crazy Gando' alias that IMDb and YouTube video titles give for Kalpesh Bharwad. No Instagram profile snapshot was in the digest.",
+ "summary": "Kalpesh Bharwad, known online as Crazy Gando (@crazygando_official), is a Gujarati comedy creator with about 58K Instagram followers. IMDb describes him as a social media creator known for short comedy sketches on YouTube and Instagram. His roster bio offers store visits, brand promotions and reel shoots.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "IMDb describes Kalpesh Bharwad, also known by his online alias Crazy Gando, as an Indian social media creator known for short comedy sketches on YouTube and Instagram.", "confidence": "Unverified", "checked": "biography site", "url": "https://www.imdb.com/name/nm15987803/"},
+  {"date": "2020-03-15", "detail": "A YouTube video titled as a new Gujarati comedy by Crazy Gando ('Breakup ni sharto') carries the tag crazy gando kalpesh bharwad comedy.", "confidence": "Likely", "checked": "search summary", "url": "https://www.youtube.com/watch?v=daZjGR2ZVR0"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "IMDb lists a profile for Kalpesh Bharwad (Crazy Gando).", "confidence": "Unverified", "checked": "biography site", "url": "https://www.imdb.com/name/nm15987803/"}
+ ],
+ "not_found": [
+  "YouTube channel name and subscriber count were not in the digest.",
+  "No press, brand campaigns, awards or controversies were found.",
+  "The phone number in his bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

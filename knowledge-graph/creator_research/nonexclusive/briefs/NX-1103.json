@@ -1,0 +1,41 @@
+{
+ "id": "NX-1103",
+ "name": "Archy Gupta",
+ "team": "OpenAI",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "archy.gupta",
+  "followers": 73657,
+  "bio": "👩‍💻SWE III @google\n📍HYD, India\n📰 Featured- Times sq, Hindustan times +15\n💼800K+ @linkedin\n🤝workwitharchygupta@gmail.com"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@techwitharchy",
+  "title": "Tech With Archy",
+  "subscribers": 427,
+  "description": "Your daily dose of the latest in tech news, job opportunities, artificial intelligence, gadgets, and digital trends. Stay informed, stay ahead!\n\nOpinions are on own ✅\n\nFollow on other platforms - https://linktr.ee/archygupta"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-09-21",
+    "text": "From posting on @linkedin to sitting in an exclusive roundtable at LinkedIn’s office. Life has come a long way. 💙 I was recently at the Link",
+    "url": "https://www.instagram.com/p/DdjdOlWjwOh/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-10",
+    "text": "Jensen Huang, the CEO of Nvidia, has admitted to having an affair with Alice Huang, who US intelligence thinks is a Chinese spy. He has apol",
+    "url": "https://www.instagram.com/p/DfkTJaSPkON/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://instagram.com/archy.gupta",
+  "instagram_followers": 73519,
+  "youtube_url": "https://www.youtube.com/@techwitharchy",
+  "youtube_subscribers": 420
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "NX-256",
+ "name": "Sumit Pathak",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-06-03",
+   "detail": "Headline (IMDb): Sumit Pathak - IMDb",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVVl2bVR4cW11a2J4dGROQ1hJRl9YVy0tZl9VcGhyN2loTXE4YmVWOE9LLXhSWTA0Vmt1SG8ybG0wNm9nalVsM3ctNkhQVEdSb1QwTW1SQk82WkUw?oc=5"
+  },
+  {
+   "date": "2023-12-22",
+   "detail": "Headline (YouTube): #VIDIO ll #कॉलेजिया बलम सुमित पाठक ll #SUMIT PATHAK #COLLAGEYA BALAM II - YouTube",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40Y0JBN3QyRHY4dDIxREs1ekNiaDNuUkFCaEY0TDNhT0hmTlZCT3R2NW8wU3l2eU9RdE1UMXNHekNVRF9EZm93eHpjUmZkbkJYbmR1Q0ZHN0tyZ2g2?oc=5"
+  },
+  {
+   "date": "2024-01-15",
+   "detail": "Headline (Prime Insights Magazine): Mr. Sumit Pathak | CEO | Linus International - Prime Insights Magazine",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0aXdfRXB1UExKZTREM3RKbFBOaFFUbkMyUWFnSlg1Q2VyaGpucUF6MlpvSnNFWmxraWFQM29FVERQZkJIS0ljeDNIUk04NG41cFhaeWtFVnM4ZmdRWjJfRTg0cjVIWFhMWHc?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

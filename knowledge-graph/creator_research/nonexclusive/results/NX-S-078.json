@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-078", "name": "Chetna Pandey", "reported_minor": false,
+ "identity_note": "Roster has only the name Chetna Pandey and 2.6M Instagram followers. Sources spell the name Chetna Pande (actress/model from Dehradun, @iamchetnapande, about 2.5-2.6M followers on third-party analytics). The match rests on name plus follower size, so treat as probable, not confirmed.",
+ "summary": "Chetna Pande (born 1989) is an Indian actress and model from Dehradun, active since 2010. She was in Dilwale (2015), the web series Class of 2020, and the reality shows Ace of Space 1, Khatron Ke Khiladi 12 and Temptation Island India. Her Instagram bio calls her an actor and entrepreneur in beauty, fashion and lifestyle, and co-founder of Adzione. No brand deals, awards or controversies were found in the pages read.",
+ "achievements": [
+  {"date":"2018","detail":"Finished 10th on Ace of Space season 1.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Chetna_Pande"},
+  {"date":"2022","detail":"Finished 11th on Fear Factor: Khatron Ke Khiladi 12.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Chetna_Pande"}
+ ],
+ "background": [
+  {"date":"2010","detail":"Began acting with the Tamil film Neeyum Naanum; later Hindi film Dilwale (2015) and web series Home: It's A Feeling (2018) and Class of 2020 (2020).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Chetna_Pande"},
+  {"date":"1989","detail":"Born 1989; listed among actresses from Dehradun.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Chetna_Pande"},
+  {"date":"-","detail":"Analytics profile bio: Actor | Entrepreneur, Beauty, Fashion, Lifestyle, Co-Founder @adzione; location Dehradun.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/TeamChetnaPande"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2023","detail":"Appeared on Temptation Island India.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Chetna_Pande"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @iamchetnapande, candidate, not confirmed by the roster. Signals: name match and follower size (about 2.5M on an analytics site) agree with the roster.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/TeamChetnaPande"}
+ ],
+ "not_found": ["First search with 'Pandey' spelling returned only unrelated influencer news","No brand deals, awards, or controversies found on Wikipedia","Relationship news appeared only in a gossip site summary; not recorded","Entrepreneur article redirected and was not opened; unclear it is about her"],
+ "searches_run": 2
+}

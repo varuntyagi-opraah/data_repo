@@ -1,0 +1,68 @@
+{
+ "id": "NX-S-420",
+ "name": "TEJA SAJJA",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and 1.1M followers. Results describe Telugu actor Teja Sajja; Creator Graph lists his Instagram as @tejasajja123. Tied to the roster row on the distinctive name only, so rows are capped at Likely.",
+ "summary": "Teja Sajja is a Telugu film actor who began as a child actor in Choodalani Vundi (1998) through Boss (2006) and later led films such as Zombie Reddy, HanuMan and Mirai. Hindustan Times reported he confirmed a November engagement and a December wedding in Udaipur. Creator Graph lists his Instagram as @tejasajja123.",
+ "achievements": [
+  {
+   "date": "1998-2006",
+   "detail": "Wikipedia says he began as a child actor in Choodalani Vundi (1998) and worked through Boss (2006).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Teja_Sajja"
+  },
+  {
+   "date": "-",
+   "detail": "Wikipedia references cover his lead films Zombie Reddy and Mirai and the sequel 'Zombie Reddy 2 - NXT LVL' going on floors.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Teja_Sajja"
+  }
+ ],
+ "background": [
+  {
+   "date": "1995",
+   "detail": "Wikipedia lists birth year 1995; Indian actor working in Telugu cinema.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Teja_Sajja"
+  },
+  {
+   "date": "-",
+   "detail": "Profile says he acted as a child with stars such as Chiranjeevi, Venkatesh and Mahesh Babu.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://provokelifestyle.in/tollywoods-trailblazer-teja-sajja/"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Hindustan Times reports the HanuMan actor confirmed a November engagement and a December wedding in Udaipur; the bride is described as a US-based techie.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/hanuman-actor-teja-sajja-to-have-udaipur-wedding-in-december-after-november-engagement-bride-to-be-a-us-based-techie-101792656011217.html"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @tejasajja123 listed by Creator Graph; candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://creatorgraph.sparkonomy.com/SPRK-00013555/"
+  }
+ ],
+ "not_found": [
+  "Roster follower count (1.1M) was not checked against @tejasajja123; identity rests on the name.",
+  "Bride's name not recorded (private person); full date of birth not recorded.",
+  "No controversies or press-reported brand deals found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

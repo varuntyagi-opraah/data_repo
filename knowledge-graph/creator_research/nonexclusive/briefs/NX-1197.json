@@ -1,0 +1,44 @@
+{
+ "id": "NX-1197",
+ "name": "Harshit",
+ "team": "Samsung",
+ "city_on_roster": "Kanpur",
+ "instagram": {
+  "handle": "harshitt_xoxo",
+  "followers": 112895,
+  "bio": "Fashion | Lifestyle 🪬\nLucknow | Kanpur📍\nQueries💌; hagrahari786@gmail.com\nॐ नमः शिवाय 🤍"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2024-03-08",
+    "text": "National Creators Award ❤️🧿 #explore #fyp #govindia #viral",
+    "url": "https://www.instagram.com/p/C4QJYf3vbcu/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/harshitt_xoxo?igsh=MTFjM2ZjOWtxeXZocw%3D%3D&utm_source=qr",
+  "instagram_followers": 113212,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-610",
+   "name": "Harshit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-976",
+   "name": "HARSHIT",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

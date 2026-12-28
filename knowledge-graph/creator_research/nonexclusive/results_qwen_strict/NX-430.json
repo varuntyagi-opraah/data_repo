@@ -1,0 +1,29 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @sakshidubey_8181 has 346,000 followers and 667 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/sakshidubey_8181/"
+  }
+ ],
+ "not_found": [
+  "No verified information found linking the Instagram creator @sakshidubey_8181 to the Hyatt Regency Pune sales director or the Hindi film actress named Sakshi Upadhyay found in the search results.",
+  "No YouTube channel information found.",
+  "No specific professional background or achievements for the social media creator found in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-430",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

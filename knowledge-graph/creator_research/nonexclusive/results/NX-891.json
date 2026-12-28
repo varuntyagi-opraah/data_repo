@@ -1,0 +1,28 @@
+{
+ "id": "NX-891",
+ "name": "Bilal Kirmani",
+ "reported_minor": false,
+ "identity_note": "Linktree 'bilalkirmani' matches the roster YouTube handle @bilalkirmani and links Instagram, X, LinkedIn and YouTube.",
+ "summary": "Bilal Kirmani is a political commentator and content creator with a YouTube channel (about 504K subscribers per roster) and Instagram @bilal.kirmani2. The digest held only his Linktree page.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "2023-06",
+   "detail": "Linktree page bilalkirmani (joined June 2023) links to Instagram, X (twitter.com), LinkedIn and YouTube.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://linktr.ee/bilalkirmani"
+  }
+ ],
+ "not_found": [
+  "Only 1 of 10 digest results mentioned the creator; no news, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

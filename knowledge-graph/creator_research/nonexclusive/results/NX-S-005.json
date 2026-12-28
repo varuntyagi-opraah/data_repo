@@ -1,0 +1,47 @@
+{
+ "id": "NX-S-005",
+ "name": "Priyanka Masurkar",
+ "reported_minor": false,
+ "identity_note": "No handle on the roster (Goa, ~276K followers). Instagram @mrs_priyankamasurkar shows the same name, a Goa location and ~281K followers; recorded as a candidate. A Goa outlet (ItsGoa) headline about Priyanka Masurkar matches the Goa identity.",
+ "summary": "Priyanka Masurkar is a Goa-based Instagram creator; the matching account @mrs_priyankamasurkar has about 281K followers. Her bio says she is founder of @pcflavours_official. Goa outlet ItsGoa featured her in a 2023 article on her journey in sarees.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Candidate account bio lists her as Founder of @pcflavours_official, with an order link.",
+   "confidence": "Likely",
+   "checked": "candidate account bio (search summary)",
+   "url": "https://www.instagram.com/mrs_priyankamasurkar/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-10-02",
+   "detail": "ItsGoa published 'Radiant in Sarees: The Captivating Journey of Priyanka Masurkar'.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOVJTMzlIVVAwc1l2TWU2TDNTSk9pTDViRGNYc0VrSmx3OEpQa05NeFQ3UkplZVJHdU5UMmxONGNqZWh6ejBwaGlpRzhrd3c3QWJHakZOUy1VM0hld09lV3gzY2dEbWNlb2dWaEdpenM0ZWdBUVdqLTBueE9hR0F2TmxZaG5mbndnZ1pzM3BsWTdEdw?oc=5"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @mrs_priyankamasurkar (~281K followers, Goa); candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/mrs_priyankamasurkar/"
+  }
+ ],
+ "not_found": [
+  "IMDb producer credit (Autopsy, 2025) not tied to this creator; left out.",
+  "Facebook profile 'Priyanka Masurkar Shirodkar' (Kudal, Sindhudurg) not confirmed as the same person.",
+  "Manoramaonline headline gives no context; left out.",
+  "No controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "NX-746",
+ "name": "Paramjit Purewal",
+ "reported_minor": false,
+ "identity_note": "Instagram search result for @purewalparamjit matches the roster handle (display name Paramjit Singh).",
+ "summary": "Paramjit Singh posts on Instagram as @purewalparamjit with about 348K followers; his bio reads 'organic'.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @purewalparamjit (display name Paramjit Singh), about 348K followers and 485 posts; bio reads 'organic'.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/purewalparamjit/"
+  }
+ ],
+ "not_found": [
+  "Punjabimania film-credit page for 'Paramjit Purewal' not clearly the same person; left out.",
+  "@paramjitpurewal_ (an artist manager) and @paramjitpurewal are different accounts.",
+  "No news, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

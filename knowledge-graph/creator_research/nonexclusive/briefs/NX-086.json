@@ -1,0 +1,37 @@
+{
+ "id": "NX-086",
+ "name": "Ankit",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "unboxtosee",
+  "followers": 21823,
+  "bio": "Ankit Gupta | Unbox To See\nI don’t just unbox… I judge 👀\nGadgets | Coffee | Cool Finds\n📈 5M+ reach | Real reviews\n364162"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-06-30",
+    "text": "Adult money well spent. ✨ If you’ve been planning to get one, this is the perfect time! Grab it at an amazing discount during the Amazon Pri",
+    "url": "https://www.instagram.com/p/DaOGas4NTgV/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/unboxtosee/",
+  "instagram_followers": 21000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1118",
+   "name": "Ankit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

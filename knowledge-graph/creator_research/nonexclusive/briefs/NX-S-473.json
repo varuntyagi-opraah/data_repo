@@ -1,0 +1,42 @@
+{
+ "id": "NX-S-473",
+ "name": "KARTIK",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@kartikhustles",
+  "title": "Kartik Agarwal",
+  "subscribers": 17100,
+  "description": "Hey, I’m Kartik 👋\nA Software Engineer at Microsoft passionate about tech, startups, and helping students navigate their careers.\n\nOn this channel, you’ll find:\n\t•\tTech podcasts with industry professionals\n\t•\tCollege-to-corporate journeys\n\t•\tHackathons, hiring, and career guidance\n\t•\tReal-world software engineering insights\n\t•\tHonest conversations about tech & life\n\nIf you’re a student, developer, or someone curious about the tech industry, you’re in the right place.\n\nNew videos every week 🚀\nSubscribe and let’s grow together."
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-05-15",
+    "text": "From Rejecting Placement Offers to National Startup Winner 🏆 | Aniruddh Lakha | Wooferzz.life",
+    "url": "https://www.youtube.com/watch?v=tjz17t7ZKm0"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@kartikhustles",
+  "youtube_subscribers": 10600
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1111",
+   "name": "Kartik",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

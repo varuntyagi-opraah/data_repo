@@ -1,0 +1,44 @@
+{
+ "id": "NX-689",
+ "name": "Karan sharma",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "karansharmaa_official",
+  "followers": 608768,
+  "bio": "#pahadi .Dhakad Beera | Udaariyaan \nSasural simar ka -2 | Pavitra Rishta |Ek Nayi Pehchan | Mohi | Kaala teeka …\neventkaransharma101010@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-20",
+    "text": "CINTAA Elections Successfully Concluded! ❤️🙏 Heartiest congratulations to all the winners, especially @poonam_dhillon_ Ji, @padminikolhapure",
+    "url": "https://www.instagram.com/p/DevyAB6jRWz/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-16",
+    "text": "Shaadi kisi aur ki thi, lekin modelling ka mauka maine nahi chhoda! 😂📸 … . . #a#karansharma #ideas #bandbajabarat #menstyle",
+    "url": "https://www.instagram.com/p/DfzdZL5GAGq/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/karansharmaa_official/",
+  "instagram_followers": 621000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-555",
+   "name": "Karan sharma",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

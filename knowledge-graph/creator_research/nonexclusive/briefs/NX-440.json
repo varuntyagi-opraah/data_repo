@@ -1,0 +1,44 @@
+{
+ "id": "NX-440",
+ "name": "Taiyab Alam",
+ "team": "UNKNOWN",
+ "city_on_roster": "Uttar Pradesh",
+ "instagram": {
+  "handle": "taiyabalam0",
+  "followers": 879398,
+  "bio": "For collab : taiyabalambizz@gmail.com\nApna dusra adda : @taiyabalam_extras"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-03",
+    "text": "Trend winner 😂 Mahua singh @puravjha @shivambajpai01 . . . #ᴛʀᴇɴᴅɪɴɢʀᴇᴇʟs #relatable",
+    "url": "https://www.instagram.com/p/DeD6xAszzEn/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-10-15",
+    "text": "Aur bhi kam hote hain mujhe 🙄 Ft. : @pradyuman_pp22 @suraj_sharma11_ @sunnygiri_07 @omyhere9 @thesangamverma @prince_chauhan24 📸 : @vj . . .",
+    "url": "https://www.instagram.com/p/DehsDfCzi0A/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/taiyabalam0/",
+  "instagram_followers": 832000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-371",
+   "name": "Taiya Balam",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

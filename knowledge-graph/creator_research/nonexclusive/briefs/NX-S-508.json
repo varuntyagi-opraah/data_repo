@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-508",
+ "name": "Sunny",
+ "team": "UNKNOWN",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "",
+  "followers": 26504,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@sunnyuncut",
+  "title": "Sunny Sathwik ",
+  "subscribers": 201,
+  "description": "Welcome to SunnyUncut – where fitness meets lifestyle, and cinema meets raw energy. No boundaries ,no limits —just pure motivation, entertainment, and real talk. Subscribe and level up!"
+ },
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 26504,
+  "youtube_url": "https://www.youtube.com/@sunnyuncut",
+  "youtube_subscribers": 200
+ },
+ "possible_duplicate_roster_rows": []
+}

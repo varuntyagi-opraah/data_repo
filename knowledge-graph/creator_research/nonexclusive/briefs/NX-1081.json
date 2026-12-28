@@ -1,0 +1,66 @@
+{
+ "id": "NX-1081",
+ "name": "Abhay",
+ "team": "Entertainment",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "_thsabhay",
+  "followers": 91759,
+  "bio": "Dead! I Will Be Born Again Someday.\nManaged By : @thepyromedia"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@thsabhaysingh",
+  "title": "Abhay Singh",
+  "subscribers": 16700,
+  "description": "Creation is Creative 🖌️\nBusiness Mail - abhaysinghjjb@gmail.com"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-06-29",
+    "text": "Paisa Is Important 😊 #viral #comedy #couple#love#money#paisa#married",
+    "url": "https://www.youtube.com/watch?v=xQ39UQtWrwg"
+   },
+   {
+    "date": "2026-06-06",
+    "text": "Jayda hi Bhaav Kha Rahi Hai😏#shorts#viral#comedy#love#couple#married",
+    "url": "https://www.youtube.com/watch?v=EHuaeUzqKg8"
+   },
+   {
+    "date": "2024-12-24",
+    "text": "🥃 ke Liye to kuch bhi😍. #comedy #shadi #funny #viral#trending#shorts#youtube",
+    "url": "https://www.youtube.com/watch?v=1QFJOJ5qxjs"
+   },
+   {
+    "date": "2024-12-23",
+    "text": "Shadi ke baad ka Jugaad 😴 #comedy #shadi #funny #viral#trending#shorts",
+    "url": "https://www.youtube.com/watch?v=SQ9_wNbd2Fg"
+   },
+   {
+    "date": "2024-12-11",
+    "text": "Galti Hogyi Shadi karke🥲. #funny #comedy #shorts #viralvideo #trending#marriage",
+    "url": "https://www.youtube.com/watch?v=dqoKSqoHWi4"
+   },
+   {
+    "date": "2024-12-06",
+    "text": "Dulhe ka bhai🙂‍↔️ #funny #comedy #kids #fun #wedding #viral#shadi #weddingvideo #shorts",
+    "url": "https://www.youtube.com/watch?v=k8m4X6tERig"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2025-07-22",
+    "text": "Paise Ke Liye Kuch Bhi😏 #comedy #shorts#chori#police#viral#youtube",
+    "url": "https://www.youtube.com/watch?v=Ts0BBT_Vecw"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/_thsabhay?igsi=Y3RlaG5kZTIzbzRz",
+  "instagram_followers": 91618,
+  "youtube_url": "https://youtube.com/@thsabhaysingh?si=dolTS1FXqVoqeEmi",
+  "youtube_subscribers": 15700
+ },
+ "possible_duplicate_roster_rows": []
+}

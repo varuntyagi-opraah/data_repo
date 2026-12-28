@@ -1,0 +1,36 @@
+{
+ "id": "NX-723",
+ "name": "Geetha Madhuri",
+ "team": "UNKNOWN",
+ "city_on_roster": "Hyderabad, Talengana",
+ "instagram": {
+  "handle": "singergeethamadhuri",
+  "followers": 1499928,
+  "bio": "Official page of GeethaMadhuri \nhttps://www.facebook.com/GeethaMadhuriOfficial\nhttps://youtube.com/c/GeethaMadhuriOfficial"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-10",
+    "text": "The voice behind your favorite hit tracks and unforgettable melodies! Celebrating the incredible journey, multi-language hits, and award-win",
+    "url": "https://www.instagram.com/p/DfkBNOin6Gl/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-29",
+    "text": "✨ A Wedding Reception That Turned Into a Musical Celebration! ✨ November 25th Evening | Wedding Reception With the sensational voices of pla",
+    "url": "https://www.instagram.com/p/DgVPHvORBPQ/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/singergeethamadhuri/",
+  "instagram_followers": 1400000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,12 @@
+{
+ "id": "025",
+ "name": "Ankit Rai",
+ "reported_minor": false,
+ "identity_note": "Only the Instagram handle techfit.ankit from the brief; no web page found that clearly refers to this creator.",
+ "summary": "Tech, AI and career content creator on Instagram (techfit.ankit, about 170k followers, Bengaluru per roster). Bio claims three internships and 7+ hackathons at Oracle. No press coverage, brand deals, controversies or other accounts could be found in three searches.",
+ "achievements": [{"date":"-","detail":"Instagram bio says '3x intern' and '7+ hackathon @oracle'; not independently confirmed.","confidence":"Unverified","checked":"own post","url":"https://www.instagram.com/techfit.ankit/"}],
+ "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [{"date":"-","detail":"Instagram techfit.ankit (about 169,648 followers); bio lists a work collaboration email.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/techfit.ankit/"}],
+ "not_found": ["3 searches (handle, name+techfit, handle in quotes) returned only unrelated Oracle hackathon blogs, other people named Ankit, and a Product Hunt app named Techfit that could not be linked to this creator","No YouTube channel linked from the bio found","No press, awards, brand deals or controversies found"],
+ "searches_run": 3
+}

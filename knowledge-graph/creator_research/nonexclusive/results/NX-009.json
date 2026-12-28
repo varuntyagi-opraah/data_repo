@@ -1,0 +1,32 @@
+{
+ "id": "NX-009",
+ "name": "NEIL BHATT",
+ "reported_minor": false,
+ "identity_note": "Roster handle bhatt_neil and YouTube @neilbhatt4 are the TV actor Neil Bhatt; Wikipedia article on the actor was matched by name and career. Namesake Neil Nitin Mukesh excluded.",
+ "summary": "Neil Bhatt (born 1987) is an Indian television actor and dancer, best known as DCP Virat Chavan in Ghum Hai Kisikey Pyaar Meiin (2020-2023) and as IAS Arjun Talwar in Megha Barsenge (2024-2025). He married co-star Aishwarya Sharma in 2021 and they appeared together on Bigg Boss 17 and Smart Jodi. He has Gujarat State Award recognition and several award nominations. No press-reported brand deals were found.",
+ "achievements": [
+  {"date":"-","detail":"Two-time recipient of Gujarat State Awards; Bhanwar (2017) earned GIFA and Transmedia debut honours.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Neil_Bhatt"},
+  {"date":"2024","detail":"Two Indian Telly Awards 2024 nominations for Megha Barsenge; earlier Gold Awards nomination for Roop.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Neil_Bhatt"}
+ ],
+ "background": [
+  {"date":"1987","detail":"Began as a child contestant on dance shows (Kaboom, Boogie Woogie); acting debut in Arslaan (2008); roles include Lakshman in Ramayan and Zakir in Diya Aur Baati Hum; film debut in Gujarati film Bhanwar (2017), which he also choreographed.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Neil_Bhatt"}
+ ],
+ "family": [
+  {"date":"2021-11","detail":"Married actress Aishwarya Sharma, whom he met on the set of Ghum Hai Kisikey Pyaar Meiin; engagement was announced January 2021 and the wedding was in Ujjain.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Neil_Bhatt"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2023","detail":"Around Bigg Boss 17, reference titles in the Wikipedia article mention an allegation that he discussed strategy with another contestant before the show, which his team denied; details not read.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Neil_Bhatt"},
+  {"date":"-","detail":"Search summary says the couple, and their characters on Ghum Hai Kisikey Pyaar Meiin, were trolled on social media; abusive online comments aimed at his wife are also referenced.","confidence":"Unverified","checked":"search summary","url":"https://www.bollywoodlife.com/photos/ghum-hai-kisikey-pyaar-meiin-actors-neil-bhatt-aishwarya-to-karan-mehra-nisha-rawals-public-fallout-top-tv-shows-stars-who-were-embroiled-in-controversies-bollywood-galleries-2212145/"}
+ ],
+ "news": [
+  {"date":"2023","detail":"Entered Bigg Boss 17 with his wife and was evicted in 12th place on day 77.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Neil_Bhatt"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Official YouTube channel @neilbhatt4 (about 203,000 subscribers per roster).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@neilbhatt4"},
+  {"date":"-","detail":"Facebook page listed as external link on Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Neil_Bhatt"}
+ ],
+ "not_found": ["No press-reported brand deals or ambassadorships found.", "BollywoodLife page could not be fetched.", "Controversy details not read."],
+ "searches_run": 1
+}

@@ -1,0 +1,28 @@
+{
+ "id": "NX-591",
+ "name": "Avantika",
+ "reported_minor": false,
+ "identity_note": "Instagram @avantikaitis from the roster; bio says 'mumbai and everywhere' and 'Rep @cloutpocketaces'. A Qoruz analytics page for the same handle shows the display name 'Avantika Sharma' and a matching ~337K follower count.",
+ "summary": "Avantika (@avantikaitis, display name shown as Avantika Sharma) is a Mumbai-based Instagram creator with about 337K followers. An analytics aggregator classifies her content mainly as beauty and travel, with some arts/entertainment and fashion. Her bio says she represents @cloutpocketaces. No press coverage, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists Mumbai ('mumbai and everywhere') as her base.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/avantikaitis/"},
+  {"date": "2026-12", "detail": "Analytics aggregator lists display name 'Avantika Sharma', ~337.1K followers, and content mainly beauty (~54%) and travel (~24%).", "confidence": "Unverified", "checked": "article read", "url": "https://qoruz.com/avantikaitis/instagram"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date": "-", "detail": "Instagram bio states 'Rep @cloutpocketaces' (her own stated representation of that account/brand; nature of the deal not described).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/avantikaitis/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @avantikaitis, about 337K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/avantikaitis/"}
+ ],
+ "not_found": [
+  "Search for the handle found only the Qoruz aggregator page; no news, interviews, awards, press-reported brand deals or controversies.",
+  "No YouTube or other official accounts identified.",
+  "Qoruz lists location as West Bengal, conflicting with her Mumbai bio; not recorded as hometown."
+ ],
+ "searches_run": 1
+}

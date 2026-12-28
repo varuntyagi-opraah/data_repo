@@ -1,0 +1,19 @@
+{
+ "id": "NX-768", "name": "Shivam Singh Rajput", "reported_minor": false,
+ "identity_note": "Anchored on Instagram handle shivamsingh_rajputt. Aggregator pages (Qoruz, Media Ant) reproduce the same bio line, but Qoruz lists Surat while the roster says Jaipur, and Famous Birthdays covers a TikTok handle shivamsingh_rajput that is not confirmed to be the same person. Brief lists EX-054 as a strong duplicate roster row (same Instagram handle); no facts merged.",
+ "summary": "Shivam Singh Rajput is a comedy and skit creator with about 1.4 million Instagram followers; the bio says he is managed by @opraah.in. Aggregator sites describe him as a comedy influencer, with Famous Birthdays crediting a similarly named TikTok and YouTube creator born 1997. No press-reported brand deals, awards or controversies were found.",
+ "achievements": [
+  {"date":"-","detail":"A Famous Birthdays page for 'Shivamsingh Rajput' lists a verified TikTok account with over 6 million followers and YouTube videos streamed over 170 million times; not confirmed to be the same person as the Instagram handle.","confidence":"Unverified","checked":"biography site","url":"https://www.famousbirthdays.com/people/shivamsingh-rajput.html"}
+ ],
+ "background": [
+  {"date":"1997","detail":"Famous Birthdays gives birth year 1997 for a creator of this name; identity match unconfirmed.","confidence":"Unverified","checked":"biography site","url":"https://www.famousbirthdays.com/people/shivamsingh-rajput.html"},
+  {"date":"-","detail":"Qoruz lists the handle with bio 'Mummy Kasam, Mein Bahot Famous Hoon' and a Surat, Gujarat location, which conflicts with the roster's Jaipur.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/shivamsingh_rajputt/instagram"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @shivamsingh_rajputt, bio says managed by @opraah.in.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/shivamsingh_rajputt/"},
+  {"date":"-","detail":"Media Ant lists him as an Instagram comedy influencer for advertisers (agency listing, not a deal record).","confidence":"Unverified","checked":"search summary","url":"https://www.themediaant.com/influencer-marketing/shivam-singh-rajput"}
+ ],
+ "not_found": ["No press brand deals, awards, controversies or interviews found.","Other Shivam Singh results (a cricketer, other creators) excluded as namesakes."],
+ "searches_run": 3
+}

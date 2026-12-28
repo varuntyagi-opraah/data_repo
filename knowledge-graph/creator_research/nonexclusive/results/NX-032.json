@@ -1,0 +1,14 @@
+{
+ "id": "NX-032", "name": "RUHAAN IBRAHIM", "reported_minor": true,
+ "identity_note": "Roster Instagram handle ruhaansibrahim, whose bio says the account is handled by his parents. Entertainment news results (search summary only) describe the @ruhaansibrahim account as belonging to a young child of a celebrity family, so the minor rule applies. Only account and professional facts are recorded.",
+ "summary": "Ruhaan Ibrahim (@ruhaansibrahim) is a child whose Instagram account, about 150K followers, is run by his parents. It takes paid collaborations through the email in its bio. Entertainment outlets reported the account's launch. Because the creator is a minor, no personal, family, location or school details are recorded.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date":"-","detail":"Entertainment news sites reported the launch of the @ruhaansibrahim Instagram account, noting it had no posts at launch.","confidence":"Unverified","checked":"search summary","url":"https://www.latestly.com/entertainment/tv/dipika-kakar-and-shoaib-ibrahims-son-ruhaan-ibrahim-is-now-on-instagram-heres-how-many-followers-the-2-yo-has-with-zero-posts-6983034.html"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @ruhaansibrahim (roster account). The bio says it is handled by his parents and accepts paid collaborations by email.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/ruhaansibrahim/"}
+ ],
+ "not_found": ["Creator is a minor: personal, family and location details were deliberately not recorded.", "The LatestLY article returned HTTP 502 and the India Forums article returned HTTP 403, so neither was read. The launch date and follower count at launch were not confirmed.", "No press-reported brand campaigns or awards for the account were found."],
+ "searches_run": 1
+}

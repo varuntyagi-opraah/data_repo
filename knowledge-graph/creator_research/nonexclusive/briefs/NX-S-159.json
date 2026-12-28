@@ -1,0 +1,49 @@
+{
+ "id": "NX-S-159",
+ "name": "Tech merchant",
+ "team": "UNKNOWN",
+ "city_on_roster": "Indore",
+ "instagram": {
+  "handle": "",
+  "followers": 725000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@techmerchant07",
+  "title": "Techmerchant007",
+  "subscribers": 185000,
+  "description": "Techmerchant Is Tech OG, Help you to Know best tech for You \n\n\nFollow us on Instagram - https://www.instagram.com/techmerchant007?dlrf=MWo5aWYzYmRzcXl6NQ==\n\nFor partnership & Brand Query - letsworktm@gmail.com"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2023-12-24",
+    "text": "अब Wedding का मिलेगे 5 लाख🤯🤯 #Shorts #gadgets #tech",
+    "url": "https://www.youtube.com/watch?v=Ni117MP8r8A"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-10-18",
+    "text": "iPhone *SCAM 2023* Flipkart 🤯🤯 #Shorts #gadgets #tech",
+    "url": "https://www.youtube.com/watch?v=9_FWjnZLvcE"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 725000,
+  "youtube_url": "https://youtube.com/@techmerchant07",
+  "youtube_subscribers": 185000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-098",
+   "name": "Satyam Mishra",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

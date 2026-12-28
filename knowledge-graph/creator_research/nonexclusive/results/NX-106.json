@@ -1,0 +1,17 @@
+{
+ "id": "NX-106", "name": "Rohit Kalsekar", "reported_minor": false,
+ "identity_note": "Instagram @khadad_bhatke_rohit with profile name Rohit Kalsekar matches the roster.",
+ "summary": "Rohit Kalsekar is a Marathi travel and food vlogger on Instagram as @khadad_bhatke_rohit (about 103-104K followers, about 450 posts). His bio names @rohitkalsekar725 as his main account and claims over 60K Facebook followers. The roster lists Mumbai. No press coverage, brand deals or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio describes him as a Marathi travel and food vlogger.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/khadad_bhatke_rohit/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @khadad_bhatke_rohit, about 104K followers and 447-452 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/khadad_bhatke_rohit/"},
+  {"date":"-","detail":"Bio names @rohitkalsekar725 as his main Instagram account and claims a Facebook following of 60K+; neither profile was in the digest.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/khadad_bhatke_rohit/"}
+ ],
+ "not_found": ["YouTube channel mentioned in bio but no URL in the digest.","No news articles, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "NX-S-174",
+ "name": "Meta tech reviews",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @metatechreviews (476K). The digest's YouTube channel page titled 'Meta Tech Reviews' describes technology reviews; it is listed by channel ID so the link to the roster handle rests on the identical name.",
+ "summary": "Meta Tech Reviews is a Delhi technology review YouTube channel with about 476K subscribers per the roster. The channel description says it makes reviews about everything in technology. An Instagram account @metatechreviews (152K) exists but is not confirmed by the roster. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Channel description says it makes reviews about everything on technology.",
+   "confidence": "Likely",
+   "checked": "own post",
+   "url": "https://www.youtube.com/channel/UCmGdeHR-FEvEI8O_67qLcsQ"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @metatechreviews listed on the roster with about 476K subscribers.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@metatechreviews"
+  }
+ ],
+ "not_found": [
+  "Instagram @metatechreviews (152K followers, bio 'Not A Social Person. Experimental mind.') shares the name but has only one signal; not recorded as an account.",
+  "No press, awards, brand deals or controversies found in the digest.",
+  "Creator's real name not found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

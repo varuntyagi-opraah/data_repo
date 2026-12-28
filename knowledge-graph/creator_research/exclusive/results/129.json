@@ -1,0 +1,19 @@
+{
+ "id": "129", "name": "Varshinne Varma", "reported_minor": false,
+ "identity_note": "Handle bunnyvox matches the brief; listing sites name Varshinne Varma as the owner of @bunnyvox and the Bunny Vox YouTube channel.",
+ "summary": "Varshinne Varma, known as Bunny Vox, is an Instagram and YouTube creator with about 2.1M Instagram followers and a YouTube channel started around December 2020. She became known for singing, dance, reaction and lip-sync videos and has a reported Telugu film credit. Listing sites call her content beauty and lifestyle focused. No press-reported brand deals, controversies or awards were found. Several sources are low quality and disagree on her birth year and location.",
+ "achievements": [],
+ "background": [
+  {"date":"2020-12","detail":"YouTube channel reportedly started in December 2020; known for singing, dance, reaction and lip-sync videos.","confidence":"Unverified","checked":"search summary","url":"https://healthyceleb.com/bunny-vox/"},
+  {"date":"-","detail":"Reported as an actress with a Telugu film credit, 'Vidyarthi'; IMDb lists a credit under Varshinne Varma (page returned 403, not opened).","confidence":"Unverified","checked":"search summary","url":"https://www.imdb.com/name/nm15287037/"},
+  {"date":"-","detail":"Qoruz lists her location as Hyderabad and content as mostly beauty (about 72%); Socialveins instead says Thailand. Sources conflict.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/bunnyvox"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Threads account @bunnyvox, about 268K followers, posting as recently as September 2026.","confidence":"Likely","checked":"search summary","url":"https://www.threads.com/@bunnyvox?hl=en"},
+  {"date":"-","detail":"YouTube channel 'varshinne varma' (channel id UC0DxzplLdqoWEzC6S4l855Q), possibly separate from or the same as the @bunnyvoxofficial channel in the brief.","confidence":"Unverified","checked":"search summary","url":"https://www.youtube.com/channel/UC0DxzplLdqoWEzC6S4l855Q"},
+  {"date":"-","detail":"Socialveins shows Instagram @bunnyvox as verified, about 2.15M followers, 844 posts, as of April 2026.","confidence":"Likely","checked":"article read","url":"https://socialveins.com/influencer/instagram/bunnyvox"}
+ ],
+ "not_found": ["No press-reported brand deals or ambassador roles","No controversies, awards or interviews found","IMDb returned 403 so the film credit was not confirmed","Birth year conflicts between gossip sites (1996 vs 2000); not recorded","No sign of minor status"],
+ "searches_run": 4
+}

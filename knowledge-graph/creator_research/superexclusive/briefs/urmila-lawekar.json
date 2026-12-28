@@ -1,0 +1,150 @@
+{
+ "id": "urmila-lawekar",
+ "name": "Urmila Lawekar",
+ "reported_minor": false,
+ "instagram": [
+  {
+   "handle": "urmilawekar",
+   "followers": 783562,
+   "bio": "Eat.Lift.Travel.Repeat. \nKind is Cool 🩵\nurmilalawekarwork@gmail.com\nManaged by Opraahfx"
+  }
+ ],
+ "youtube": [
+  {
+   "handle": "@urmilaaa",
+   "title": "urmila",
+   "subscribers": "2690000"
+  }
+ ],
+ "already_known": {
+  "achievements": [
+   [
+    "2023-09-21",
+    "Holds a Gold Play Button (referred to in an own video title)",
+    "Verified",
+    "creator's own post / title",
+    "https://www.youtube.com/watch?v=ZJZB_QE4K3c"
+   ]
+  ],
+  "background": [
+   [
+    "-",
+    "Engineering background; also edited videos for Mythpat in the early period (reports conflict on details)",
+    "Unverified",
+    "biography site, search summary only",
+    "https://starsunfolded.com/mithilesh-patankar/"
+   ]
+  ],
+  "family": [
+   [
+    "2022-12",
+    "Married to creator Mythpat (wedding video on his channel)",
+    "Verified",
+    "creator's own post / title",
+    "https://www.youtube.com/watch?v=KxTHOXrwLxE"
+   ],
+   [
+    "2026-09",
+    "Marked a 10-year relationship anniversary in Switzerland",
+    "Verified",
+    "creator's own post / title",
+    "https://www.youtube.com/watch?v=v20iXi1aBQY"
+   ],
+   [
+    "2024-02-15",
+    "Video: surprising her father with a new bike; other videos mention a twin brother",
+    "Verified",
+    "creator's own post / title",
+    "https://www.youtube.com/watch?v=zt_bWmUgwio"
+   ]
+  ],
+  "vehicles": [
+   [
+    "2021-06-09",
+    "Birthday vlog titled 'My new Lamborghini' (ownership not verified)",
+    "Verified",
+    "creator's own post / title",
+    "https://www.youtube.com/watch?v=zt42tiUZFho"
+   ]
+  ],
+  "controversies": [
+   [
+    "2026-11-21",
+    "On the receiving end of Mythpat's behaviour in the viral GTA 6 livestream clip that drew public criticism of him",
+    "Likely",
+    "article read",
+    "https://www.freepressjournal.in/entertainment/social-media-couples-are-fake-content-creator-mythpat-faces-backlash-after-gta-6-livestream-shows-him-snapping-at-wife-netizens-ask-mithilesh-patankar-to-apologise-video"
+   ]
+  ]
+ },
+ "row_format_of_already_known": "date, detail, confidence, how checked, url",
+ "news_already_known": [],
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2023-09-21",
+    "text": "MERA GOLD PLAY BUTTON KHARAB KARDIYA",
+    "url": "https://www.youtube.com/watch?v=ZJZB_QE4K3c"
+   },
+   {
+    "date": "2021-09-09",
+    "text": "FAKE SILVER PLAY BUTTON PRANK (i cried)",
+    "url": "https://www.youtube.com/watch?v=Bvf-9WjdSw8"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-09-13",
+    "text": "How i celebrated my 10 year Anniversary😘",
+    "url": "https://www.youtube.com/watch?v=v20iXi1aBQY"
+   },
+   {
+    "date": "2026-09-13",
+    "text": "A very cute 10 year anniversary celebration @mythpat ❤️😘 #minivlog #cute #grateful #zurich #special",
+    "url": "https://www.instagram.com/p/DdOtrfTBcDu/"
+   },
+   {
+    "date": "2026-09-04",
+    "text": "How We Celebrated Our 10 Year Anniversary in Switzerland!",
+    "url": "https://www.youtube.com/watch?v=BPi-vzsNwRE"
+   },
+   {
+    "date": "2025-12-17",
+    "text": "Shaadi food is the best😍#shaadi #minivlog",
+    "url": "https://www.youtube.com/watch?v=69lRCjLlV1E"
+   },
+   {
+    "date": "2025-11-28",
+    "text": "Sangeet is fun only if you are watching it🤪 #shaadi #sangeet #masti",
+    "url": "https://www.youtube.com/watch?v=six-4501bRA"
+   },
+   {
+    "date": "2025-10-22",
+    "text": "Wore my wedding saree for Diwali after 3 years 🪔 #happydiwali",
+    "url": "https://www.youtube.com/watch?v=qk9dNTFHeS0"
+   },
+   {
+    "date": "2023-03-21",
+    "text": "When YOUTUBERS go to a BIG INDIAN WEDDING 🤣",
+    "url": "https://www.youtube.com/watch?v=qhEgMnHWcjY"
+   },
+   {
+    "date": "2023-03-01",
+    "text": "Shaadi in Short 💍 #CollabOP",
+    "url": "https://www.youtube.com/watch?v=ULW2zZh8gGc"
+   },
+   {
+    "date": "2023-01-18",
+    "text": "The Shaadi Vlog 😍",
+    "url": "https://www.youtube.com/watch?v=OpEDRe_vSag"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2024-02-15",
+    "text": "I SURPRISED MY DAD WITH A NEW BIKE!",
+    "url": "https://www.youtube.com/watch?v=zt_bWmUgwio"
+   }
+  ]
+ }
+}

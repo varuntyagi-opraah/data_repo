@@ -1,0 +1,12 @@
+{
+ "id": "NX-240", "name": "Kanak Bisht", "reported_minor": false,
+ "identity_note": "Instagram @kanakkbisht matches the roster handle and bio. @_kanakbisht__ is not linked and was excluded.",
+ "summary": "Kanak Bisht (@kanakkbisht) is a relatable-comedy creator with about 37K Instagram followers; her bio gives Greater Noida. No press coverage was found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @kanakkbisht with about 37K followers and 191 posts; bio describes 'just relatable chaos'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kanakkbisht/"}
+ ],
+ "not_found": ["No press, awards, brand campaigns or controversies found.", "Bio contact email not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

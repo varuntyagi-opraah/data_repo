@@ -1,0 +1,60 @@
+{
+ "identity_note": "The primary account is @justgagan__ with ~1.2M followers. A secondary account @justgagan.2 exists with 1,254 followers, which promotes the primary account's content (specifically the series 'DUKANDAAR').",
+ "summary": "Gagan Porwal is an Indian social media creator based in Lucknow and Noida, primarily active on Instagram under the handle @justgagan__. He has approximately 1.2 million followers and is associated with VP Media India. He has produced a 6-episode series titled 'DUKANDAAR'.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Produced a 6-episode series titled 'DUKANDAAR'.",
+   "confidence": "Likely",
+   "checked": "Instagram profile of secondary account promoting primary content; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/justgagan.2/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Lucknow and Noida.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/justgagan__/"
+  },
+  {
+   "date": "-",
+   "detail": "Associated with VP Media India via public business email.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/justgagan__/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @justgagan__ has 1,209,205 followers, 275 following, and 315 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/justgagan__/"
+  },
+  {
+   "date": "-",
+   "detail": "Secondary Instagram handle @justgagan.2 has 1,254 followers, 1 following, and 8 posts.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/justgagan.2/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Full name confirmation beyond handle (though handle matches roster)",
+  "Specific brand partnerships or ambassador roles",
+  "Controversies or specific news events"
+ ],
+ "reported_minor": false,
+ "id": "NX-1089",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

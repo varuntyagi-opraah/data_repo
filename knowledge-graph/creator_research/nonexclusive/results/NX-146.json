@@ -1,0 +1,18 @@
+{
+ "id": "NX-146", "name": "Shubhangi Soni", "reported_minor": false,
+ "identity_note": "Instagram @shubhangi.yaaar, ImgInn mirrors of its posts and a Socialveins profile naming the handle match the roster. The private account @shubhangi._sonii is not linked and was excluded.",
+ "summary": "Shubhangi Soni (@shubhangi.yaaar) is a fitness, modelling, travel and lifestyle creator with about 35K Instagram followers; her bio lists Hyderabad and Bengaluru and offers UGC and collaborations. Her bio links two further accounts, @ugc_shubhangi.yaaar and @shubhangi.yaaaaar. Mirrored 2026 posts show gym fit and travel content. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her bio describes fitness, modelling, travel and lifestyle content, lists Hyderabad and Bengaluru, and invites UGC and collaborations.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shubhangi.yaaar/"},
+  {"date": "2026-08-18", "detail": "A mirrored post shows gym-fit poses and tags @redhusky.co; the digest does not say whether it was a partnership.", "confidence": "Unverified", "checked": "search summary", "url": "https://imginn.com/p/DcMEbHpE0_2/"},
+  {"date": "2026-10-10", "detail": "A mirrored post shows a fit check before a ferry, tagged #catalina.", "confidence": "Unverified", "checked": "search summary", "url": "https://imginn.com/p/DeT-7TdOCqt"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @shubhangi.yaaar with about 35K followers and 355 posts; bio links @ugc_shubhangi.yaaar and @shubhangi.yaaaaar.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shubhangi.yaaar/"}
+ ],
+ "not_found": ["No press, awards, confirmed brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

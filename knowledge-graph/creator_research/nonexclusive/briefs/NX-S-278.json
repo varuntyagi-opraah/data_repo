@@ -1,0 +1,46 @@
+{
+ "id": "NX-S-278",
+ "name": "Pooja Das",
+ "team": "UNKNOWN",
+ "city_on_roster": "Chandigarh",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@poojaadas",
+  "title": "Pooja Das",
+  "subscribers": 163000,
+  "description": "Welcome 🤗 to my Whimsy World 🦋"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2024-11-06",
+    "text": "makeup hacks for wedding season 🎀✨ #makeuphacks #makeuptips #makeuplook #weddingmakeup #festive",
+    "url": "https://www.youtube.com/watch?v=psb8zvRLlk8"
+   },
+   {
+    "date": "2023-12-11",
+    "text": "wedding look✨ #makeuptutorial #makeuplook #weddingmakeup #easymakeup",
+    "url": "https://www.youtube.com/watch?v=BTUz3yDAbcI"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-22",
+    "text": "petite is the fir ⭐️✨ #petitefashion #chandigarh #casualfit #shortgirlstyle #cutefit",
+    "url": "https://www.youtube.com/watch?v=k2UT6o9-8dQ"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@poojaadas",
+  "youtube_subscribers": 165000
+ },
+ "possible_duplicate_roster_rows": []
+}

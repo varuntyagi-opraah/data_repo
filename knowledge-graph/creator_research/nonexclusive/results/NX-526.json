@@ -1,0 +1,59 @@
+{
+ "id": "NX-526",
+ "name": "Aditya Maurya",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads @awadhwalehai with the name 'Aditya Maurya | Ayodhya' match the roster; the AwadhWaleHai blog page names Aditya Maurya and the same brand.",
+ "summary": "Aditya Maurya runs AwadhWaleHai (@awadhwalehai, about 604K Instagram followers), an Ayodhya-based travel, temples and culture creator. His bio openly offers reels, promotions and brand collabs. His own blog page says AwadhWaleHai has worked on government campaigns, tourism, FMCG, tech, mobility, real estate, CSR, retail and hospitality, without naming brands. He also has about 84K followers on Threads.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio places him in Ayodhya and describes his content as travel, temples and culture.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/awadhwalehai/"
+  },
+  {
+   "date": "-",
+   "detail": "His AwadhWaleHai page describes a culture-first creator platform rooted in Ayodhya, offering reels, YouTube Shorts and on-ground activations.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://awadhwaleaditya.blogspot.com/p/aditya-maurya.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "His own page says AwadhWaleHai has worked across government campaigns, tourism, FMCG, tech, mobility, real estate, CSR, retail and hospitality (no brands named).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://awadhwaleaditya.blogspot.com/p/aditya-maurya.html"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @awadhwalehai, about 604K followers, 1,037 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/awadhwalehai/"
+  },
+  {
+   "date": "2026-07",
+   "detail": "Threads @awadhwalehai, about 84K followers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.threads.com/@awadhwalehai"
+  }
+ ],
+ "not_found": [
+  "No press coverage, named brand campaigns or controversies found in the digest.",
+  "A second handle starting @maiadityaz appears truncated in the Threads bio; not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "NX-1097",
+ "name": "Danica",
+ "team": "Glam",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "danicamoadi",
+  "followers": 327315,
+  "bio": "📍IND🇮🇳CANADA🇨🇦USA🇺🇸 \n🕊️FASHION • BEAUTY • LIFESTYLE • TRAVEL"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://Instagram.com/danicamoadi",
+  "instagram_followers": 325057,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

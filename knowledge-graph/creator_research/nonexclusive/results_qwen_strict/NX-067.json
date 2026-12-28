@@ -1,0 +1,37 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram account @faisalkhan30 has 1,497,199 followers and 138 posts.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/faisalkhan30/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @faisalkhan30 is active.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@faisalkhan30"
+  }
+ ],
+ "not_found": [
+  "City of residence",
+  "YouTube channel details",
+  "Specific social media creator niche distinct from the Aamir Khan sibling identity",
+  "Age"
+ ],
+ "reported_minor": false,
+ "id": "NX-067",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

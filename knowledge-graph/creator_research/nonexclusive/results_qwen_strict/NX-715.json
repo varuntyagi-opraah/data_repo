@@ -1,0 +1,59 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Delhi, India.",
+   "confidence": "Likely",
+   "checked": "Aggregator/Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/gandharv_malhotra"
+  },
+  {
+   "date": "-",
+   "detail": "Identifies as a Lifestyle Creator specializing in UGC and Brand Collaborations.",
+   "confidence": "Verified",
+   "checked": "Creator Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/gandharv_malhotra/"
+  },
+  {
+   "date": "-",
+   "detail": "Content is created in English and Hindi.",
+   "confidence": "Likely",
+   "checked": "Aggregator/Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/gandharv_malhotra"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @gandharv_malhotra has 266,000 followers and 2,094 posts.",
+   "confidence": "Verified",
+   "checked": "Creator Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/gandharv_malhotra/"
+  },
+  {
+   "date": "-",
+   "detail": "Active on Threads with the handle @gandharv_malhotra.",
+   "confidence": "Likely",
+   "checked": "Creator Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@gandharv_malhotra"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific brand partnerships or ambassador roles",
+  "Full name verification beyond social handles",
+  "Age or birth date"
+ ],
+ "reported_minor": false,
+ "id": "NX-715",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

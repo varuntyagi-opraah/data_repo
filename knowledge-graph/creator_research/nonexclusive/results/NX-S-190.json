@@ -1,0 +1,59 @@
+{
+ "id": "NX-S-190",
+ "name": "Sunket Kashyap (Discovering Nearby)",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name 'Discovering nearby', Delhi and 830 Instagram followers. The YouTube channel 'Discovering Nearby' / 'Discovering Nearby Tech' and its creator Sunket Kashyap match by name only; the Instagram @sunketkashyap (1,673 followers) does not match the roster follower count, so the link is moderate.",
+ "summary": "Discovering Nearby (Discovering Nearby Tech) appears to be a tech-review YouTube channel run by Sunket Kashyap with about 125K-129K subscribers. Sunket says he was earlier an assistant professor with a strong interest in smartphones, and he offers a course on making tech reviews. SponsorRadar tracks Casegear as the channel's most frequent sponsor. The link to this roster row is by name only.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "On his course page Sunket Kahsyap says he runs the YouTube channel 'Discovering Nearby' and previously worked as an assistant professor with a strong interest in smartphones.",
+   "confidence": "Likely",
+   "checked": "own page (link to roster by name only)",
+   "url": "https://discoveringnearby.graphy.com/"
+  },
+  {
+   "date": "-",
+   "detail": "His Instagram @sunketkashyap bio describes him as a YouTuber with the channel Discovering Nearby at 125K subscribers.",
+   "confidence": "Likely",
+   "checked": "own profile (link to roster by name only)",
+   "url": "https://www.instagram.com/sunketkashyap/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "2026-09-29",
+   "detail": "SponsorRadar says it detected 33 sponsored videos from 4 brands, mainly Casegear (24 videos), plus Sennheiser; most recent Casegear on 29 September 2026.",
+   "confidence": "Unverified",
+   "checked": "aggregator site",
+   "url": "https://sponsorradar.com/channels/discoveringnearbytech"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel 'Discovering Nearby Tech' (@DiscoveringNearbyTech).",
+   "confidence": "Likely",
+   "checked": "own channel (link to roster by name only)",
+   "url": "https://www.youtube.com/@DiscoveringNearbyTech/community"
+  },
+  {
+   "date": "-",
+   "detail": "Course site 'Discovering Nearby' on Graphy for learning to make tech reviews.",
+   "confidence": "Likely",
+   "checked": "own page (link to roster by name only)",
+   "url": "https://discoveringnearby.graphy.com/"
+  }
+ ],
+ "not_found": [
+  "Roster Instagram (830 followers) not identified; @sunketkashyap has 1,673 followers so it is not recorded as the roster account.",
+  "No news coverage or awards found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

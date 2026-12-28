@@ -1,0 +1,61 @@
+{
+ "identity_note": "Creator is Saloni Chandra, known as Miss Hosiyar, from Uttarakhand. The digest confirms the identity via the YouTube channel @miss.hosiyar and Instagram handle @miss.hosiyar. Note: Search results for 'Saloni' also returned unrelated entities (Saloni Furniture, Saloni Lodha, news tags) which have been excluded.",
+ "summary": "Saloni Chandra, known as Miss Hosiyar, is a popular Indian content creator from Uttarakhand with over 7 million YouTube subscribers. She is known for creating life hacks and daily vlogs that focus on repurposing waste materials into useful items. Her Instagram account has approximately 358,000 followers with a 2.10% engagement rate.",
+ "achievements": [
+  {
+   "date": "2026-11",
+   "detail": "YouTube channel @miss.hosiyar has 7.41 million subscribers.",
+   "confidence": "Likely",
+   "checked": "creator's own account/post or reputable outlet naming the handle/channel; machine-extracted (local Qwen), guarded",
+   "url": "https://instastatistics.com/miss.hosiyar"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Uttarakhand, India.",
+   "confidence": "Likely",
+   "checked": "roster data; machine-extracted (local Qwen), guarded",
+   "url": "https://instastatistics.com/miss.hosiyar"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "2026-11",
+   "detail": "Instagram handle @miss.hosiyar has 359,346 followers.",
+   "confidence": "Unverified",
+   "checked": "stats/aggregator sites; machine-extracted (local Qwen), guarded",
+   "url": "https://instastatistics.com/miss.hosiyar"
+  },
+  {
+   "date": "2026-12",
+   "detail": "Instagram handle @miss.hosiyar has 358,000 followers with a 2.10% engagement rate.",
+   "confidence": "Unverified",
+   "checked": "stats/aggregator sites; machine-extracted (local Qwen), guarded",
+   "url": "https://socialpruf.com/instagram/miss.hosiyar"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is https://www.youtube.com/@miss.hosiyar.",
+   "confidence": "Likely",
+   "checked": "creator's own account/post or reputable outlet naming the handle/channel; machine-extracted (local Qwen), guarded",
+   "url": "https://instastatistics.com/miss.hosiyar"
+  }
+ ],
+ "not_found": [
+  "No specific brand partnerships or ambassador roles were found in the digest.",
+  "No controversies or legal issues were found in the digest.",
+  "No family details were found in the digest.",
+  "No vehicle details were found in the digest.",
+  "No specific news events (other than general popularity) were found in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-227",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

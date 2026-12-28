@@ -1,0 +1,36 @@
+{
+ "id": "NX-1125",
+ "name": "Ananya",
+ "team": "OpenAI",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "ananyarchives_",
+  "followers": 42623,
+  "bio": "Figuring it out with you:)\n@masters.union | @iimbangalore\n📧: ananya.work002@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/ananyarchives_?igsh=MTA0YWt0YnlsMjhmaQ%3D%3D&utm_source=qr",
+  "instagram_followers": 42600,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-041",
+   "name": "Ananya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-137",
+   "name": "Ananyaa",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

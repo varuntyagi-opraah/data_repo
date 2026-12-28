@@ -1,0 +1,25 @@
+{
+ "id": "NX-792",
+ "name": "Advya Kumar Bajpai",
+ "reported_minor": false,
+ "identity_note": "Instagram @advyakumarbajpai matches the roster handle and bio; a vidIQ page lists a YouTube channel with the same handle and name.",
+ "summary": "Advya Kumar Bajpai (@advyakumarbajpai) is a Lucknow-based Instagram creator with about 169K followers and spiritual themes in his bio ('I Am You. Everything Is Connected', 'Har Har Mahadev'). His bio tags @ahufoundation. A YouTube channel under the same handle is listed on vidIQ.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio reads 'I Am You. Everything Is Connected' and tags @ahufoundation.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/advyakumarbajpai/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "vidIQ lists a YouTube channel @advyakumarbajpai under the name Advya Kumar Bajpai.", "confidence": "Unverified", "checked": "search summary", "url": "https://vidiq.com/youtube-stats/channel/@advyakumarbajpai/videos/"}
+ ],
+ "not_found": [
+  "Nature of his link to @ahufoundation not stated.",
+  "No press coverage, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

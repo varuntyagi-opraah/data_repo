@@ -1,0 +1,54 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The associated mobile application is described as a modern learning platform designed to make learning engaging, simple, and enjoyable.",
+   "confidence": "Likely",
+   "checked": "App Store listing; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://play.google.com/store/apps/details?id=com.fpzpfu.tbozcd&hl=en-US"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "The YouTube channel @commerceandfun has approximately 286,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "YouTube channel page; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@commerceandfun"
+  },
+  {
+   "date": "-",
+   "detail": "The Telegram channel @commerceandfun has 22,915 subscribers.",
+   "confidence": "Likely",
+   "checked": "Telegram channel preview; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://t.me/commerceandfun"
+  },
+  {
+   "date": "-",
+   "detail": "A mobile application named 'Commerce and Fun' is available on Google Play.",
+   "confidence": "Likely",
+   "checked": "Google Play Store; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://play.google.com/store/apps/details?id=com.fpzpfu.tbozcd&hl=en-US"
+  }
+ ],
+ "not_found": [
+  "Creator's full name",
+  "Creator's city",
+  "Creator's age",
+  "Creator's professional background",
+  "Specific brand partnerships or ambassador roles",
+  "Instagram follower count (listed as 0 in roster, no verification in digest)"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-463",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "NX-1038", "name": "Aasritha Reddy", "reported_minor": false,
+ "identity_note": "Roster accounts are Instagram @thelifeof_aash (Hyderabad, managed by Grath Entertainment) and YouTube @LifeofAash. Facts come from her own posts listed in the brief. One creator-stats aggregator matched the handle. No press pages were found.",
+ "summary": "Aasritha Reddy is a Hyderabad-based lifestyle creator focused on meal preps, food and fitness. Her Instagram is @thelifeof_aash (about 111K followers), her YouTube is @LifeofAash (about 37K subscribers), and she is managed by Grath Entertainment. In November 2026 she publicly announced she is expecting a baby, and her bio now reads 'Mama to be'. No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Her Instagram bio describes her content as lifestyle, meal preps, food and fitness, with Hyderabad as her location, and tags @jassmediaagency and @thedesignhype.2709.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/thelifeof_aash/"}
+ ],
+ "family": [
+  {"date":"2026-11-23","detail":"She announced in her own post ('Three years of us, and a little more love on the way') that she and her partner are expecting a baby. Her partner is not named here.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DgHHWOJE8tH/"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"A creator aggregator lists the @thelifeof_aash account with about 12 brand partnerships, covering healthy meal prep and corporate lifestyle vlogs. These are third-party estimates.","confidence":"Unverified","checked":"search summary","url":"https://motionapp.com/creator/ohh-yummm/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @thelifeof_aash, roster account.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/thelifeof_aash/"},
+  {"date":"-","detail":"YouTube channel @LifeofAash, roster account with about 37K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@LifeofAash"}
+ ],
+ "not_found": ["A handle and name search found no news, interviews, press brand campaigns, awards or controversies. Hyderabad namesakes (for example Aashritha Daggubati) were excluded.", "The September 2026 post was a birthday-month giveaway, not an award. Birth date details were not recorded."],
+ "searches_run": 1
+}

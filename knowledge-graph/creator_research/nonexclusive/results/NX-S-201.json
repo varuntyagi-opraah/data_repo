@@ -1,0 +1,60 @@
+{
+ "id": "NX-S-201",
+ "name": "Vimal Chintapatla",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @vimalchintapatlatr (about 856K subscribers, Hyderabad). Instagram @vimal_chintapatla is a candidate, not confirmed by the roster: its name matches, its ~79K followers match the roster's 77.7K Instagram count, and its bio says 'Tech Reviewer with 800K Subscribers on Youtube'. A LinkedIn profile with the same name describes a tech YouTuber and photographer.",
+ "summary": "Vimal Chintapatla is a Hyderabad-based Telugu tech reviewer whose YouTube channel @vimalchintapatlatr has about 856K subscribers per roster. His likely Instagram account (@vimal_chintapatla, about 79K followers) describes him as a tech enthusiast, cinematographer and Power Creator 2025 Award winner. A LinkedIn profile under his name describes a tech enthusiast and professional photographer making YouTube videos on electronics projects. No press coverage was found.",
+ "achievements": [
+  {
+   "date": "2025",
+   "detail": "Candidate Instagram bio states he is a 'Power Creator 2025 Award Winner'.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/vimal_chintapatla/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Candidate Instagram bio describes him as a tech enthusiast, cinematographer and tech reviewer with 800K YouTube subscribers.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/vimal_chintapatla/"
+  },
+  {
+   "date": "2026-07-04",
+   "detail": "LinkedIn profile under his name describes a tech enthusiast and professional photographer who makes YouTube videos on electronic projects.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/in/vimal-chintapatla-45b433175"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @vimalchintapatlatr (about 856,000 subscribers per roster).",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@vimalchintapatlatr"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @vimal_chintapatla (about 79K followers) - candidate, not confirmed by the roster; name, follower count and YouTube tech-reviewer bio match.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/vimal_chintapatla/"
+  }
+ ],
+ "not_found": [
+  "Socialveins lists a Spain profile location for @vimal_chintapatla, which conflicts with the roster's Hyderabad; not recorded.",
+  "Details of the Power Creator 2025 award not found in press.",
+  "No press coverage, brand partnerships or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

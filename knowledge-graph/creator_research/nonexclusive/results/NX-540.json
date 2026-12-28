@@ -1,0 +1,27 @@
+{
+ "id": "NX-540",
+ "name": "Sajid Sheikh",
+ "reported_minor": false,
+ "identity_note": "Handle its_sajid_shaikh (Mumbai, 'Just a young boy playing with internet') matches a sponsored DNA feature and Qoruz profile naming the same handle. Reported birth year 2002 (secondary sources), so adult.",
+ "summary": "Sajid Shaikh is a Mumbai-based Instagram creator with about 8.2M followers, mostly travel and entertainment reels. Sponsored press (2022) says he is moving into acting in a South Indian film and a web series, with no titles named. No named brand deals or controversies were found in independent press. He posted in 2023 about buying a new car for his father, a long-time taxi driver.",
+ "achievements": [],
+ "background": [
+  {"date":"2002","detail":"Birth year reported as 2002 in Mumbai; described as from a working-class family.","confidence":"Unverified","checked":"search summary","url":"https://www.oneindia.com/partner-content/sajid-shaikh-rising-social-media-influencer-3354784.html"},
+  {"date":"2022-04","detail":"Sponsored feature says he is moving from influencer to acting (South Indian film, web series); no titles named. YouTube channel then about 56.8K subscribers.","confidence":"Unverified","checked":"article read","url":"https://dnaindia.com/entertainment/report-sajid-shaikh-has-transitioned-from-an-influencer-to-an-actor-in-the-south-indian-film-industry-and-ott-2943916/amp"}
+ ],
+ "family": [
+  {"date":"-","detail":"Father is a long-time taxi driver who appears in his content (per his own post).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Cq2Ov9fNdVt/"}
+ ],
+ "vehicles": [
+  {"date":"2023-04-10","detail":"Posted that his father, a taxi driver for 40 years, got a new car; full video on YouTube.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Cq2Ov9fNdVt/"}
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram its_sajid_shaikh, about 8.2M followers; Qoruz lists Mumbai and 5.9% engagement.","confidence":"Likely","checked":"article read","url":"https://qoruz.com/its_sajid_shaikh"},
+  {"date":"2022-04","detail":"A YouTube channel with about 56.8K subscribers was cited in 2022; URL not found.","confidence":"Unverified","checked":"article read","url":"https://dnaindia.com/entertainment/report-sajid-shaikh-has-transitioned-from-an-influencer-to-an-actor-in-the-south-indian-film-industry-and-ott-2943916/amp"}
+ ],
+ "not_found": ["No named brand deals in press (Qoruz brand list locked)","No awards or controversies found","Names of other relatives not recorded (private)","Sponsored/partner content only for acting claims"],
+ "searches_run": 3
+}

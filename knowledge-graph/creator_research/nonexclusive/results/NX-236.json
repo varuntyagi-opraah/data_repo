@@ -1,0 +1,17 @@
+{
+ "id": "NX-236", "name": "Trippin Hydi", "reported_minor": false,
+ "identity_note": "Instagram @trippinhydi and Linktree trippinhydi match the roster handle and bio.",
+ "summary": "Trippin Hydi (@trippinhydi) is a Hyderabadi comedy and horror-story creator with about 37K Instagram followers. The Linktree describes Hyderabadi comedy, horror content, reactions and skits across two YouTube channels, listing @HorrorHydi and @trippinhydii. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Linktree describes the content as Hyderabadi comedy, horror content, and reactions and skits across two channels.", "confidence": "Verified", "checked": "own post", "url": "https://linktr.ee/trippinhydi"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @trippinhydi with about 37K followers and 231 posts; bio mentions Hyderabadi horror stories on YouTube.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/trippinhydi/"},
+  {"date": "2026-06", "detail": "Linktree (joined June 2026) links Facebook, Instagram and YouTube, including @HorrorHydi (horror) and @trippinhydii.", "confidence": "Verified", "checked": "own post", "url": "https://linktr.ee/trippinhydi"}
+ ],
+ "not_found": ["Real name not stated in digest.", "No press, awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

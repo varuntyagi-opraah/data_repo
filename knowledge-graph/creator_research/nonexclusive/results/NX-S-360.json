@@ -1,0 +1,19 @@
+{
+ "id": "NX-S-360", "name": "Joginder", "reported_minor": false,
+ "identity_note": "Roster has only the name Joginder and 19.1M Instagram followers, no handle. Candidate match is Thara Bhai Joginder (@thara.bhai.jogindar): a third-party analytics page (Qoruz) listed 19.1M followers in a search summary, and a later fetch of the same page showed 17.8M. Match rests on name and follower size only, so it is a candidate, not confirmed by the roster.",
+ "summary": "Candidate match: Thara Bhai Joginder, a Jaipur-based comedy and entertainment creator on Instagram with roughly 18-19M followers per an analytics site. In January 2026 he publicly claimed he was offered Rs 5 lakh to post a negative video about Varun Dhawan's acting in Border 2 and said he would go to the police. No brand deals were found in the press. Identity is not confirmed.",
+ "achievements": [], "background": [
+  {"date":"2026","detail":"Analytics site lists him as based in Jaipur, Rajasthan, in Arts & Entertainment and Automotive categories; bio says he is founder and chairman of a property business (tbj_properties).","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/thara_bhai_jogindar/instagram"},
+  {"date":"1994","detail":"Celebrity-profile sites give birth year 1994 and real name Joginder Yadav, with conflicting birthplaces in Haryana; adult per these sites.","confidence":"Unverified","checked":"search summary","url":"https://starsunfolded.com/thara-bhai-joginder/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2026-01-10","detail":"He posted a video alleging a paid campaign to run down Varun Dhawan's Border 2 performance and shared a call recording in which a caller allegedly offered him Rs 5 lakh for a negative video. He said he refused and would file a police complaint. The outlet reports this as his own account and did not verify the caller or offer. He was the claimed target of the offer.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/shocking-influencer-claims-5-lakh-offer-to-bash-varun-dhawans-acting-in-border-2-shares-call-recording-exposing-campaign-against-actor"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @thara.bhai.jogindar, candidate, not confirmed by the roster. Name and follower size agree; the Free Press Journal article names this handle.","confidence":"Unverified","checked":"article read","url":"https://www.freepressjournal.in/entertainment/shocking-influencer-claims-5-lakh-offer-to-bash-varun-dhawans-acting-in-border-2-shares-call-recording-exposing-campaign-against-actor"}
+ ],
+ "not_found": ["No press reports of brand deals or campaigns found","No awards found","Real-name and Roadies claims came only from profile-site search summaries, not recorded as facts","Family not searched beyond results; nothing found"],
+ "searches_run": 3
+}

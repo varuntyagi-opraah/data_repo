@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-504", "name": "Juhi Parmar", "reported_minor": false,
+ "identity_note": "Roster row has only name and 1.3M Instagram followers, no handle or YouTube. Matched by name to the well-known Indian TV actress Juhi Parmar; this is plausible given follower scale and agency talent type but not confirmed by the roster. No duplicate rows.",
+ "summary": "Juhi Parmar (born 1980, Ujjain) is an Indian television actress and host, best known for the serial Kumkum (2002-2009). She won Miss Rajasthan 2003, Comedy Circus 2 in 2008 and Bigg Boss 5 in 2012. She hosted Kahaani Har Ghar Ki in 2025. No press-reported brand deals were found.",
+ "achievements": [
+  {"date":"2003","detail":"Won the Miss Rajasthan pageant.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Juhi_Parmar"},
+  {"date":"2005","detail":"Indian Telly Award, Best Actress (Critics), for Kumkum.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Juhi_Parmar"},
+  {"date":"2008","detail":"Won Comedy Circus 2.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Juhi_Parmar"},
+  {"date":"2012","detail":"Won Bigg Boss 5.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Juhi_Parmar"}
+ ],
+ "background": [
+  {"date":"1980","detail":"Born in Ujjain, Madhya Pradesh (birth year per Wikipedia). TV debut Woh (1998); roles include Kumkum, Karmaphal Daata Shani, Tantra, Hamari Wali Good News; films Pehchaan, Padduram, Ek Tha Tiger.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Juhi_Parmar"},
+  {"date":"2025","detail":"Hosted Kahaani Har Ghar Ki.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Juhi_Parmar"}
+ ],
+ "family": [
+  {"date":"2009","detail":"Married actor-businessman Sachin Shroff in 2009; divorce granted July 2018.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Juhi_Parmar"}
+ ],
+ "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2018","detail":"During the divorce proceedings the couple exchanged public statements and an open letter; outcome was a granted divorce in July 2018.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Juhi_Parmar"}
+ ],
+ "news": [
+  {"date":"2025","detail":"Reported commenting on dowry deaths (Instagram-sourced item) and appealing for a missing boy on Kahaani Har Ghar Ki.","confidence":"Unverified","checked":"headline only","url":"https://www.orissapost.com/juhi-parmar-reflects-on-dowry-deaths-amid-talks-of-women-empowerment/"}
+ ],
+ "accounts": [],
+ "not_found": ["Official Instagram handle not confirmed with two signals, not recorded","No press-reported brand deals found","Roster identity (1.3M followers) not verified against the actress"],
+ "searches_run": 1
+}

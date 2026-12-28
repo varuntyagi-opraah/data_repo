@@ -1,0 +1,26 @@
+{
+ "id": "NX-1173",
+ "name": "Yashasvi Singh",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {
+   "date": "2019-02-01",
+   "detail": "Headline (Bollywood Hungama): Sonu Sood & IPS Yashasvi Singh Yadav IG Police awarded with the Doctorate Degree of Taekwondo - Bollywood Hungama",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNSVM5Ylh2WVFlc3NxZTdvMWh4MDNLMEdjMDlKMzVIaHZmeG5Rc1VCd2hYYU11R0x0ZkY1VVZJNUlKNVg1UVIyNE9BYm5xOTJvZlVpa0k5RnBSdW9uS3NKdzFFT1AyWUdIdFNOX1h6Q3NRUVdaN3BLV1U0R0dOS3cwN3VSckk4aVFvSFN6SjdIakdkZ1Y2T1VzSlduQkI2YThNUEVpT3lmLW10dTBOZWFaSEVQeF82Mjh1UDhtUkZpRlBCX25SZXFDU3YwWEctRml0enB0b2d2WC1CcWZsX1BCakVZWDc1S3BEVnNZcUtiT1h4TFNFY2RXXzYxN0NiMFduQlBKNjZ2QmdTSF80UVgyZlZYVGNkSExSMEZzRmNraGVYbUhPZlllLXBab0UxNmJjMFdJazNyWGVRcGJKRVNadC05QUpITWo3M1Q2VE9kR1E?oc=5"
+  }
+ ],
+ "news": [],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "NX-S-406", "name": "Nidhhi Agerwal", "reported_minor": false,
+ "identity_note": "Roster has no handle, only 30.9M Instagram followers. Third-party trackers (HypeAuditor, Instastatistics, Qoruz) list instagram.com/nidhhiagerwal at about 31M, matching the roster count; the actress Nidhhi Agerwal is an adult film actress. No roster YouTube. Candidate match, not confirmed by the roster.",
+ "summary": "Nidhhi Agerwal is an Indian actress working mainly in Telugu and Tamil cinema, with a Hindi debut in Munna Michael (2017). She was a Miss Diva 2014 finalist and won a Zee Cine Award for Best Female Debut. She has endorsed brands including Ambrane India and Kalyan Jewellers. In December 2025 she was mobbed by a crowd at a Hyderabad mall event for The Raja Saab; police booked the organisers. She also filed a cybercrime complaint over online threats in early 2025.",
+ "achievements": [
+  {"date":"2018","detail":"Won the Zee Cine Award for Best Female Debut for Munna Michael, per Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Nidhhi_Agerwal"},
+  {"date":"2014","detail":"Finalist in Miss Diva 2014.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Nidhhi_Agerwal"}
+ ],
+ "background": [
+  {"date":"-","detail":"Born in Hyderabad (birth year reported as 1992 or 1993, sources conflict); schooled in Bengaluru and graduated in business management from Christ University, per Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Nidhhi_Agerwal"},
+  {"date":"2017-2026","detail":"Films include Munna Michael (2017), Savyasachi (2018), iSmart Shankar (2019), Hero (2022), Hari Hara Veera Mallu (2025) and The Raja Saab (2026).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Nidhhi_Agerwal"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2022-01-10","detail":"Ambrane India named her brand influencer for its power banks and audio products, with campaigns across digital platforms.","confidence":"Likely","checked":"article read","url":"https://www.medianews4u.com/ambrane-india-brings-nidhi-agerwal-on-board-as-its-brand-influencer/"},
+  {"date":"-","detail":"Has appeared in a Kalyan Jewellers multilingual ad; reportedly turned down a fairness cream endorsement in 2019.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Nidhhi_Agerwal"}
+ ],
+ "controversies": [
+  {"date":"2025-12-17","detail":"She was mobbed by a crowd of men at Lulu Mall, Hyderabad, at a song launch for The Raja Saab. KPHB police registered a suo motu case against the organisers and mall management for holding the event without permission. She was the victim; no arrests reported.","confidence":"Likely","checked":"article read","url":"https://www.thenewsminute.com/telangana/actor-nidhhi-agerwal-mobbed-by-unruly-fans-at-hyderabad-mall-police-book-organisers"},
+  {"date":"2025-12","detail":"Actor Sivaji linked the mobbing to her outfit; she replied on Instagram that blaming the victim is a form of manipulation (headline-level only).","confidence":"Unverified","checked":"headline only","url":"https://www.deccanchronicle.com/entertainment/blaming-victim-is-a-form-of-manipulation-nidhhi-agerwal-instagram-post-after-sivajis-comments-1926246"},
+  {"date":"2025-01","detail":"She filed a cybercrime complaint over threatening and violent social media comments; the article says authorities accepted it and are investigating. She was the victim.","confidence":"Likely","checked":"article read","url":"https://telanganatoday.com/nidhi-agarwal-files-cyber-crime-complaint-over-online-harassment"},
+  {"date":"-","detail":"Faced backlash for using an Andhra Pradesh government car on a store-launch visit to Bhimavaram; she said she had no role in requesting it (headline only).","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/amp/entertainment/actress-nidhhi-agerwal-clarifies-andhra-pradesh-government-car-use-after-backlash-had-no-role-in-requesting-vehicle"}
+ ],
+ "news": [], 
+ "accounts": [
+  {"date":"-","detail":"Candidate Instagram instagram.com/nidhhiagerwal (about 31M followers on trackers), candidate, not confirmed by the roster.","confidence":"Unverified","checked":"search summary","url":"https://hypeauditor.com/instagram/nidhhiagerwal/"}
+ ],
+ "not_found": ["No official YouTube, X or Facebook checked; award and background rely on Wikipedia only; brand deals after 2022 not found."],
+ "searches_run": 2
+}

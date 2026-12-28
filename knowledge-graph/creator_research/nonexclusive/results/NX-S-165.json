@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-165",
+ "name": "Technical sagar",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @technicalsagarindia (about 3.1M subscribers); channel bio names Abhishek Sagar. SponsorRadar lists the same channel and creator name. No duplicate roster rows.",
+ "summary": "Technical Sagar is the Hindi tech and cyber-awareness YouTube channel of Abhishek Sagar, a self-taught ethical hacker and commerce graduate from India, with about 3.1M subscribers. Content covers scams, phone tips, telecom plans and tech news. He holds YouTube Silver (2017) and Gold (2018) Play Buttons per his own videos. A third-party tracker infers sponsors such as Hostinger, Internxt, Hackstars and Webshare. No press coverage of controversies was found.",
+ "achievements": [
+  {"date":"2017-04-22","detail":"Posted a video on receiving the YouTube Silver Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=oZy08jQhlPc"},
+  {"date":"2018-05-18","detail":"Posted an unboxing of the YouTube Gold Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=-uOVqKZFfcI"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel bio: self-taught white hat hacker and commerce graduate from India, teaching technology in Hindi; says he has been learning for 17 years.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@technicalsagarindia"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-11-04","detail":"SponsorRadar (a tracker that infers sponsors from video content, not confirmed by channel or brands) lists Hostinger (3 videos), Internxt (2, latest 2026-11-04), Hackstars (2) and Webshare (1).","confidence":"Unverified","checked":"article read","url":"https://sponsorradar.com/channels/technicalsagarindia"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2026-08-26","detail":"Published a video titled 'Police Arrested Me For Adult Content?'. Video description was not readable, so it is unclear whether it is a personal account or an explainer; no press coverage found.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=rczV81HtJPw"}
+ ],
+ "accounts": [],
+ "not_found": ["No Instagram account confirmed: roster has no handle and the tracker page lists none.","No interviews, press-reported awards or press-reported controversies found in 2 searches; results were about other creators.","Sponsorship rate and income estimates on the tracker page deliberately not recorded."],
+ "searches_run": 1
+}

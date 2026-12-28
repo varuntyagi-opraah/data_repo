@@ -1,0 +1,36 @@
+{
+ "id": "NX-067",
+ "name": "Faisal Khan",
+ "reported_minor": false,
+ "identity_note": "Roster handle @faisalkhan30 (about 1.5M followers, bio 'Be Real, Be You.'). Only the Instagram and Threads profiles clearly match the handle. News results are about Faissal Khan, actor Aamir Khan's brother, with no link to @faisalkhan30, so they were excluded. Possible duplicate roster row NX-S-503.",
+ "summary": "Faisal Khan posts on Instagram as @faisalkhan30 (about 1M followers, 138 posts, bio 'Be Real, Be You.') and also has a Threads account. The digest gave no reliable press coverage tied to this handle.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @faisalkhan30, about 1M followers and 138 posts, bio 'Be Real, Be You.'",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/faisalkhan30/"
+  },
+  {
+   "date": "2026-03",
+   "detail": "Threads account @faisalkhan30.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.threads.com/@faisalkhan30"
+  }
+ ],
+ "not_found": [
+  "News results (Times of India, Hindustan Times, Bollywood Hungama) refer to Faissal Khan, Aamir Khan's brother, a namesake not linked to this handle; excluded.",
+  "No background, brand deals or achievements tied to @faisalkhan30 found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

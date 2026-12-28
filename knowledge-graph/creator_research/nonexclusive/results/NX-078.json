@@ -1,0 +1,43 @@
+{
+ "id": "NX-078",
+ "name": "Krati Seth",
+ "reported_minor": false,
+ "identity_note": "A reel from @kratiseth1509 and a backup account @kratisethfp ('Main account @kratiseth1509') name Krati Seth; WhoTag.ai profiles the same handle.",
+ "summary": "Krati Seth (@kratiseth1509) is a Delhi/NCR fashion and lifestyle Instagram creator with about 122K followers. An influencer-analytics site describes her as a software test engineer who shares outfits, cafe visits and travel, based in Noida. She also has a small secondary account @kratisethfp.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "2025-11-03",
+   "detail": "WhoTag.ai describes her as a digital creator and software test engineer sharing personal style, travel and daily life, listed in Noida.",
+   "confidence": "Unverified",
+   "checked": "aggregator site",
+   "url": "https://whotag.ai/content/ai/kratiseth1509-_-20251103.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @kratiseth1509 (main account).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kratiseth1509/reel/DIbX4_AJdWY/"
+  },
+  {
+   "date": "-",
+   "detail": "Secondary Instagram @kratisethfp (about 99 followers), whose bio says 'Main account @kratiseth1509'.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/kratisethfp/"
+  }
+ ],
+ "not_found": [
+  "No news, awards or brand campaigns found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

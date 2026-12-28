@@ -1,0 +1,25 @@
+{
+ "id": "NX-632",
+ "name": "Aarush",
+ "reported_minor": false,
+ "identity_note": "Roster handle @hydro.bgmi with bio 'athlete - @team.apexgaming'. Esports profiles name Aarush 'Hydro' Sharma, a BGMI player for Team Apex Gaming, matching handle and team. Age is not stated anywhere, so only professional esports facts are recorded.",
+ "summary": "Aarush 'Hydro' Sharma is an Indian professional BGMI (Battlegrounds Mobile India) esports player. Esports profile sites list him with Team Apex Gaming, and one profile describes his role as IGL (in-game leader). His Instagram @hydro.bgmi has about 170K followers. Age is not reported, so personal details are not recorded.",
+ "achievements": [],
+ "background": [
+  {"date": "2026-06-21", "detail": "EsportsVerse lists Aarush 'Hydro' Sharma as a BGMI player currently playing for Team Apex Gaming.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.esportsverse.live/players/hydro"},
+  {"date": "-", "detail": "A BGMI esports profile site describes HydRo (Aarush Sharma) as having an IGL playstyle and lists his tournament record.", "confidence": "Unverified", "checked": "search summary", "url": "https://playbgmionpc.com/esports/players/hydro/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Seen only via redirect links (/go/v1/...) and not recorded: October 2026 report that Red Bull India signed a product partnership with Team Apex Gaming naming Aarush 'Hydro' Sharma in the BGMI roster; Liquipedia profile; YouTube 'Hydro BGMI'; Esports Charts profile listing YouTube @hydro.bgmi04; January 2026 article on his rise with Team True Rippers.",
+  "Prize-money figures on profile sites not recorded.",
+  "Age not reported; personal details withheld under the minor rule."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

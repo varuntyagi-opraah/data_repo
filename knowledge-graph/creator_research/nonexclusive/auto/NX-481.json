@@ -1,0 +1,85 @@
+{
+ "id": "NX-481",
+ "name": "ASHI",
+ "reported_minor": false,
+ "identity_note": "Wikidata Q41675376 lists this creator's own Instagram username i_ashisinghh, so the identity is Verified.",
+ "summary": "Ashi Singh is an Indian actress best known for her roles in Yeh Un Dinon Ki Baat Hai and Meet: Badlegi Duniya Ki Reet. (Wikipedia summary; identity matched via Wikidata.)",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Occupation per Wikidata: actor.",
+   "confidence": "Verified",
+   "checked": "Wikidata (identity matched by own account id)",
+   "url": "https://www.wikidata.org/wiki/Q41675376"
+  },
+  {
+   "date": "-",
+   "detail": "Born 1997 in Agra (Wikidata; year and city only).",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q41675376"
+  },
+  {
+   "date": "-",
+   "detail": "Wikipedia article: Ashi Singh is an Indian actress best known for her roles in Yeh Un Dinon Ki Baat Hai and Meet: Badlegi Duniya Ki Reet.",
+   "confidence": "Likely",
+   "checked": "Wikipedia (open encyclopedia; check before quoting)",
+   "url": "https://en.wikipedia.org/wiki/Ashi_Singh"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/i_ashisinghh/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/i_ashisinghh/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.youtube.com/channel/UCVlTh-u-gjItLMwnTz63eLw",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.youtube.com/channel/UCVlTh-u-gjItLMwnTz63eLw"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://x.com/Ashisinghh",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://x.com/Ashisinghh"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/i_ashisinghh/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/i_ashisinghh/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.youtube.com/channel/UCVlTh-u-gjItLMwnTz63eLw",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.youtube.com/channel/UCVlTh-u-gjItLMwnTz63eLw"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://x.com/Ashisinghh",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://x.com/Ashisinghh"
+  }
+ ],
+ "not_found": [
+  "No news headline with the full name/handle (Google News RSS, 2026-12-10)."
+ ],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

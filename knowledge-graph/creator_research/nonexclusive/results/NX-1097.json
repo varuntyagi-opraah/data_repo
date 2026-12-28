@@ -1,0 +1,28 @@
+{
+  "id": "NX-1097",
+  "name": "Danica",
+  "reported_minor": false,
+  "identity_note": "Instagram result exactly matches roster handle @danicamoadi and names Danica Moadi. A biography-site article uses the same full name but does not show the handle.",
+  "summary": "Danica Moadi describes her account as covering fashion, beauty, lifestyle and travel. A biography site asserts film and television credits, but the digest does not link those credits to the roster handle.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "Her Instagram bio lists fashion, beauty, lifestyle and travel.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/danicamoadi/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Film and television claims from the biography site were not tied to the roster handle."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

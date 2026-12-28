@@ -1,0 +1,33 @@
+{
+ "id": "NX-1104",
+ "name": "Miss Hosiyar",
+ "reported_minor": false,
+ "identity_note": "Handle miss.hosiyar and YouTube channel @miss.hosiyar from the brief; third-party stats pages match the channel name. Josh Talks page about 'Saloni Chand' embeds a Miss.Hosiyar video (seen only in a search summary; the page itself returned 404).",
+ "summary": "Miss.Hosiyar is a Hindi vlog and shorts channel on YouTube, started in September 2020 and now around 7.4 million subscribers, with about 361,000 Instagram followers. The creator is addressed as Saloni in her own channel description. Content is daily minivlogs. Her own posts show a Shopsy-tagged post in November 2026 and a run of wedding-season vlogs. No press coverage, controversies or awards beyond the YouTube Silver Play Button were found.",
+ "achievements": [
+  {"date":"2022-12-13","detail":"Posted a Silver Play Button unboxing short on her own channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=sHfKdaX8bak"},
+  {"date":"2024-09-29","detail":"Posted a short titled 'Award mil gya' (details of the award not checked).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=HNGFkgC6IW4"}
+ ],
+ "background": [
+  {"date":"2020-09-07","detail":"YouTube channel started, per vidIQ stats page (about 7.22M subscribers at the time of that snapshot).","confidence":"Unverified","checked":"search summary","url":"https://vidiq.com/youtube-stats/channel/@miss.hosiyar/"},
+  {"date":"-","detail":"Josh Talks has a story on 'Saloni Chand' that embeds a Miss.Hosiyar video about posting no videos for two years; page returned 404 so not read.","confidence":"Unverified","checked":"search summary","url":"https://www.joshtalks.com/josh-talks/stories/saloni-chand"}
+ ],
+ "family": [
+  {"date":"2026-11-27","detail":"Vlogs about attending a friend's wedding and her own wedding shopping; parents appear in vlogs. Not confirmed whether she herself is getting married.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=S1jcdaL0L_s"}
+ ],
+ "vehicles": [
+  {"date":"2025-03-22","detail":"Vlogs about buying a new car in March 2025 (model not checked).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=CH_rKrP5Kvo"},
+  {"date":"2023-12-22","detail":"New bike delivery vlog.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ugg0Z59_GW0"}
+ ],
+ "brand_press": [
+  {"date":"2026-11-17","detail":"Instagram post tags Shopsy (shopping app) in a wedding-season promotion with a 'comment LINK' call to action.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Df1hOvLR5ah/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @miss.hosiyar, about 7.41M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@miss.hosiyar"},
+  {"date":"-","detail":"Instagram miss.hosiyar, about 361K followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/miss.hosiyar/"}
+ ],
+ "not_found": ["Searched name+biography and brand/controversy/award/interview: no press articles, no confirmed hometown, no controversies.","Josh Talks page returned 404; not retried.","No indication of minor status; channel running since 2020 and wedding content suggests adult."],
+ "searches_run": 2
+}

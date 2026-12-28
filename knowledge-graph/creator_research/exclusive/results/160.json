@@ -1,0 +1,14 @@
+{
+ "id": "160", "name": "Jigyasa Rana", "reported_minor": false,
+ "identity_note": "Sources are the channel and handle in the brief (YouTube @justjigyasa_jj 'Just Jigyasa', Instagram jigyasaa_ranaa). No outside page referring to this creator was found.",
+ "summary": "Jigyasa Rana runs the YouTube channel Just Jigyasa (about 182K subscribers per the brief), covering BGMI gaming, streaming, lifestyle and vlogs. Her own channel shows a Silver Play Button video dated 2026-08-31. Her Instagram handle is jigyasaa_ranaa; follower count and bio were empty in the brief. No press coverage, brand deals or controversies were found. Nothing suggests she is under 18, but age was not confirmed.",
+ "achievements": [
+  {"date":"2026-08-31","detail":"Posted a video titled 'MY FIRST SILVER PLAY BUTTON' on her channel, indicating the 100K subscriber YouTube award.","confidence":"Verified","checked":"own post (title from brief, page not opened)","url":"https://www.youtube.com/watch?v=nGPcabS6hnI"}
+ ],
+ "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Just Jigyasa: lifestyle, gaming, streaming, BGMI, vlogs.","confidence":"Verified","checked":"own post (channel data in brief)","url":"https://www.youtube.com/@justjigyasa_jj"}
+ ],
+ "not_found": ["2 searches run (name plus BGMI streamer; channel/handle plus wedding, controversy, brand). No results about this creator; results were about other BGMI streamers and a Krafton in-game wedding campaign involving a different couple.","Brief lists a 2025-11-25 style video 'Finally Shaadi Ho Gayi' (2026-11-25) and 'Scam kar diya' (2026-06-30); not opened and could be gaming or skit content, so not recorded as family or incident.","No other official accounts found beyond the brief."],
+ "searches_run": 2
+}

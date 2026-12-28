@@ -1,0 +1,36 @@
+{
+ "id": "NX-1028",
+ "name": "Neeharika",
+ "team": "UNKNOWN",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "nene.neeharika",
+  "followers": 10990,
+  "bio": "Building @pralaya.in \n💌 : neeharikawork20@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2025-11-29",
+    "text": "We’re really in the “ My friend is getting married era” 🥹",
+    "url": "https://www.instagram.com/p/DRpSwSwEr3MrufCm0V5xHwJj1Lir3SBCuhRIgc0/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-06-08",
+    "text": "Signed up for a 5 days trek. Accidentally enrolled in a survival reality show.",
+    "url": "https://www.instagram.com/p/DZWt_5-kzHe/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/nene.neeharika?igsh=dDl4djJnamlueDJt",
+  "instagram_followers": 10654,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,23 @@
+{
+ "id": "NX-S-375", "name": "Dharmendra Bilotia", "reported_minor": false,
+ "identity_note": "Roster has only a name and 11.3M Instagram followers, no handle. Two influencer directories (Qoruz, Motion) list Dharmendra Bilotia (Dhangar), Instagram @dharmendra_bilotia_, with 11.6M to 12.2M followers, close to the roster figure. No age information found; no sign the creator is a minor, but not confirmed. Searches for his name with 'Dhangar' returned only unrelated people and a caste, which were ignored.",
+ "summary": "Dharmendra Bilotia is an Instagram comedy creator who posts Hindi sketches and parodies about relationships, everyday arguments and social satire. Directories put him at roughly 11.6M to 12.2M Instagram followers and based in Indore, with Mumbai also listed. A directory lists Traya and The Ghar Soaps as brands he worked with. No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Directory lists his location as Indore, Madhya Pradesh (Mumbai also listed); bio reads 'I am trying to win people's hearts.'","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/dharmendra_bilotia"},
+  {"date":"-","detail":"Content is comedic Hindi sketches and parodies on relationships, everyday arguments and social satire.","confidence":"Unverified","checked":"article read","url":"https://motionapp.com/creator/dharmendra-bilotia-dhangar/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Influencer directory lists Traya and The Ghar Soaps as brands he has worked with; no press report or campaign page seen.","confidence":"Unverified","checked":"article read","url":"https://motionapp.com/creator/dharmendra-bilotia-dhangar/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @dharmendra_bilotia_, candidate, not confirmed by the roster; two directories agree on handle and about 11.6M to 12.2M followers.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/dharmendra_bilotia"},
+  {"date":"-","detail":"Directory lists a TikTok handle @dharmendra.bilotia with about 2.3K followers; likely inactive and unconfirmed.","confidence":"Unverified","checked":"article read","url":"https://motionapp.com/creator/dharmendra-bilotia-dhangar/"}
+ ],
+ "not_found": ["No news articles, interviews, awards, controversies, family, vehicles or YouTube channel found; name searches returned unrelated people; age and education not found."],
+ "searches_run": 3
+}

@@ -1,0 +1,47 @@
+{
+ "id": "NX-S-233",
+ "name": "Priyanshu",
+ "team": "UNKNOWN",
+ "city_on_roster": "Jaipur",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@priyanshuusherwal",
+  "title": "Priyanshu Sherwal",
+  "subscribers": 12700,
+  "description": "Hey, I’m Priyanshu Sherwal! This is your go-to spot for all things real, funny, and totally relatable. Stick around, and don’t forget to hit me up on Instagram!\n\nCollab ~ teampriyanshuverse@gmail.com"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-07-28",
+    "text": "Indian wedding things✨ Part-1 #trending #shorts #lovestory #shaadi #crush #wedding #indianwedding",
+    "url": "https://www.youtube.com/watch?v=IwBpziDoyZI"
+   },
+   {
+    "date": "2026-07-09",
+    "text": "Vivaah in 2026😂 #trending #love #shorts #vivaah #vivah #shahidkapoor #shadi",
+    "url": "https://www.youtube.com/watch?v=BtOhw7rVUeI"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@PriyanshuuSherwal",
+  "youtube_subscribers": 2920
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-408",
+   "name": "Priyanshu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

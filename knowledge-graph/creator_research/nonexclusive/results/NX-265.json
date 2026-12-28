@@ -1,0 +1,18 @@
+{
+ "id": "NX-265", "name": "Kanika Suyal", "reported_minor": false,
+ "identity_note": "The roster account @kanikasuyalproductions names @kanikasuyal as her personal account, and @kanikasuyal links back to @kanikasuyalproductions; both use the name Kanika Suyal and Delhi.",
+ "summary": "Kanika Suyal is a Delhi-based content creator who runs @kanikasuyalproductions (about 49K Instagram followers, 381 posts) alongside a larger personal account @kanikasuyal (about 128K followers, 819 posts). Her personal bio describes her as a content creator, actor and model covering fashion and lifestyle. She also lists YouTube channels named Kanika Suyal and Kanika Suyal Vlogs. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her personal Instagram bio describes her as 'Content Creator | Actor | Model' with fashion and lifestyle content, based in Delhi.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kanikasuyal/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @kanikasuyalproductions with about 49K followers and 381 posts; its bio names YouTube channels 'Kanika Suyal' and 'Kanika Suyal Vlogs'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kanikasuyalproductions/"},
+  {"date": "-", "detail": "Personal Instagram account @kanikasuyal with about 128K followers and 819 posts, which lists Snapchat tanu_suyal.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kanikasuyal/"},
+  {"date": "-", "detail": "Threads account @kanikasuyal with about 17.3K followers.", "confidence": "Verified", "checked": "search summary", "url": "https://www.threads.com/@kanikasuyal"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found.", "The YouTube channel URLs were not in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

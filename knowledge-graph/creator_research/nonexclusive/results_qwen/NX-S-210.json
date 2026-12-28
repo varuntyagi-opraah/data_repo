@@ -1,0 +1,40 @@
+{
+ "identity_note": "No search results or page extracts mention the creator's handle, full name, or specific content. The roster data provides basic account metrics but no verifiable biographical or professional details.",
+ "summary": "The creator is associated with the Instagram handle @- and the YouTube channel https://www.youtube.com/@techfactsrafee. The roster lists the city as Hyderabad with 529,000 Instagram followers and 714,000 YouTube subscribers. No other confirmed facts are available from the provided digest.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram account has 529,000 followers.",
+   "confidence": "Unverified",
+   "checked": "roster",
+   "url": "-"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel https://www.youtube.com/@techfactsrafee has 714,000 subscribers.",
+   "confidence": "Unverified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@techfactsrafee"
+  }
+ ],
+ "not_found": [
+  "Full name",
+  "Age",
+  "Professional background",
+  "Specific achievements",
+  "Brand partnerships",
+  "News coverage",
+  "Controversies"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-210",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

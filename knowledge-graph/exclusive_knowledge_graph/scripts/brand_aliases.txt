@@ -1,0 +1,41 @@
+# canonical|regex matched against the whole brand string (case-insensitive), first match wins
+Samsung|^samsung(?! \/ amazon| \/ flipkart).*
+Flipkart|^flipkart( .*)?$
+Amazon|^amazon( \(affiliate links\)| india.*| - .*)?$
+Myntra|^myntra.*
+Nykaa|^nykaa.*
+Claude (Anthropic)|^(claude|anthropic).*
+Ghar Soaps|^(ghar ?soaps?.*|headmaster \(ghar\))$
+The Derma Co|^(the )?derma ?co$
+The Indian Garage Co|^the indian garage co.*
+The Man Company|^the man company.*
+Free Fire (Garena)|^(garena )?free fire.*
+Lenovo|^lenovo.*
+Maybelline|^maybelline.*
+Wondershare|^wondershare.*
+Bare Anatomy|^bare anatomy.*
+Mamaearth|^mamaearth$
+Bonjour|^bonjourr?$
+Bombae|^bombae.*
+Havells|^havells.*
+Sleepyhead|^sleepyhead.*
+Synology|^synology.*
+Flicka|^flicka.*
+House of Makeup|^house of makeup$
+Savana|^savana.*
+Sekyo|^sekyo.*
+Airth|^airth.*
+Acer|^acer.*
+Emma (mattress)|^emma.*
+happn|^happn$
+Head & Shoulders|^head & shoulders$
+Coursera|^coursera.*
+Himalaya|^himalaya.*
+Urban Gabru|^urban ?gabru$
+MOBA Legends 5v5|^(moba legends 5v5|raistar cup.*)$
+Radhika Boutique|^radhika boutique.*
+WOW Skin Science|^wow (face wash|sunscreen)$
+NVIDIA|^nvidia.*
+Olympe India|^olymp[es]+ india.*
+get.tech|^get\.tech.*
+Dove|^dove$

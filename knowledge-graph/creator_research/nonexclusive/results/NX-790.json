@@ -1,0 +1,19 @@
+{
+ "id": "NX-790", "name": "Khushi Setty", "reported_minor": false,
+ "identity_note": "Instagram @khushisetty.5 matches the roster handle and bio; Socialveins and Social Blade pages name the same handle. @khushishetty (Khushi G Shetty) is a different account and was excluded.",
+ "summary": "Khushi Setty (@khushisetty.5) is a Bengaluru-based creator of binge-style video series with about 38K Instagram followers. Her bio claims 130K+ YouTube subscribers, though the channel URL is not in the digest. An influencer directory classes her under fashion and style. No press coverage was found.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio states 130k+ on YouTube (channel not identified in the digest).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/khushisetty.5/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her bio says she makes 'the kind of series you binge in one sitting' and lists Bengaluru.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/khushisetty.5/"},
+  {"date": "-", "detail": "Influencer directory Socialveins describes khushisetty.5 as a Bengaluru digital creator in fashion and style (older count of 23.3K followers).", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/khushisetty.5"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @khushisetty.5 with about 38K followers and 828 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/khushisetty.5/"}
+ ],
+ "not_found": ["YouTube channel URL not in digest.", "No press, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

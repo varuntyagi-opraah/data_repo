@@ -1,0 +1,52 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Mayank Tiwari works as a Data Analyst.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/thatsarcastictrash/"
+  },
+  {
+   "date": "-",
+   "detail": "Mayank Tiwari is based in Gurgaon, Haryana.",
+   "confidence": "Likely",
+   "checked": "Roster metadata; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/thatsarcastictrash/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @thatsarcastictrash with 416,125 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/thatsarcastictrash/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram handle is @thatsarcastictrash with 418,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram Reels page; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/thatsarcastictrash/reels/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific brand partnerships or ambassador roles",
+  "Full name confirmation beyond 'Mayank Tiwari' (digest only provided first name in roster, but search results confirm full name)",
+  "Age or birth date"
+ ],
+ "reported_minor": false,
+ "id": "NX-751",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

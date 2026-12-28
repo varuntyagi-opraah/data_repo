@@ -1,0 +1,18 @@
+{
+ "id": "NX-797", "name": "Niaa Singh", "reported_minor": false,
+ "identity_note": "Instagram results for @the_creative_niaa_ and @creative_niaa_ (both display name Niaa Singh) cross-link each other and both say 'Managed by - @opraah.in', matching the roster. Age is not stated; the bio calls @creative_niaa_ her 'School era' account, so only professional account facts are recorded.",
+ "summary": "Niaa Singh is a Mumbai-listed comedy and acting creator with about 88K followers on @the_creative_niaa_ and 127K on her earlier account @creative_niaa_. Both accounts state she is managed by @opraah.in. Her Threads bio describes her as a content creator, writer and singer.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Threads bio describes her as a content creator, writer and singer ('अदाकारा').", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@the_creative_niaa_"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @the_creative_niaa_, about 88K followers and 572 posts; bio links @creative_niaa_ as her 'School era' account and says managed by @opraah.in.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/the_creative_niaa_/"},
+  {"date": "-", "detail": "Second Instagram account @creative_niaa_ ('Comedy queen'), about 127K followers and 351 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/creative_niaa_/"},
+  {"date": "-", "detail": "Threads account @the_creative_niaa_, about 1.3K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@the_creative_niaa_"}
+ ],
+ "not_found": ["Age not stated in the digest; personal details deliberately not recorded.", "No news, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

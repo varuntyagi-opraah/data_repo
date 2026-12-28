@@ -1,0 +1,68 @@
+{
+ "id": "NX-S-465",
+ "name": "ASHU GHAI",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @ashughai11th12th matches the YouTube, vidIQ and TubeLeader results for 'Ashu Ghai 11th & 12th'. Economic Times names Ashu Ghai as a YouTube teacher, matching the niche.",
+ "summary": "Ashu Ghai runs the YouTube channel 'Ashu Ghai 11th & 12th' (physics and chemistry for Class 11-12), created in February 2025 and at about 745K subscribers by November 2026. Economic Times reported in June 2026 that he went from tiffin delivery boy to one of YouTube's most successful teachers, with nearly 95 lakh subscribers (likely his main channel). Biography sites describe him as a Delhi science teacher with an MSc in Physics, known as the face of Science and Fun. He also runs a Telegram channel with about 138K subscribers.",
+ "achievements": [
+  {
+   "date": "2026-06-04",
+   "detail": "Economic Times reports he went from tiffin delivery boy to one of the most successful teachers on YouTube, with nearly 95 lakh subscribers.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://economictimes.indiatimes.com/magazines/panache/he-once-delivered-food-for-a-living-today-he-is-one-of-the-most-successful-teachers-on-youtube-with-nearly-95-lakh-subscribers-who-is-ashu-ghai/articleshow/131505533.cms"
+  },
+  {
+   "date": "2026-11-10",
+   "detail": "Stats site lists Ashu Ghai 11th & 12th at 745,000 subscribers, 115.9M views and 309 videos.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.tubeleader.com/youtube-channel/ashughai11th12th"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Biography site lists hometown Delhi, MSc (Physics), profession teacher, and satirical/funny content on social media.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.whosthat360.com/influencers/ashu-ghai-celebrity-119391"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site describes him as an educator and science teacher best known as the face behind Science and Fun.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://topcollegess.in/ashu-ghai-biography/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "2025-02-03",
+   "detail": "YouTube channel Ashu Ghai 11th & 12th (@ashughai11th12th) for Class 11-12 physics and chemistry; created February 2025.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@ashughai11th12th"
+  },
+  {
+   "date": "-",
+   "detail": "Telegram channel Ashu Ghai 11th & 12th, about 137,696 subscribers.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://t.me/AshuGhai11th12th"
+  }
+ ],
+ "not_found": [
+  "The 95 lakh subscriber figure in Economic Times likely refers to his main channel, not the roster channel; the main channel URL is not in the digest.",
+  "YouTube @Ashughai11thand12th is an unconfirmed similar channel and was not recorded.",
+  "Marital status and full date of birth on biography sites not recorded.",
+  "No controversies or press-reported brand deals found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

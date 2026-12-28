@@ -1,0 +1,18 @@
+{
+ "id": "NX-371", "name": "Bhargav bashapaka", "reported_minor": false,
+ "identity_note": "Instagram result for @actorbhargav (display name Bhargav Bashapaka) matches the roster handle and bio.",
+ "summary": "Bhargav Bashapaka (@actorbhargav) is a Hyderabad-based creator and actor with about 91K Instagram followers. His bio states he has more than 300K YouTube subscribers and lists @framebynishant for business inquiries. No press coverage was found in the digest.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio states he has 300k+ subscribers on YouTube.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/actorbhargav/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio directs business inquiries to @framebynishant.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/actorbhargav/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @actorbhargav, about 91K followers and 171 posts at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/actorbhargav/"}
+ ],
+ "not_found": ["The YouTube channel referenced in his bio is not named in the digest.", "No news, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

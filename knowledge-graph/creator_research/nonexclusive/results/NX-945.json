@@ -1,0 +1,16 @@
+{
+ "id": "NX-945", "name": "Ritu", "reported_minor": false,
+ "identity_note": "Instagram account @ft.ritu___ matches the roster handle and bio; its display name is 'Meghana ritu'. Possible duplicates NX-1110 and NX-S-221 (Ritu) are weak name matches and were not merged.",
+ "summary": "Meghana ritu (@ft.ritu___) is a Bangalore-based creator with about 43K Instagram followers and about 115 posts. Her bio reads 'Thoda filmy, thoda real' and says she is managed by @kalakaaarofficial. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio reads 'Thoda filmy, thoda real' and says she is managed by @kalakaaarofficial.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ft.ritu___/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @ft.ritu___ (display name Meghana ritu) with about 43K followers and 114-116 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ft.ritu___/"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

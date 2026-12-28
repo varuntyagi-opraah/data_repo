@@ -1,0 +1,61 @@
+{
+  "id": "NX-615",
+  "name": "Vaishnavi Rao",
+  "reported_minor": false,
+  "identity_note": "ABP explicitly mentions @vaishnavi_rao5 and identifies Mansi in Yeh Rishta Kya Kehlata Hai; Filmibeat embeds the same handle under Vaishnavi Prakash.",
+  "summary": "Vaishnavi Rao, also publicly credited as Vaishnavi Prakash, played Mansi in Yeh Rishta Kya Kehlata Hai. Her supplied own-post caption promotes Yes Madam's Korean body-polishing service. Modash separately lists a Simple Skincare post under the roster handle. Current paid campaign disclosure remains unverified.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "2019-04-05",
+      "detail": "ABP identifies @vaishnavi_rao5 as the actor playing Mansi in Yeh Rishta Kya Kehlata Hai.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://news.abplive.com/entertainment/television/yeh-rishta-kya-kehlata-hai-shivangi-joshi-shehzad-shaikh-others-attend-co-star-vaishnavi-rao-birthday-see-pics-958320/amp",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [
+    {
+      "date": "2023-07-24",
+      "detail": "Abhishek Nigam said he and Vaishnavi were friends and were not dating at the time; do not present this as current relationship status.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://filmibeat.com/television/news/2023/abhishek-nigam-breaks-silence-on-dating-reports-yeh-rishta-kya-kehlata-hai-actress-vaishnavi-rao-357991.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "2026-11-16",
+      "detail": "Previously collected own-post caption promotes Yes Madam Korean Body Polishing; supplied excerpt lacks a captured disclosure token, so promotional evidence only (B), not verified paid work.",
+      "confidence": "Verified",
+      "checked": "previously collected own-post excerpt in supplied brief; current fetch unavailable",
+      "url": "https://www.instagram.com/p/Df1b_VUKUXV/",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2026-07-16",
+      "detail": "Modash lists @vaishnavi_rao5 content about Simple Skincare Barrier Repair+; the displayed excerpt does not establish disclosure, so promotional evidence only (B).",
+      "confidence": "Likely",
+      "checked": "campaign directory page read",
+      "url": "https://www.modash.io/content-library/brands/simple-skincare-examples",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered handle identity, brand work, awards and controversies; no substantiated misconduct or independently confirmed award found.",
+    "Nexxus appeared with #Ad in a mirror search result, but original post was inaccessible; not promoted to Verified or a verified paid-history entry.",
+    "The #ad excerpt on the multi-creator Modash page belongs to a different creator; no #ad attributed to Vaishnavi from adjacent rows.",
+    "Unrelated designers, professionals and legal results sharing her name excluded."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 4
+}

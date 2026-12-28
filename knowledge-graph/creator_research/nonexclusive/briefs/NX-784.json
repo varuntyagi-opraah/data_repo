@@ -1,0 +1,42 @@
+{
+ "id": "NX-784",
+ "name": "Inder Damie",
+ "team": "UNKNOWN",
+ "city_on_roster": "Ludhiana, Punjab",
+ "instagram": {
+  "handle": "inderr_damie",
+  "followers": 527006,
+  "bio": "✉️ inderrdamie.collab@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-15",
+    "text": "Jldi krooooo #reel #wedding #parents #funny",
+    "url": "https://www.instagram.com/p/Deg-QCrTXib/"
+   },
+   {
+    "date": "2026-08-10",
+    "text": "Kuchu puchu couple #reel #explore #wedding #couple #meme",
+    "url": "https://www.instagram.com/p/Db3ASkoT_bP/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/inderr_damie/",
+  "instagram_followers": 507000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-071",
+   "name": "Inderpreet Singh",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "NX-S-369", "name": "Harsh Rajput", "reported_minor": false,
+ "identity_note": "Roster has only a name and 1.7M Instagram followers. Several creators share this name (a comedy creator @harshrajputin listed by an analytics site at about 1.9M, a Mumbai pharmacist-themed account, a tech creator, an actor/lifestyle account). None could be matched to the roster row, so no facts were attributed.",
+ "summary": "The creator could not be identified with confidence. Searches returned several different people named Harsh Rajput on Instagram, and a comedy creator account near the roster's follower size exists but the size does not match exactly and no second signal links it. No achievements, brand deals or controversies are recorded.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Candidate only: Instagram @harshrajputin listed by analytics site Qoruz at about 1.9M followers (roster says 1.7M); one signal, not confirmed by the roster.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/harshrajputin/instagram"}
+ ],
+ "not_found": ["Namesakes make identity unclear: no press, awards, brand deals or controversies attributed","A Josh Talks story page for a Harsh Rajput returned 404"],
+ "searches_run": 2
+}

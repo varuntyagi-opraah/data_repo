@@ -1,0 +1,44 @@
+{
+ "id": "NX-476",
+ "name": "ISHA",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "ishayadav__",
+  "followers": 1851097,
+  "bio": "Tu karm karta ja, phal ki chinta mat kar🌸\n👻- ishayadav_26\nAlt acc- @minimilistic_isha"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-07",
+    "text": "Shaadi Mubarak Mahua Singh ko Baki 9th October ko sabko nimantran Humare Youtube channel pe Shaam 4baje 🫶🏻.. #up #bihar #bhojpuri #puravjha ",
+    "url": "https://www.instagram.com/p/DeMLJUVkTtq/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ishayadav__?igsh=MWs3cmdzbThmMGJubg==",
+  "instagram_followers": 1700000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1034",
+   "name": "Isha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-546",
+   "name": "isha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "NX-S-204",
+ "name": "Vineet malhotra",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 64700,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@vmone",
+  "title": "Vineet Malhotra",
+  "subscribers": 3700000,
+  "description": "My name is Vineet Malhotra, and I am a tech and electronics Enthusiast based in Delhi, NCR. My reviews differ from others because I don't make Sponsored content on my Channel. I buy all the products, test them, and then review/compare them to make videos. My reviews aren't complete without the Uncomfortable Truth or the Pros and cons of products, and that's why I call them tRuE-VieW.\n\nI give buying links to all the products I review, all of which are my affiliate links. Using them for your purchase won't increase the price, but I may get some affiliate commission, which helps us run our YouTub"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-01-10",
+    "text": "Eureka Forbes Vacuum Cleaner",
+    "url": "https://www.youtube.com/watch?v=j5pdB9TG4mc"
+   },
+   {
+    "date": "2025-11-30",
+    "text": "Eureka Forbes Smart Clean Vacuum Cleaner| Best Robot Vacuum Cleaner for Home",
+    "url": "https://www.youtube.com/watch?v=-LAjrVaXgEk"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2025-08-05",
+    "text": "Amazon Scam 2025",
+    "url": "https://www.youtube.com/watch?v=qr_3qdxMBXE"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 64700,
+  "youtube_url": "https://youtube.com/@vmone?si=S0ZiK5mMwv2GPqXX",
+  "youtube_subscribers": 3630000
+ },
+ "possible_duplicate_roster_rows": []
+}

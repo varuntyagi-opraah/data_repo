@@ -1,0 +1,52 @@
+{
+ "id": "NX-835",
+ "name": "Bhagyashree Thakkar",
+ "reported_minor": false,
+ "identity_note": "Roster handle @ca.bhagyashreethakkar matches the Instagram profile and a Threads account with the same handle; YouTube channel from roster.",
+ "summary": "CA Bhagyashree Thakkar (@ca.bhagyashreethakkar) is a chartered accountant and personal finance creator covering finance, investing and taxes, with about 891K Instagram followers. Her bio says she was named among ICAI's 40 under 40 CAs in 2023. She also runs a YouTube channel (about 33K subscribers per roster) and a Threads account. No press coverage was found.",
+ "achievements": [
+  {
+   "date": "2023",
+   "detail": "Bio states she was named in ICAI's '40 under 40 CA' list in 2023.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/ca.bhagyashreethakkar/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Chartered accountant creating content on finance, investing, taxes, savings goals and career breaks.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/ca.bhagyashreethakkar/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @ca.bhagyashreethakkar (about 33,100 subscribers per roster).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@ca.bhagyashreethakkar"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @ca.bhagyashreethakkar.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@ca.bhagyashreethakkar"
+  }
+ ],
+ "not_found": [
+  "ICAI 40 under 40 recognition not confirmed by an independent source in the digest.",
+  "No news coverage, brand partnerships or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

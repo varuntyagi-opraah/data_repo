@@ -1,0 +1,211 @@
+1|Gaming;Comedy|horror games;GTA;Roblox;Hindi gaming;Lifestyle reels
+2|Comedy;Family entertainment|sibling skits;school life;festive;gadget unboxing
+3|Comedy;Travel & Lifestyle;Fitness|Ladakh;desi habits;character skits
+4|Comedy|Marathi;family skits;grandmother;street interviews
+5|Beauty;Fashion & Lifestyle|GRWM;dance;lip-sync;gaming
+6|Fashion & Lifestyle;Beauty|mirror selfies;travel;Nagpur;vlogs
+7|Technology & AI;Education|AI tools;gadgets;science;psychology;coding
+8|Comedy;Culture|Kashmiri;mother-character skits;Kashmir travel;family
+9|Gaming|GTA V;brother challenges;toys;Dubai vlogs
+10|Fashion;Beauty & Lifestyle|product demos;Mumbai;Nashik
+11|Comedy;Family entertainment|Hindi skits;middle-class family;emotional series
+12|Comedy|Kannada;Bengaluru life;skits
+13|Comedy|Hindi household drama;family skits;Shorts
+14|Gaming|BGMI;live streaming;girl gamer
+15|Comedy|Punjabi skits;Amritsar;lifestyle;outfits
+16|Comedy;Lifestyle|Hindi monologues;relatable;cats
+17|Comedy;Music|Punjabi skits;own music
+18|Comedy|Hindi relatable skits;jobs;government job life
+19|Gaming;Comedy|GTA-style real-life skits;brand storytelling
+20|Comedy;Entertainment|skit series;cricket reactions;event vlogs
+21|Comedy|Hindi skits;friends;village and corporate humour
+22|Comedy|character skits;relatable Shorts
+23|Gaming|Mobile Legends;streaming;cosplay;memes
+24|Entertainment;Live streaming|IRL streams;street interactions;music
+25|Technology & AI;Career & Education|AI tutorials;jobs;students
+26|Comedy;Couple content|couple skits;travel;dance;Shorts
+27|Gaming|BGMI;streaming;reactions
+28|Technology & AI|AI tool tutorials;startups;app building
+29|Lifestyle vlogs;Couple content|couple vlogs;gaming streams
+30|Comedy;Family entertainment|jija-saala skits;Hindi Shorts
+31|Fitness;Fashion|gym;athlete;apparel
+32|Comedy|parody;gym;real-life skits
+33|Technology & AI;Education|AI tools;AI educator;tutorials
+34|Fashion & Lifestyle|try-ons;bags;styling
+35|Fashion & Lifestyle|dance reels;Udaipur
+36|Comedy;Acting|Punjabi;transitions;acting skits
+37|Comedy;Family entertainment|saas-bahu skits;sisters;flatmates
+38|Comedy;Family entertainment|colony and joint-family skits;Hindi
+39|Comedy;Couple content|Hindi couple and family skits
+40|Gaming;Comedy|GTA-style real-life skits;challenges
+41|Comedy|friendship skits;Hindi Shorts
+42|Comedy;VFX & AI edits|CGI;AI edits;gaming;creator memes
+43|Fashion;Modelling|cinematic shorts;romance
+44|Gaming|Free Fire;live streaming;esports
+45|Comedy|multi-role skits;satire;Shorts
+46|Fashion;Travel & Lifestyle|travel;couple content;Ladakh
+47|Men's fashion;Grooming|skincare;lifestyle;Gurgaon;Delhi
+48|Entertainment;Gaming|live chatting;gaming streams;comedy skits
+49|Entertainment;Comedy|live streams;relatable skits
+50|Fashion;Beauty;Home & Lifestyle|GRWM;vlogs;Lucknow;home finds
+51|Fashion;Beauty|makeup;skincare
+52|Travel & Lifestyle;Fashion|travel vlogs;Southeast Asia;lip-sync
+53|Beauty|skincare;makeup tutorials;reviews
+54|Entertainment;Comedy;Gaming|horror stories;couple skits;reactions
+55|Lifestyle vlogs;Couple content|couple comedy;dogs;GTA live
+56|Comedy;Family entertainment|married-life comedy;daily vlogs
+57|Fashion;Beauty;Lifestyle|skincare;fit checks
+58|Comedy;Travel|Hindi skits;relationships;travel diaries
+59|Comedy|romantic and family skits;Jaipur
+60|Comedy;Couple content;Lifestyle|married-life skits;festivals;GTA live
+61|Lifestyle;Fashion;Grooming|travel;commentary
+62|Comedy;Fashion|relationship skits;fashion hauls
+63|Comedy|Marwadi satire
+64|Comedy;Couple content;Family entertainment|husband-wife skits;festivals;travel
+65|Comedy;Family entertainment|Punjabi skits;middle-class family
+66|Gaming;Comedy|streaming;GTA;BGMI;Roblox
+67|Lifestyle;Travel;Beauty|lip-sync;workouts;Bengaluru and Himachal
+68|Men's fashion;Travel & Lifestyle|brand demos;grooming;Jaipur
+69|Comedy;Pets|Hindi skits;family humour;pet dog
+70|Comedy;Fashion|Hindi and Punjabi skits;college humour;transitions
+71|Comedy|Punjabi multi-character skits;Shorts
+72|Fashion;Beauty;Lifestyle|outfit ideas;GRWM;college life
+73|Self-improvement;Education|mindset;manifestation;Hindi motivation
+74|Fashion;Beauty;Lifestyle|skincare;dance;lip-sync
+75|Entertainment;Comedy|rants;wedding life
+76|Fashion;Sneakers & Streetwear|shoe reviews;hauls;travel
+77|Entertainment;Beauty|lip-sync;cosplay makeup;skincare
+78|Fashion;Beauty|ethnic try-ons;carousels
+79|Fashion;Beauty;Lifestyle|Chandigarh;Delhi;store visits
+80|Comedy;Couple content|newlywed skits;family
+81|Self-improvement;Technology|motivation;creator workflow;youth audience
+82|Comedy;Relationships|dating monologues;vlogs
+83|Comedy|school-life characters;Shorts
+84|Comedy;Fashion & Lifestyle|relationship skits;transitions
+85|Fashion;Fitness;Travel|modelling;lifestyle
+86|Comedy;Couple content;Fitness|couple skits;lifestyle comedy
+87|Comedy;Fashion|transitions;entertainment
+88|Comedy;Gaming|school and family skits;GTA humour
+89|Comedy;Lifestyle|Punjabi;party and dance clips
+90|Comedy|gamer and classroom skits;Hindi
+91|Comedy;Lifestyle;Beauty|car skits;dance;lip-sync
+92|Education;Psychology & Health|relationships;masculinity;behaviour explainers
+93|Couple content;Lifestyle|festive vlogs;outfit transitions;Shorts
+94|Fashion|affordable hauls;try-ons;Meesho hauls
+95|Gaming;Travel|Bengali gaming;Minecraft;vlogs
+96|Technology;Gadgets|EV;product reviews;game promos
+97|Technology & AI;Education|DevOps;careers;projects
+98|Technology;Gadgets|AI;product reviews;tutorials
+99|Technology;Gadgets|AI;EV;product demos
+100|Technology;Gadgets;Comedy|smart-gadget skits;tutorials
+101|Fashion;Beauty;Family & Lifestyle|ethnic wear;makeup hauls;vlogs
+102|Technology & AI;Career & Education|software engineering;system design;interviews
+103|Beauty;Fashion & Lifestyle|skincare;lip-sync;dance
+104|Technology & AI;Education|coding tips;tool demos
+105|Men's fashion;Modelling|portraits;lifestyle
+106|Comedy;Family entertainment|relatable family skits;Shorts
+108|Finance & Business;Education|explainers;gym;college life
+109|Fashion;Beauty;Lifestyle|makeup tutorials;jewellery;salon demos
+110|Fashion;Beauty;Lifestyle|traditional looks;lip-sync;vlogs
+111|Technology;Career & Education|data engineering;interview prep;AI tools
+112|Technology & AI|AI tool tutorials;prompts;side hustles
+113|Fashion;Beauty;Lifestyle|travel
+114|Comedy;Family entertainment|Hindi family skits;damad-saas humour
+115|Fashion;Beauty;Lifestyle|
+116|Couple content;Comedy;Lifestyle|relationship content;couple skits
+117|Couple content;Comedy|challenges;shopping;Mumbai
+118|Technology & AI;Education|automation;Claude;AI tool tips
+119|Comedy;Challenges & Pranks|street dares;pranks
+120|Gaming;Lifestyle|GTA;Minecraft;lip-sync;Banaras
+121|Fashion;Beauty;Travel & Lifestyle|hauls
+122|Technology & AI;Career & Education|AI news;tech careers;cars
+123|Technology & AI|AI agents;automation;founder content
+124|Gaming|eFootball;mobile football games;guides
+125|Couple content;Comedy;Lifestyle vlogs|romantic skits;family;travel vlogs
+127|Technology;Education|Windows tips;Chrome extensions;AI tools
+128|Technology & AI;Education|tutorials
+129|Beauty;Fashion;Lifestyle|Telugu
+130|Technology & AI;Design|Adobe tools;Coursera;creative workflows
+131|Beauty;Fashion|skincare demos;GRWM;wedding looks
+132|Gaming;Fashion & Lifestyle|Minecraft;SMP;outfit reels
+134|Technology & AI|Hindi AI tools;websites;tutorials
+135|Gaming;Vlogs|Bengali gaming;GTA;lifestyle
+136|Technology & AI;Education|coding;web development;LangChain
+137|Beauty;Fashion;Lifestyle|product reviews;GRWM;lip-sync
+138|Travel & Lifestyle;Cricket;Devotional|temple travel;cricket games;retro fashion
+139|Business & Marketing;Technology & AI|AI for business;sales;founder lessons
+140|Men's fashion;Grooming|skincare;lifestyle
+141|Comedy;Food|cooking comedy;roommate skits
+142|Gaming|BGMI;esports explainers;commentary
+143|Skincare;Health & Education|dermatologist advice;product demos
+144|Gaming;Lifestyle|Free Fire;Shorts;streams
+145|Fashion;Beauty;Travel|fit checks;GRWM;vlogs
+146|Travel & Lifestyle;Storytelling|Himachal;mountains;story series
+147|Beauty|makeup tutorials;lip combos;haircare
+148|Gaming;Lifestyle|BGMI;PUBG Mobile;live streams;Assam
+149|Entertainment;Storytelling|scripted relationship skits
+150|Technology & AI;Education|AI tools;side hustles;prompts
+151|Technology & AI|automation;AI apps
+152|Beauty|skincare;makeup
+153|Technology & AI|tool demos;cybersecurity
+155|Technology & AI|Indian AI startups;explainers
+156|Gaming;Lifestyle|GTA;travel;cars;stunts
+157|Gaming;Lifestyle|Free Fire;cosplay;anime
+158|Comedy|Hindi skits;GTA humour;Shorts
+159|Gaming;Comedy|Minecraft;GTA;reactions
+160|Gaming;Lifestyle|Shorts
+161|Gaming;Comedy|co-op games;couple gaming
+162|Travel & Lifestyle|travel montages;Rajasthan
+163|Gaming|GTA;challenges;entertainment
+164|Comedy;Entertainment|reaction content
+165|Gaming|Minecraft SMP;BGMI;animations
+166|Gaming;Esports|Free Fire;team content
+167|Gaming|GTA;Minecraft;travel
+168|Gaming;Vlogs|Minecraft;BGMI;travel
+169|Comedy;Family entertainment|Hindi family skits;sibling series
+170|Comedy;Commentary;Gaming|reaction videos;vlogs;protests and events
+171|Relationships;Interviews|street interviews;love and marriage stories
+173|Travel|Meghalaya;drone views;festival clips
+175|Comedy;Lifestyle;Fashion|office life;relatable comedy;transitions
+176|Fashion;Lifestyle;Modelling|try-ons;store visits;vlogs;Kerala and Bengaluru
+177|Men's fashion;Skincare|budget product demos;deal hauls
+178|Food;Parenting;Lifestyle|home recipes;food tours;family travel
+179|Lifestyle;Travel;Career|tech careers;work from home
+180|Comedy;Family entertainment|sibling skits;POV;quiz series
+181|Fitness;Health|doctor athlete;transformation;medical student life
+182|Fashion;Lifestyle|photo montages;travel
+183|Fitness;Lifestyle;Wellness|yoga;vlogs;spiritual talk
+184|Fashion;Lifestyle|wedding and festive looks;Delhi
+185|Fashion;Lifestyle;Comedy|wedding outfits;dance
+186|Men's fashion;Lifestyle|wedding styling;festive
+187|Men's fashion;Grooming|lifestyle
+188|Fashion;Beauty;Lifestyle|dance;transitions
+189|Men's fashion;Skincare;Lifestyle|grooming;fragrance;cricket
+190|Pets;Comedy|dogs;cat;pet comedy
+191|Beauty|makeup tutorials;lipstick swatches;affordable skincare
+192|Lifestyle;Travel;Fashion|legal professional;hotel stays;events
+193|Lifestyle;Travel;Fashion|hotel events;festivals;Delhi NCR
+195|Lifestyle;Fashion;Comedy|vlogs;wedding looks;cars
+197|Men's fashion|affordable try-on hauls;shopping links
+198|Men's fashion;Lifestyle|aesthetics;fitness;fragrance
+200|Comedy;Couple content|relationship skits;reel compilations
+201|Fitness;Self-improvement|mindset;storytelling
+202|Fashion;Beauty;Lifestyle|
+203|Fashion;Lifestyle|
+204|Fashion;Beauty;Lifestyle|GRWM;transitions
+205|Fashion;Lifestyle;Travel|cafe skits;hosting
+206|Fashion;Beauty;Lifestyle|GRWM;travel vlogs
+207|Beauty|skincare;makeup
+208|Fashion;Beauty;Travel|lifestyle
+209|Beauty;Fashion;Lifestyle|makeup transformations
+210|Beauty;Fashion|skincare demos;GRWM;wedding looks
+211|Beauty;Fashion|skincare demos;GRWM
+212|Fashion;Beauty;Lifestyle|GRWM;ethnic wear;Himachal
+213|Comedy;VFX & AI edits|brand VFX ads;cinematic edits
+214|Gaming|Free Fire;comedy skits;vlogs
+215|Gaming;Technology|GTA;reaction and news;product showcases
+217|Comedy;Gaming|teacher skits;GTA
+218|Gaming;Vlogs|Minecraft;GTA;challenges
+219|Gaming;Travel|Minecraft;reactions;laptop demos
+221|Gaming;Lifestyle|Free Fire;vlogs;phone promos
+222|Fitness;Health & Nutrition|nutrition explainers;supplement demos

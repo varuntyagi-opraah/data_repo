@@ -1,0 +1,17 @@
+{
+ "id": "NX-276", "name": "Aditi Sudhakar", "reported_minor": false,
+ "identity_note": "The Instagram and Threads accounts @fakt_aditi match the roster handle and bio. The GitHub account aditisudhakar is not linked to her and was left out.",
+ "summary": "Aditi Sudhakar (@fakt_aditi) is a Mumbai-based creator with about 46-47K Instagram followers and 50 posts. Her bio describes her as an 'ARTISAN' and 'Selenophile' and says paid collaborations are taken by DM. She has about 4.4K followers on Threads. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio reads 'ARTISAN', 'Selenophile' and 'Paid collabs: DM'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/fakt_aditi/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @fakt_aditi with about 47K followers and 50 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/fakt_aditi/"},
+  {"date": "-", "detail": "Threads account @fakt_aditi with about 4.4K followers and 117 threads.", "confidence": "Verified", "checked": "search summary", "url": "https://www.threads.com/@fakt_aditi"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found.", "GitHub user aditisudhakar was not linked to this creator and was left out."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

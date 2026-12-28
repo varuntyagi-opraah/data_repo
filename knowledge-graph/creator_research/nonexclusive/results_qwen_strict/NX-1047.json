@@ -1,0 +1,76 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "2024",
+   "detail": "Participated in Bigg Boss Malayalam 6.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhishek_jayadeep_official/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Works as a software developer.",
+   "confidence": "Unverified",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://biggbossmalayalamvoting.com/abhishek-jayadeep-wiki-biography/"
+  },
+  {
+   "date": "-",
+   "detail": "Is a trailblazer in the fight for LGBTQ rights.",
+   "confidence": "Unverified",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://biggbossmalayalamvoting.com/abhishek-jayadeep-wiki-biography/"
+  },
+  {
+   "date": "-",
+   "detail": "Is a model with a height of 6'1\".",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhishek_jayadeep_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Managed by Grath Entertainment.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhishek_jayadeep_official/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @abhishek_jayadeep_official with 131K followers.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/abhishek_jayadeep_official/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is @abhishekjayadeepbiggboss with 270,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@abhishekjayadeepbiggboss"
+  }
+ ],
+ "not_found": [
+  "Full birth date",
+  "Net worth or income",
+  "Specific brand partnerships or sponsored campaigns",
+  "Family details",
+  "Vehicle ownership"
+ ],
+ "reported_minor": false,
+ "id": "NX-1047",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

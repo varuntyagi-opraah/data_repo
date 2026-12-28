@@ -1,0 +1,28 @@
+{
+ "id": "NX-1077",
+ "name": "Anshritofficial",
+ "reported_minor": false,
+ "identity_note": "Only the creator's own Instagram bio and posts (from the brief) and the roster YouTube URL are used. A web search for the handles returned nothing relevant; the YouTube About page did not load its details.",
+ "summary": "Anshrit (@anshrit9196) is a couple comedy account run by Anshul and Ritika, about 135K Instagram followers. The bio describes them as a real couple making daily comedy about marriage and life, with occasional travel. Posts are mostly Hindi husband-wife comedy reels. The roster also lists a YouTube channel, RoboashuVlogs, with about 15.7K subscribers. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio describes the account as Anshul and Ritika, a real couple making daily comedy about marriage and life, with occasional travel.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/anshrit9196/"}
+ ],
+ "family": [
+  {"date": "-", "detail": "Anshul and Ritika present themselves as a married couple and appear together in the account's content.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/DgNqZKeTeDW/"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @anshrit9196.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/anshrit9196/"},
+  {"date": "-", "detail": "YouTube channel RoboashuVlogs, as listed on the roster (about 15.7K subscribers per roster); channel page details did not load.", "confidence": "Likely", "checked": "search summary", "url": "https://www.youtube.com/@RoboashuVlogs"}
+ ],
+ "not_found": [
+  "A search for anshrit9196 / Anshritofficial / RoboashuVlogs found no press, interviews, brand deals, awards or controversies.",
+  "YouTube About page returned no description or links.",
+  "Surnames and city not confirmed beyond roster (New Delhi)."
+ ],
+ "searches_run": 1
+}

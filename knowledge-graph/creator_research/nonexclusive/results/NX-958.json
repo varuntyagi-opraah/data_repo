@@ -1,0 +1,38 @@
+{
+ "id": "NX-958",
+ "name": "Subhash",
+ "reported_minor": false,
+ "identity_note": "Roster handle @97subhash; own Instagram profile matched (display name 'Tot Subhash'). Roster YouTube @nakkanley matches the #nknleyy tag in his bio.",
+ "summary": "Subhash (@97subhash, 'Tot Subhash') is a Bangalore-based natural athlete and fitness creator with about 470K Instagram followers and about 77K YouTube subscribers. His bio lists discount codes for @beastlife.india and @wrathxenergy and invites paid collaboration enquiries.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes him as a natural athlete and lists discount codes for @beastlife.india and @wrathxenergy.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/97subhash/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @nakkanley (roster; matches the #nknleyy tag in his bio).",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@nakkanley"
+  }
+ ],
+ "not_found": [
+  "News pages on other people named Subhash (NDTV, News18, Subhash Chandra/Economic Times) are namesakes; left out.",
+  "Bio discount codes for @beastlife.india and @wrathxenergy are not described as partnerships, so not recorded as brand deals.",
+  "No press coverage, awards or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "NX-1191",
+ "name": "Surbhi",
+ "team": "Samsung",
+ "city_on_roster": "Meerut",
+ "instagram": {
+  "handle": "surbhi_galthaliya",
+  "followers": 90796,
+  "bio": "📍𝐌𝐞𝐞𝐫𝐮𝐭 (𝐔𝐏𝟏𝟓) 💪🏻\n🌸ꗥ～ꗥ🌸 𝐇𝐚𝐫 𝐡𝐚𝐫 𝐌𝐚𝐡𝐚𝐝𝐞𝐯 🌸ꗥ～ꗥ🌸"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-20",
+    "text": "Apne business ko online grow karein ya apne smartphone se genuine earning shuru karein! 📱💸 Miliye VENORA Gigs se—ek all-in-one digital marke",
+    "url": "https://www.instagram.com/p/Df93DMmSRN8/"
+   },
+   {
+    "date": "2024-11-19",
+    "text": "🌸✨..•*•..✨🌸पगले… शेरनी की भूख और मेरा साड़ी वाला लुक दोनों ही जानलेवा है ….🫣😂….🔥🌸..•*•..✨🌸.. . . Don’t forget to follow @surbhi_galthaliya .",
+    "url": "https://www.instagram.com/p/DCkDH5yzMHa/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/surbhi_galthaliya?igsh=YmhldHVqbDV4cmN1&utm_source=qr",
+  "instagram_followers": 91265,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-201",
+   "name": "Surbhi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

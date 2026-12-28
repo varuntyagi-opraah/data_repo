@@ -1,0 +1,28 @@
+{
+ "id": "NX-1069", "name": "Stylemenext", "reported_minor": false,
+ "identity_note": "Roster Instagram yashpadhye (bio links YouTube channel Yash & Nilam, 1.3M+). The article names Yash Padhye and Nilam Parmar as co-creators; the brief's own posts match the wedding timing.",
+ "summary": "Stylemenext is the Instagram of Yash Padhye, who runs the YouTube channel Yash & Nilam (about 1.3M subscribers) with his wife Nilam Parmar. The channel carries vlogs, pranks, challenges and couple comedy. Nilam is a fashion creator reported by Bollywood Shaadis as ranked 29th in Forbes India's 100 Digital Stars, with past work for Myntra and L'Oreal. The couple married in December 2024. No controversies were found.",
+ "achievements": [
+  {"date":"2021-04-13","detail":"The channel posted an unboxing of its YouTube Silver Play Button, reached in about 60 days per the title.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=bjPLzTrYp9Y"},
+  {"date":"2022-07-21","detail":"The channel posted that Nilam's name is in a Forbes magazine list of big creators.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=cc8HcH-Vbn8"},
+  {"date":"2024-12-16","detail":"Bollywood Shaadis reports Nilam ranked 29th in Forbes India's 100 Digital Stars.","confidence":"Likely","checked":"article read","url":"https://www.bollywoodshaadis.com/amp-articles/fashion-influencer-nilam-parmar-marries-yash-padhey-58925"}
+ ],
+ "background": [
+  {"date":"2024-12-16","detail":"Article says the two met as friends, were together about ten years, and Nilam proposed in an Instagram video filmed near Kolasi Lake, Kazakhstan.","confidence":"Likely","checked":"article read","url":"https://www.bollywoodshaadis.com/amp-articles/fashion-influencer-nilam-parmar-marries-yash-padhey-58925"}
+ ],
+ "family": [
+  {"date":"2024-12","detail":"Yash married fellow creator Nilam Parmar; a December 2025 anniversary post marks one year of marriage.","confidence":"Likely","checked":"article read","url":"https://www.bollywoodshaadis.com/amp-articles/fashion-influencer-nilam-parmar-marries-yash-padhey-58925"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2024-12-16","detail":"Article says Nilam has collaborated with brands including Myntra and L'Oreal.","confidence":"Likely","checked":"article read","url":"https://www.bollywoodshaadis.com/amp-articles/fashion-influencer-nilam-parmar-marries-yash-padhey-58925"},
+  {"date":"2025-12-03","detail":"Instagram post by the couple's account promotes Olaplex post-wedding hair care.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DRzb4zsDIBX/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Yash & Nilam, about 1.3M subscribers; business contact listed on channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@yashnilam"}
+ ],
+ "not_found": ["Searched once for press on the couple and brand deals; only one article found. No controversies, vehicles or hometown found."],
+ "searches_run": 1
+}

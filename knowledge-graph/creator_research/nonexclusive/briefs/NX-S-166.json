@@ -1,0 +1,34 @@
+{
+ "id": "NX-S-166",
+ "name": "As tech",
+ "team": "UNKNOWN",
+ "city_on_roster": "Gurgaon",
+ "instagram": {
+  "handle": "",
+  "followers": 3600000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@astechop",
+  "title": "A_S TECH",
+  "subscribers": 193000,
+  "description": "For Buisness: sahil@collabx.in\n\n"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2022-08-31",
+    "text": "Why My Channel Got Hacked ? How To Recover Hacked Channel !",
+    "url": "https://www.youtube.com/watch?v=f3x5GCM62V8"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 3600000,
+  "youtube_url": "https://youtube.com/@astechop?si=4CttCtThGHtZQRCG",
+  "youtube_subscribers": 174000
+ },
+ "possible_duplicate_roster_rows": []
+}

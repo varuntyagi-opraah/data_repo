@@ -1,0 +1,22 @@
+{
+ "id": "NX-182", "name": "Ankita Mestry", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @glow_girl__ (Mumbai). Web searches for the name and handle returned only influencer directory pages and namesakes (other creators named Ankita); none were used. Possible duplicate roster row EX-074 (same handle, strong match).",
+ "summary": "Ankita Mestry runs the Mumbai-based Instagram account @glow_girl__ (about 180k followers per brief). Her Instagram bio links a label account, @shadesxglowgirl. Influencer directories list her in beauty, fashion and lifestyle content, but no press coverage, brand deals, awards or controversies were found in public reporting.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram bio lists a label account @shadesxglowgirl as her own label.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/glow_girl__/"}
+ ],
+ "not_found": [
+  "Searched name + handle and name + brand/award/interview: no news articles, press brand deals, awards or controversies found.",
+  "Directory pages (socialveins, tring.co.in) describe her as a Mumbai beauty/lifestyle creator but are templated content; not recorded.",
+  "Results for Ankita Sehgal and Ankita Chawla are namesakes, not this creator.",
+  "YouTube channel referenced in a 2024 own post was not identified by URL; not recorded."
+ ],
+ "searches_run": 2
+}

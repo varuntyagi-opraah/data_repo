@@ -1,0 +1,24 @@
+{
+ "id": "NX-838", "name": "Jagan Kalakoti", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @notyourdaaju. Web searches for the name and handle returned only unrelated people named Jagan (e.g. politician Jagan Mohan Reddy); nothing was attributed from them. All facts below come from his own Instagram bio.",
+ "summary": "Jagan Kalakoti posts as @notyourdaaju on Instagram (about 178k followers per brief), with fashion, wedding-season outfit, fitness and cafe-owner content. His bio lists Uttarakhand as location and names him founder of @silsila.life (where he is also the barista) and @thesaltandsugarco_. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio gives his location as Uttarakhand (roster lists New Delhi).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/notyourdaaju/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Founder of @silsila.life, a cafe brand where he also works as barista, per his Instagram bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/notyourdaaju/"},
+  {"date":"-","detail":"Founder of @thesaltandsugarco_, per his Instagram bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/notyourdaaju/"}
+ ],
+ "not_found": [
+  "Searched name, handle and cafe name (Silsila, Uttarakhand): no news, interviews, brand-deal press, awards or controversies found.",
+  "Cafe location (city) not confirmed by any public source; not recorded.",
+  "Bio also lists a personal account marked 'Pvt.'; not recorded as an official account."
+ ],
+ "searches_run": 2
+}

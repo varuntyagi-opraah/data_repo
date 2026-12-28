@@ -1,0 +1,37 @@
+{
+ "id": "NX-S-323",
+ "name": "Indrani Biswas",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name, about 1.1M followers and Kolkata. A talent-network listing describes a comedy creator Indrani Biswas with 1.1M Instagram and 4.2M YouTube followers, and a biography site describes a Bengali comedy YouTuber schooled in Kolkata; both fit but are weak sources. The listing gives Darjeeling as base, which differs from the roster.",
+ "summary": "Indrani Biswas appears to be a Bengali comedy creator making Hindi, English and Bengali content; a talent-network listing puts her at about 1.1M Instagram and 4.2M YouTube followers with pranks and roasts as her format. Sources disagree on her base (Kolkata on roster, Darjeeling on the listing). No reputable press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Biography site describes her as a Bengali YouTuber and comedy entertainer who attended GD Goenka school in Kolkata, with birth year 1999.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/video-creator/indrani-biswas"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "Digital Berries talent listing describes her as a comedy creator (pranks and roasts) in Hindi, English and Bengali, based in Darjeeling, with 1.1M Instagram and 4.2M YouTube followers.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://talent.digitalberries.co.in/creator/indrani-biswas/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Digital Berries links Instagram @wondermunna, but no second independent signal confirms it; not recorded as an account.",
+  "LinkedIn and Facebook profiles for Indrani Biswas could be namesakes; not used.",
+  "No press coverage, brand campaigns or controversies found; full birth date not recorded (rule)."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

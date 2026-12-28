@@ -1,0 +1,62 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The creator is a tech, auto, and AI content creator who produces reviews, tips, and unboxings.",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/d4utamil/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator is represented by the agency Exif Media.",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/d4utamil/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "The creator is repped by Exif Media.",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/d4utamil/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "The creator's Instagram handle is @d4utamil with 179,000 followers.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/d4utamil/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator's YouTube channel is @d4utamil with 184,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "YouTube channel; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@d4utamil"
+  }
+ ],
+ "not_found": [
+  "Full legal name",
+  "Specific city of residence (only 'India' or 'Tamil' region implied)",
+  "Age or date of birth",
+  "Family details",
+  "Vehicle ownership",
+  "Specific brand partnerships or campaigns (only agency representation confirmed)"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-196",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

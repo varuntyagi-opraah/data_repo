@@ -1,0 +1,26 @@
+{
+ "id": "NX-112",
+ "name": "Rohit Mavle",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-04-28",
+   "detail": "Headline (The Times of India): Rohit Mavle - The Times of India",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX21YRC1vYmltVE5GalVFWUpidUJ6b3UyUVFzeDd0aUV4OEhVM3BFTm1EUnFQWjRiNk1QTEwtdUtxbEUzUGZhQ1kzVGFqT0treVNsYWFRVWJ0Mm8wTllWWE91MHZ2STV2OXJHLUtZX09rQndMWlR5Y3hYTndqQWFqbjVTdVc1SlkzcW1jWnBCT0lka3RXWFpCN2pvM1hHczDSAaQBQVVfeXFMT0NRYnUxOE9SVEc3SkVyTERmT19meGRWNlZuWVB4TGxiNERyQUI3b0QwZDVBaWZZMnhmb3NlT3Z6T1lvRkpJdVNKRUVOZnhjZV91SVhfemt5NGd2cnlMb050QzhvX0Jpci16cEdXYmhqMy04YmIyRDRVeDhKaEZzR2l2eHFTaGFwTW9udUE4T3RlLU5HZVQ3SWFKUTlpYUw0VkYtSTk?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

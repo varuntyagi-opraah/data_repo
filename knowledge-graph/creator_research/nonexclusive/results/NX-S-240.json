@@ -1,0 +1,27 @@
+{
+ "id": "NX-S-240",
+ "name": "Atul Mishra",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @mishrapur (Mishrapur), whose description signs off 'Team:- Mishrapur' and tags #Atulmishra. Roster row EX-114 (Atul Mishra, Exclusive) is a strong possible duplicate (same YouTube channel); no facts merged from it.",
+ "summary": "Atul Mishra runs the Hindi comedy YouTube channel Mishrapur (about 397K subscribers per brief), posting daily short comedy videos on relationships, couples and 'men will be men' themes. The channel posted unboxing videos of its YouTube Silver Play Button in October and December 2023. No press coverage, brand deals or controversies were found in the limited search.",
+ "achievements": [
+  {"date": "2023-10-14", "detail": "Channel posted a video announcing receipt of its YouTube Silver Play Button (100K subscribers).", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=S8vBMLrRplc"},
+  {"date": "2023-12-16", "detail": "Channel posted a Silver Play Button unboxing video dedicating it to his parents.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=lc5bf8Fmvuc"}
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel Mishrapur (@mishrapur), comedy shorts, about 397K subscribers per brief.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@mishrapur"}
+ ],
+ "not_found": [
+  "Web search for 'Mishrapur' Atul Mishra YouTuber returned only unrelated creators; no press, interviews, awards, brand deals or controversies found.",
+  "YouTube about page fetch returned no usable content (no linked accounts seen); official Instagram not identified, so none recorded.",
+  "Wedding-themed and 'IIFA award' videos on the channel are comedy skits; not treated as evidence of a real marriage or award.",
+  "Other people named Atul Mishra exist; nothing attributed without a channel link."
+ ],
+ "searches_run": 1
+}

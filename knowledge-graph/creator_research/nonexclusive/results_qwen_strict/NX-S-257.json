@@ -1,0 +1,21 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Identity confirmation: Search results for 'Sunil Arya' returned profiles for a politician in Aligarh, a doctor in Gorakhpur, a researcher at HKUST, and a tech manager on LinkedIn, none of which match the 'Tech Arya' YouTube channel or the creator's specific niche.",
+  "Biographical details: No information found regarding the creator's age, location, or professional background in the tech space.",
+  "Social Media Stats: The roster lists 271,000 YouTube subscribers, but no external source in the digest confirms this figure or links it to the name Sunil Arya."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-257",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

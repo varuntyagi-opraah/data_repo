@@ -1,0 +1,28 @@
+{
+  "id": "NX-751",
+  "name": "Mayank",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @thatsarcastictrash and displays the full name Mayank Tiwari. The possible EX-215 duplicate is a weak name-only match.",
+  "summary": "Mayank Tiwari describes his content as glam comedy and says he works as a data analyst.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio describes glam comedy content and says Mayank Tiwari works as a data analyst.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/thatsarcastictrash/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "EX-215 was not merged because the duplicate suggestion is based only on a common first name."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

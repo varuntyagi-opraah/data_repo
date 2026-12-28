@@ -1,0 +1,23 @@
+{
+ "id": "NX-S-297", "name": "Shivam Malik", "reported_minor": false,
+ "identity_note": "Roster holds only YouTube channel @ShivamMalik09 (about 9.7M subscribers). THR India profile of a news-reels creator named Shivam Malik matches the channel's news/police/scam content, but the THR page was not seen linking the channel itself. No roster duplicates.",
+ "summary": "Shivam Malik is a Hindi news-explainer creator with a YouTube channel of about 9.7M subscribers (roster). The Hollywood Reporter India ranked him 48th on its Creator A-List 2025, describing him as a top Shorts creator who turns daily news on health, finance, politics and economics into short videos. In 2023 he launched an AI avatar, ShivamMalik.ai. The brief's own posts show award-function, wedding-news and police/scam-awareness videos and a 2026 iPhone giveaway. No controversies were found.",
+ "achievements": [
+  {"date":"2025","detail":"Ranked 48th on The Hollywood Reporter India Creator A-List 2025; page says he averages over 3 million views per video.","confidence":"Likely","checked":"article read","url":"https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators"},
+  {"date":"2026-11-21","detail":"Announced the winner of an iPhone 17 Pro Max giveaway on his channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ockn5lO7caY"}
+ ],
+ "background": [
+  {"date":"-","detail":"A Josh Talks profile (seen only in a search summary; page returned 404) says he is from Muzaffarnagar and rose from modest origins, with a TikTok video as a turning point.","confidence":"Unverified","checked":"search summary","url":"https://www.joshtalks.com/josh-talks/stories/shivam-malik"},
+  {"date":"2025","detail":"THR India says he turns daily news into short Reels in easy Hindi and spots stories before they go viral.","confidence":"Likely","checked":"article read","url":"https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date":"2023","detail":"Launched AI avatar ShivamMalik.ai, which interacted live with cricketer MS Dhoni at an event with over 200 creators, per THR India.","confidence":"Likely","checked":"article read","url":"https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @shivammalik09, about 9.7M subscribers; brand collaboration contact listed on channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@shivammalik09"},
+  {"date":"-","detail":"Instagram candidate @shivammalik09 (directory lists about 17.3M followers; THR says 15.7M), candidate, not confirmed by the roster. Handle matches the YouTube handle and THR follower figure is of similar size, but no direct link seen.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/shivammalik09"}
+ ],
+ "not_found": ["No brand campaigns, controversies, legal matters or interviews found in press.","Family not researched beyond roster posts (none public)."],
+ "searches_run": 2
+}

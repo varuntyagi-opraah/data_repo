@@ -1,0 +1,16 @@
+{
+ "id": "NX-890", "name": "Monu", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @direct_monu under the name Monu Sultan ( Kalu ) with the same bio.",
+ "summary": "Monu Sultan (@direct_monu) is an Instagram comedy/character creator with about 55K followers. His bio lists the characters or series 'Kalu' (Kalu ki galat family) and 'Kartab' (Filmy Andaz) and invites paid promotions. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio lists 'Kalu ( Kalu ki galat family )' and 'Kartab ( Filmy Andaz )' and states 'DM for paid promotions'.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/direct_monu/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @direct_monu (Monu Sultan ( Kalu )), about 55K followers and 509-525 posts across snippets.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/direct_monu/"}
+ ],
+ "not_found": ["No news, awards or brand campaigns in the digest. Phone number in bio deliberately not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

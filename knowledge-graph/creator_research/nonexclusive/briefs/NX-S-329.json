@@ -1,0 +1,36 @@
+{
+ "id": "NX-S-329",
+ "name": "Koushal Monga",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi/ Haryana",
+ "instagram": {
+  "handle": "",
+  "followers": 468000,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 468000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-447",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-153",
+   "name": "Koushal Monga",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

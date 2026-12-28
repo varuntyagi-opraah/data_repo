@@ -1,0 +1,82 @@
+{
+ "id": "NX-S-417",
+ "name": "NAGA SHAURYA",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the distinctive name 'NAGA SHAURYA' and about 895K followers, with no handle or channel. All search results concern the Telugu actor-producer of that name and no namesake appeared, so facts are attributed to him; because the roster has no handle to confirm the match, outlet rows are Likely at most and Wikipedia/biography rows Unverified.",
+ "summary": "Naga Shaurya is a Telugu film actor and producer (reported birth year 1989, from Eluru, Andhra Pradesh) who debuted in Cricket, Girls and Beer (2011) and broke through with Chandamama Kathalu (2014). His home banner Ira Creations produced films including Chalo and Aswathama (2020). Wikipedia notes a career setback after five poorly received films, and Telugu360 reported in April 2026 that he had not announced a new film. A biography site reports his 2022 marriage to Bengaluru interior designer Anusha Shetty.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "1989",
+   "detail": "Wikipedia reports he was born in 1989 in Eluru, Andhra Pradesh, lived in Vijayawada, and moved to Hyderabad to pursue acting.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Naga_Shaurya"
+  },
+  {
+   "date": "2011",
+   "detail": "Debuted in Cricket, Girls and Beer (2011); his home banner Ira Creations produced Aswathama (2020), which Wikipedia calls profitable, before a decline with five poorly received films.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Naga_Shaurya"
+  },
+  {
+   "date": "2014",
+   "detail": "Biography site credits his breakthrough to the National Award-winning anthology Chandamama Kathalu.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://naction.in/naga-shaurya/"
+  },
+  {
+   "date": "-",
+   "detail": "Famous Birthdays lists films Chandamama Kathalu, Dikkulu Choodaku Ramayya and Jyo Achyutananda and says he produced Chalo.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/naga-shaurya.html"
+  }
+ ],
+ "family": [
+  {
+   "date": "2022-11-20",
+   "detail": "Biography site reports he married Anusha Shetty, a Bengaluru-based interior designer.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://naction.in/naga-shaurya/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {
+   "date": "2018",
+   "detail": "Biography site says Nartanasala, produced by his banner Ira Creations, was criticised by The News Minute for its treatment of gay characters, which reviewers called offensive and regressive.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://naction.in/naga-shaurya/"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-04-14",
+   "detail": "Telugu360 reports he had not announced any new film and that fans were waiting for his comeback.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.telugu360.com/what-happened-to-naga-shaurya/"
+  },
+  {
+   "date": "2026",
+   "detail": "Biography site lists an upcoming Telugu film, Police Vari Hecharika, directed by K P Rajendra.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://naction.in/naga-shaurya/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Roster has no handle; his Instagram account was not in the digest.",
+  "No press-reported brand partnerships found.",
+  "Full birth date and parents not recorded per rules; net worth pages ignored."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

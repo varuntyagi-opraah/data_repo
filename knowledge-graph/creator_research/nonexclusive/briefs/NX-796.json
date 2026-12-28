@@ -1,0 +1,29 @@
+{
+ "id": "NX-796",
+ "name": "Rohit & Nia",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai, Maharashtra",
+ "instagram": {
+  "handle": "udaan_creatorz",
+  "followers": 114455,
+  "bio": "Managed by - @opraah.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-18",
+    "text": "kab hogi meri shaadi mummy? #udaancreators",
+    "url": "https://www.instagram.com/p/DeoSp4NqkcR/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/udaan_creatorz/",
+  "instagram_followers": 80900,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,16 @@
+{
+ "id": "NX-944", "name": "Vibha", "reported_minor": false,
+ "identity_note": "Instagram account @vibhakallianpur matches the roster handle and bio. The Economic Times 'vibha' topic page covers namesakes (Vibha Devi, Vibha Padalkar, Vibha Harish, VIBHA) and was left out. The small account @vibha_kallianpur_ is not linked to her. Possible duplicate EX-035 (Vibha) is a weak name match and was not merged.",
+ "summary": "Vibha (@vibhakallianpur) is a Bangalore-based lifestyle, beauty and vlog creator with about 46K Instagram followers and 73 posts. Her bio says she is managed by @kalakaaarofficial. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio lists Bangalore, lifestyle, beauty and vlogs, and says she is managed by @kalakaaarofficial.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vibhakallianpur/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @vibhakallianpur with about 46K followers and 73 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vibhakallianpur/"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found.", "Economic Times 'vibha' topic results are namesakes.", "@vibha_kallianpur_ (48 followers) was not linked to her."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "NX-427",
+  "name": "Palak Tripathi",
+  "reported_minor": false,
+  "identity_note": "The Instagram result matches roster handle @palakjhapakke. The Pratapgarh student in the article was not tied to this handle.",
+  "summary": "Palak Tripathi describes herself as a creator aiming for cinema work and lists Bombay in her profile. The digest contains no attributable press or brand campaign.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "Her main Instagram bio names @plukkk01 as a personal account.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/palakjhapakke/"
+    }
+  ],
+  "not_found": [
+    "Excluded the Pratapgarh school-topper article because no roster-handle match was shown."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

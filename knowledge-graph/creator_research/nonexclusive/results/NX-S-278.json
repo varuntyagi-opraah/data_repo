@@ -1,0 +1,21 @@
+{
+ "id": "NX-S-278", "name": "Pooja Das", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel youtube.com/@poojaadas (Chandigarh). A third-party directory copy of Instagram @poojadaas_ shows the name 'Pooja Das', location Chandigarh, '170K YouTube fam' in the bio and a public link to youtube.com/@poojaadas. That account is recorded only as a candidate.",
+ "summary": "Pooja Das runs the YouTube channel 'Pooja Das' (@poojaadas), which is about 163-165K subscribers by roster/brief data and has the description 'Welcome to my Whimsy World'. Her recent Shorts cover makeup hacks, wedding-season looks and petite fashion, and are tagged to Chandigarh. A candidate Instagram, @poojadaas_ (about 170K followers per a directory listing), describes fashion, beauty, lifestyle and self-portrait content. No press coverage, brand-deal reporting or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"2026","detail":"Channel content includes makeup tutorials, wedding-season makeup looks and petite/short-girl fashion, with a Chandigarh tag on a Short.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=k2UT6o9-8dQ"},
+  {"date":"-","detail":"The directory copy of the candidate Instagram bio gives location as Chandigarh and the niche as self-portrait photography, fashion, beauty and lifestyle.","confidence":"Unverified","checked":"biography site","url":"https://socialveins.com/influencer/instagram/poojadaas_"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Pooja Das' (@poojaadas), roster channel, about 165K subscribers on roster.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@poojaadas"},
+  {"date":"-","detail":"Instagram @poojadaas_ is a candidate, not confirmed by the roster. A directory copy shows the same name, Chandigarh location, a '170K YouTube fam' bio line and a public link to youtube.com/@poojaadas; about 170K followers.","confidence":"Unverified","checked":"biography site","url":"https://socialveins.com/influencer/instagram/poojadaas_"}
+ ],
+ "not_found": [
+  "No news articles, interviews, awards, press-reported brand deals or controversies found for this Pooja Das.",
+  "Search results about Dhinchak Pooja (Pooja Jain) and other Poojas are different people and were excluded.",
+  "The YouTube About page fetch returned no details (no links, join date)."
+ ],
+ "searches_run": 2
+}

@@ -1,0 +1,39 @@
+{
+ "id": "NX-837",
+ "name": "Khushi Grewal",
+ "team": "CAP",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "khushigrewall",
+  "followers": 143613,
+  "bio": "Making AI easy (and fun) to understand \nAI | Tech | TEDx Speaker\n📩 contactkhushigrewal@gmail.com"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@khushigrewall",
+  "title": "Khushi Grewal",
+  "subscribers": 2910,
+  "description": ""
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-05",
+    "text": "Follow for Day 5 ❤️ Multithreading does NOT make your Python code faster. We’re taught that threads run in parallel. That’s true in Java and",
+    "url": "https://www.instagram.com/p/DfXNerBp-Kb/"
+   },
+   {
+    "date": "2026-11-02",
+    "text": "More Data Won't Fix Underfitting (Here's What Will)",
+    "url": "https://www.youtube.com/watch?v=rYNO79v5XKw"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/khushigrewall/",
+  "instagram_followers": 138317,
+  "youtube_url": "https://www.youtube.com/@khushigrewall",
+  "youtube_subscribers": 2580
+ },
+ "possible_duplicate_roster_rows": []
+}

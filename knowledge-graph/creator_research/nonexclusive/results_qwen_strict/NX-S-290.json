@@ -1,0 +1,37 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Delhi.",
+   "confidence": "Likely",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "-"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel is @realhybrid_ashi with 390,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@realhybrid_ashi"
+  }
+ ],
+ "not_found": [
+  "The search results for 'Ayushi Sharma' include a 23-year-old LLB student in Jaipur accused of murder and an Economic Times journalist; these are namesakes and have been excluded.",
+  "No specific brand partnerships or sponsored campaigns were found in the digest.",
+  "No controversies specific to the creator were found in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-290",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

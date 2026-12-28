@@ -1,0 +1,58 @@
+{
+ "id": "NX-982",
+ "name": "YASH ARORA",
+ "reported_minor": false,
+ "identity_note": "Instagram @yjreviews shows name Yash Arora; Sportskeeda names Yash Arora as YJ Reviews.",
+ "summary": "Yash Arora (@yjreviews, about 384K Instagram followers), known as YJ Reviews, makes football content and supports Real Madrid. Sportskeeda listed him in 2022 among Indian football content creators and noted his podcast 'Tameez Se'. His bio says he is building @astra_vastra and @insigne_eyewear.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "2022-07-06",
+   "detail": "Sportskeeda described Yash Arora (YJ Reviews) as an Indian football content YouTuber and Real Madrid supporter.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  },
+  {
+   "date": "-",
+   "detail": "Bio says he is building @astra_vastra and @insigne_eyewear.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/yjreviews/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2022-07-06",
+   "detail": "Featured in Sportskeeda's list of 5 Indian social media enthusiasts famous for football content.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "2022",
+   "detail": "Sportskeeda says he started a podcast called 'Tameez Se'.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  },
+  {
+   "date": "-",
+   "detail": "Bio lists @chaosclub.uh, @lang00rs and @official.unseenhours.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/yjreviews/"
+  }
+ ],
+ "not_found": [
+  "No controversies or brand campaigns found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

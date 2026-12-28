@@ -1,0 +1,29 @@
+{
+ "id": "NX-1001",
+ "name": "Bristi",
+ "team": "UNKNOWN",
+ "city_on_roster": "West Bengal",
+ "instagram": {
+  "handle": "little_pink_flag",
+  "followers": 18011,
+  "bio": "Bubbly with bite 🐣\nHelping you glow ✨ \nMakeup • Skincare • Beauty Tips •Fashion ✨ \n•Siliguri,WB 📍 🪬🧿\nManaged by @grathentertainment \n.\n♈️\n.\n💍\n.\n🕉️"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/little_pink_flag?igsh=MWlqenFjaWNyMDdmMg%3D%3D&utm_source=qr",
+  "instagram_followers": 15665,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-279",
+   "name": "Bristi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

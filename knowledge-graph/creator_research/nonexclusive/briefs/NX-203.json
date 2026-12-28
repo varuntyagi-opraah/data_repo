@@ -1,0 +1,39 @@
+{
+ "id": "NX-203",
+ "name": "Valencia",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "youreastindiangirl",
+  "followers": 12926,
+  "bio": "Just a Catholic, living hilarious life🎬✨\n✉️ | youreastindiangirl@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-27",
+    "text": "Watch till the end for my dad’s reaction ! 🥲 (Viral, Mumbai, East Indian, catholic, wedding, Uttan, manori, Gorai, Vasai, Bandra) #viralreel",
+    "url": "https://www.instagram.com/p/DgQH1sUKm20/"
+   },
+   {
+    "date": "2026-11-26",
+    "text": "😂😂 (Viral, East Indian , Catholic, Mumbai, wedding, comedy, Marathi, Uttan, manori, Gorai, Vasai, Bandra) #viralreels #eastindianculture #tr",
+    "url": "https://www.instagram.com/p/DgNXzk7hWzS/"
+   },
+   {
+    "date": "2026-11-19",
+    "text": "Congratulations 💃 (Viral, wedding, Catholic, Mumbai, trending, East Indian, Uttan, manori, Gorai, Vasai, Bandra) #viralreels #eastindiancult",
+    "url": "https://www.instagram.com/p/Df9DckyBECZ/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/youreastindiangirl/",
+  "instagram_followers": 12000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

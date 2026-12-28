@@ -1,0 +1,27 @@
+{
+ "id": "NX-181",
+ "name": "Smitha Patil",
+ "reported_minor": false,
+ "identity_note": "No external page found that mentions @thedailybread__ or the 'Smitaraa' brand. The facts below come from the roster Instagram account's bio and own posts in the brief. Bangalore food blogger Smitha Kalluraya (@smithakalluraya) is a different person and was excluded.",
+ "summary": "Smitha Patil (@thedailybread__, about 182k Instagram followers) is a Bangalore-based food and travel creator who covers Bangalore and other places, per her bio. The bio also lists her as co-founder of @smitaraa_. Her own posts in 2026 include brand content for BuzzBallz India (a Diwali gifting idea) and a festive and wedding-season shopping post about Anera. No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio describes travel and food content focused on 'Bangalore & Beyond' and lists her as co-founder of @smitaraa_.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/thedailybread__/"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2026-11-06","detail":"Own post (not press) tags @buzzballz_india in a Diwali gifting idea built around its Rasmalai product.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfbpGojMgjM/"},
+  {"date":"2026-10-07","detail":"Own post (not press) about shopping at Anera for the festive and wedding season; appears to be brand content.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DeMSdqhuIdD/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @thedailybread__ (roster account).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/thedailybread__/"},
+  {"date":"-","detail":"Instagram @smitaraa_, linked from her bio as a business she co-founded.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/smitaraa_/"}
+ ],
+ "not_found": [
+  "Searches for the handle, name and 'Smitaraa' returned no press, interviews, awards or controversies. The nature of the Smitaraa business is unknown.",
+  "Excluded namesake: Smitha Kalluraya (Cook with Smile, @smithakalluraya).",
+  "The contact email in her bio was deliberately not recorded."
+ ],
+ "searches_run": 2
+}

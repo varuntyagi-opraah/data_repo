@@ -1,0 +1,20 @@
+{
+  "id": "NX-957",
+  "name": "Malaika",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @malaika_t_vasupal. Actor news pages use the full name Malaika Vasupal but give no specific fact tied to this account.",
+  "summary": "No attributable new creator fact was found in the digest.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Actor news index pages had no specific, handle-linked item; @malaika.vasupaal identifies itself as a fan page."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

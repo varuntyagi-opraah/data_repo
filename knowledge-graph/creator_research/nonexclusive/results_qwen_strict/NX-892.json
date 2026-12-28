@@ -1,0 +1,80 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has 76 brands connected in the past 6 months.",
+   "confidence": "Unverified",
+   "checked": "aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://hashfame.com/@mythili_chhavi"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Works as a Software Engineer.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mythili_chhavi/"
+  },
+  {
+   "date": "-",
+   "detail": "Based in Hyderabad, Telangana, India.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.elev8or.io/c/mythili_chhavi"
+  },
+  {
+   "date": "-",
+   "detail": "Creates content in English and Telugu.",
+   "confidence": "Unverified",
+   "checked": "aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://hashfame.com/@mythili_chhavi"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Listed as self-managed with verified contact for partnerships.",
+   "confidence": "Unverified",
+   "checked": "aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://hashfame.com/@mythili_chhavi"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @mythili_chhavi with approximately 235,000 followers.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mythili_chhavi/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @mythiligaming with approximately 176,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@mythiligaming"
+  },
+  {
+   "date": "-",
+   "detail": "Threads handle @mythili_chhavi with approximately 35,500 followers.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@mythili_chhavi"
+  }
+ ],
+ "not_found": [
+  "No specific brand partnership names or campaign details were found in the digest, only general connection counts.",
+  "No controversies or specific news events were found."
+ ],
+ "reported_minor": false,
+ "id": "NX-892",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

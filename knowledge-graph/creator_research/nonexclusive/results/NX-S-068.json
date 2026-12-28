@@ -1,0 +1,18 @@
+{
+ "id": "NX-S-068", "name": "Reem Sameer", "reported_minor": false,
+ "identity_note": "Roster row has only a 6.3M Instagram follower count, no handle. The name most likely matches television actress Reem Sameer Shaikh (known as Reem Shaikh, Instagram @reem_sameer8, birth year 2002 per a biography site), but this rests on a name match plus a biography site; only one weak signal for the handle, so treated as a candidate, not confirmed. An analytics page for @reem_sameer8 showed only 314 followers (unreliable), and another source lists a different handle @reemshaikh at about 6.4M; neither was confirmed. Adult if the match holds (born 2002). No duplicate roster rows.",
+ "summary": "If the roster row is the actress Reem Shaikh (Reem Sameer Shaikh), she is an Indian TV actress from Mumbai, known for Chakravartin Ashoka Samrat, Tujhse Hai Raabta and the film Gul Makai (as Malala Yousafzai). A biography site lists a 2019 Gold Award for debut in a lead role and a 2022 Indian Television Academy nomination. No brand deals or controversies were found. The identity link to the roster row is not confirmed.",
+ "achievements": [
+  {"date":"2019","detail":"Biography site lists a Gold Award for Debut in a Lead Role (Female) for Tujhse Hai Raabta.","confidence":"Unverified","checked":"biography site","url":"https://www.thecityceleb.com/biography/celebrity/actress/reem-shaikh-biography-instagram-imdb-parents-movies-tv-shows-siblings-age-awards-net-worth/"},
+  {"date":"2022","detail":"Biography site lists an Indian Television Academy Award nomination for Popular Actress - Drama for Fanaa: Ishq Mein Marjawan.","confidence":"Unverified","checked":"biography site","url":"https://www.thecityceleb.com/biography/celebrity/actress/reem-shaikh-biography-instagram-imdb-parents-movies-tv-shows-siblings-age-awards-net-worth/"}
+ ],
+ "background": [
+  {"date":"2010","detail":"Biography site: TV debut in Neer Bhare Tere Naina Devi (2010); roles in Chakravartin Ashoka Samrat, Tujhse Hai Raabta, films Wazir (2016) and Gul Makai (2017, as Malala Yousafzai); birth year 2002, from Mumbai.","confidence":"Unverified","checked":"biography site","url":"https://www.thecityceleb.com/biography/celebrity/actress/reem-shaikh-biography-instagram-imdb-parents-movies-tv-shows-siblings-age-awards-net-worth/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Candidate Instagram @reem_sameer8, candidate, not confirmed by the roster; named by a biography site and an analytics page, but the analytics follower count (314) does not match 6.3M, so handle is uncertain.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/reem_sameer8/instagram"}
+ ],
+ "not_found": ["No press on brand deals, campaigns, controversies or other news found in 2 searches.","HypeAuditor page for @reemshaikh (6.4M) returned 403; not retried.","Press coverage of the actress's awards not found; awards come from a biography site only.","Family not recorded."],
+ "searches_run": 2
+}

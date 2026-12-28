@@ -1,0 +1,29 @@
+{
+ "id": "NX-768",
+ "name": "Shivam Singh Rajput",
+ "team": "UNKNOWN",
+ "city_on_roster": "Jaipur",
+ "instagram": {
+  "handle": "shivamsingh_rajputt",
+  "followers": 1437116,
+  "bio": "Mummy Kasam, Mein Bahot Famous Hoon🙃\nManaged by @opraah.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shivamsingh_rajputt/",
+  "instagram_followers": 1400000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-054",
+   "name": "Shivam Singh Rajput",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

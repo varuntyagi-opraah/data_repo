@@ -1,0 +1,53 @@
+{
+ "id": "NX-S-212",
+ "name": "Bee tech",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 194000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@beetech",
+  "title": "Bee Tech",
+  "subscribers": 106000,
+  "description": "I MAKE HINDI QUALITY TECH VIDEOS 🔥\n\nBee Tech is a channel which focuses on smartphones, android, computer accessories etc.,\n\nwe provide unbiased reviews, unboxing and comparison, app tour and techy informations about latest gadgets in Hindi \n\nTo stay updated on the latest in Android and possibly even learn something about tech and latest gadgets and all other tech related stuff go ahead and subscribe to BeeTech, its FREE :)"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-01-06",
+    "text": "iOS 26 VS OxygenOS 16 - Whose the winner?",
+    "url": "https://www.youtube.com/watch?v=AzjhHXawcno"
+   },
+   {
+    "date": "2025-06-17",
+    "text": "We Completed 100k on Youtube🔥🔥 - Silver Creator Award 2025! [Hindi]",
+    "url": "https://www.youtube.com/watch?v=ZqGwpHmnaGI"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2026-03-02",
+    "text": "New Car lete hi ye kya kra lia bhaisahab ne?",
+    "url": "https://www.youtube.com/watch?v=jHMKTlBP180"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-04-03",
+    "text": "Imei number se stolen phone ka pata lgao",
+    "url": "https://www.youtube.com/watch?v=oFQHxJ1Tht4"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 194000,
+  "youtube_url": "http://youtube.com/beetech",
+  "youtube_subscribers": 106000
+ },
+ "possible_duplicate_roster_rows": []
+}

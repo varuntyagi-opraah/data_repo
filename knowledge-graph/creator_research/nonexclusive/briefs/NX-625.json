@@ -1,0 +1,34 @@
+{
+ "id": "NX-625",
+ "name": "Ayush",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "louisssx25",
+  "followers": 48976,
+  "bio": "🥇FFMIC SPRING 2026 🏆\n🥇FFMIC FALL 2026 🏆\nEsports athlete @team.apexgaming"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-03",
+    "text": "From the grind to the glory. 🏆 . . .. . . . . . #champions #trophy #ᴠɪʀᴀʟᴘᴏsᴛ",
+    "url": "https://www.instagram.com/p/DeBj-L8iSnf/"
+   },
+   {
+    "date": "2026-07-21",
+    "text": "> Six years. Three kids with one dream. I still remember our very first LAN. We finished 3rd, but even then, deep down, we knew this wasn’t ",
+    "url": "https://www.instagram.com/p/DbDF8_yjS5J/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/louisssx25?igsi=bWs3d25oN2dya2N0",
+  "instagram_followers": 21000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

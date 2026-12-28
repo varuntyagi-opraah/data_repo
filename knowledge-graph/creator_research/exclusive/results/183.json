@@ -1,0 +1,50 @@
+{
+ "id": "183",
+ "name": "Ameha (VRF)",
+ "reported_minor": false,
+ "identity_note": "Identified only from the Instagram handle luvameha and YouTube @luvameha on the brief; web search found nothing about this creator.",
+ "summary": "Lifestyle, vlog and makeup creator with about 77K Instagram followers and about 34.6K YouTube subscribers. Bio places her in Goa and links a yoga account, @activewithameha. Managed by @opraahfx. No press, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio says based in Goa (roster says Delhi)",
+   "confidence": "Verified",
+   "checked": "own bio",
+   "url": "https://www.instagram.com/luvameha/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @luvameha, bio: create, meditate, Goa, yoga account @activewithameha, managed by @opraahfx",
+   "confidence": "Verified",
+   "checked": "own bio",
+   "url": "https://www.instagram.com/luvameha/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel Ameha (@luvameha), weekly vlogs, lifestyle and makeup, about 34.6K subscribers",
+   "confidence": "Verified",
+   "checked": "own channel",
+   "url": "https://www.youtube.com/@luvameha"
+  },
+  {
+   "date": "-",
+   "detail": "Second Instagram account for yoga: @activewithameha (named in bio, not opened)",
+   "confidence": "Verified",
+   "checked": "own bio",
+   "url": "https://www.instagram.com/activewithameha/"
+  }
+ ],
+ "not_found": [
+  "One search on name, handle, Goa, yoga, makeup: no relevant results.",
+  "No indication of minor status found in bio, channel text or searches; age not established."
+ ],
+ "searches_run": 1
+}

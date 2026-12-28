@@ -1,0 +1,28 @@
+{
+ "id": "NX-104",
+ "name": "Rajeev Rajguru",
+ "reported_minor": false,
+ "identity_note": "Matched on the roster Instagram handle @liveitupwithrajeev; the Instagram and Threads results carry the same handle and name.",
+ "summary": "Rajeev Rajguru is a lifestyle, food and travel creator on Instagram as @liveitupwithrajeev, with about 64K followers and over 1,300 posts. His bio says he is building @believeentertainmentco. On Threads he has about 5.8K followers and describes his content as food, travel and dance.",
+ "achievements": [
+  {"date": "-", "detail": "The Instagram account @liveitupwithrajeev showed about 64K followers and 1,305 posts, under the label 'Lifestyle, Food & Travel'.", "confidence": "Verified", "checked": "search summary", "url": "https://www.instagram.com/liveitupwithrajeev/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio says he is 'Building @believeentertainmentco'.", "confidence": "Verified", "checked": "search summary", "url": "https://www.instagram.com/liveitupwithrajeev/"},
+  {"date": "-", "detail": "His Threads bio reads 'Living life one plate, one journey & one dance move at a time'.", "confidence": "Verified", "checked": "search summary", "url": "https://www.threads.com/@liveitupwithrajeev"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Threads account @liveitupwithrajeev, with about 5.8K followers and 287 threads.", "confidence": "Verified", "checked": "search summary", "url": "https://www.threads.com/@liveitupwithrajeev"}
+ ],
+ "not_found": [
+  "The digest does not describe what Believe Entertainment Co does or what his role is beyond 'building' it.",
+  "The digest shows no press coverage, brand campaigns, awards, or controversies."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

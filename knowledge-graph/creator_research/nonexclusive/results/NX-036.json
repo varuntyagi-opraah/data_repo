@@ -1,0 +1,16 @@
+{
+ "id":"NX-036","name":"Kavya Shree (Bindass Kavya)","reported_minor":true,
+ "identity_note":"Brief handle bindass_kavya and YouTube @bindasskavya (15.7M subscribers, Qoruz profile lists same Instagram 3.2M and opraahfx management) match. Search gave conflicting birth years (2004, 2006, 2009), one low-quality site putting her at 17; treated as possibly under 18, so only professional channel facts are recorded.",
+ "summary":"Bindass Kavya is a YouTube vlogging channel with about 15.7M subscribers and an Instagram account of about 3.2M followers, managed by opraahfx per the Instagram bio. The channel reports Gold (2021) and Diamond (2024) Play Buttons. Age is unconfirmed and possibly under 18, so no personal details are recorded.",
+ "achievements":[
+ {"date":"2021-10-06","detail":"Channel posted an unboxing of its YouTube Gold Play Button for 1 million subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=OuVMzySgJTo"},
+ {"date":"2024-04-13","detail":"Channel posted that its YouTube Diamond Play Button (10 million subscribers) arrived.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=hxnRdbJF2I8"},
+ {"date":"2024-02-24","detail":"Channel video titled as a Best Creator of the Year award from the Maharashtra Chief Minister (self-reported, title only).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=jRXq8weD2JE"},
+ {"date":"2024-07-01","detail":"Channel video titled as winning a Yadav Brand Most Popular Female Entertainer and Vlogger award (self-reported, title only).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=DZ3d-kDkR5A"}],
+ "background":[],"family":[],"vehicles":[],
+ "brand_press":[],"controversies":[],"news":[],
+ "accounts":[
+ {"date":"-","detail":"YouTube channel @bindasskavya, about 15.7M subscribers; Instagram @bindass_kavya, about 3.2M followers, managed by opraahfx.","confidence":"Likely","checked":"article read","url":"https://qoruz.com/bindasskavya/youtube"}],
+ "not_found":["Search for press coverage, awards, controversy and brand deals found no press items about this creator.","Age conflicts across content-farm sites (2004/2006/2009); minor rule applied, personal, location and family details deliberately omitted."],
+ "searches_run":3
+}

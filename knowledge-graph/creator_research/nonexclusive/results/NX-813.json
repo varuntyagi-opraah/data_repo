@@ -1,0 +1,36 @@
+{
+  "id": "NX-813",
+  "name": "Aaditya",
+  "reported_minor": false,
+  "identity_note": "The roster handle @aadiyouaresosmartt appears in the Instagram result, where the display name is AADITYA PREETI. Aditya Thackeray stories are namesakes.",
+  "summary": "The creator describes the account as actor, writer and storyteller. The roster name differs from the profile display name and should be reviewed before pitching.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The profile describes its creator as an actor, writer and storyteller.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/aadiyouaresosmartt/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "The main Instagram bio points to @unfiltered_aadi for more content.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/aadiyouaresosmartt/"
+    }
+  ],
+  "not_found": [
+    "Excluded Aditya Thackeray news; the name and account do not match."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

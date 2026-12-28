@@ -1,0 +1,23 @@
+{
+ "id": "NX-S-192",
+ "name": "Tarun goel",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name, Delhi and about 140K followers, with no handle. Instagram @10xtech_ (Tarun Goel, tech creator, about 137K followers) matches the name and follower size; recorded only as a candidate. Namesakes (TEDx speaker, travel magazine, CBI case) excluded.",
+ "summary": "The roster lists Tarun Goel from Delhi with about 140K followers. A possible matching account is Instagram @10xtech_, an 'Engineer turned Creator' covering tech, gadgets and smartphones in cinematic style, with about 137K followers. This match is not confirmed by the roster.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Candidate, not confirmed by the roster: Instagram @10xtech_ (Tarun Goel, 'Engineer turned Creator', tech and gadgets, about 137K followers), matching the roster name and follower count.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/10xtech_/"}
+ ],
+ "not_found": [
+  "Namesakes excluded: TEDxChennaiInstituteOfTechnology speaker and Gray Arc Solutions founder, tarungoel.in travel magazine, CBI pension-fraud case accused, Facebook 'Tarun Goel' digital creator (3.8K followers).",
+  "No city confirmation for the candidate account; no press, brand campaigns or controversies attributed."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

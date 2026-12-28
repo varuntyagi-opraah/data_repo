@@ -1,0 +1,39 @@
+{
+ "id": "NX-S-085",
+ "name": "Deekila Sherpaa",
+ "reported_minor": false,
+ "identity_note": "Roster has only a name and follower count. A YouTube channel with the exact name 'Deekila Sherpaa' was found; a biography site describes a 'Deekila Sherpa' from MTV Splitsvilla. Match rests on the rare name only.",
+ "summary": "Deekila Sherpaa has about 533K followers on the roster, with no handle listed. A YouTube channel named 'Deekila Sherpaa' posts travel and other content. A biography site describes a Deekila Sherpa (one 'a') who was on MTV Splitsvilla X5 and worked as a model, probably the same person, but this is not confirmed.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Biography site lists Deekila Sherpa as an MTV Splitsvilla X5 participant who modelled for magazines and newspapers after school.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsunfolded.com/deekila-sherpa/"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel 'Deekila Sherpaa' (@DeekilaSherpaa), exact name match; candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.youtube.com/@DeekilaSherpaa"
+  }
+ ],
+ "not_found": [
+  "Roster has no Instagram handle; official Instagram not identified in digest.",
+  "Third-party YouTube gossip video about a 'viral video' with Aniket left out (unverified).",
+  "Biography-site personal details (age, relationships) left out.",
+  "No reputable news coverage found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

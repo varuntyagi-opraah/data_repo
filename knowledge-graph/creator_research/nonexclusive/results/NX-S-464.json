@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-464", "name": "Scienc And Fun Channel", "reported_minor": false,
+ "identity_note": "Roster row is the YouTube channel @scienceandfun ('Science and fun', about 10.1M subscribers). Its videos use the tags #ashusir and #ashughai, and news outlets describe Ashu Ghai ('Ashu Sir') as the educator behind the Science and Fun channel. Adult educator with a physics postgraduate degree; not a minor. No Instagram on the roster; Instagram not confirmed.",
+ "summary": "Science and Fun is an Indian science education YouTube channel run by Ashu Ghai (Ashu Sir), a physics postgraduate. Press describes his path from tiffin delivery to a large teaching audience, with older articles citing 5M subscribers and the channel now at about 10.1M. He sells online classes through an app and offers offline coaching at OSR Academy, and the channel is managed by CreatorsMela. No controversies or brand deals were found.",
+ "achievements": [
+  {"date":"2022-02-03","detail":"The channel posted a live unboxing of its silver play button (own video).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=U4Pin9Ecyh4"},
+  {"date":"2025-09-10","detail":"Press reports his work reaches millions of students; he offers free courses for 10th and 12th grade.","confidence":"Likely","checked":"article read","url":"https://inshorts.com/en/news/how-ashu-ghai-is-making-science-fun-for-millions-of-students-1757489129076"}
+ ],
+ "background": [
+  {"date":"-","detail":"Described as a physics postgraduate who teaches through YouTube, experiments and an educational app.","confidence":"Likely","checked":"article read","url":"https://inshorts.com/en/news/how-ashu-ghai-is-making-science-fun-for-millions-of-students-1757489129076"},
+  {"date":"-","detail":"The Better India profile: from tiffin delivery boy to a popular science teacher, starting with two students.","confidence":"Likely","checked":"article read","url":"https://thebetterindia.com/videos/knowledge/lost-everything-didnt-give-up-became-ashu-sir-for-millions-10506299"},
+  {"date":"2013","detail":"A search summary says the channel started in June 2013; single secondary source.","confidence":"Unverified","checked":"search summary","url":"https://www.famousbirthdays.com/people/ashu-ghai.html"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2025-09-10","detail":"Asianet Newsable feature, via Inshorts, on how he makes science affordable; mentions offline coaching at OSR Academy and over 1 million Instagram followers.","confidence":"Likely","checked":"article read","url":"https://inshorts.com/en/news/how-ashu-ghai-is-making-science-fun-for-millions-of-students-1757489129076"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube @scienceandfun, 'Science and fun'; description says business enquiries are handled by CreatorsMela and it promotes the Science and Fun app.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@scienceandfun"},
+  {"date":"-","detail":"An Instagram account with over 1 million followers is mentioned by press but no handle was seen; not recorded as confirmed.","confidence":"Unverified","checked":"article read","url":"https://inshorts.com/en/news/how-ashu-ghai-is-making-science-fun-for-millions-of-students-1757489129076"},
+  {"date":"-","detail":"Search summary says he also runs a Science and Fun channel for 11th and 12th students and other channels.","confidence":"Unverified","checked":"search summary","url":"https://www.famousbirthdays.com/people/ashu-ghai.html"}
+ ],
+ "not_found": ["No awards beyond play buttons, brand deals, controversies or legal matters found; brief's 'scam' and wedding videos are science or comedy content and were not treated as incidents or family facts; third search on controversy returned unrelated news."],
+ "searches_run": 2
+}

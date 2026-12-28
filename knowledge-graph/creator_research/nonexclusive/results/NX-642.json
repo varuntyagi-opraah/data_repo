@@ -1,0 +1,52 @@
+{
+ "id": "NX-642",
+ "name": "Play Like Incognito",
+ "reported_minor": false,
+ "identity_note": "Instagram @playlikeincognito (Sonali Singh) matches the roster handle; Famous Birthdays and an SMEStreet headline use the exact creator name 'Play Like Incognito'.",
+ "summary": "Play Like Incognito is the creator name of Sonali Singh (@playlikeincognito), a Hyderabad-based software engineer and content creator with about 260K Instagram followers. She is known for gaming and short-form YouTube content. In October 2023 SMEStreet reported that Revenant Esports welcomed her as a content creator.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes her as Hyderabadi, a software engineer and content creator.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/playlikeincognito/"
+  },
+  {
+   "date": "-",
+   "detail": "Famous Birthdays describes her as a YouTube personality known for the Play Like Incognito channel, viral shorts and reaction videos.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/play-like-incognito.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-10-04",
+   "detail": "SMEStreet headline: Revenant Esports welcomes female content creator Play Like Incognito.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTG5DS3ZVZkgwblZ5LUlid0U4bnhoM1J2dS1MZ3RJeGh1STRxR0kxYmpacXhfU0lnWDJtVGpkOUJNREhfYWV3c1RSaFNqX0tlb0R2eC1ZSVhtUkFSQUpEUjAwLW5tUE5oWV9TS215dEVfUEpvZGVyV0ZOcEZqTm5RRm1ZcUtydXhZOURFakNEOFhmSmM3RzBmY2ktQTRFRmg5ZW1iOUJqQ1BXUkxhLS10QmdVa1Q1VjdBN1RZ0gG7AUFVX3lxTE1MbkNLdlVmSDBuVnktSWJ3RThueGgzUnZ1LUxndEl4aHVJNHFHSTFialpxeF9TSWdYMm1UamQ5Qk1ESF9hZXdzVFJoU2pfS2VvRHZ4LVlJWG1SQVJBSkRSMDAtbm1QTmhZX1NLbXl0RV9QSm9kZXJXRk5wRmpOblFGbVlxS3J1eFk5REVqQ0Q4WGZKYzdHMGZjaS1BNEVGaDllbWI5QmpDUFdSTGEtLXRCZ1VrVDVWN0E3VFk?oc=5"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @playlikeincognito (Sonali Singh), about 260K followers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/playlikeincognito/"
+  }
+ ],
+ "not_found": [
+  "@playlike.incognito (443 followers, says Sonali lives in the United States) could not be confirmed as hers; not recorded.",
+  "No awards or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "NX-111",
+ "name": "Bhukkad Official",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @bhukkadofficial (Nagpur). Modash listing 'Bhukkad Official | Nagpur' matches handle, city and follower size. Not the Nagpur restaurant 'Bhukkad Box' or other 'Bhukkad' accounts.",
+ "summary": "Bhukkad Official is a Nagpur-based Instagram page (~202k followers) covering food, lifestyle and fashion, mostly local restaurant and shop promotions in Hinglish. Its bio claims a 'Food Blogger of the Year '26' award from @food.connoisseurs.india. A December 2025 Modash listing reported ~85.6k average reel plays and ~1.16% engagement. No press coverage, interviews or controversies were found; the person behind the page is not publicly named.",
+ "achievements": [
+  {"date":"2026","detail":"Instagram bio states 'Food Blogger of the Year '26' at @food.connoisseurs.india.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/bhukkadofficial/"},
+  {"date":"2025-12","detail":"Listed in Modash's top Nagpur food influencers with ~197.6k followers, ~1.16% engagement and ~85.6k average reel plays; the same listing estimates a notable share of non-authentic followers.","confidence":"Unverified","checked":"search summary","url":"https://www.modash.io/find-influencers/india/nagpur/food"}
+ ],
+ "background": [
+  {"date":"-","detail":"Page bio: 'Covering Food | Lifestyle | Fashion | More', based in Nagpur; collaborations by phone/DM.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/bhukkadofficial/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-11-04","detail":"Promotional post for Nagpur men's ethnic wear store @siyavar__ (own post, not press).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfUWQSnT7Bc/"},
+  {"date":"2026-10-29","detail":"Promotional post for Granny's Hot Chick Halloween menu in Nagpur (own post, not press).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfFAe1bTJ0m/"},
+  {"date":"2026-11-16","detail":"Promotional post for Waah Shawarma, Nagpur (own post, not press).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfzufygT54c/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": ["No press coverage, interviews, awards beyond the bio claim, or controversies found in 2 searches.", "Real name of the person behind the page not found.", "No other official accounts (YouTube/Facebook) found.", "Brief's 'award' post of 2026-11-12 refers to a restaurant's award, not the creator; excluded."],
+ "searches_run": 2
+}

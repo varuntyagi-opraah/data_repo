@@ -1,0 +1,403 @@
+---
+creator_id: "098"
+creator_name: "Shubham Londhe"
+instagram_handle: "@trainwithshubham__"
+profile_url: "https://www.instagram.com/trainwithshubham__"
+location_city: "Pune"
+location_confidence: "Likely"
+roster_instagram_followers_exact: "48563"
+live_instagram_followers_rounded: "52K"
+roster_ig_er_percent: "2.44"
+public_contact_bio_only: "trainwithshubham@gmail.com"
+content_category: "Likely - from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=5, C=25, total=30, feed POST/REEL only"
+youtube_handle: "https://www.youtube.com/@trainwithshubham"
+youtube_audit: "AUDITED - API titles/descriptions/paid flag; spoken segments not checked"
+youtube_last_30_A: 2
+youtube_last_30_B: 0
+youtube_last_30_C: 28
+non_exclusive_duplicate: "Unverified - Non-Exclusive file not provided in this session"
+youtube_subscribers_live: "201000"
+youtube_identity: "VERIFIED"
+youtube_checked: "2026-11-30"
+---
+
+# Creator 098 - Shubham Londhe (@trainwithshubham__)
+
+- **Handle note - important:** The task handle @trainwithshubham (no trailing underscores) resolves to a different live account, Shubham Kadam (@trainwithshubham, about 1.4K followers, lifestyle coach). The roster URL and roster name Shubham Londhe match @trainwithshubham__ (double underscore). This file audits the roster-matching @trainwithshubham__ account, not the @trainwithshubham account.
+
+## Fact Sheet
+
+- **Name:** Shubham Londhe
+- **Instagram:** https://www.instagram.com/trainwithshubham__
+- **Live profile followers:** about 52K - No verified badge shown in live profile fetch; live profile.
+- **Roster exact followers:** 48563 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Pune - Confidence: Likely, see Location section.
+- **Public contact (bio only):** trainwithshubham@gmail.com - Roster contact, also listed in live bio.
+- **Bio (public):** DevOps and AI explained in Hindi, with a large community in India. Bio says Google GDE, ex-Amazon AWS, and DevRel at Temporal, and lists the same contact email as the roster.
+- **Content focus:** DevOps / AI education - DevOps, AI DevOps, career tutorials
+- **Deduplication check:** Checked against the Exclusive roster in this session - one row for @trainwithshubham__. Non-Exclusive file was not provided in this session, so duplicate status across Exclusive / Non-Exclusive cannot be confirmed. Marked as Unverified, not assumed absent.
+- **YouTube:** See YouTube section below. Roster lists a YouTube channel. Live bio website is trainwithshubham.com, not YouTube, so the YT handle is roster-only, not bio-verified.
+
+## Performance
+
+- **IG ER (roster):** 2.44 % - Likely, roster field, not recomputed from live data.
+- **Last 30 avg likes (available):** 258.2 - Verified, own feed posts where like count was returned. Like counts were returned for 30 of 30 posts; others had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 393.8 - Verified, own feed posts
+- **Last 30 engagement proxy:** 1.34% - Likely, (avg available likes + avg comments) / roster followers 48563. Proxy only, not platform-reported ER.
+- **Avg IG views:** Not provided in roster. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-11-08 to 2026-11-30
+- **Reel vs Post ratio (Last 30 feed):** 30 Reels : 0 Posts
+- **YouTube (roster):** Subs 200000 if listed, else blank. See YouTube section for verification status.
+
+### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-11-21 - 1200 likes, 1100 comments - https://www.instagram.com/reel/Df_6d8VBsmA/ - The video is a static, well-lit shot of a man with a beard sitting at a desk in a home office setup, viewed from behind and slightly to the side. He is wearing 
+- 2026-11-25 - 800 likes, 2300 comments - https://www.instagram.com/reel/DgKl-YRIzaA/ - A man with a beard wearing a plain white t-shirt sits at a desk indoors, typing on a keyboard while looking off-camera with a thoughtful expression. The video i
+- 2026-11-21 - 700 likes, 56 comments - https://www.instagram.com/reel/DgAf7-fOXNt/ - A bearded man in a black t-shirt and pants stands barefoot in a modern living room in front of a large wall-mounted TV, celebrating a social media milestone. An
+
+## Location - City Only
+
+- **location_city:** Pune
+- **How decided:** Roster Pune, bio no location. Likely from roster. IG display is Shubham Londhe | DevOps Wale Bhaiya.
+- **Roster location:** Pune (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Likely, not Verified, because it rests on roster / bio, not on a live profile city field.
+
+## Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 5. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, family gift unboxing, generic beauty / fashion / comedy content are C. Count: 25
+
+- **Own-product / community posts treated as C:** Own course / YouTube tutorial cross-promo, own 50K milestone, DevOps Diwas community meetup (multi-brand logos / community event) and Porsche-branded T-shirt background visibility are C. AWS roadmap text-only post is educational, not a full demo, and is C.
+
+
+### A-posts: None in Last 30.
+
+A-posts: None in Last 30. Direct view_posts checks of the 5 single-brand candidates (3 Twilio, 2 AWS) found no #ad / paid partnership / sponsored / discount-code / use-code disclosure language in the returned checks.
+
+### B-posts in Last 30.
+
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-29 | https://www.instagram.com/reel/DgVYvXZuqAQ/ | Twilio Builder's Cafe | B | The video documents a lively outdoor event hosted by Twilio called 'Builder's Cafe,' centered around a bright red coffee truck par |
+| 2026-11-19 | https://www.instagram.com/reel/Df7F77JoZAR/ | AWS / Elastic Beanstalk hackathon - 30 AWS projects | B | A bearded male creator in a white t-shirt speaks directly to camera in Hindi, holding a small microphone, promoting AWS learning r |
+| 2026-11-19 | https://www.instagram.com/reel/Df6mEtCha-M/ | AWS / Elastic Beanstalk hackathon - 30 AWS projects | B | A man with a beard wearing a white t-shirt speaks directly to camera in Hindi while holding a small microphone. On-screen text rea |
+| 2026-11-18 | https://www.instagram.com/reel/Df3x0w_hukf/ | Twilio Builder's Cafe | B | A bearded man in a white t-shirt speaks directly to camera from a home office, holding a small microphone. He opens by acting out  |
+| 2026-11-13 | https://www.instagram.com/reel/DfrylTZhXz0/ | Twilio Builder's Cafe | B | A bearded man in a white t-shirt speaks directly to camera from a home office, describing the experience of using AI to build an a |
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-30 | https://www.instagram.com/reel/DgWfTZcorp3/ | No single-brand demo | C | A bearded man wearing a black T-shirt with a 'TW' logo and a headset microphone speaks directly to the camera in a dimly lit indoo |
+| 2026-11-29 | https://www.instagram.com/reel/DgVYvXZuqAQ/ | Twilio Builder's Cafe | B | The video documents a lively outdoor event hosted by Twilio called 'Builder's Cafe,' centered around a bright red coffee truck par |
+| 2026-11-29 | https://www.instagram.com/reel/DgU1cF_O5am/ | No single-brand demo | C | A man with dark hair and a full beard, wearing a plain white t-shirt, sits at a desk in an indoor room with warm lighting. He is p |
+| 2026-11-29 | https://www.instagram.com/reel/DgT7EAvohxi/ | No single-brand demo | C | This video captures the 'Hello Dosto! DevOps Diwas' community event held in Pune on 28 November 2026, from 10 AM to 1 PM. It opens |
+| 2026-11-28 | https://www.instagram.com/reel/DgR_n9HhUcN/ | No single-brand demo | C | The video opens on a man seated at a desk in a well-lit home office/studio. A yellow neon sign reading 'TrainWithShubham' glows on |
+| 2026-11-27 | https://www.instagram.com/reel/DgPu3Ifo-L3/ | No single-brand demo | C | The video shows a man in a home office setting, seated in an ergonomic office chair at a desk with multiple monitors, a laptop, an |
+| 2026-11-26 | https://www.instagram.com/reel/DgNN422OEra/ | No single-brand demo | C | A man with a dark beard and sunglasses, wearing a brown button-down shirt, stands outdoors in front of Niagara Falls on a bright,  |
+| 2026-11-26 | https://www.instagram.com/reel/DgMAnn3uENc/ | No single-brand demo | C | A man with dark hair and a full beard sits in the passenger seat of a moving car, smiling broadly at the camera. He wears a white  |
+| 2026-11-25 | https://www.instagram.com/reel/DgKl-YRIzaA/ | No single-brand demo | C | A man with a beard wearing a plain white t-shirt sits at a desk indoors, typing on a keyboard while looking off-camera with a thou |
+| 2026-11-22 | https://www.instagram.com/reel/DgDVE_xOblx/ | No single-brand demo | C | A man with a beard wearing a white 'Train with Shubham' polo shirt sits in front of a microphone against a dark background. On-scr |
+| 2026-11-22 | https://www.instagram.com/reel/DgDEtPepbrq/ | No single-brand demo | C | A man with a dark beard and styled hair, wearing a brown button-up shirt under a light gray puffer vest, walks along a paved road  |
+| 2026-11-21 | https://www.instagram.com/reel/DgAf7-fOXNt/ | No single-brand demo | C | A bearded man in a black t-shirt and pants stands barefoot in a modern living room in front of a large wall-mounted TV, celebratin |
+| 2026-11-21 | https://www.instagram.com/reel/Df_6d8VBsmA/ | No single-brand demo | C | The video is a static, well-lit shot of a man with a beard sitting at a desk in a home office setup, viewed from behind and slight |
+| 2026-11-20 | https://www.instagram.com/reel/Df9xWyvh1b2/ | No single-brand demo | C | A man with a beard, wearing a brown button-down shirt and light-colored pants, sits at a wooden desk in what appears to be a home  |
+| 2026-11-19 | https://www.instagram.com/reel/Df7F77JoZAR/ | AWS / Elastic Beanstalk hackathon - 30 AWS projects | B | A bearded male creator in a white t-shirt speaks directly to camera in Hindi, holding a small microphone, promoting AWS learning r |
+| 2026-11-19 | https://www.instagram.com/reel/Df6mEtCha-M/ | AWS / Elastic Beanstalk hackathon - 30 AWS projects | B | A man with a beard wearing a white t-shirt speaks directly to camera in Hindi while holding a small microphone. On-screen text rea |
+| 2026-11-18 | https://www.instagram.com/reel/Df3x0w_hukf/ | Twilio Builder's Cafe | B | A bearded man in a white t-shirt speaks directly to camera from a home office, holding a small microphone. He opens by acting out  |
+| 2026-11-17 | https://www.instagram.com/reel/Df1_AtuyCg_/ | No single-brand demo | C | A man with a beard, wearing a brown long-sleeve shirt and light-colored pants, sits barefoot at a desk in a home office setup. He  |
+| 2026-11-16 | https://www.instagram.com/reel/DfzoAKABH6A/ | No single-brand demo | C | The video shows a man with a beard sitting at a desk in a dimly lit room illuminated by a large octagonal softbox light. He is wea |
+| 2026-11-15 | https://www.instagram.com/reel/DfwyPU0KrUl/ | No single-brand demo | C | A man with a beard sits at a desk in a dimly lit room with blue ambient lighting, working at a laptop and external monitor display |
+| 2026-11-14 | https://www.instagram.com/reel/Dfus6qQOHGK/ | No single-brand demo | C | A man with dark hair and a full beard, wearing a white collared shirt and a gold chain, films himself in a close-up selfie style o |
+| 2026-11-14 | https://www.instagram.com/reel/DfuT-SHtPBs/ | No single-brand demo | C | The video follows a bearded man across three settings, unified by the on-screen text 'In the Era of "Nahi Hua Toh" I Believe in "H |
+| 2026-11-13 | https://www.instagram.com/reel/DfrylTZhXz0/ | Twilio Builder's Cafe | B | A bearded man in a white t-shirt speaks directly to camera from a home office, describing the experience of using AI to build an a |
+| 2026-11-13 | https://www.instagram.com/reel/DfrIGCqOrMi/ | No single-brand demo | C | A man with dark hair and a beard, wearing a plain white t-shirt, sits indoors at what appears to be a desk. The setting has warm a |
+| 2026-11-12 | https://www.instagram.com/reel/DfpRNMauO6K/ | No single-brand demo | C | A bearded man in a white t-shirt sits at a desk in a home office with a neon 'Train' sign behind him. On-screen text reads, 'Your  |
+| 2026-11-11 | https://www.instagram.com/reel/Dfmlj-OOr10/ | No single-brand demo | C | The video depicts a bearded man in a dark long-sleeve shirt sitting at a desk in a dimly lit room, typing on an external keyboard  |
+| 2026-11-10 | https://www.instagram.com/reel/DfkHzAahg3u/ | No single-brand demo | C | The video shows a bearded man seated at a desk in a dimly lit room at night, illuminated by a large softbox light. He is working a |
+| 2026-11-09 | https://www.instagram.com/reel/DfhVt_GEw2U/ | No single-brand demo | C | The video features a bearded man speaking directly to camera in two outdoor settings. First, he walks along a path beside a grassy |
+| 2026-11-08 | https://www.instagram.com/reel/DffPwvqOdZ5/ | No single-brand demo | C | At night, two bearded men film themselves in a selfie-style video with on-screen text reading 'Viral Reel trend gone wrong 😅'. Ini |
+| 2026-11-08 | https://www.instagram.com/reel/DfexkvEkUHR/ | No single-brand demo | C | A bearded man in a white Porsche-branded T-shirt sits in a business-class airplane seat, filming himself selfie-style while typing |
+
+## YouTube - Data API Audit (checked 2026-11-30)
+
+> This section supersedes every earlier YouTube figure and every "INCOMPLETE" YouTube statement in this file. The earlier text is kept in the archive section at the end.
+
+- **Identity check:** VERIFIED - own video description names the roster Instagram handle @trainwithshubham__: https://www.youtube.com/watch?v=4fRaXb3a9kw
+- **Roster URL used:** https://www.youtube.com/@TrainWithShubham
+- **Source:** YouTube Data API v3 (channels, playlistItems, videos, commentThreads), fetched 2026-11-30
+
+| field | value | confidence | source | date_checked |
+|---|---|---|---|---|
+| youtube_channel | TrainWithShubham | Verified | https://www.youtube.com/@trainwithshubham | 2026-11-30 |
+| youtube_handle | @trainwithshubham | Verified | https://www.youtube.com/@trainwithshubham | 2026-11-30 |
+| youtube_channel_id | UClboKaFwE4JHnga2hVmOasQ | Verified | https://www.youtube.com/@trainwithshubham | 2026-11-30 |
+| youtube_subscribers_live (YouTube rounds this to 3 significant figures) | 201000 | Verified | https://www.youtube.com/@trainwithshubham | 2026-11-30 |
+| youtube_subscribers_roster_2026_11_16 (roster, not live) | 200000 | Likely | roster | 2026-11-16 |
+| youtube_total_views | 18313201 | Verified | https://www.youtube.com/@trainwithshubham | 2026-11-30 |
+| youtube_total_videos | 969 | Verified | https://www.youtube.com/@trainwithshubham | 2026-11-30 |
+| youtube_channel_created | 2020-04-12 | Verified | https://www.youtube.com/@trainwithshubham | 2026-11-30 |
+| channel_country_setting (not proof of residence) | IN | Verified | https://www.youtube.com/@trainwithshubham | 2026-11-30 |
+
+**Channel description (public, as published):** Hello Dosto, Aap sabka swaagat hai TrainWithShubham Channel pe. Yaha aap padhenge DevOps, Cloud, Python, Interview Preparation, etc Easy hindi explanation of DevOps Engineering Tools and Technologies with Python Tutorials. Trainer: Shubham Londhe 8+ Years of Experience in Development, DevOps and Cloud Engineering #TrainWithShubham #devopsengineer [Disclaimer] The opinions expressed here are my own and do not necessarily represent those of current or past employers. Please note that you are solely responsible for your judgment on checking facts for your investments and prohibit your citations as commercial content or news sources. This channel does not monetize via any third party Promotions.
+
+- **YouTube-assigned topic categories (Likely, machine-assigned by YouTube):** Knowledge, Technology, Lifestyle (sociology)
+- **Channel keywords (set by channel owner):** trainwithshubham TrainWithShubham trainwithshubham "Train With Shubham" "devops engineer" "devops tutorials" "devops engineer tutorials" "trainwithshubham devops" devops "devops in hindi" docker "docker hindi" "devops full course" "devops full course hindi" "Free devops training hindi" "devops engineer" "devops roadmap" "devops hindi roadmpa" "how to become devops engineer" "shubham devops" jenki…
+
+### Last 30 counts
+
+- **youtube_last_30_A (proof token found):** 2
+- **youtube_last_30_B (likely commercial, no disclosure found - NOT confirmed paid):** 0
+- **youtube_last_30_C (no sponsorship signal found):** 28
+- **Total audited:** 30 (A+B+C = 30); formats: Live / stream 5, Short 24, Long 1
+- **Coverage:** 30/30 titles and full descriptions checked; official paid-promotion flag checked on 30/30; creator-written comments among the top 5 checked on 30/30.
+- **Not checked:** spoken sponsor segments and on-screen text (videos were not watched); the API does not say which comment is pinned.
+- **Limit:** B and C are rule-based with hand review of flagged videos. A dedicated brand review with no link or sponsor wording would show as C.
+
+### Performance (these videos, lifetime numbers as of check date)
+
+- **Date range:** 2026-09-08 to 2026-11-24; about 2.7 uploads per week
+- **Days since last upload:** 6
+- **All (30):** avg views 10500, median views 6263, avg likes 173, avg comments 25, engagement (likes+comments)/views 1.89%
+- **Live / stream (5):** avg views 31545, median views 20633, avg likes 356, avg comments 65, engagement (likes+comments)/views 1.33%
+- **Long (1):** avg views 14052, median views 14052, avg likes 145, avg comments 40, engagement (likes+comments)/views 1.32%
+- **Short (24):** avg views 5968, median views 5283, avg likes 136, avg comments 17, engagement (likes+comments)/views 2.55%
+- **Audio language set on videos:** hi (30); not set on 0
+
+**Top 3 by views:**
+
+- 2026-11-06 - 70874 views - https://www.youtube.com/watch?v=Y0aKw5AfUj8 - GitHub Actions & DevSecOps in One Shot \| Full CICD Project
+- 2026-09-12 - 33851 views - https://www.youtube.com/watch?v=84zoviSqWK0 - Building End to End DevOps project by Just Speaking (Real Jarvis)
+- 2026-10-13 - 20633 views - https://www.youtube.com/watch?v=ZUUjM2swh4M - New Amazon Elastic Beanstalk In One Shot \| 3 DevOps Projects (Notes Included)
+
+### YouTube Last 30 table
+
+| DATE | VIDEO URL | BRAND | TYPE | FORMAT | TITLE | VIEWS | LIKES | COMMENTS |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-24 | https://www.youtube.com/watch?v=4fRaXb3a9kw | Wispr Flow | A | Live / stream | Put this DevOps Project in your Resume & Crack a DevOps Job \| 20+ Tools + AI on AWS EKS | 11917 | 185 | 38 |
+| 2026-11-06 | https://www.youtube.com/watch?v=Y0aKw5AfUj8 | - | C | Live / stream | GitHub Actions & DevSecOps in One Shot \| Full CICD Project | 70874 | 686 | 134 |
+| 2026-10-31 | https://www.youtube.com/watch?v=R92lvsx_ldE | - | C | Short | Productivity at its peak 😎 #devops #trainwithshubham | 4396 | 45 | 2 |
+| 2026-10-29 | https://www.youtube.com/watch?v=QQpqDumaXh4 | - | C | Short | FIT FEST Hackathon 2026 #devops #trainwithshubham | 2020 | 60 | 2 |
+| 2026-10-27 | https://www.youtube.com/watch?v=NEwoIBdP5Mo | - | C | Short | Learn Linux in 30 Second #devops #trainwithshubham | 1599 | 58 | 2 |
+| 2026-10-25 | https://www.youtube.com/watch?v=zNxr9kKLiFY | - | C | Short | Cypher 2026 Event #devops #trainwithshubham | 6758 | 213 | 7 |
+| 2026-10-25 | https://www.youtube.com/watch?v=mwCDcBgNS84 | - | C | Long | AI Agent se Production Deployment : Catalyst by Zoho Full Tutorial (Live Project) | 14052 | 145 | 40 |
+| 2026-10-23 | https://www.youtube.com/watch?v=p0ZOmDkPeSw | - | C | Short | Amazon Elastic Beanstalk in 1 Minute #devops #trainwithshubham | 3683 | 169 | 2 |
+| 2026-10-21 | https://www.youtube.com/watch?v=p47fbbq4oHY | - | C | Short | ELASTIC{ON} MUMBAI 2026 #devops #trainwithshubham | 2817 | 92 | 5 |
+| 2026-10-18 | https://www.youtube.com/watch?v=ok6Zfj5Xmn4 | - | C | Short | Episode 1 - How is AI affecting your Jobs #devops #trainwithshubham | 11700 | 400 | 11 |
+| 2026-10-16 | https://www.youtube.com/watch?v=VxhiSeJonY8 | - | C | Short | Safaai karte karte 2017 ke DSA notes mile 🥹 #devops #trainwithshubham | 7065 | 299 | 6 |
+| 2026-10-14 | https://www.youtube.com/watch?v=0aPfKpld4lA | - | C | Short | 2027 New DevOps Roadmap #devops #devopsengineering #trainwithshubham | 5427 | 94 | 1 |
+| 2026-10-13 | https://www.youtube.com/watch?v=ZUUjM2swh4M | - | C | Live / stream | New Amazon Elastic Beanstalk In One Shot \| 3 DevOps Projects (Notes Included) | 20633 | 293 | 53 |
+| 2026-10-12 | https://www.youtube.com/watch?v=QdQp5OHhU9Q | - | C | Short | PDF link is in Description #devops #devopsengineering #trainwithshubham | 8768 | 92 | 85 |
+| 2026-10-10 | https://www.youtube.com/watch?v=MZRM2vPfsUg | - | C | Short | Mehnat karte raho doston🥳😍 #motivation #devops #trainwithshubham | 10300 | 183 | 6 |
+| 2026-10-08 | https://www.youtube.com/watch?v=J14y17ZYyVs | - | C | Short | Bas ese hi Manage ho jaata hai 😉 #devops #devopsengineering #trainwithshubham | 8806 | 126 | 7 |
+| 2026-10-06 | https://www.youtube.com/watch?v=O7xtzxEzKWw | - | C | Short | Full Guide link in Description #devops #devopsengineering #trainwithshubham | 4946 | 39 | 25 |
+| 2026-10-04 | https://www.youtube.com/watch?v=SFtsoiJOvSU | - | C | Short | Elastic Stack in 2026 for DevOps & AI Observability 🔥 #devops #devopsengineering #trainwi… | 6050 | 143 | 36 |
+| 2026-10-02 | https://www.youtube.com/watch?v=FMMQHlCwP_8 | - | C | Short | Full Guide Link in Description #devops #trainwithshubham | 5949 | 65 | 20 |
+| 2026-09-30 | https://www.youtube.com/watch?v=H8qXg1s1jmo | - | C | Short | My mentor gave me confidence to build and break in DevOps #devops #devopsengineering | 5115 | 187 | 9 |
+| 2026-09-29 | https://www.youtube.com/watch?v=Gi4EMXXSevk | - | C | Short | See you at Cypher 2026 🥳 #devops #cypher #trainwithshubham | 1963 | 45 | 7 |
+| 2026-09-28 | https://www.youtube.com/watch?v=by_enqN_SzQ | - | C | Short | Har baar Motivation kaam nahi aata, Kabhi kabhi chutti bhi leni padti hai #trainwithshubh… | 6476 | 158 | 13 |
+| 2026-09-20 | https://www.youtube.com/watch?v=bB1vHOKRag0 | - | C | Live / stream | ELK vs Elastic Stack with Live DevOps Project \| Learn this in 2026 | 20452 | 234 | 42 |
+| 2026-09-17 | https://www.youtube.com/watch?v=WbcvA9E4OK8 | - | C | Short | “Seems Like AI Slop” Linkedin ka naya feature 😂🔥 #devops #trainwithshubham #linkedin | 5105 | 126 | 6 |
+| 2026-09-15 | https://www.youtube.com/watch?v=nITQeW-ZRDU | - | C | Short | Lucknow ki galiyo se Australia ke stage tak 🇦🇺✨ #devops #trainwithshubham #australia | 4409 | 198 | 10 |
+| 2026-09-13 | https://www.youtube.com/watch?v=iMf8FmiFm34 | - | C | Short | Google Bangalore office khubsoorat hai dosto 🥹❤️ #devops #trainwithshubham #devopsenginee… | 10090 | 199 | 11 |
+| 2026-09-12 | https://www.youtube.com/watch?v=7ABeCXnAQQo | - | C | Short | Maturity is when you realize... #devops #devopsengineering #trainwithshubham | 9976 | 154 | 4 |
+| 2026-09-12 | https://www.youtube.com/watch?v=84zoviSqWK0 | Wispr Flow | A | Live / stream | Building End to End DevOps project by Just Speaking (Real Jarvis) | 33851 | 380 | 58 |
+| 2026-09-10 | https://www.youtube.com/watch?v=jkNFRb8x_F4 | - | C | Short | Complete Guide Link in Description. #devops #devopsengineering #trainwithshubham | 4678 | 44 | 34 |
+| 2026-09-08 | https://www.youtube.com/watch?v=2xmi9hG-Mlg | - | C | Short | Projects Link in Description. Please checkout #devops #devopsengineering #trainwithshubham | 5139 | 65 | 86 |
+
+### Proof for A and B rows
+
+| DATE | URL | TYPE | BRAND | PROOF TOKEN (quoted) | REVIEW NOTE |
+|---|---|---|---|---|---|
+| 2026-11-24 | https://www.youtube.com/watch?v=4fRaXb3a9kw | A | Wispr Flow | discount/promo code [description: WisprFlow Coupon Code & Link :]; discount/promo code [description: •⁠ ⁠Tap "Add promo code" at the bottom, enter K7MP2XR9QL4T, and hit Apply.]; discount/promo code [description: here's the promo code we can put in the description] |  |
+| 2026-09-12 | https://www.youtube.com/watch?v=84zoviSqWK0 | A | Wispr Flow | hashtag #WisprFlowPartner [description: #WisprFlowPartner #AWS #DevOps #Terraform #ProjectDeployment] |  |
+
+### YouTube Historical Paid (older than the last 30)
+
+- Searched 939 older uploads: paid-promotion flag and title/description proof tokens.
+- **Matches:** 18 (automated match, not hand-reviewed; may include the creator's own products or affiliate links). Full list: reports/youtube_historical_paid.csv
+
+| DATE | VIDEO URL | PROOF | TITLE |
+|---|---|---|---|
+| 2024-07-29 | https://www.youtube.com/watch?v=svnphiYbkas | discount/promo code [description: Use coupon code TWS50 and get ₹3000 off: 👇] | From 2.5 LPA to a High Paying Job Role in Recession \| Why Data Analyst Jobs Ar… |
+| 2024-01-08 | https://www.youtube.com/watch?v=Hbo-GZLwCXk | discount/promo code [description: Use code "YTFAM" to get FLAT 500 OFF https://bit.ly/devops-batch-6] | Launching Most VALUE FOR MONEY DevOps Live Course \| Batch 6 |
+| 2023-10-09 | https://www.youtube.com/watch?v=VpSuv9yRuEg | YouTube paid-promotion flag [hasPaidProductPlacement=true] | Best Chair for IT Engineers? Working without back pain? Stylux Ergo Chair @TheS… |
+| 2023-05-27 | https://www.youtube.com/watch?v=picsTUBhouI | YouTube paid-promotion flag [hasPaidProductPlacement=true] | Why DevSecOps is important for your DevOps Engineer career (Hindi) |
+| 2023-05-25 | https://www.youtube.com/watch?v=YYDEHPSuAAM | YouTube paid-promotion flag [hasPaidProductPlacement=true] | Why do Data Science Jobs have good salaries // MLOps vs Data Scientist? |
+| 2023-04-12 | https://www.youtube.com/watch?v=HdI7J4HNaIQ | YouTube paid-promotion flag [hasPaidProductPlacement=true] | Best Websites to Become a DevOps Engineer in 2023 (Hindi) |
+| 2023-04-08 | https://www.youtube.com/watch?v=bYtoAZQt4qM | YouTube paid-promotion flag [hasPaidProductPlacement=true] | DevOps Engineer vs Cloud IT Administrator // Cloud Course from NIIT |
+| 2023-03-17 | https://www.youtube.com/watch?v=XnlBmMkPiFo | discount/promo code [description: Use code LASTDAY to enrol for Batch 3: https://bit.ly/devops-batch-3] | How DevOps - Zero To Hero Learners got 15+ Offers as DevOps Engineers (Hindi) |
+| 2023-03-01 | https://www.youtube.com/watch?v=28kMFlpTbZM | discount/promo code [description: Use Code LATE and enrol here: https://bit.ly/devops-batch-3] | Ab India Seekhega DevOps 🔥 Launching DevOps -Zero To Hero (Batch 3) |
+| 2023-01-21 | https://www.youtube.com/watch?v=JtDpyZaaUt0 | YouTube paid-promotion flag [hasPaidProductPlacement=true] | How to Land Your Dream Job in Web Development with 100% Placement |
+| 2022-12-26 | https://www.youtube.com/watch?v=2exKFf728s8 | discount/promo code [description: Use code XMAS500 to get offer on all the courses on trainwithshubham.com] | DevOps Waale Santa 🎅🎄 |
+| 2022-09-27 | https://www.youtube.com/watch?v=kYR1wZASgNo | hashtag #Ad [description: #Ad #hirecthaitohdirecthai] | Agar Fresher ho aur job chahiye toh ye dekho |
+| 2022-09-07 | https://www.youtube.com/watch?v=jFs--ztcfL0 | discount/promo code [description: Use code DEVOPS50 for 50% off on Advanced DevOps Course: https://bit.ly/3etjv46] | Meeting my Favourite YouTubers // New DevOps Course Launched 😍 |
+| 2022-08-30 | https://www.youtube.com/watch?v=FzG0D64kx50 | discount/promo code [description: Use code COMMUNITY20 to get your seat and get the prerequisite for Advanced DevOps Course.] | BIG ANNOUNCEMENT for DevOps Engineers // MUST WATCH [Hindi] |
+| 2022-08-29 | https://www.youtube.com/watch?v=wxQeC8Vf9VE | discount/promo code [description: Use code COMMUNITY20 for discounts.] | DevOps Tools required For DevOps Engineers in 2022 (LIVE) |
+| 2022-08-15 | https://www.youtube.com/watch?v=XnUJBjeeuTo | discount/promo code [description: Use Code FREEDOM15 for Python for DevOps batch 2:] | DevOps Engineer Complete Roadmap for Freshers // Coding // Non-IT? (Hindi) |
+| 2022-07-28 | https://www.youtube.com/watch?v=MvZdHtjLRtw | discount/promo code [description: Use code "FREEDOM15" for 15% off] | Wish I got a Mentor in College #shorts |
+| 2022-07-22 | https://www.youtube.com/watch?v=pBvoWUROXaw | discount/promo code [description: Use Code "FREEDOM15" for extra 15% off] | Python For DevOps - Crash Course in Hinglish // Offer Available |
+
+### YouTube brand safety
+
+No betting, binary-trading, real-money gaming or loan-app keyword in 969 titles/descriptions. This is a text check only, NOT a safety clearance.
+
+Disclosure gaps to confirm with creator/manager: 0 B video(s) in the last 30.
+
+### YouTube triples
+
+- (Shubham Londhe, has YouTube channel, https://www.youtube.com/@trainwithshubham) - Verified - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, has YouTube channel ID, UClboKaFwE4JHnga2hVmOasQ) - Verified - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, has YouTube subscribers (live, rounded by YouTube), 201000) - Verified - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, has YouTube total views, 18313201) - Verified - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, has YouTube total videos, 969) - Verified - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, youtube_last_30_A, 2) - Verified - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, youtube_last_30_B, 0) - Likely - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, youtube_last_30_C, 28) - Likely - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, youtube_historical_paid_matches, 18) - Likely - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, has YouTube topic category, Knowledge) - Likely - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, has YouTube topic category, Technology) - Likely - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, has YouTube topic category, Lifestyle (sociology)) - Likely - https://www.youtube.com/@trainwithshubham - 2026-11-30
+- (Shubham Londhe, has disclosed commercial YouTube video for, Wispr Flow) - Verified - https://www.youtube.com/@trainwithshubham - 2026-11-30
+
+## Cross-file Check - Non-Exclusive / Agency roster (2026-11-30)
+
+Replaces the earlier "file not provided" note. Source: non-exclusive roster dated 2026-11-16 (local file).
+
+- No match by Instagram handle or exact name.
+
+## Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field):** None excluding own handle in coauthor field - see Collabs
+- **Other external creator collabs in Last 30:** One post on 2026-11-29 is primarily authored by Gangadhar Ure / Cloudadhar (@cloudadhar) with @trainwithshubham__ as coauthor, documenting the DevOps Diwas community meetup in Pune. That post is a creator collab, even though its coauthor field in the fetch returned only the creator's own handle. No brand collab post is claimed from outside Last 30.
+- Management in bio (@opraah.in) is not a creator collab.
+
+## Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 5 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** INCOMPLETE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+
+## Triples (22+)
+
+- (Shubham Londhe, has Instagram handle, @trainwithshubham__) - Verified - live profile https://www.instagram.com/trainwithshubham__
+- (Shubham Londhe, has roster Instagram followers, 48563) - Likely - roster exact count as of 2026-11-16, live profile shows about 52K
+- (Shubham Londhe, has live Instagram followers, about 52K) - Verified - live profile https://www.instagram.com/trainwithshubham__
+- (Shubham Londhe, has roster contact, trainwithshubham@gmail.com) - Likely - roster field, see Fact Sheet for bio-email note where applicable
+- (Shubham Londhe, is based in city, Pune) - Likely - see Location section
+- (Shubham Londhe, creates content about, DevOps / AI education - DevOps, AI DevOps, career tutorials) - Likely - content audit of Last 30 feed posts
+- (Shubham Londhe, has Last 30 feed Reel count, 30) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Shubham Londhe, has Last 30 feed Post count, 0) - Verified - own feed posts
+- (Shubham Londhe, has Last 30 average available likes, 258.2) - Verified - own feed posts where like count was returned, partial
+- (Shubham Londhe, has Last 30 average comments, 393.8) - Verified - own feed posts
+- (Shubham Londhe, has roster IG engagement rate, 2.44%) - Likely - roster field, not recomputed from live data
+- (Shubham Londhe, has Last 30 engagement proxy, 1.34%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Shubham Londhe, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for A/B candidates, see A-posts above
+- (Shubham Londhe, has Likely undisclosed single-brand demos in Last 30 Instagram, 5) - Likely - content audit, B-posts above
+- (Shubham Londhe, has Not-sponsored posts in Last 30 Instagram, 25) - Likely - content audit, C = no single-brand demo
+- (Shubham Londhe, is in Exclusive roster, yes) - Likely - roster row for @trainwithshubham__
+- (Shubham Londhe, is in Non-Exclusive file, not verified) - Unverified - Non-Exclusive file was not provided in this session, cross-file dedup cannot be confirmed from available files
+- (Shubham Londhe, has coauthors in Last 30, None excluding own handle in coauthor field - see Collabs) - Likely - own-post coauthor field / author field, see Collabs
+- (Shubham Londhe, has brand-safety disclosure gap, 5 B-posts in Last 30) - Likely - Brand Safety section matches Last 30 B-posts
+- (Shubham Londhe, HAS_YOUTUBE, ROSTER_HANDLE_INCOMPLETE_AUDIT) - Likely - handle from roster, audit INCOMPLETE [SUPERSEDED 2026-11-30 - see YouTube - Data API Audit]
+- (Shubham Londhe, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - INCOMPLETE, no YT paid deal claimed [SUPERSEDED 2026-11-30 - see YouTube - Data API Audit]
+- (Shubham Londhe, has posting cadence, 30 feed posts, 2026-11-08 to 2026-11-30) - Verified - own feed post dates
+- (Shubham Londhe, has top Last 30 post, https://www.instagram.com/reel/Df_6d8VBsmA/) - Verified - own post with highest likes in Last 30
+- (Shubham Londhe, has display name, Shubham Londhe | DevOps Wale Bhaiya) - Verified - live profile https://www.instagram.com/trainwithshubham__
+- (Shubham Londhe, has public bio contact, trainwithshubham@gmail.com) - Verified - public bio on https://www.instagram.com/trainwithshubham__
+
+## Structured Data (JSON)
+
+```json
+{
+  "youtube_api_audit": {"identity": "VERIFIED", "channel_url": "https://www.youtube.com/@trainwithshubham", "channel_id": "UClboKaFwE4JHnga2hVmOasQ", "subscribers_live": "201000", "total_views": "18313201", "total_videos": "969", "audited": 30, "A": 2, "B": 0, "C": 28, "historical_paid_matches": 18, "brands_disclosed_last30": ["Wispr Flow"], "safety_keyword_matches": 0, "checked": "2026-11-30", "spoken_segments_checked": false},
+  "creator_id": "098",
+  "creator_name": "Shubham Londhe",
+  "instagram_handle": "@trainwithshubham__",
+  "profile_url": "https://www.instagram.com/trainwithshubham__",
+  "location_city": "Pune",
+  "roster_instagram_followers_exact": 48563,
+  "roster_ig_er_percent": "2.44",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 5,
+  "instagram_last_30_C": 25,
+  "instagram_last_30_total": 30,
+  "superseded_youtube_handle": "https://www.youtube.com/@TrainWithShubham",
+  "superseded_youtube_audit": "INCOMPLETE",
+  "superseded_youtube_subscribers_live": "UNKNOWN",
+  "superseded_youtube_total_videos": "UNKNOWN",
+  "superseded_youtube_total_views": "UNKNOWN",
+  "superseded_youtube_last_30_A": "INCOMPLETE",
+  "superseded_youtube_last_30_B": "INCOMPLETE",
+  "superseded_youtube_last_30_C": "INCOMPLETE",
+  "superseded_youtube_historical_paid_list": []
+}
+```
+
+## Brand Safety
+
+- 5 B-posts in Last 30, no disclosure found in direct view_posts checks - disclosure gap to confirm. Brand Safety matches Last 30: Yes - A=0, B=5.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only. Career / earnings-style claims appear in several posts, e.g. switching jobs in 2 months and a stack that increased salary. Do not reuse earnings or job-outcome claims without substantiation. Twilio / AWS posts: ask the creator / manager to confirm in writing whether each was paid, gifted, affiliate, sponsored event coverage or organic.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate.
+- YouTube Brand Safety: INCOMPLETE - no verified channel audit, no YT disclosure gap claimed.
+
+## Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/trainwithshubham__
+- Roster exact followers / IG ER / YouTube: exclusive-roster file dated 2026-11-16, row for @trainwithshubham__ (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: https://www.instagram.com/reel/DgVYvXZuqAQ/, https://www.instagram.com/reel/Df7F77JoZAR/, https://www.instagram.com/reel/Df6mEtCha-M/, https://www.instagram.com/reel/Df3x0w_hukf/, https://www.instagram.com/reel/DfrylTZhXz0/
+- YouTube: Roster URL https://www.youtube.com/@TrainWithShubham where listed. No YouTube search-result URL is listed as proof of live exact counts because search did not return verified exact live numbers.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.
+
+## Archive - superseded YouTube text (kept, do not use)
+
+### Earlier frontmatter values
+
+```yaml
+youtube_handle: "https://www.youtube.com/@TrainWithShubham"
+youtube_audit: "INCOMPLETE"
+youtube_last_30_A: "INCOMPLETE"
+youtube_last_30_B: "INCOMPLETE"
+youtube_last_30_C: "INCOMPLETE"
+```
+
+### Earlier YouTube section
+
+#### YouTube - Full Rule Applied
+
+- **youtube_handle:** https://www.youtube.com/@TrainWithShubham
+- **youtube_audit:** INCOMPLETE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: 200000 (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** INCOMPLETE - do NOT read as 0
+- **youtube_last_30_B:** INCOMPLETE
+- **youtube_last_30_C:** INCOMPLETE
+- **youtube_historical_paid_list:** INCOMPLETE - no verified paid list, no YT paid deal claimed
+
+### Why YT is INCOMPLETE
+
+- Roster lists a YouTube channel. Live bio website is trainwithshubham.com, not YouTube, so the YT handle is roster-only, not bio-verified. Subs roster Likely, live exact NOT verified. Audit INCOMPLETE.
+- Full YT Last 30 audit requires scraping 30/30 verified channel video descriptions (Long + Shorts separately, title + description + pinned comment + spoken segment). That scrape was NOT completed in this batch: browser search cannot reliably return 30/30 descriptions, and the container has no internet access to call the YouTube Data API (API key file was provided, but no internet in container). Per the rule, YT audit is therefore marked INCOMPLETE (or NOT APPLICABLE if no channel), and NO YT A = 0 claim is made.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16.
+
+### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field, live Instagram profile bio / website fields, and (where noted) web search for channel name + IG match.
+- **What was searched:** Web search for channel name + handle was attempted for a subset; results were generic / noisy and did not return 30/30 video descriptions or exact live subscriber / video / view counts, so no live exact numbers are claimed.
+- **What would be needed to resolve:** YouTube Data API call on the verified channel ID (using the provided API key, with internet) to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video.
+
+### YouTube Last 30 table
+
+No table - INCOMPLETE. No verified channel videos audited, no YT A/B/C counts claimed.

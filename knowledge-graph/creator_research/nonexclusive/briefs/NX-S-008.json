@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-008",
+ "name": "Ankit Kumar",
+ "team": "UNKNOWN",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 12000,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 12000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1149",
+   "name": "Ankit Kumar",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

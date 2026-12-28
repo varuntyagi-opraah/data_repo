@@ -1,0 +1,43 @@
+{
+ "id": "NX-339",
+ "name": "Jay Waghela",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "_jay_waghela",
+  "followers": 63834,
+  "bio": "Normal hai re 😉\nBelieve The process 📈\nYouTube 👇👇👇👇"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-06-15",
+    "text": "Feels like i won gold medal for India #funny #family #explorer",
+    "url": "https://www.instagram.com/p/DZou5SBMaUn/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2025-12-04",
+    "text": "Shadi ki umar hogyi hai par bakchodi kam nahi ho rahi #marriage #shadi #kokan #kokandiaries",
+    "url": "https://www.instagram.com/p/DR3zMexjN0Z/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-03",
+    "text": "Wait for end 💀😂 #funny #explore #scam #twist",
+    "url": "https://www.instagram.com/p/DfR-8djOCOl/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/_jay_waghela/",
+  "instagram_followers": 63000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

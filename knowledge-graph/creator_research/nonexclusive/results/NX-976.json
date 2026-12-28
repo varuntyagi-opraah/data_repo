@@ -1,0 +1,21 @@
+{
+ "id": "NX-976", "name": "HARSHIT", "reported_minor": false,
+ "identity_note": "Anchored on the roster Instagram @harshit_dxt. Facts come only from the account's own bio and posts captured in the brief. Possible duplicate roster rows NX-1197 and NX-610 share only the single word 'Harshit' (weak match). They were not merged.",
+ "summary": "Harshit runs @harshit_dxt, a football storytelling Instagram account with about 164K followers ('Every Match Has A Story. Telling Football Like Never Before.'). Posts are in Hinglish and cover international football: Messi vs Ronaldo, Ballon d'Or and Kopa Trophy talk, and Nations League results. The bio tags @official.unseenhours as an associated account. No press coverage, brand deals reported in the press or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"2026","detail":"Posts football storytelling and news recaps in Hinglish, such as Nations League match drama and Ballon d'Or and Kopa Trophy discussion.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DdymGS5KefC/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @harshit_dxt (roster account), about 164K followers; bio 'Home For True Football Fans'.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/harshit_dxt/"},
+  {"date":"-","detail":"The bio tags @official.unseenhours with a handshake emoji, which suggests an associated page or partnership. Its nature is not confirmed.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/harshit_dxt/"}
+ ],
+ "not_found": [
+  "Searches for 'harshit_dxt' and 'official.unseenhours' / 'Unseen Hours' returned no pages about this creator.",
+  "A Mint (2024) piece on Hindi sports reel creators mentions an unnamed 111K football creator. The Magzter copy returned 403, so it was not checked and nothing is attributed.",
+  "Harshit Jha (tacklefrombehind.com author) is a possible namesake with no link to this handle, so it is excluded.",
+  "Full name, city, awards, press-reported brand deals and controversies were not found."
+ ],
+ "searches_run": 2
+}

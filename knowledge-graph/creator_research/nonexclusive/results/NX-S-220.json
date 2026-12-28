@@ -1,0 +1,18 @@
+{
+ "id": "NX-S-220", "name": "Suchi Tiwari", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @suchitiwari13 (15.6M subscribers per vidIQ, matching the roster). No Instagram handle found with two agreeing signals, so none recorded. Age could not be established; her channel is scripted village and family-themed shorts, so she may be young. Treated cautiously: only professional channel facts recorded, no family or personal news.",
+ "summary": "Suchi Tiwari runs a YouTube channel joined in March 2023 that has reached about 15.6M subscribers and 6.66B total views, posting Hindi village-life and relatable short skits. Her own channel notes a Silver and Gold Play Button in January 2024. No press coverage, brand deals or controversies were found. Age is unknown, so personal details were left out.",
+ "achievements": [
+  {"date":"2024-01-27","detail":"Posted a short about receiving YouTube Silver and Golden Play Buttons at the 1 million subscriber milestone.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=j9ueyxPTGfc"},
+  {"date":"2026-12-03","detail":"Channel at 15.6M subscribers and about 6.66B total views per vidIQ.","confidence":"Unverified","checked":"article read","url":"https://vidiq.com/youtube-stats/channel/@suchitiwari13/"}
+ ],
+ "background": [
+  {"date":"2023-03-31","detail":"YouTube channel joined on this date; country India; content is Hindi village-life and relatable shorts.","confidence":"Likely","checked":"article read","url":"https://vidiq.com/youtube-stats/channel/@suchitiwari13/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @suchitiwari13, 15.6M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@suchitiwari13"}
+ ],
+ "not_found": ["No press, brand deal, award or controversy coverage found in two searches","Search results were mostly unrelated Tiwari namesakes (e.g. Nidhi, Nishu), not used","YouTube About page fetch returned no details","No Instagram account with two agreeing signals","Roster brief lists Indore; not recorded because age is unknown and no source was found","Age not established; minor status unknown, family and vehicle video titles in the brief not recorded"],
+ "searches_run": 2
+}

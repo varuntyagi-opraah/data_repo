@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-318",
+ "name": "Inderpreet",
+ "team": "UNKNOWN",
+ "city_on_roster": "Punjab",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@InderrDamie07/",
+  "youtube_subscribers": 222000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-071",
+   "name": "Inderpreet Singh",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

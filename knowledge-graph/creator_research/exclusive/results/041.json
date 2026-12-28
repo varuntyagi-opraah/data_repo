@@ -1,0 +1,12 @@
+{
+ "id": "041", "name": "Priyanshu Dogra", "reported_minor": false,
+ "identity_note": "Only the creator's own Instagram bio and YouTube channel (from the brief) were used; searches returned no page about him. Age not stated anywhere seen, so minor status is unknown, not confirmed adult; only channel facts are recorded.",
+ "summary": "Priyanshu Dogra (priyanshudograa) is a Hindi comedy and short-video creator with about 175K Instagram followers and a YouTube channel of about 211K subscribers. No press coverage, awards, brand deals or controversies were found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @priyanshudograa, about 211,000 subscribers, comedy and trend shorts.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@priyanshudograa"},
+  {"date":"-","detail":"Instagram @priyanshudograa, about 174,635 followers; collab contact listed in bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/priyanshudograa/"}
+ ],
+ "not_found": ["Two searches returned only other creators (e.g. Priyanshu Bharadwa, MR. PRIYANSHU); nothing attributed.","The brief's 'award' item is a trend-challenge video title, not an award. The 'family' item is a video about a news case, not family information."],
+ "searches_run": 2
+}

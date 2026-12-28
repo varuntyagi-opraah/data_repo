@@ -1,0 +1,79 @@
+{
+ "id": "NX-S-187",
+ "name": "Technical Sahaj",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @technicalsahaj (Ludhiana) matches stats sites; the official Telegram links the YouTube channel and Instagram TechnicalSahaj, whose bio says 'Ludhiana, YouTuber 100K'.",
+ "summary": "Technical Sahaj is a Ludhiana-based Hindi tech YouTube channel with about 114K subscribers, 53.7 million views and 1,781 videos (vidIQ, November 2026). The creator appears as 'Sahajdeep Singh' on Telegram and 'Sehajdeep Singh' on Instagram. He runs a Telegram channel and group for viewers and posts smartphone recommendation videos.",
+ "achievements": [
+  {
+   "date": "2026-11-16",
+   "detail": "vidIQ lists the channel at 114,000 subscribers, 53,749,118 total views and 1,781 videos.",
+   "confidence": "Unverified",
+   "checked": "stats site",
+   "url": "https://vidiq.com/youtube-stats/channel/@technicalsahaj/"
+  }
+ ],
+ "background": [
+  {
+   "date": "2025-09-04",
+   "detail": "A Telegram post by 'Sahajdeep Singh' shares a video on Samsung phones under Rs 20,000 and Rs 30,000, typical of the channel's phone-buying content.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://t.me/s/technicalsahaj"
+  },
+  {
+   "date": "-",
+   "detail": "The Instagram bio of @technicalsahaj ('Sehajdeep Singh') reads 'Ludhiana' and 'YouTuber 100K'.",
+   "confidence": "Likely",
+   "checked": "own profile (candidate, not confirmed by the roster)",
+   "url": "https://www.instagram.com/technicalsahaj/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @technicalsahaj, about 114K subscribers.",
+   "confidence": "Likely",
+   "checked": "stats site (handle matches roster)",
+   "url": "https://socialblade.com/youtube/handle/technicalsahaj"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @technicalsahaj ('Sehajdeep Singh'), about 5.9K followers; linked from the official Telegram group (candidate, not confirmed by the roster).",
+   "confidence": "Likely",
+   "checked": "own profile (candidate, not confirmed by the roster)",
+   "url": "https://www.instagram.com/technicalsahaj/"
+  },
+  {
+   "date": "-",
+   "detail": "Official Telegram channel 'Technical Sahaj' linking the YouTube channel.",
+   "confidence": "Verified",
+   "checked": "own channel",
+   "url": "https://t.me/s/technicalsahaj/4148"
+  },
+  {
+   "date": "-",
+   "detail": "Telegram group 'Technical Sahaj Group' for viewers.",
+   "confidence": "Verified",
+   "checked": "own channel",
+   "url": "https://telegram.me/technicalsahajyt"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page 'Technical Sahaj' (about 371 followers) describing itself as a tech YouTuber.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/technicalsahaj/"
+  }
+ ],
+ "not_found": [
+  "No news coverage, awards or press-reported brand campaigns found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

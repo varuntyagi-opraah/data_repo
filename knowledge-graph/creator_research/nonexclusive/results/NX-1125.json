@@ -1,0 +1,16 @@
+{
+ "id": "NX-1125", "name": "Ananya", "reported_minor": false,
+ "identity_note": "Instagram account @ananyarchives_ matches the roster handle and bio. Times of India and NDTV 'Ananya' topic pages and the accounts @ananya.archives and @ananyaarchivesss are unrelated. Possible duplicates NX-041 and NX-137 were not merged.",
+ "summary": "Ananya (@ananyarchives_) is a Gurugram-based creator with about 43K Instagram followers and 45 posts. Her bio reads 'Figuring it out with you:)' and tags @masters.union and @iimbangalore. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio tags @masters.union and @iimbangalore, suggesting links to Masters' Union and IIM Bangalore; the nature of the link is not stated.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ananyarchives_/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @ananyarchives_ with about 43K followers, 0 following and 45 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ananyarchives_/"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found.", "The Gmail address in her bio was not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

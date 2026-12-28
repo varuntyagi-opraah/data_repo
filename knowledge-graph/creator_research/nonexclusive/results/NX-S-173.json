@@ -1,0 +1,59 @@
+{
+ "id": "NX-S-173",
+ "name": "Tech dreams",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @techdreams matches the YouTube result 'Tech Dreams' (technology unboxings and reviews). The Facebook page techdreamsindia and site techdreams.in use the same channel name and niche and name Abhishek Sharma.",
+ "summary": "Tech Dreams (YouTube @techdreams) is a Delhi-based Indian technology channel covering unboxings, reviews, tutorials, PC hardware, gaming benchmarks and laptops, with about 780K subscribers on the roster. The related website and Facebook page name Abhishek Sharma as the host. The digest held no press coverage.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Channel description says it covers the latest technology, unboxings, live reviews and tutorials.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@techdreams"
+  },
+  {
+   "date": "-",
+   "detail": "Site techdreams.in describes PC builds, laptop reviews, gaming and AI 'with Abhishek Sharma'.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://techdreams.in/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel Tech Dreams (@techdreams), listed on the roster.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@techdreams"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page techdreamsindia asking viewers to subscribe to Tech Dreams for PC hardware and laptop reviews.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/techdreamsindia/"
+  },
+  {
+   "date": "-",
+   "detail": "Website techdreams.in with blog and videos.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://techdreams.in/"
+  }
+ ],
+ "not_found": [
+  "Several namesakes excluded: electronic music act tech-dreams.com, Tech Dreams Academy (Africa), and a Dealroom article on 'Trump's tech dreams'.",
+  "Instagram account (roster 258K) not confirmed; @techdreamsindia appears only in a combined search title.",
+  "No news, awards, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

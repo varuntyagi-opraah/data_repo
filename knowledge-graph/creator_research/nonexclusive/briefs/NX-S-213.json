@@ -1,0 +1,39 @@
+{
+ "id": "NX-S-213",
+ "name": "Tech 4 mob",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 21600,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@tech4mob",
+  "title": "Tech4mob (Kunal Kapoor)",
+  "subscribers": 801000,
+  "description": "Welcome to Tech4mob, my name is Kunal Kapoor.\nTech4mob is a Tech channel that's focused on smartphones’ reviews, camera comparisons, battery tests and much more.\n\n✉️ For business enquiry: kunalkapoor@tech4mob.com"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2023-10-06",
+    "text": "Beware Of This Scam In Flipkart Big Billion Days 2023 & Amazon Great Indian Festival",
+    "url": "https://www.youtube.com/watch?v=Ed2WBtcbTM4"
+   },
+   {
+    "date": "2022-08-15",
+    "text": "iPhone 14 is a SCAM - Best Camera Phone Under 25000₹",
+    "url": "https://www.youtube.com/watch?v=XbYa9lTYNTU"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 21600,
+  "youtube_url": "https://youtube.com/@tech4mob?si=M3CJsiMU3d18Df94",
+  "youtube_subscribers": 802000
+ },
+ "possible_duplicate_roster_rows": []
+}

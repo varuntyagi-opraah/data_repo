@@ -1,0 +1,23 @@
+{
+ "id": "015",
+ "name": "Sandeep Singh",
+ "reported_minor": false,
+ "identity_note": "A booking-site page links the name Sandeep Singh, Amritsar, YouTube channel Sandeep Squad and Instagram @sandeepsingh__13, matching the brief. Mad Sandhu (Amritsar influencer killed in 2026) is a different person and was excluded.",
+ "summary": "Sandeep Singh is an Amritsar-based comedy and entertainment creator with an Instagram account of about 409K followers and the YouTube channel Sandeep Squad (about 192K subscribers). Third-party booking pages describe funny videos including spoofs of popular shows, and a presence on the Zili app. No press coverage, awards, brand-deal reports or controversies were found. No sign of minor status, though age could not be confirmed.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Described as an influencer and content creator from Amritsar, Punjab, posting on YouTube, Instagram and the Zili app; spoof-style funny videos.","confidence":"Unverified","checked":"search summary","url":"https://www.tring.co.in/sandeep-singh"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Sandeep Squad (@sandeepsquad), about 192K subscribers per brief.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@sandeepsquad"},
+  {"date":"-","detail":"Instagram @sandeepsingh__13, bio says Amritsar, Punjab, managed by opraah.in.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/sandeepsingh__13/"},
+  {"date":"-","detail":"Zili app presence reported by a booking site.","confidence":"Unverified","checked":"search summary","url":"https://www.tring.co.in/sandeep-singh"}
+ ],
+ "not_found": ["Two searches found no news articles, interviews, awards, brand-deal reports or controversies. Bio mentions Snapchat; brief channel description mentions earlier TikTok use. Age/minor status not determinable."],
+ "searches_run": 2
+}

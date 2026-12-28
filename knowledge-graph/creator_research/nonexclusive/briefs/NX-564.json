@@ -1,0 +1,41 @@
+{
+ "id": "NX-564",
+ "name": "aman solanki",
+ "team": "UNKNOWN",
+ "city_on_roster": "Ahmbdabad",
+ "instagram": {
+  "handle": "the.amansolanki",
+  "followers": 365792,
+  "bio": "Aman ae Aman, baki badha Raman-Bhaman! \nથોડું હસી લ્યો!!😉 \nContent creator • કલાકાર \nAhmedabad📍\nBusiness @jenish_7711 \nsolankiaman7711@gmail.com"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@the.amansolanki",
+  "title": "Aman Solanki",
+  "subscribers": 65400,
+  "description": "જય મોગલ માં , જય મેલડી માં ❤️\nઅહીં તમને મળશે મસ્તીભરેલા vlogs , ફની shorts અને મજેદાર  short films \nહસાવું એજ મારો મિશન છે — તો થોડું હસી લ્યો 😉"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2024-03-30",
+    "text": "OUR NEW HOUSE 🏠😍| dream home || aman solanki vlogs",
+    "url": "https://www.youtube.com/watch?v=2dSsYxjkwd8"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2024-03-17",
+    "text": "rajat dalal vs rajveer fitness #rajatdalal #rajveerfitnessseries #controversy #comedyshorts ￼",
+    "url": "https://www.youtube.com/watch?v=xxrnvAIRff8"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/the.amansolanki?igsh=cnUxYTR6NmE2ZDln",
+  "instagram_followers": 367722,
+  "youtube_url": "https://youtube.com/@the.amansolanki?si=m1ahRfRXrXWwdz0M",
+  "youtube_subscribers": 59800
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "NX-323",
+ "name": "Mehek Gupta",
+ "reported_minor": false,
+ "identity_note": "Instagram handle @mehhakgupta matches the roster (~270K followers, display name 'Mekk'). LinkedIn profile 'Mehhak Gupta - ZeeNews Anchor' uses the same spelling and matching career.",
+ "summary": "Mehhak Gupta (@mehhakgupta, display name 'Mekk') is a Delhi/NCR actor and former news anchor with about 270K Instagram followers. Her bio says she is a former Zee News anchor and a DD Urdu anchor. A LinkedIn profile under the same name lists Hansraj College, Delhi.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio: 'former @zeenews Anchor | Actor | @dd_urdu Anchor'.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/mehhakgupta/"
+  },
+  {
+   "date": "-",
+   "detail": "LinkedIn profile 'Mehhak Gupta - ZeeNews Anchor' lists Hansraj College, Delhi and an interest in gender studies and feminism.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/in/mehhak-gupta-2b41b3243"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "LinkedIn profile 'Mehhak Gupta - ZeeNews Anchor'.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://in.linkedin.com/in/mehhak-gupta-2b41b3243"
+  }
+ ],
+ "not_found": [
+  "@mehakgupta_ (Mehak Gupta) is a different account.",
+  "No press coverage, awards, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

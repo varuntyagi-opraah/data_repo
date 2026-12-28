@@ -1,0 +1,50 @@
+{
+ "id": "151",
+ "name": "Zaid Koradia",
+ "team": "CAP",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "fabrichhhhhh",
+  "followers": 60633,
+  "bio": "🤖 I build AI Agents, Automations & Apps for Businesses\n⚙️ AI Tools | Workflows | Websites\n✉️ MGMT: @Opraah.in\n👇🏻 FOMO? Learn!"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@fabrichhhhhh",
+  "title": "FabRich",
+  "subscribers": 549,
+  "description": "Welcome to FabRich - where Zaid Koradia breaks down Artificial Intelligence, Machine Learning, Robotics, and the future of Technology in simple words anyone can understand.\n\nNo hype. No clickbait. Just honest, research-backed AI content for curious minds who refuse to fall behind.\n\nLatest breakthroughs from OpenAI, Anthropic, Google DeepMind, Microsoft, Meta, and Nvidia. Research from Nature, Cell, Science, MIT, and Stanford. Explained without the jargon.\n\nFrom ChatGPT, Claude, and Gemini, to AI agents, AI replacing jobs, AI in healthcare, privacy, cybersecurity, robotics, careers, and the fut"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-05-22",
+    "text": "Turning Claude into a social media manager doesn’t need a 4-agent pipeline, it needs three prompts and three files, and it runs on the free ",
+    "url": "https://www.instagram.com/p/DYpBBG_oRlX/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-05-31",
+    "text": "Building a website from Instagram with AI takes 5 minutes now. One prompt, one Instagram URL, and Claude Code pulls in the brand's best perf",
+    "url": "https://www.instagram.com/p/DZAMRG_Il72/"
+   },
+   {
+    "date": "2026-05-22",
+    "text": "Turning Claude into a social media manager doesn’t need a 4-agent pipeline, it needs three prompts and three files, and it runs on the free ",
+    "url": "https://www.instagram.com/p/DYpBBG_oRlX/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-09-09",
+    "text": "Comment 'GAMING' & I'll DM You GPT-6 Astra turned a pen drawing of a car into a playable racing game in a few minutes. You draw something on",
+    "url": "https://www.instagram.com/p/DdGACDltMhr/"
+   },
+   {
+    "date": "2026-07-06",
+    "text": "Vibe coding apps cost me close to Rs 2,00,000 before I figured out the scam, so save this so you do not repeat my mistake. Almost every buil",
+    "url": "https://www.instagram.com/p/Dacyva0NtMf/"
+   }
+  ]
+ }
+}

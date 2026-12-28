@@ -1,0 +1,26 @@
+{
+ "id": "183",
+ "name": "Ameha (VRF)",
+ "team": "OpenAI",
+ "city_on_roster": "delhi",
+ "instagram": {
+  "handle": "luvameha",
+  "followers": 77445,
+  "bio": "Create 💭Meditate 🪷 Spiral 🌀 ( occasionally)  \n📍Goa \nYoga  @activewithameha\nManaged by @opraahfx \n🎥 YouTube"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@luvameha",
+  "title": "Ameha",
+  "subscribers": 34600,
+  "description": "Weekly content. \nMostly vlogs, lifestyle and makeup 💄 "
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-09-06",
+    "text": "Social media has made filters, makeup, and perfection feel so normal that an untouched face can seem “not enough.” But your real skin, your ",
+    "url": "https://www.instagram.com/p/Dc833WDQ5mV/"
+   }
+  ]
+ }
+}

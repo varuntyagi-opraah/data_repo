@@ -1,0 +1,52 @@
+{
+ "id": "NX-697",
+ "name": "Mani & Mummy",
+ "reported_minor": false,
+ "identity_note": "Instagram handle @manifamilyshow matches the roster (Delhi NCR, ~271K followers); profile name 'Mani & Mummy ( Lackofgags )'. A YouTube vlog titled with #manifamilyshow matches the brand.",
+ "summary": "Mani & Mummy (@manifamilyshow, also branded Lackofgags) is a Delhi NCR relatable Indian family comedy page with about 271K Instagram followers and about 192K on Facebook. The bio points to a second account, @Mmanitaneja, and lists Facebook and Snapchat under Manifamilyshow. The page also posts vlogs on YouTube.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio: 'Relatable Indian Family Comedy', with a goal of 1M followers and 192K on Facebook.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/manifamilyshow/"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "The page's format features the creator with his mother ('Mani & Mummy'); the mother appears in content.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/manifamilyshow/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio names a second Instagram account, @Mmanitaneja, and Facebook/Snapchat as Manifamilyshow.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/manifamilyshow/"
+  },
+  {
+   "date": "2026-10-30",
+   "detail": "YouTube vlog 'Karwachauth par chand he nahi nikla | Vlog 09 | Manifamilyshow'.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDenNRdFhQOXc0M1FEamIyek9ST2tZaW1xVGc1Y21RX3BSalA1VnByZE5EcEhVQXVBc3BCaUJTejVuWlBWN2dxXy1UajI5czZpNkU2NXRBYUgxdnVn?oc=5"
+  }
+ ],
+ "not_found": [
+  "Creator's full name not confirmed beyond the @Mmanitaneja handle.",
+  "No press coverage, awards, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

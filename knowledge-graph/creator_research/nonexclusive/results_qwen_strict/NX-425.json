@@ -1,0 +1,45 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in New Delhi, India.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/thatmillennialmommy/"
+  },
+  {
+   "date": "-",
+   "detail": "Creates couple comedy content focusing on marriage, parenting, and family chaos.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/thatmillennialmommy/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @thatmillennialmommy with approximately 300,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/thatmillennialmommy/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific brand partnerships or ambassador roles",
+  "Full birth date or age",
+  "Net worth or income"
+ ],
+ "reported_minor": false,
+ "id": "NX-425",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

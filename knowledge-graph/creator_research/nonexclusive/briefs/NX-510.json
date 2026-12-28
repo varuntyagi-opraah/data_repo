@@ -1,0 +1,37 @@
+{
+ "id": "NX-510",
+ "name": "Santosh",
+ "team": "Operations",
+ "city_on_roster": "Ahmedabad",
+ "instagram": {
+  "handle": "astro_universe_7",
+  "followers": 215801,
+  "bio": "👩‍❤️‍👨 Love problem expert specialist \n✨ kundali expert\n👉Helping your solve any problem \nFor paid promotion 9173482412"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-21",
+    "text": "Jinki shadi nahi ho rahi ye upay kare #astrology #remedy #lovemarriagespecialist #trending #viral",
+    "url": "https://www.instagram.com/p/DeyUIsroRCp/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/astro_universe_7?rpxt=MXdncnl6ZW4zbnNwMA%3D%3D&utm_source=qr",
+  "instagram_followers": 215146,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-282",
+   "name": "Santosh",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

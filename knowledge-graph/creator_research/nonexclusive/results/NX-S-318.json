@@ -1,0 +1,16 @@
+{
+ "id": "NX-S-318", "name": "Inderpreet", "reported_minor": false,
+ "identity_note": "No Instagram handle on roster; anchored on roster YouTube channel https://www.youtube.com/@InderrDamie07/ (page title 'Inderr Damie'). Possible duplicate roster row EX-071 'Inderpreet Singh' (same YouTube channel, strong match) - not merged. A Punjabi singer named 'Inderr' appears in search results but nothing links him to this channel, so treated as a possible namesake.",
+ "summary": "Inderpreet is listed on the roster as a Punjab-based creator with the YouTube channel 'Inderr Damie' (@InderrDamie07, about 222K subscribers per roster). Public web search returned no press coverage, brand deals, awards or controversies tied to this channel. No official Instagram could be confirmed.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Inderr Damie' (@InderrDamie07), the roster channel; page title confirmed, other details not readable from fetch.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@InderrDamie07/about"}
+ ],
+ "not_found": [
+  "YouTube about page fetch returned only the title 'Inderr Damie'; description, links and stats were not readable.",
+  "Searches for InderrDamie07 / Inderr Damie found no press, interviews, brand deals or controversies.",
+  "Punjabi singer 'Inderr' (Apple Music/Shazam) appeared in results; no evidence he runs this channel - excluded as possible namesake.",
+  "No official Instagram found with two independent signals; none recorded."
+ ],
+ "searches_run": 2
+}

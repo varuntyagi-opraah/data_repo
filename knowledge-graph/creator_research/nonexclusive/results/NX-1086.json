@@ -1,0 +1,67 @@
+{
+ "id": "NX-1086",
+ "name": "Nisha Oswal",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads results for @diamonds_and_chocolates match the roster handle, Mumbai city and bio.",
+ "summary": "Nisha Oswal (@diamonds_and_chocolates) is a Mumbai/Bangalore lifestyle, travel, fashion and parenting creator with about 700K Instagram followers. Her bio describes her as a mom and ex-corporate, and claims 'Asian Top Mom influencer 2026' and 'Top 10 influencer 2021 to 2026'. She is also active on Threads under the same handle. The digest held no press coverage.",
+ "achievements": [
+  {
+   "date": "2026",
+   "detail": "Instagram bio claims the title 'Asian Top Mom influencer 2026' (awarding body not named).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/diamonds_and_chocolates/"
+  },
+  {
+   "date": "2021-2026",
+   "detail": "Instagram bio claims 'Top 10 influencer 2021 to 2026' (source of ranking not named).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/diamonds_and_chocolates/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes her as a lifestyle, travel and fashion creator, a mom and ex-corporate, based in Mumbai and Bangalore.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/diamonds_and_chocolates/"
+  },
+  {
+   "date": "-",
+   "detail": "Creator directory lists her as a Family & Parenting and Dance & Performance creator known for toy reviews and Bollywood dance.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://creatorgraph.sparkonomy.com/SPRK-00030993/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @diamonds_and_chocolates, about 697K-703K followers and 845 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/diamonds_and_chocolates/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads @diamonds_and_chocolates, linked from the Instagram profile.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.threads.com/@diamonds_and_chocolates"
+  }
+ ],
+ "not_found": [
+  "No news articles, interviews, controversies or press-reported brand deals found in the digest.",
+  "Award titles in the bio are self-reported; the awarding bodies are not named in the digest.",
+  "A Diwali post tagging Parsi Dairy Farm appears in an Instagram mirror but is not described as a partnership, so not recorded as a brand deal."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

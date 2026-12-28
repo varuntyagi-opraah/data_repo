@@ -1,0 +1,23 @@
+{
+ "id": "NX-316",
+ "name": "Sanjana Rithal",
+ "reported_minor": false,
+ "identity_note": "Instagram profile @simplysanjanaaaa carries the name Sanjana Rithal and matches the roster handle and bio.",
+ "summary": "Sanjana Rithal (@simplysanjanaaaa) is a Mumbai-based relatable-content creator ('Content that makes you say SAME!') with about 51K Instagram followers and around 780 posts. Her bio states she has a YouTube channel with about 63K subscribers. No press coverage was found.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio states her YouTube channel has about 63K subscribers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/simplysanjanaaaa/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio gives Mumbai as her location and describes relatable 'SAME!' content.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/simplysanjanaaaa/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @simplysanjanaaaa with about 51K followers and 781 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/simplysanjanaaaa/"}
+ ],
+ "not_found": [
+  "The YouTube channel URL is not in the digest.",
+  "No press, awards, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

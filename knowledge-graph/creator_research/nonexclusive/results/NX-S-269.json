@@ -1,0 +1,20 @@
+{
+ "id": "NX-S-269", "name": "Anu Choudhary", "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @anu_choudhary_vlogs (Hindi family vlogs, Rajasthan). Web search returned only namesakes (Kaushalya Choudhary, Anshu Choudhary, Anu Jain), none used. Roster lists 781K subscribers while the brief's channel data shows 1.3M. No duplicate rows.",
+ "summary": "Anu Choudhary Vlogs is a Rajasthan-based Hindi family and daily-life vlog channel about a new mother's life, with about 1.3M subscribers. The creator received the YouTube Silver Play Button in April 2025. Recent videos cover a brother's wedding in Jodhpur and wedding anniversary. No press coverage, brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2025-04-03","detail":"Posted a video announcing the Silver Play Button (100K subscribers) arrived.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=pnYx1rZ1GgE"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel describes itself as turning daily life moments of a new mom into relatable stories; roster lists Rajasthan.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@anu_choudhary_vlogs"}
+ ],
+ "family": [
+  {"date":"2026-11-12","detail":"Vlogs about her brother's wedding in Jodhpur (shopping, rituals, wedding day); the family appears in her videos. A wedding anniversary vlog was posted in April 2026.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=4GlkE0RdFjU"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Channel description says Instagram is @anu_choudhary_vlogs; candidate, not confirmed by the roster, follower size not checked.","confidence":"Unverified","checked":"own post","url":"https://www.youtube.com/@anu_choudhary_vlogs"}
+ ],
+ "not_found": ["Search returned only namesakes, nothing attributed","No press on brand deals, awards beyond play button, or controversies","Channel About page fetch returned no content","Instagram handle supported by one signal only, no follower figure"],
+ "searches_run": 1
+}

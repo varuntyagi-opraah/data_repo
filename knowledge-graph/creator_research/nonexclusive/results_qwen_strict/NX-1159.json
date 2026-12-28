@@ -1,0 +1,73 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Aditya Jakhar is a full-time content creator based in New Delhi, India.",
+   "confidence": "Likely",
+   "checked": "Aggregator/Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://hashfame.com/@adityajakharofficial_"
+  },
+  {
+   "date": "-",
+   "detail": "He creates content in the categories of Beauty, Makeup & Cosmetics, and Skin-Care.",
+   "confidence": "Likely",
+   "checked": "Aggregator/Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://hashfame.com/@adityajakharofficial_"
+  },
+  {
+   "date": "-",
+   "detail": "His content style includes product reviews, GRWM/routines, product comparisons, before & after posts, and brand place visits.",
+   "confidence": "Likely",
+   "checked": "Aggregator/Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://hashfame.com/@adityajakharofficial_"
+  },
+  {
+   "date": "-",
+   "detail": "He is self-managed and accepts flexible payment terms including selective barter partnerships for exclusive invites, high-end products, travel experiences, and gadgets.",
+   "confidence": "Likely",
+   "checked": "Aggregator/Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://hashfame.com/@adityajakharofficial_"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Aditya Jakhar has connected with 101 brands in the past 6 months for collaborations.",
+   "confidence": "Likely",
+   "checked": "Aggregator/Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://hashfame.com/@adityajakharofficial_"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @adityajakharofficial_ has 383,000 followers, 395 following, and 897 posts.",
+   "confidence": "Verified",
+   "checked": "Creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/adityajakharofficial_/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram handle @adityajakharofficial_ is listed with 386,282 followers in the roster.",
+   "confidence": "Verified",
+   "checked": "Roster Data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/adityajakharofficial_/"
+  }
+ ],
+ "not_found": [
+  "Aditya Jakhar (adityajakhar3309-lab.github.io) is a namesake who is an AI researcher, not the lifestyle influencer.",
+  "Aditya Jakhar (@adityajakharofficial) is a different Instagram account with 4 followers and 0 posts, likely a duplicate or unrelated account.",
+  "Net worth, girlfriend, and specific birth details mentioned in publicbiography.com are not verified in the digest extracts and are excluded per rules."
+ ],
+ "reported_minor": false,
+ "id": "NX-1159",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

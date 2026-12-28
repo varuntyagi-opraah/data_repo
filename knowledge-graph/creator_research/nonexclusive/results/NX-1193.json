@@ -1,0 +1,37 @@
+{
+ "id": "NX-1193",
+ "name": "Deepak",
+ "reported_minor": false,
+ "identity_note": "Instagram @thefitrider77 ('THE FIT RIDER 77') matches the roster handle and bio.",
+ "summary": "Deepak runs THE FIT RIDER 77 (@thefitrider77), an all-India motorcycle travel and automotive channel with about 77K Instagram followers and about 176K YouTube subscribers per the roster (bio claims 200K). His bio links a second account, @fitness_master_deepak.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @thefitrider77, about 77K followers; bio 'All India Moto Traveler | Automotive', claims 200K on YouTube.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/thefitrider77/"
+  },
+  {
+   "date": "-",
+   "detail": "Second Instagram account @fitness_master_deepak linked from his bio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/thefitrider77/"
+  }
+ ],
+ "not_found": [
+  "News about gym owner 'Mohammad' Deepak (Kotdwar), a Haryana gym owner, a Kerala case and Deepak Chopra are namesakes; left out.",
+  "Possible duplicate EX-141 (same single-word name) not merged.",
+  "No brand campaigns, awards or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

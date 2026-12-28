@@ -1,0 +1,59 @@
+{
+ "id": "NX-S-475",
+ "name": "The Social Brains",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @thesocialbrains-dsr; vidIQ uses the same handle and Digraj Singh Rajput's Linktree links The Social Brains YouTube. A Facebook page 'the social brains' in Asheville NC is unrelated and was excluded.",
+ "summary": "The Social Brains (@thesocialbrains-dsr) is an education YouTube channel with about 764K subscribers, 69.4M views and 318 videos as of December 2026 per vidIQ. It covers history, social studies, geopolitics and science. Its founder, per his Linktree, is Digraj Singh Rajput, a CBSE Social Science educator and co-founder of Next Toppers. No press, brand deals or controversies appeared in the digest.",
+ "achievements": [
+  {
+   "date": "2026-12-05",
+   "detail": "vidIQ lists 764,000 subscribers, 69,375,295 views and 318 videos.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://vidiq.com/youtube-stats/channel/@thesocialbrains-dsr/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Linktree describes Digraj Singh Rajput as a CBSE Social Science educator, co-founder of Next Toppers and founder of The Social Brains.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://linktr.ee/digrajsinghrajput214"
+  },
+  {
+   "date": "-",
+   "detail": "Channel description says it shares videos on history, social studies, geopolitics and science for students.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://vidiq.com/youtube-stats/channel/@thesocialbrains-dsr/about/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel The Social Brains (@thesocialbrains-DSR).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@thesocialbrains-DSR"
+  },
+  {
+   "date": "-",
+   "detail": "Linktree linking The Social Brains YouTube and Instagram.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://linktr.ee/digrajsinghrajput214"
+  }
+ ],
+ "not_found": [
+  "Asheville NC Facebook page is unrelated; excluded.",
+  "No press, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

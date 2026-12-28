@@ -1,0 +1,24 @@
+{
+ "id": "NX-760",
+ "name": "Anurag",
+ "reported_minor": false,
+ "identity_note": "Instagram @unusualanurag ('Unusual Anurag') matches the roster handle and bio. An rjplindia.com post titled 'Anurag Singh aka Unusual Anurag' names the same account; recorded as Unverified from the snippet. Anurag Kashyap news is a namesake.",
+ "summary": "Anurag (Unusual Anurag, @unusualanurag) is a Delhi-based comedy creator with about 52K Instagram followers and around 500 posts, focused on 'desi family chaos'. His bio points to a second account, @randomwithanurag. A web post names him as Anurag Singh and says he manages a job alongside content creation.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes his content as 'Desi family chaos captured'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/unusualanurag/"},
+  {"date": "-", "detail": "A web post names him as Anurag Singh aka Unusual Anurag and describes him managing a job alongside his content-creator journey.", "confidence": "Unverified", "checked": "search summary", "url": "https://rjplindia.com/post/anurag-singh-aka-unusual-anurag-managing-job-and-content-creator-journey/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @unusualanurag with about 52K followers and 506 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/unusualanurag/"},
+  {"date": "-", "detail": "His bio links a second Instagram account, @randomwithanurag.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/unusualanurag/"}
+ ],
+ "not_found": [
+  "The rjplindia.com article body was not in the digest, only its snippet.",
+  "Anurag Kashyap news results are a namesake; left out.",
+  "No awards, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

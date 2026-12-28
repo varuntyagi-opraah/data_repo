@@ -1,0 +1,59 @@
+{
+ "id": "NX-945",
+ "name": "Ritu",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "ft.ritu___",
+  "followers": 43266,
+  "bio": "Thoda filmy, thoda real 📸 \nManaged by @kalakaaarofficial"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-30",
+    "text": "🪷 . . . . . . #post #kannada #sudeep #wedding #blowup Post,kannada,sudeep,varsha,wedding,blowup,viral,outfit,dress,desi,traditional",
+    "url": "https://www.instagram.com/p/DgXlA_mEgeT/"
+   },
+   {
+    "date": "2026-11-29",
+    "text": "Had the best time in coorg ❤️ . . . . . . . . . . . . . #trending #wedding #love #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+    "url": "https://www.instagram.com/p/DgU_4aqSUMN/"
+   },
+   {
+    "date": "2026-10-05",
+    "text": "Wedding outfit shopping without actually shopping! 😍✨ Visited Pre-Wedding Attire, Nagarbhavi, Bangalore — where you can rent beautiful outfi",
+    "url": "https://www.instagram.com/p/DeHYVorJb1w/"
+   },
+   {
+    "date": "2026-08-05",
+    "text": "ns_silks_sarees ✨ Celebrate the divine grace of Varamahalakshmi with a collection that reflects elegance, tradition, and timeless beauty. 🤍✨",
+    "url": "https://www.instagram.com/p/DbqGb7ox1KU/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ft.ritu___?igsh=eDQydmM5ODdtM3h0",
+  "instagram_followers": 34600,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1110",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-S-221",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

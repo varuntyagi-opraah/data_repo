@@ -1,0 +1,19 @@
+{
+ "id": "114", "name": "Atul Mishra (Mishrapur)", "reported_minor": false,
+ "identity_note": "Only the creator's own YouTube channel and Instagram bio (from the brief) were used; web searches returned no pages about this creator. Content and wedding/marriage references indicate an adult.",
+ "summary": "Atul Mishra runs the comedy and relationship-skit YouTube channel Mishrapur (about 397,000 subscribers) and the Instagram account @iammishra009 (about 198,000 followers), which is managed by @opraah.in. His channel received a YouTube Silver Play Button, shown in an unboxing video from late 2023. No press coverage, brand deals or controversies were found in public search.",
+ "achievements": [
+  {"date":"2023-10-14","detail":"Posted a video showing his YouTube Silver Play Button arriving, the milestone for 100,000 subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=S8vBMLrRplc"},
+  {"date":"2023-12-16","detail":"Posted an unboxing video of the Silver Play Button, dedicated to his parents.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=lc5bf8Fmvuc"},
+  {"date":"2023-07-02","detail":"Posted a short titled as dedicating an award to his girlfriend at the IIFA awards; what award or whether he attended in a creator capacity was not confirmed.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=xeOyPYjLm0E"}
+ ],
+ "background": [{"date":"-","detail":"Channel Mishrapur posts comedy, relationship and couple videos; bio says he uploads daily. Instagram bio says his mother is his superstar.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mishrapur"}],
+ "family": [{"date":"2025-12-29","detail":"Posts comedy reels referring to his wife and marriage; no spouse name or details found.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DS14LmhCSG4/"}],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Mishrapur, about 397,000 subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mishrapur"},
+  {"date":"-","detail":"Instagram @iammishra009, about 198,000 followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/iammishra009/"}
+ ],
+ "not_found": ["Two searches (name plus IIFA, Mishrapur plus news) returned only namesakes and unrelated pages.","YouTube watch page fetch failed with a parse error; not retried.","No press brand deals, controversies or awards confirmed."],
+ "searches_run": 2
+}

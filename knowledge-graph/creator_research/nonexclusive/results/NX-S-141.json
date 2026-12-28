@@ -1,0 +1,10 @@
+{"id":"NX-S-141","name":"Lovish Pahuja","reported_minor":false,
+"identity_note":"Roster row has no handle (Delhi, 242K followers). It is a probable duplicate of NX-410 (@lov.ish20, Delhi/NCR, 243K followers): same name, same city and near-identical follower count, and a name search returns @lov.ish20. Treated as a candidate match, not confirmed by the roster.",
+"summary":"This roster row most likely refers to Lovish Pahuja, the Delhi comedy creator on Instagram as @lov.ish20 (about 243K followers), also tracked as NX-410. A YouTube channel named Lovish Pahuja posts fictional and lifestyle comedy content, but it is not confirmed as his. No press coverage was found in the digest.",
+"achievements":[],"background":[],"family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[
+{"date":"-","detail":"Candidate, not confirmed by the roster: Instagram @lov.ish20 (243K followers), matching name, Delhi location and follower count; same account as roster row NX-410.","confidence":"Likely","checked":"search summary","url":"https://www.instagram.com/lov.ish20/"},
+{"date":"-","detail":"Candidate, not confirmed by the roster: YouTube channel 'Lovish Pahuja' (@lovishpahuja4305) describing fictional and lifestyle comedy content.","confidence":"Unverified","checked":"search summary","url":"https://www.youtube.com/@lovishpahuja4305"}
+],
+"not_found":["Threads account @lovishpahuja24 (fitness and entrepreneurship, 3.4K followers) does not clearly match this creator; not recorded.","No awards, brand campaigns, interviews or controversies found."],
+"searches_run":0,"method":"digest (script-collected search results and page extracts)"}

@@ -1,0 +1,37 @@
+{
+ "id": "NX-S-200",
+ "name": "Tech Logic In Telugu",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @techlogicintelugu; a stats site shows the same handle.",
+ "summary": "Tech Logic In Telugu (@techlogicintelugu) is a Telugu-language tech YouTube channel from Andhra Pradesh with about 713K-715K subscribers. A stats site lists about 149.7M views across 3,558 videos. No press coverage, brand deals or controversies appeared in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Stats site lists about 713K subscribers, 149.7M views and 3,558 videos.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.speakrj.com/audit/report/UC7xdLQYOpbYuLpAfGwLN6Kw/youtube"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @techlogicintelugu listed on the roster (about 715K subscribers).",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@techlogicintelugu"
+  }
+ ],
+ "not_found": [
+  "Creator's personal name not found.",
+  "No press, awards, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "NX-329",
+ "name": "Kiran Grewal",
+ "reported_minor": false,
+ "identity_note": "Only Instagram results tied to @ca_humsafar_0511 (a reel by the handle) and @ca_kiran_grewal (whose bio tags @ca_humsafar_0511) are attributed. The University of Amsterdam professor, the Folia interview subject and the Whitepages Santa Clara entry are namesakes.",
+ "summary": "Kiran Grewal runs @ca_humsafar_0511 (about 63K followers), a Delhi couple account about married life made by a chartered accountant couple. Content is desi comedy about in-laws, husband-wife situations and family moments. She also has a small personal account @ca_kiran_grewal that describes her as a Chartered Accountant.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Personal Instagram @ca_kiran_grewal describes her as a Chartered Accountant and tags @ca_humsafar_0511.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/ca_kiran_grewal/"},
+  {"date": "2026-10-02", "detail": "The account posts husband-wife comedy reels such as 'Boyfriend V/S Husband'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ca_humsafar_0511/reel/Dd_h5sgJYMB/"}
+ ],
+ "family": [
+  {"date": "-", "detail": "The account is run as a CA couple page about real married life; her husband (not named in the sources) appears in the comedy content.", "confidence": "Likely", "checked": "own post", "url": "https://www.instagram.com/ca_humsafar_0511/reel/Dd_h5sgJYMB/"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Second Instagram @ca_kiran_grewal (CA Kiran Grewal, about 757 followers) that tags @ca_humsafar_0511.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/ca_kiran_grewal/"}
+ ],
+ "not_found": ["Namesakes excluded: Kiran Grewal, Professor of Political Sociology at the University of Amsterdam (uva.nl, folia.nl), and a Whitepages people-search entry.", "No press coverage, awards, brand campaigns or controversies found for the creator."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

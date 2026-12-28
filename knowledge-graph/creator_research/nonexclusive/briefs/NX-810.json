@@ -1,0 +1,29 @@
+{
+ "id": "NX-810",
+ "name": "Arsh Bhinder",
+ "team": "UNKNOWN",
+ "city_on_roster": "Amritsar, Punjab",
+ "instagram": {
+  "handle": "arshbhinderr",
+  "followers": 342106,
+  "bio": "Trying to be versatile🎭\n📩 - arshbhinder.collab@gmail.com\nManaged by - @opraah.in\nLatest Youtube Video👇"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/arshbhinderr/",
+  "instagram_followers": 323000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-017",
+   "name": "Arshdeep Singh",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

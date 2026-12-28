@@ -1,0 +1,20 @@
+{
+ "identity_note": "The search results identify 'Techsapiens' as a London-based IT services company and a Tbilisi-based tech community, not an individual social media creator. The Instagram handle @techsapiens belongs to the London IT company and has only 69 followers, which contradicts the roster's claim of 1,200,000 followers for a Delhi-based creator. No individual creator named Techsapiens was found in the digest.",
+ "summary": "The entity 'Techsapiens' in the search results refers to a London-based managed IT services provider and a Tbilisi-based tech community, not a social media creator. The associated Instagram account @techsapiens is a corporate account with 69 followers, which does not match the roster's profile of a Delhi-based creator with 1.2 million followers.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "No individual social media creator named Techsapiens was found; results refer to a London IT company and a Tbilisi tech community.",
+  "The roster's claim of 1,200,000 Instagram followers for a Delhi-based creator is not supported by the digest, which shows a corporate account with 69 followers."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-207",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

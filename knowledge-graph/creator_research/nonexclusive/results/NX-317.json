@@ -1,0 +1,13 @@
+{
+ "id": "NX-317", "name": "Malhar Jadhav", "reported_minor": false,
+ "identity_note": "Search result shows the roster handle @malhar.mj (profile name Malhar Mj Jadhav) with the same bio. A separate small account @ya_its_mj (364 followers) is not linked and was left out.",
+ "summary": "Malhar Jadhav (@malhar.mj, profile name Malhar Mj Jadhav) is a Mumbai-listed Instagram creator with about 55K followers. His bio lists him as admin of @malhar.edits and gives a Snapchat username. No press coverage was found in the digest.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @malhar.mj, about 55K followers and 359 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/malhar.mj/"},
+  {"date": "-", "detail": "Bio lists him as admin of the Instagram account @malhar.edits and gives a Snapchat account (Malharjadhav27).", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/malhar.mj/"}
+ ],
+ "not_found": ["@ya_its_mj (Malhar Jadhav, 364 followers) not linked to the creator; left out.", "No news, awards or brand campaigns found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "NX-333",
+ "name": "Sandesh Mhaske",
+ "reported_minor": false,
+ "identity_note": "Instagram account @sandy__611 (display name 'Sandesh Mhaske') matches the roster handle and bio. The Socialveins page is keyed to the same handle.",
+ "summary": "Sandesh Mhaske (@sandy__611) is a Mumbai-based reel creator with about 60K Instagram followers. His Instagram bio says he has more than 600K YouTube subscribers. An aggregator lists his profile languages as English and Marathi. The digest does not name the YouTube channel.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio says he has more than 600K subscribers on YouTube.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sandy__611/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "An influencer aggregator lists his location as Mumbai, his account category as reel creator, and his profile languages as English and Marathi.", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/sandy__611"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @sandy__611 with about 60K followers and 1,312 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sandy__611/"},
+  {"date": "-", "detail": "An influencer aggregator records a Threads profile under sandy__611.", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/sandy__611"}
+ ],
+ "not_found": [
+  "The YouTube channel name or URL was not in the digest.",
+  "No press, brand campaigns, awards or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

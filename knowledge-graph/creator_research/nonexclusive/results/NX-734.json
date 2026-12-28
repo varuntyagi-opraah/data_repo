@@ -1,0 +1,36 @@
+{
+  "id": "NX-734",
+  "name": "Harsha Siroe",
+  "reported_minor": false,
+  "identity_note": "The Instagram result matches roster handle @sheforchique. The secondary @harsha_siroe profile explicitly calls @sheforchique its main account.",
+  "summary": "Harsha Siroe describes her account as fashion, beauty and lifestyle content, with Mumbai and Delhi in the bio. Her secondary Instagram profile links to the roster-matched main account.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The main Instagram bio lists fashion, beauty and lifestyle content and Mumbai and Delhi.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/sheforchique/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "The secondary @harsha_siroe Instagram profile links to @sheforchique as its main account.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/harsha_siroe/"
+    }
+  ],
+  "not_found": [
+    "NIFT education claimed by an AI-generated influencer profile was not independently verified."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

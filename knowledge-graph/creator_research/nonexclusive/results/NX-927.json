@@ -1,0 +1,26 @@
+{
+ "id": "NX-927",
+ "name": "Teamgopalsharmavlogs",
+ "reported_minor": false,
+ "identity_note": "Uses the roster-confirmed YouTube channel @gopalsharma___ (title 'Gopal Sharma') and Instagram @gopalsharma___, plus the creator's own video and post titles from the brief. A web search found no press about this creator; the YouTube About page did not load its details.",
+ "summary": "Gopal Sharma makes Hindi comedy shorts on YouTube (@gopalsharma___, about 131K subscribers) and Instagram (@gopalsharma___, about 19K followers). Recurring themes are family, relatives and wedding comedy, for example 'Shadi ke side effects' (2024) and 'Girlfriend Ki Shadi' (2025). The roster lists him in New Delhi. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "2024-03-05", "detail": "Posts wedding and family comedy shorts, e.g. 'Shadi ke side effects'.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=2ChcEYFetN4"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel 'Gopal Sharma' @gopalsharma___ (about 131K subscribers per roster).", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@gopalsharma___"},
+  {"date": "-", "detail": "Instagram @gopalsharma___ (about 19K followers).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/gopalsharma___/"}
+ ],
+ "not_found": [
+  "A search for the handle and name with comedy/Delhi returned only other creators (e.g. Aman Sharma, Amit Bhadana); namesakes not used.",
+  "YouTube About page returned no description, join date or links.",
+  "No press brand deals, awards or controversies found. Family-themed videos are sketches and do not establish real family facts."
+ ],
+ "searches_run": 1
+}

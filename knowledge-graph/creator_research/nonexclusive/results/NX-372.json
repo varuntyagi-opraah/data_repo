@@ -1,0 +1,13 @@
+{
+ "id": "NX-372", "name": "Daksha Joshi", "reported_minor": false,
+ "identity_note": "Roster Instagram handle dakshatajoshi. Her bio links a second account, @djonthelooose. Only a stats directory (Socialveins) matched the handle, listing it under the name Dakshata Joshi. No press pages were found.",
+ "summary": "Daksha (Dakshata) Joshi is a Delhi/NCR-listed Instagram creator (@dakshatajoshi) with about 149K followers, according to the brief. Her bio links a second account, @djonthelooose, and invites collaborations by DM or email. Two web searches found no press coverage, brand campaigns, awards or controversies about her.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @dakshatajoshi (roster account).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/dakshatajoshi/"},
+  {"date":"-","detail":"Second Instagram account @djonthelooose, linked from her main bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/djonthelooose/"},
+  {"date":"-","detail":"A stats directory lists @dakshatajoshi under the name Dakshata Joshi as a digital creator with about 1.5 lakh followers.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/dakshatajoshi"}
+ ],
+ "not_found": ["Searches for 'Daksha Joshi' / 'Dakshata Joshi' with the handles found no news, interviews, brand campaigns, awards or controversies. Namesakes such as Deeksha Joshi and Disha Joshi were excluded.", "City not confirmed beyond the roster's Delhi/NCR listing."],
+ "searches_run": 2
+}

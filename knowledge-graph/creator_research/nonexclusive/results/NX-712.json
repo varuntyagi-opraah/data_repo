@@ -1,0 +1,16 @@
+{
+ "id": "NX-712", "name": "Om Kumar", "reported_minor": false,
+ "identity_note": "Only the roster brief (Instagram @thefreakingraja, Delhi) was available; no outside page was found that clearly refers to this creator. No age information found.",
+ "summary": "Om Kumar runs the Instagram account @thefreakingraja (about 1.97M followers per roster), bio describing him as an actor and pointing to a Netflix title 'Ek Tarfa'. His October 2026 post mentions the return of a 'Desky' love-story series with a collaborator. Three web searches found no press coverage, brand deals, awards or controversies that could be tied to him.",
+ "achievements": [],
+ "background": [],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date":"2026-10-23","detail":"Own post announces 'Desky' returning after two years, featuring a collaborator (@pruthviora).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/De2FQbfPfr6/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @thefreakingraja; bio says 'Actor Netflix, Watch Ek Tarfa' (Ek Tarfa not confirmed independently).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/De2FQbfPfr6/"}
+ ],
+ "not_found": ["3 searches (handle, 'Freaking Raja' with interview/controversy/brand, 'Ek Tarfa' Netflix) returned only unrelated pages.", "Netflix title 'Ek Tarfa' and his role could not be verified.", "No YouTube channel, other accounts, or age found; minor status unknown but nothing suggests under 18."],
+ "searches_run": 3
+}

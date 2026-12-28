@@ -1,0 +1,45 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The creator produces tech content in Hindi, focusing on smartphones, Android, and computer accessories.",
+   "confidence": "Verified",
+   "checked": "YouTube channel description; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@BeeTech"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel handle is @BeeTech with approximately 106,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "YouTube channel page; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@BeeTech"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram account has approximately 194,000 followers.",
+   "confidence": "Unverified",
+   "checked": "Internal roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "-"
+  }
+ ],
+ "not_found": [
+  "Specific Instagram URL or handle confirmation from external sources",
+  "Full name of the creator",
+  "Specific brand partnerships or sponsored campaigns",
+  "Detailed biographical information or professional background beyond channel description"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-212",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

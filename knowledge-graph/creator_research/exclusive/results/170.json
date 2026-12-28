@@ -1,0 +1,28 @@
+{
+ "id": "170", "name": "Saimandar Waghdhare (Saiman Says)", "reported_minor": false,
+ "identity_note": "Handle hisaimansays and channel Saiman Says match the brief; Know Your Meme and SponsorRadar both describe the same channel.",
+ "summary": "Saimandar Waghdhare, who makes videos as Saiman Says, is a Mumbai-linked Indian YouTuber (born 1995 as reported) known for reaction and parody videos on Indian cringe content. He became known in 2018 for a spoof T-Series billboard stunt during the PewDiePie versus T-Series subscriber race, and later collaborated with PewDiePie. His channel has about 1.17M subscribers. He runs the Indian Meme Awards (per his own channel videos). A third-party tracker detects sponsored videos for Odoo, Netflix, Ai Fiesta, Coinswitch, Happn and Headout. No controversies were found.",
+ "achievements": [
+  {"date":"2019-05-02","detail":"Posted a collaboration video with PewDiePie, reported as his most-watched upload (5.5M+ views as of 2022).","confidence":"Likely","checked":"article read","url":"https://knowyourmeme.com/memes/people/saimansays"},
+  {"date":"2026-04-17","detail":"Posted on Instagram that he won a 'most consistent youtuber' award; award body not identified.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DXOsNW_jV3N/"},
+  {"date":"2019-06-06","detail":"Own video celebrating a Silver Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=aGsyOM1O5pU"},
+  {"date":"2024-02-06","detail":"Said Indian Meme Awards 2024 was the highest grossing meme awards of all time (his own claim).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/C3CH2SnScOB/"}
+ ],
+ "background": [
+  {"date":"1995","detail":"Born Saimandar Waghdhare (year as reported); first professional YouTube video May 2016; first ever upload 2011.","confidence":"Likely","checked":"article read","url":"https://knowyourmeme.com/memes/people/saimansays"},
+  {"date":"2018-11-02","detail":"Posted a spoof video claiming he bought T-Series billboards in Mumbai during the PewDiePie subscriber war; PewDiePie reacted on 2018-11-21.","confidence":"Likely","checked":"article read","url":"https://knowyourmeme.com/memes/people/saimansays"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2025-12","detail":"SponsorRadar detects sponsored videos for Odoo (3), Netflix (1), Ai Fiesta (1), Coinswitch, Happn, Headout (1 each); inferred from video content, not confirmed by brands. Not press coverage.","confidence":"Unverified","checked":"article read","url":"https://sponsorradar.com/channels/hisaimansays"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube Saiman Says (@hisaimansays), about 1.17M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@hisaimansays"},
+  {"date":"-","detail":"Subreddit r/SaimanSays created 2018-11-25; Twitter account about 39k followers (2022).","confidence":"Likely","checked":"article read","url":"https://knowyourmeme.com/memes/people/saimansays"}
+ ],
+ "not_found": ["No press brand deals, controversies or independent coverage of the Indian Meme Awards or the 'most consistent youtuber' award found","Family: only a Sourav Joshi collaboration video (not verified as a relationship); nothing recorded","Searched name, awards, brand deal; IMDb listing seen only in search summary"],
+ "searches_run": 3
+}

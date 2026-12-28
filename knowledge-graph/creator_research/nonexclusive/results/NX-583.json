@@ -1,0 +1,27 @@
+{
+ "id": "NX-583", "name": "Manila Pradhan", "reported_minor": false,
+ "identity_note": "Instagram and Threads results for @manila_pradhan match the roster handle; the bio states she won MTV SOTY S1 and played Angie in City of Dreams S3, matching Times of India coverage of Sikkim's Manila Pradhan winning MTV Supermodel of the Year. @pradhanmanila (a Mumbai stylist) is a different person.",
+ "summary": "Manila Pradhan (@manila_pradhan) is a model and actor from Sikkim with about 90K Instagram followers. She won the first season of MTV Supermodel of the Year in March 2020. Her bio says she played Angie in City of Dreams Season 3 on Disney+ Hotstar, and she describes herself as a trained actor.",
+ "achievements": [
+  {"date": "2020-03-15", "detail": "Times of India reported that Sikkim's Manila Pradhan won MTV Supermodel of the Year, defeating Drisha More and Priya Singh in the finale.", "confidence": "Likely", "checked": "article read", "url": "https://timesofindia.indiatimes.com/tv/news/hindi/supermodel-of-the-year-winner-sikkim-girl-manila-pradhan-wins-the-title/articleshow/74638706.cms"},
+  {"date": "2020-03-16", "detail": "Times of India reported that as Supermodel of the Year winner she took home a cash prize of Rs 5 lakh, among other rewards.", "confidence": "Likely", "checked": "article read", "url": "https://timesofindia.indiatimes.com/tv/news/hindi/supermodel-of-the-year-winner-all-you-need-to-know-about-sikkim-girl-manila-pradhan/photostory/74650807.cms"},
+  {"date": "-", "detail": "Her Instagram bio states she played Angie in City of Dreams Season 3 on Disney+ Hotstar and won MTV SOTY Season 1.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/manila_pradhan/"},
+  {"date": "2023-06-02", "detail": "Northeast Live ran a headline describing her as a Sikkimese supermodel turned actor who shines in City of Dreams.", "confidence": "Likely", "checked": "headline only", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRENRdkV5MmxXcGliM0VHeTZiYnRKcFhfdC1ZTVYtaFhVR3lsVDFJWDcwTHV2NnVKNGhTMUtQYjhHdWVSQnhDTFN4ZU9ZOXJMWjR0Qkc4NFpmSXlVbzJkLWxyU0F3U0N6WXZXNnZIR193TjdlVEhLdzVmZ1prRDNWRmpXaW5XX3ZVTHB6WjNGVHFCOGlWMXV1LUhPRzE1MG9aRzFWUU1BaVNvd0ZzeUFV?oc=5"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Times of India describes her as hailing from Sikkim.", "confidence": "Likely", "checked": "article read", "url": "https://timesofindia.indiatimes.com/tv/news/hindi/supermodel-of-the-year-winner-sikkim-girl-manila-pradhan-wins-the-title/articleshow/74638706.cms"},
+  {"date": "1995", "detail": "A biography site says she is from Namchi, Sikkim, was born in 1995, and graduated in pharmacy from Himalayan Pharmacy Institute in Sikkim.", "confidence": "Unverified", "checked": "biography site", "url": "https://nettv4u.com/celebrity/hindi/contestant/manila-pradhan"},
+  {"date": "-", "detail": "Her Instagram bio describes her as a trained actor.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/manila_pradhan/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date": "2020-03-16", "detail": "NDTV ran a headline on what she wrote after winning Supermodel of the Year.", "confidence": "Likely", "checked": "headline only", "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQckR4VEdGSGp4MTVzSF9HUW8tR3Z0RFN0MTRURzRKSmUwbkJYM2Znc19MbS1FNF9aZ2xfZmF0SU1qSkstb244UmhsTmFjTkg0d20xVXRRci1sWmRCYWtzZVY3T0tOQVFhNV9kS3UxcDVyZFVnYXJVUzlmYjJ0dkVUd2NGQi1LekpMZk1uc0pFaG54cDJ0TDNEOW8zWWhmclBrb0F6SC04UU85QVl2eUlaUTFoLUxIRkU?oc=5"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @manila_pradhan, about 90K followers at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/manila_pradhan/"},
+  {"date": "-", "detail": "Threads account @manila_pradhan.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@manila_pradhan"}
+ ],
+ "not_found": ["@pradhanmanila (stylist, Mumbai) and the Facebook / @mnprad results are not confirmed as hers; left out.", "No brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

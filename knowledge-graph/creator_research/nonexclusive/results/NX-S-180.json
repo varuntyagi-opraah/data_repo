@@ -1,0 +1,11 @@
+{"id":"NX-S-180","name":"Review sheview","reported_minor":false,
+"identity_note":"Roster YouTube channel @reviewsheview; YouTube, Social Blade, OutlierKit, ThoughtLeaders and CollabGlam results use the same channel name/handle. A separate channel @Review.Sheview exists with a similar name and is not merged.",
+"summary":"REVIEW SHEVIEW is an Indian tech review YouTube channel (@reviewsheview, about 96.9K subscribers per roster) covering mostly laptops, TWS earbuds and mobiles. An analytics site reports about 34.1M total views across roughly 1.4K uploads, with buying guides timed to major e-commerce sales. Roster lists Bhubaneswar. No press coverage or Instagram account was found in the digest.",
+"achievements":[{"date":"2026-10","detail":"OutlierKit reports the channel at 93.8K subscribers and 34.1M total views across about 1.4K uploads.","confidence":"Unverified","checked":"biography site","url":"https://outlierkit.com/channel/reviewsheview"}],
+"background":[{"date":"-","detail":"Channel description says it makes tech videos mostly on laptops, TWS earbuds and mobiles.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@reviewsheview"},
+{"date":"2026-10","detail":"OutlierKit describes the content as buying guides for Indian students and budget buyers plus coverage of Flipkart and Amazon sale events.","confidence":"Unverified","checked":"biography site","url":"https://outlierkit.com/channel/reviewsheview"}],
+"family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[{"date":"-","detail":"YouTube channel REVIEW SHEVIEW at @reviewsheview.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@reviewsheview"},
+{"date":"-","detail":"CollabGlam hosts an unclaimed profile for REVIEW SHEVIEW assembled from public platform data.","confidence":"Unverified","checked":"search summary","url":"https://www.collabglam.com/creator/review-sheview"}],
+"not_found":["Separate YouTube channel @Review.Sheview (similar name, e-commerce shopping videos) not confirmed as the same creator; left out.","No Instagram account, real name, news, brand deals or controversies found in digest.","Revenue estimates from OutlierKit/ThoughtLeaders deliberately not recorded."],
+"searches_run": 0, "method": "digest (script-collected search results and page extracts)"}

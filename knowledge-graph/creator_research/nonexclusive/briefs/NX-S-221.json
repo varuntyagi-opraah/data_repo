@@ -1,0 +1,36 @@
+{
+ "id": "NX-S-221",
+ "name": "Ritu",
+ "team": "UNKNOWN",
+ "city_on_roster": "Panchkula",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@RichTreeShorts",
+  "youtube_subscribers": 139000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1110",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-945",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

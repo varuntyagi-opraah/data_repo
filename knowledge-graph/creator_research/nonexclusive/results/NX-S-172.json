@@ -1,0 +1,50 @@
+{
+ "id": "NX-S-172",
+ "name": "Whysotechie",
+ "reported_minor": false,
+ "identity_note": "No Instagram handle on the roster; anchored on YouTube @whysotechie. Instagram @whysotechie (same name) has a bio citing '270K+ YouTube Family' and Dehradun, Uttarakhand, matching roster subs (269K) and city; follower count (18K) is close to the roster IG figure (12.8K).",
+ "summary": "WhySoTechie is a Dehradun, Uttarakhand-based tech YouTube channel (about 269K subscribers per roster) covering gadgets, unboxings, reviews and comparisons. The creator appears as Hrithik Kaproowan on the matching Instagram account @whysotechie. A sponsorship analytics site reports over 103 million total channel views.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes him as a tech content creator based in Dehradun, Uttarakhand.",
+   "confidence": "Likely",
+   "checked": "candidate account bio (search summary)",
+   "url": "https://www.instagram.com/whysotechie/reels/"
+  },
+  {
+   "date": "-",
+   "detail": "ThoughtLeaders describes the channel as focused on technology, gadgets, unboxing, reviews and comparisons, with over 246K subscribers and 103M+ views.",
+   "confidence": "Unverified",
+   "checked": "stats site",
+   "url": "https://app.thoughtleaders.io/youtube/whysotechie"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel WhySoTechie (gadget unboxings and reviews).",
+   "confidence": "Verified",
+   "checked": "channel page (search summary)",
+   "url": "https://www.youtube.com/whysotechie"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @whysotechie (Hrithik Kaproowan, ~18K followers), bio cites '270K+ YouTube Family' and Dehradun; candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/whysotechie/reels/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, awards, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

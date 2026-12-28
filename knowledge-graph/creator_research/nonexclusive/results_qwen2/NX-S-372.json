@@ -1,0 +1,54 @@
+{
+ "identity_note": "The creator is Vibhu Varshney, known online as 'Guddu Bhaiya' and 'Dilse Paneer'. The digest confirms he is a comedy content creator and vlogger. Note: The roster lists IG @- with 1.2M followers, but the search results identify his active Instagram handle as @dilsepaneer with 1M followers. A duplicate entry NX-S-308 exists with the same name.",
+ "summary": "Vibhu Varshney is an Indian comedy content creator and vlogger known for his YouTube channels and Instagram presence. He is recognized for his 'Guddu Bhaiya' persona and relatable humor, and he appeared in the television series Ashish Chanchlani Vines in 2023.",
+ "achievements": [
+  {
+   "date": "2023",
+   "detail": "Appeared as the character Badbu in the television series Ashish Chanchlani Vines.",
+   "confidence": "Unverified",
+   "checked": "reputable outlet; machine-extracted (local Qwen), guarded",
+   "url": "https://starsunfolded.com/vibhu-varshney/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Known for running two YouTube channels, including one focused on vlogs and comedy sketches.",
+   "confidence": "Unverified",
+   "checked": "aggregator site; machine-extracted (local Qwen), guarded",
+   "url": "https://www.famousbirthdays.com/people/vibhu-varshney.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @dilsepaneer with 1 million followers.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/dilsepaneer/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel handle is @VibhuVarshney, featuring vlogs and comedy content.",
+   "confidence": "Likely",
+   "checked": "creator's own account; machine-extracted (local Qwen), guarded",
+   "url": "https://www.youtube.com/@VibhuVarshney"
+  }
+ ],
+ "not_found": [
+  "Roster lists Instagram handle as '@-' but search results confirm the active handle is @dilsepaneer.",
+  "Roster lists 1,200,000 Instagram followers, but the verified Instagram profile shows 1,000,000 followers.",
+  "Roster lists city as empty; no specific city was found in the digest.",
+  "Roster lists YouTube subscribers as '-'; no specific subscriber count was found in the digest.",
+  "Roster lists team as UNKNOWN; no team affiliation was found in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-372",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

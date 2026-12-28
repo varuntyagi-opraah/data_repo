@@ -1,0 +1,26 @@
+{
+ "id": "064", "name": "Jai & Vini Pareek", "reported_minor": false,
+ "identity_note": "Only the creators' own Instagram bio, YouTube channel and posts (from the brief) were used; press searches returned nothing about them.",
+ "summary": "Jai and Vini Pareek (viniandjai) are a Jaipur-based married couple creator duo making couple comedy and lifestyle content, with about 372K Instagram followers and a small YouTube channel (about 3.8K subscribers). They state on Instagram that they won Best Couple Content at the Power Creator Awards 2026 (Times Entertainment); this was not found in press coverage. They have a young son who appears in their content.",
+ "achievements": [
+  {"date":"2026-10-24","detail":"Post says they won the Best Couple Content Award at Power Creator Awards 2026 by Times Entertainment; not found in press results, which list other winners.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/De3pksEt5F1/"}
+ ],
+ "background": [
+  {"date":"-","detail":"YouTube channel describes content as relationship insights, travel, parenting, vlogs and podcasts; Instagram bio says couple creator, lifestyle.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@viniandjai"}
+ ],
+ "family": [
+  {"date":"2026-09-24","detail":"They are married and have a young son (about 3.5 years old per their post); the child is not a public figure and is not named here. Parents and relatives appear in wedding and festival videos.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DdshyNPPKck/"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-10-14","detail":"Instagram post promoting an app by Emergent Labs (@emergentlabs) that turns a mother's old diary into a digital version; appears to be a paid or partnered post.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DegC6tpvpDI/"},
+  {"date":"2025-03-05","detail":"Post about a two-day stay at Praveg Caves, Jawai (Rajasthan); appears to be a hospitality collaboration.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DG0RrzvTPvj/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @viniandjai ('Vini and Jai'), about 3,820 subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@viniandjai"},
+  {"date":"-","detail":"Instagram @viniandjai; bio links individual accounts @panipurimom and @jaipareek.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/viniandjai/"}
+ ],
+ "not_found": ["Three searches; no press about the couple, no controversies, no independent report of the Power Creator Awards 2026 win."],
+ "searches_run": 3
+}

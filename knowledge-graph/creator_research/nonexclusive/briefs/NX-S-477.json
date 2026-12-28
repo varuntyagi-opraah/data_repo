@@ -1,0 +1,51 @@
+{
+ "id": "NX-S-477",
+ "name": "LOVE BABBAR",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@lovebabbar",
+  "title": "Love Babbar",
+  "subscribers": 665000,
+  "description": "Hello Jee !!\nThis is Love Babbar, a graduate from NSUT, Delhi. This is my Vlog channel and I basically aim to innovate new things with interesting content. \n\nI've made videos related to placements with detailed information. Do check it out!\nMoreover I do focus on vlogging too. You might be able to find some videos vlogged on my channel.\n\nFor Business and Collaboration Enquiries: partnerwithbabbar@gmail.com\n\nDisclaimer: The Views presented in this Video are solely mine. I am not representing any Company or organisation. I am only telling my opinions not talking on behalf of any org."
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-26",
+    "text": "Google Won’t Hire You If You Make These 3 DSA Mistakes | Coding Interview Tips #ai #interview",
+    "url": "https://www.youtube.com/watch?v=-4eqj0YqD5k"
+   },
+   {
+    "date": "2026-07-24",
+    "text": "Coding Alone Won't Get You Hired | Love Babbar",
+    "url": "https://www.youtube.com/watch?v=acV2fjNCJO8"
+   },
+   {
+    "date": "2020-12-03",
+    "text": "150K Special Youtube Play Button and GIVEAWAY",
+    "url": "https://www.youtube.com/watch?v=zGgC4XzGuTc"
+   }
+  ],
+  "family": [
+   {
+    "date": "2022-02-20",
+    "text": "Software Engineer getting MARRIED",
+    "url": "https://www.youtube.com/watch?v=E03XOt0tONQ"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@LoveBabbar",
+  "youtube_subscribers": 657000
+ },
+ "possible_duplicate_roster_rows": []
+}

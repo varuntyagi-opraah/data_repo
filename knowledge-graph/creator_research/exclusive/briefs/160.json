@@ -1,0 +1,40 @@
+{
+ "id": "160",
+ "name": "Jigyasa Rana",
+ "team": "Gaming",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "jigyasaa_ranaa",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@justjigyasa_jj",
+  "title": "Just Jigyasa ",
+  "subscribers": 182000,
+  "description": "✨ Welcome to Just Jigyasa ✨\nLifestyle, gaming, streaming & a little bit of daily chaos 🎮💖\nBGMI • Fun • Real moments • Late night streams • Vlogs\nJust vibes, entertainment & me being myself 😼\n\nSubscribe and be part of the journey 💫"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-31",
+    "text": "MY FIRST SILVER PLAY BUTTON 🤍",
+    "url": "https://www.youtube.com/watch?v=nGPcabS6hnI"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-25",
+    "text": "Finally Shaadi Ho Gayi 😭💗",
+    "url": "https://www.youtube.com/watch?v=pUkdtY4LGpk"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-06-30",
+    "text": "Scam kar diya 😭",
+    "url": "https://www.youtube.com/watch?v=J261mYUfVJ0"
+   }
+  ]
+ }
+}

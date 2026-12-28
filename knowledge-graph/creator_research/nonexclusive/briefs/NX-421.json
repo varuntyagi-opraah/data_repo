@@ -1,0 +1,29 @@
+{
+ "id": "NX-421",
+ "name": "Shaurya Gupta",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi/NCR",
+ "instagram": {
+  "handle": "shauryaguptaa_",
+  "followers": 215642,
+  "bio": "Real-ate karke hee jaoge✨\n•Mumbai •Delhi •Lucknow \nManaged by : @tgbtroop \n📥 : workwithshauryag@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shauryaguptaa_/",
+  "instagram_followers": 226000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-287",
+   "name": "Shaurya Gupta",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

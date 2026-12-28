@@ -1,0 +1,68 @@
+{
+ "id": "NX-S-499",
+ "name": "Aishwarya Sakhuja",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and about 530K followers, with no handle. Results refer to TV actress Aishwarya Sakhuja; the name is distinctive, but the roster row is not linked to her by handle, so facts are Likely at most.",
+ "summary": "Aishwarya Sakhuja is an Indian television actress and model, a Miss India finalist in 2006, known for playing Toasty in Saas Bina Sasural and Ahaana Khurana in Yeh Hai Chahatein. She is married to director/producer Rohit Nag. In October 2026 she spoke publicly about living with Type 1 diabetes for ten years after an initial misdiagnosis.",
+ "achievements": [
+  {
+   "date": "2006",
+   "detail": "Wikipedia says she was a Miss India finalist in 2006.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Aishwarya_Sakhuja"
+  },
+  {
+   "date": "-",
+   "detail": "Wikipedia says she is known for playing Toasty in Saas Bina Sasural and Ahaana Khurana in Yeh Hai Chahatein.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Aishwarya_Sakhuja"
+  },
+  {
+   "date": "-",
+   "detail": "Wikipedia references report she joined the cast of Sarabhai Vs Sarabhai Take 2 and returned to TV with the show Shayad Yahi Hai Pyaar.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Aishwarya_Sakhuja"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site lists reality show appearances on Nach Baliye and Fear Factor: Khatron Ke Khiladi.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://biocelebs.com/people/aishwarya-sakhuja"
+  }
+ ],
+ "background": [],
+ "family": [
+  {
+   "date": "-",
+   "detail": "She is married to Rohit Nag, a director and producer (Wikipedia gives her name as Aishwarya Sakhuja-Nag).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Aishwarya_Sakhuja"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-10-18",
+   "detail": "She revealed she was first misdiagnosed and has managed Type 1 diabetes for a decade.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.nationpress.com/entertainment/aishwarya-sakhujas-10-years-with-type-1-diabetes"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Roster has no Instagram handle; official Instagram not identified in digest.",
+  "Birth year conflicts across sources (IMDb 1972, nettv4u 1985); not recorded.",
+  "Education and hometown conflict across biography sites; not recorded.",
+  "No brand deals or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

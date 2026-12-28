@@ -1,0 +1,28 @@
+{
+  "id": "NX-S-194",
+  "name": "Saumya",
+  "reported_minor": false,
+  "identity_note": "The roster YouTube URL identifies The Grapevine; the channel description names Saumya. An Instagram result uses the same channel handle, but the digest does not independently confirm ownership.",
+  "summary": "Saumya presents The Grapevine as a channel about home appliances and better technology purchasing decisions.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The official YouTube channel describes itself as a source for home-appliance decisions and names Saumya.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.youtube.com/c/TheGrapevineIndia"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "The Instagram profile was not added as an official account because a second independent ownership signal was absent."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

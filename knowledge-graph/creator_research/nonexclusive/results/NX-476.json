@@ -1,0 +1,22 @@
+{
+ "id": "NX-476",
+ "name": "ISHA",
+ "reported_minor": false,
+ "identity_note": "Matched by Instagram handle ishayadav__ and its alt account @minimilistic_isha on an analytics page; no press coverage found. Minor status: nothing found indicating under 18 (no age data found).",
+ "summary": "Delhi-based Instagram creator (@ishayadav__, about 1.85M followers) posting beauty and entertainment content. Aggregator pages list her alt accounts @ishayadav_26 and @minimilistic_isha. No press coverage, awards, brand deals or controversies were found in the allowed search budget.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Analytics page lists location as Delhi, India; content split roughly 44% beauty and 39% arts and entertainment.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/ishayadav__/instagram"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Alt Instagram account @minimilistic_isha (named in bio).","confidence":"Verified","checked":"own post","url":"https://qoruz.com/ishayadav__/instagram"},
+  {"date":"-","detail":"Snapchat and Instagram handle ishayadav_26 listed (Snapchat about 288K followers, category Actor), also in her bio.","confidence":"Likely","checked":"search summary","url":"https://www.snapchat.com/add/ishayadav_26"}
+ ],
+ "not_found": ["No press, award, brand deal or controversy coverage found","No link found between this creator and Bhojpuri YouTube channel mentioned in a post","Brand collaboration data on analytics page is paywalled","Age not found"],
+ "searches_run": 2
+}

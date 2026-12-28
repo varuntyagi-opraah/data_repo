@@ -1,0 +1,26 @@
+{
+ "id": "217", "name": "Rakesh Sharma (Beta Aisa Hai)", "reported_minor": false,
+ "identity_note": "Khelnow article credits the Instagram handle @rakesh.sharma.sir and the channel Beta Aisa Hai and says he is managed by OP Gaming (Opraahfx), matching the brief. Adult (reported age 54 in Feb 2025).",
+ "summary": "Rakesh Sharma, known as Rakesh Sir, is a mathematics teacher who became a gaming YouTuber and Instagram creator through the channel Beta Aisa Hai. Press in February 2025 described him as a 54-year-old who started streaming after watching his son play, and said he is managed by OP Gaming, part of Opraahfx. The same coverage says he worked with Blinkit, Swiggy, Myntra and Prime Video. His channel now has about 378k subscribers and Instagram about 919k followers per the brief. No awards or controversies were found.",
+ "achievements": [
+  {"date":"2025-02-17","detail":"Covered in press as a 54-year-old teacher-turned-gamer who reached 173K YouTube subscribers within about six months of launch.","confidence":"Likely","checked":"article read","url":"https://khelnow.com/gaming/who-is-rakesh-sharma-everything-you-need-to-know-202502"}
+ ],
+ "background": [
+  {"date":"2025-02-17","detail":"Mathematics teacher, earlier a mathematics professor at a government college; says he is from Bulandshahr (roster lists Meerut); started making gaming content after watching his son play on mobile.","confidence":"Likely","checked":"article read","url":"https://khelnow.com/gaming/who-is-rakesh-sharma-everything-you-need-to-know-202502"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2025-02-17","detail":"Reported to have collaborated with Blinkit, Swiggy, Myntra and Prime Video, among others; no campaign details given.","confidence":"Likely","checked":"article read","url":"https://khelnow.com/gaming/who-is-rakesh-sharma-everything-you-need-to-know-202502"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2025-02-17","detail":"Press release style coverage that he is managed by OP Gaming, a vertical of Opraahfx.","confidence":"Likely","checked":"headline only","url":"https://europeangaming.eu/portal/latest-news/2025/02/17/176454/maths-teacher-by-day-gamer-by-night-54-year-old-rakesh-sharma-shatters-stereotypes/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube Beta Aisa Hai (@betaaaisahia), about 378k subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@betaaaisahia"},
+  {"date":"-","detail":"Instagram @rakesh.sharma.sir, about 919k followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/rakesh.sharma.sir"}
+ ],
+ "not_found": ["No awards, controversies or interviews beyond the Feb 2025 coverage found","Search also returned Meerut YouTuber Shadab Jakati news, an unrelated person; excluded","Videos in brief marked incident are game or skit content, not incidents"],
+ "searches_run": 3
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-296",
+ "name": "Tanya Shukla & Neev",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @_tanyaaandneev (314K, Pune). No digest result mentioned the creator.",
+ "summary": "The digest returned no results mentioning this creator. Only the roster data (YouTube @_tanyaaandneev, about 314K subscribers, Pune) is known.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @_tanyaaandneev listed on the roster with about 314K subscribers.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@_tanyaaandneev"
+  }
+ ],
+ "not_found": [
+  "Digest searches returned no result naming the creator.",
+  "Neev may be a child; no personal details recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

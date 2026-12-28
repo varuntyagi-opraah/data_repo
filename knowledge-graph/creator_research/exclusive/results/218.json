@@ -1,0 +1,27 @@
+{
+ "id": "218",
+ "name": "Hitesh Khangta",
+ "reported_minor": false,
+ "identity_note": "Only the brief's own channel data (YesSmartyPie, channel bio says he is from Shimla and plays mainly horror games) could be tied to this creator. Two searches returned nothing naming him; a Shimla photographer with a similar surname (Khagta) was a different person and was excluded. Age not found; videos date back to 2018 so he may have started young, but no age is stated and no minor status is reported.",
+ "summary": "YesSmartyPie is a gaming channel with about 6.9M subscribers, run by a creator from Shimla who mainly plays horror games and Minecraft (Himlands series), per the channel description. His Instagram account has about 556K followers and is managed by Opraah. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Channel description says he is from Shimla, mostly plays horror games, and that his nickname is Smarty, which gave the channel name.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@yessmartypie"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date": "2023-09-05", "detail": "Video titled 'I BOUGHT a BRAND NEW PORSCHE'; appears to be in-game content, not confirmed as a real purchase.", "confidence": "Unverified", "checked": "headline only", "url": "https://www.youtube.com/watch?v=XTge4dGWj_c"}
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel YesSmartyPie (@yessmartypie), about 6.9M subscribers per the brief.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@yessmartypie"}
+ ],
+ "not_found": [
+  "Two searches (name/channel/Himlands) found no page about this creator.",
+  "No press, interviews, awards, brand deals or controversies found.",
+  "'Scam', 'police' and 'accident' video titles are in-game Minecraft/GTA content, not real incidents; not recorded."
+ ],
+ "searches_run": 2
+}

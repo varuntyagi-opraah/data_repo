@@ -1,0 +1,25 @@
+{
+ "id": "NX-608", "name": "Grace", "reported_minor": false,
+ "identity_note": "Anchored on the roster Instagram @grace.granule. Facts come only from the account's own bio and posts captured in the brief. Web searches found no external page about this handle.",
+ "summary": "Grace runs the Instagram account @grace.granule (about 158-161K followers), which focuses on beauty and products. Her bio claims a YouTube audience of 17K+, says she has 'helped grow 450+ brands', says she hosts live shows with Amazon India (@amazondotin), and lists Delhi NCR, Jaipur and Mumbai as locations. Her own posts include makeup product promotions, for example a lip gloss for the wedding season (November 2026). No press coverage, awards or controversies were found.",
+ "achievements": [
+  {"date":"-","detail":"The Instagram bio claims she has helped grow 450+ brands and does live shows with Amazon India (@amazondotin). This is her own claim and is not independently confirmed.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/grace.granule/"}
+ ],
+ "background": [
+  {"date":"-","detail":"The Instagram bio lists Delhi NCR, Jaipur and Mumbai as her locations.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/grace.granule/"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2026-11-29","detail":"Her own post promotes a lip gloss for the wedding season. The brand is not named in the captured caption excerpt. This is a sponsored-style post, not press coverage.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DgVEMgxouB1/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @grace.granule (roster account), about 161K followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/grace.granule/"}
+ ],
+ "not_found": [
+  "The bio mentions a YouTube channel with 17K+ subscribers, but the channel URL was not found and is not recorded.",
+  "Searches for 'grace.granule' / 'Grace Granule' and 'gracegranule Amazon live' returned only other people named Grace and general Amazon Beautyverse coverage. Nothing names this creator.",
+  "Full name, awards, press-reported brand deals and controversies not found."
+ ],
+ "searches_run": 2
+}

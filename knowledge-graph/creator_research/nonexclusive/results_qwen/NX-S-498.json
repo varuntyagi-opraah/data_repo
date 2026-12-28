@@ -1,0 +1,68 @@
+{
+ "identity_note": "The search results identify Mohit Malik as a Hindi television and film actor (born 1983/1984), not a social media creator. The roster lists an Instagram handle with 1.2M followers, but no specific handle is provided in the digest to verify if this actor is the intended creator or if the name refers to a different individual (e.g., a blogger/affiliate marketer mentioned in one snippet). Due to the lack of a specific handle and the mismatch between the 'actor' profile in the results and the 'creator' roster category, facts are limited to the actor's public professional profile.",
+ "summary": "Mohit Malik is an Indian actor known for his roles in Hindi television and films, including Doli Armaano Ki and Kullfi Kumarr Bajewal. He is married to actress Aditi Shirwaikar and has a son born in 2021. Recent news highlights his role as Lord Shiva in the mythological series Ganesh Kartikey.",
+ "achievements": [
+  {
+   "date": "2025-09",
+   "detail": "Portrayed Lord Shiva in the mythological series Ganesh Kartikey, dedicating two months to preparation for the Tandav sequence.",
+   "confidence": "Verified",
+   "checked": "reputable outlet",
+   "url": "https://timesofindia.indiatimes.com/topic/Mohit-Malik/news"
+  },
+  {
+   "date": "2020-09",
+   "detail": "Acted in the show Lockdown Ki Love Story.",
+   "confidence": "Verified",
+   "checked": "reputable outlet",
+   "url": "https://indianexpress.com/about/mohit-malik/"
+  }
+ ],
+ "background": [
+  {
+   "date": "2005",
+   "detail": "Began his acting journey with the television show Miilee on Star Plus.",
+   "confidence": "Verified",
+   "checked": "reputable outlet",
+   "url": "https://www.filmibeat.com/celebs/mohit-malik/biography.html"
+  },
+  {
+   "date": "-",
+   "detail": "Born in Delhi, India, and works primarily in Hindi television and films.",
+   "confidence": "Likely",
+   "checked": "aggregator site",
+   "url": "https://cinetown.org/people/profile/mohitmalik"
+  }
+ ],
+ "family": [
+  {
+   "date": "2021-04",
+   "detail": "Welcomed his first child, a son named Ekbir, with his wife Aditi Shirwaikar.",
+   "confidence": "Verified",
+   "checked": "reputable outlet",
+   "url": "https://indianexpress.com/about/mohit-malik/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-04",
+   "detail": "Stated it took him almost two decades to gain the confidence to act in a film.",
+   "confidence": "Verified",
+   "checked": "reputable outlet",
+   "url": "https://indianexpress.com/about/mohit-malik/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Specific Instagram handle or YouTube channel name",
+  "Confirmation that the actor Mohit Malik is the same person as the social media creator in the roster",
+  "Net worth or income details",
+  "Full birth date (only year 1983/1984 available, conflicting sources)"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-498",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

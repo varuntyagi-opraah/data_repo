@@ -1,0 +1,17 @@
+{
+ "id": "NX-499", "name": "SHARAD", "reported_minor": false,
+ "identity_note": "Instagram account @thesharxd matches the roster handle and bio. News about Sharad Kapoor, Sharad Yadav and Sharad Pawar refers to namesakes.",
+ "summary": "Sharad (@thesharxd) is a Delhi-based creator with about 41K Instagram followers and 103 posts; his bio reads 'Elegance Meets Everyday.' A November 2026 reel page shows the account with a verified badge. The digest has no press coverage of him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio reads 'Elegance Meets Everyday.' and lists Delhi.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/thesharxd/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @thesharxd with about 41K followers and 103 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/thesharxd/"},
+  {"date": "2026-11-22", "detail": "A reel page shows the account thesharxd marked 'Verified' with location Delhi, India.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/reel/DgDnFRzT6rO/"}
+ ],
+ "not_found": ["News results (Sharad Kapoor health update, Sharad Yadav, Sharad Pawar) are namesakes.", "No press, brand campaigns, awards or controversies were found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

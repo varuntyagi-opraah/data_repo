@@ -1,0 +1,13 @@
+{
+ "id": "NX-744", "name": "Yashita Jain", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @_yashita_jain_ (display name 'Yashiiee!'). Age is not stated, so only professional details are recorded.",
+ "summary": "Yashita Jain (@_yashita_jain_, display name 'Yashiiee!') is an Instagram creator with about 229K followers and 345 posts; the roster lists Mumbai. Her bio points to a second account, @yashitainggg, for 'Chatpate' videos. No press coverage was found in the digest.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @_yashita_jain_ with about 229K followers and 345 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_yashita_jain_/"},
+  {"date": "-", "detail": "Her Instagram bio names a second account, @yashitainggg, for 'Chatpate' videos.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_yashita_jain_/"}
+ ],
+ "not_found": ["Instagram @yashitajainnn is a similar-name account and was not attributed.", "No news, awards, brand press or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

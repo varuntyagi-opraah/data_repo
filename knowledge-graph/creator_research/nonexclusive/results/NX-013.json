@@ -1,0 +1,31 @@
+{
+ "id": "NX-013",
+ "name": "NAYRA BANERJEE",
+ "reported_minor": false,
+ "identity_note": "Handle nyra_banerjee; bio says actor and singer. Press spells the name Nyra Banerjee and Nyrraa M Banerji; the Bigg Boss 18 and Khatron Ke Khiladi 13 actress matches an actor profile, but the exact link to the handle was not shown on an opened page. Reported birth year 1987, so adult.",
+ "summary": "Nyra Banerjee (also spelled Nyrraa M Banerji) is a Mumbai-born Indian actress and model, reported born in 1987, who has worked in Hindi, Telugu, Tamil, Malayalam and Kannada films and TV. She took part in Khatron Ke Khiladi 13 (2023) and Bigg Boss 18 (2024). Press coverage is mostly entertainment news, including social media trolling over an outfit at a Durga Puja in October 2025. No brand deals were found in the press.",
+ "achievements": [
+  {"date":"2023","detail":"Reported as finishing 7th on Fear Factor: Khatron Ke Khiladi 13.","confidence":"Unverified","checked":"biography site","url":"https://en.bharatpedia.org/wiki/Nyrraa_M_Banerji"},
+  {"date":"2024","detail":"Reported as a contestant on Bigg Boss 18, finishing 20th.","confidence":"Unverified","checked":"biography site","url":"https://en.bharatpedia.org/wiki/Nyrraa_M_Banerji"},
+  {"date":"-","detail":"A search result lists Nyrraa M Banerji as honoured at the Womenpreneur India Awards; page returned 403 and year is unknown.","confidence":"Unverified","checked":"search summary","url":"https://www.lokmattimes.com/entertainment/nyrraa-m-banerji-honoured-at-womenpreneur-india-awards-for-her-trailblazing-entrepreneurial-journey-a475/amp/"}
+ ],
+ "background": [
+  {"date":"1987","detail":"Reported as born in Mumbai in 1987; acting career reported to start in 2009, earlier credited as Madhurima Banerjee.","confidence":"Unverified","checked":"biography site","url":"https://en.bharatpedia.org/wiki/Nyrraa_M_Banerji"},
+  {"date":"2009-2026","detail":"Films reported include Aa Okkadu, Toss, Kamaal Dhamaal Malamaal, Temper, One Night Stand and One Two Cha Cha Chaa (2026); TV includes Divya Drishti and Pishachini; Netflix series Khakee: The Bengal Chapter (2025).","confidence":"Unverified","checked":"biography site","url":"https://en.bharatpedia.org/wiki/Nyrraa_M_Banerji"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2025-10-02","detail":"Free Press Journal reported social media users criticised her sleeveless plunging-neckline blouse while she danced dhunuchi at a Mumbai Durga Puja pandal; the article says she had not responded.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/dharm-ka-mazak-nyra-banerjee-trolled-for-wearing-plunging-neckline-blouse-while-performing-dhunuchi-dance-at-durga-puja-pandal-video"}
+ ],
+ "news": [
+  {"date":"-","detail":"Headline reports she reacted to a photographer's remark about photographing her from behind.","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/entertainment/video-actress-nyra-banerjee-reacts-after-pap-says-he-wants-to-click-her-peeche-se-kya-reason-hai"},
+  {"date":"-","detail":"Headline reports she defended Bigg Boss 18 co-contestant Sara Arfeen Khan after backlash over an incident with photographers.","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/amp/entertainment/humko-apna-daayra-nyra-banerjee-defends-sara-arfeen-khan-after-backlash-for-kicking-embarrassing-her-in-front-of-paps-video"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram bio lists business account @tao_theartistoffice and a music contact; claims honorary doctorate (own bio).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/nyra_banerjee/"}
+ ],
+ "not_found": ["No brand ambassador deals found in press","Honorary doctorate not corroborated (search returned unrelated people)","Womenpreneur award page refused (403), not retried","Education, family, vehicles not found"],
+ "searches_run": 2
+}

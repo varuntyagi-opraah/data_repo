@@ -1,0 +1,36 @@
+{
+ "id": "NX-138",
+ "name": "Yasha Raj",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "yasha.ig",
+  "followers": 22573,
+  "bio": "Model | Content Creator\n📍Mumbai 🇮🇳\nYour Style Playbook ✨"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-14",
+    "text": "Filmfare nights, glamorous red carpet & a little bit of magic ✨ Had the most amazing time at the Filmfare Marathi Awards 2026, co-powered by",
+    "url": "https://www.instagram.com/p/DcBU7e_KdNt/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-22",
+    "text": "Unapologeticaly showing her off from every angle. Featuring Westminster by @akikilondon Shop now on Akiki London’s website and @myntra Comme",
+    "url": "https://www.instagram.com/p/DezGFM2h7WS/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/yasha.ig/",
+  "instagram_followers": 21000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

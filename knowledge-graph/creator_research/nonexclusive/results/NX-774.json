@@ -1,0 +1,17 @@
+{
+ "id": "NX-774", "name": "Harsh Thakur", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram handle @the_harshhthakur (Pune). Bio mentions Pune and Madurai and a second handle @harshh_thakurlifts. Web searches returned only namesakes (Harsh Rane, Pratham Thakur, Harsh Gujral, a 1.7K-follower Amritsar account); nothing attributed from them.",
+ "summary": "Harsh Thakur runs the Instagram account @the_harshhthakur (about 210K followers per brief), posting relatable comedy reels, many with Rajasthani/Marwadi and wedding themes. His bio mentions Pune and Madurai, says he is 'building @harshh_thakurlifts', and points followers to his vlogs. No press coverage, brand deals, awards or controversies were found in public web search.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @the_harshhthakur, comedy/relatable reels; bio lists Pune and Madurai and mentions vlogs (about 210K followers per brief).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/the_harshhthakur/"},
+  {"date":"-","detail":"Second Instagram handle @harshh_thakurlifts, which his own bio says he is 'building' (appears fitness/lifting themed by name; content not checked).","confidence":"Likely","checked":"own post","url":"https://www.instagram.com/harshh_thakurlifts/"}
+ ],
+ "not_found": [
+  "Exact-handle search for the_harshhthakur / harshh_thakurlifts returned no matching pages.",
+  "Search for Harsh Thakur Pune comedy creator returned only other creators; no press, brand deals, awards or controversies found.",
+  "Bio mentions vlogs but no YouTube channel URL was confirmed.",
+  "Wedding/girlfriend-themed reels in the brief read as comedy skits; not recorded as family facts."
+ ],
+ "searches_run": 2
+}

@@ -1,0 +1,74 @@
+{
+ "id": "NX-S-337",
+ "name": "Vidhi Pandya",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name Vidhi Pandya, Mumbai, 441K followers, no handle. All results refer to TV actress Vidhi Pandya, who is from Mumbai; the match rests on full name plus city, so no row is marked above Likely.",
+ "summary": "Vidhi Pandya appears to be the Mumbai-based Hindi TV actress of that name (match by name and city only). She debuted in 2014 in Tum Aise Hi Rehna, is best known as Imli in Udaan, and was a Bigg Boss 15 contestant. She later played Suman in Ek Duje Ke Vaaste 2 and Saumya Verma in Mose Chhal Kiye Jaaye (2022). No controversies or brand deals were found.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Wikipedia says she is best known for playing Imli Singh Rajvanshi in Udaan.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Vidhi_Pandya"
+  },
+  {
+   "date": "-",
+   "detail": "Listed as a contestant on Bigg Boss Hindi Season 15.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://housepulse.in/people/vidhi-pandya"
+  },
+  {
+   "date": "2022",
+   "detail": "Played Saumya Verma in Mose Chhal Kiye Jaaye opposite Vijayendra Kumeria.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Vidhi_Pandya"
+  },
+  {
+   "date": "-",
+   "detail": "Played Suman Tiwari Malhotra in Ek Duje Ke Vaaste 2 opposite Mohit Kumar, replacing Kanika Kapur.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Vidhi_Pandya"
+  }
+ ],
+ "background": [
+  {
+   "date": "2014",
+   "detail": "Made her acting debut in 2014 in Tum Aise Hi Rehna as Kiran Mehra.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Vidhi_Pandya"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site says she studied at St. Lawrence High School and Sophia College, Mumbai.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/tv-actress/vidhi-pandya"
+  },
+  {
+   "date": "-",
+   "detail": "Famous Birthdays says she also appeared in Balika Vadhu and Crime Patrol (2015).",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/vidhi-pandya.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Identity match is name plus city only; no Instagram handle on roster.",
+  "Birth year conflicts across bio sites (1996 vs 1992); not recorded.",
+  "No brand deals or controversies found in the digest.",
+  "Height/weight details from bio sites not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

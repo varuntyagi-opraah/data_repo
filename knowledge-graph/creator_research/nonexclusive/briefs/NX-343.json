@@ -1,0 +1,34 @@
+{
+ "id": "NX-343",
+ "name": "Shriya Singh Rawat",
+ "team": "UNKNOWN",
+ "city_on_roster": "Uttar Pradesh",
+ "instagram": {
+  "handle": "shriyasrawat",
+  "followers": 60288,
+  "bio": "Big on spirituality, mental health. I like to dress up according to the songs playing in my head. \nOtaku."
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-11-19",
+    "text": "Ragebait Romance | Episode 25 - Galti Se Mistake Apologies for keeping you waiting. Digvijay went on a long break, and Ragini went on a litt",
+    "url": "https://www.instagram.com/p/Df7JqSWBtzj/"
+   },
+   {
+    "date": "2026-06-24",
+    "text": "GALTI SE मिस्टेक - A Micro Drama Series Episode 1 - “SURPRISE!” Avantika ends up meeting exactly the type of guy she NEVER wanted to meet. M",
+    "url": "https://www.instagram.com/p/DZ942GWv24q/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shriyasrawat/",
+  "instagram_followers": 64000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

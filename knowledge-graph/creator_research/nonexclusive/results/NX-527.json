@@ -1,0 +1,28 @@
+{
+ "id": "NX-527",
+ "name": "Crafted with Clay | Sayli",
+ "reported_minor": false,
+ "identity_note": "Instagram @craftedwithclay and YouTube @CraftedWithClay match the roster handle; both name the creator as Sayli. An Etsy shop 'CraftedWithClay' in Massachusetts is a namesake and excluded.",
+ "summary": "Sayli runs Crafted With Clay, a Pune-based clay-art account with about 82K Instagram followers and about 85K YouTube subscribers. She describes herself as a software developer by day and a clay artist. Her bio says a shop is live with pan-India shipping, she posts tutorials, and the account is managed by @markenza.in.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her YouTube channel says she is a software developer by day and a passionate clay artist.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@CraftedWithClay/streams"},
+  {"date": "-", "detail": "Her Instagram account introduces her as Sayli and posts clay art, with about 82K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/craftedwithclay/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Threads account @craftedwithclay posts clay charm-making content.", "confidence": "Likely", "checked": "search summary", "url": "https://www.threads.com/@craftedwithclay"},
+  {"date": "-", "detail": "YouTube channel CraftedWithClay.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@CraftedWithClay/streams"}
+ ],
+ "not_found": [
+  "Shop and management (@markenza.in) appear in the roster bio only; no sourced page found.",
+  "Namesake excluded: Etsy shop CraftedWithClay in Barnstable, Massachusetts.",
+  "No press, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

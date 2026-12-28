@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-031",
+ "name": "amma_ratnam",
+ "reported_minor": false,
+ "identity_note": "The roster gives only the name 'amma_ratnam' and about 47.3K followers. Instagram account @amma_ratnam (display name 'vijaya dakappa', 49K followers) matches the exact name and a similar follower count. A YouTube channel @Amma_Ratnam with the same name exists, but the digest does not show it linking to the Instagram account, so it is recorded as Unverified.",
+ "summary": "amma_ratnam is an Instagram fashion, jewellery and lifestyle creator (display name vijaya dakappa) with about 49K followers and over 600 posts, open to collaborations. A same-name YouTube channel, @Amma_Ratnam, has about 1.17K subscribers and 74 videos. The digest has no press coverage.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "The Instagram bio of @amma_ratnam describes fashion, jewellery and lifestyle content and invites collaborations.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/amma_ratnam/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @amma_ratnam (display name vijaya dakappa) with about 49K followers and 629 posts; matches the roster name and follower count.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/amma_ratnam/"},
+  {"date": "-", "detail": "YouTube channel @Amma_Ratnam with about 1.17K subscribers and 74 videos; same name, link to the Instagram account not confirmed.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.youtube.com/@Amma_Ratnam"}
+ ],
+ "not_found": [
+  "The roster has no Instagram handle field for this row; the match rests on the exact name and follower count.",
+  "No press, awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "NX-S-394",
+ "name": "GAUTAMI TADIMALLA",
+ "reported_minor": false,
+ "identity_note": "Roster row has no handle, only the name and 351K followers. Gautami Tadimalla is a distinctive full name; Famous Birthdays describes her as an Instagram star, and all sources refer to the actor-politician. Match rests on the name.",
+ "summary": "Gautami Tadimalla, known as Gautami, is an Indian actress, costume designer, social worker and politician who has worked mainly in Tamil and Telugu cinema. Her organisation runs health camps, mobile hospitals and education support. In June 2026 she resigned as AIADMK deputy propaganda secretary and from the party.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "She has acted in around 120 films across Tamil, Telugu, Malayalam, Hindi and Kannada.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.bollywoodbiography.in/gautami-tadimalla-biography.html"
+  }
+ ],
+ "background": [
+  {
+   "date": "1968",
+   "detail": "Wikipedia says she was born in 1968 and has worked mainly in Tamil and Telugu cinema, as well as Malayalam, Hindi and Kannada films.",
+   "confidence": "Likely",
+   "checked": "article read (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gautami"
+  },
+  {
+   "date": "-",
+   "detail": "Wikipedia says her organisation runs health camps, two mobile hospitals, and sponsors under-privileged students.",
+   "confidence": "Likely",
+   "checked": "article read (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gautami"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-06-14",
+   "detail": "The Hindu reports she quit the AIADMK, where she was deputy propaganda secretary, announcing it on social media.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/actor-gautami-tadimalla-quits-aiadmk/article71100660.ece"
+  },
+  {
+   "date": "2026-06-14",
+   "detail": "Times of India reports she had resigned from the BJP in October 2023 before joining the AIADMK.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://timesofindia.indiatimes.com/india/actress-gautami-tadimalla-resigns-from-aiadmk-as-party-faces-fresh-setback/articleshow/131717255.cms"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Roster gives no Instagram handle; official account not confirmed in the digest.",
+  "Full date of birth left out (birth year only).",
+  "Biography-site personal details (relationships, children) not recorded.",
+  "No brand campaigns found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

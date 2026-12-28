@@ -1,0 +1,957 @@
+---
+creator_number: "NX-802"
+roster_row: 1150
+name: "Tanvi Sonawane"
+team: "UNKNOWN"
+roster_type: "Agency talent"
+instagram_handle: "@tanvii.verse"
+instagram_url: "https://www.instagram.com/tanvii.verse/"
+youtube_url: "UNKNOWN"
+youtube_status: "NOT APPLICABLE - roster YouTube URL is blank"
+city: "Pune"
+state_or_region: "UNKNOWN"
+categories: ["Comedy", "Family entertainment"]
+tags: ["comedy sketches", "mostly hindi domestic", "family", "everyday-life humour"]
+category_confidence: "Likely"
+instagram_followers_roster: "161000"
+instagram_followers_live: 156715
+instagram_followers_live_date: "2026-12-02"
+youtube_subscribers_roster: "UNKNOWN"
+youtube_subscribers_live: "UNKNOWN"
+disclosed_brands: []
+safety_keyword_flags: 0
+also_in_exclusive_file: false
+last_updated: "2026-12-02"
+---
+
+# NX-802 - Tanvi Sonawane
+
+> **How to read this file.** Sections 1-19 hold current facts. Blocks headed "Research notes" are kept from the earlier dossiers; where they disagree with a generated fact or table, the generated one (newer, with a source) wins. Confidence: Verified = live profile or own post; Likely = roster or content review; Unverified; Unknown. A = disclosed / proof token, B = likely promotion with no disclosure (never call it paid), C = no sponsorship signal.
+
+## PITCH CARD (read this first)
+
+| field | value |
+|---|---|
+| Creator | Tanvi Sonawane |
+| Set / team | Non-Exclusive / Agency / UNKNOWN |
+| Category (Likely) | Comedy, Family entertainment |
+| Tags | comedy sketches, mostly hindi domestic, family, everyday-life humour |
+| City / state (Likely) | Pune / UNKNOWN |
+| Language (Likely) | Hinglish 65% / English 35% |
+| Instagram | @tanvii.verse 156,715 followers; median engagement 22.82% (6 posts) |
+| YouTube | none verified |
+| Management | not stated in public bio |
+| Contact route | Public: tanvii@creatorsgram.online. Through Opraah management (internal POC is in the roster, not in this file) |
+| Rate card / contract / exclusivity | UNKNOWN - internal; not in any public source |
+| Audience age / gender / geography | UNKNOWN - needs creator's platform insights |
+| Data checked | Instagram 2026-12-02; YouTube n/a; research 2026-12-02 |
+
+**Disclosed or proven brand work (A) - safe to cite as past paid / disclosed work, with proof:**
+
+None with a disclosure or proof token in the content checked.
+
+**Looks promotional but NO disclosure found (B) - do NOT claim as paid; may be a demo, gift or personal purchase:**
+
+None.
+
+**Conflict check - sectors with brand work in the last 180 days** (do not pitch a competitor in these sectors without checking):
+
+No brand work with a named brand in this window (or no content checked).
+
+**Brand safety: No keyword flag in the text checked (not a clearance: videos not watched)**
+
+| check | matches | latest examples (date, platform, text, link) |
+|---|---|---|
+| Alcohol | none | - |
+| Betting / gambling / real-money gaming | none | - |
+| Loan / quick-credit app | none | - |
+| Piracy | none | - |
+| Political | none | - |
+| Sexualised / adult | none | - |
+| Strong profanity | none | - |
+| Hate / violence / self-harm | none | - |
+| Child safety | none | - |
+| Misleading-claim wording | none | - |
+
+- Disclosure gaps (B items, latest content): 0. Keyword checks cover 42 captions / titles; videos were not watched.
+
+**UNKNOWN for this creator:** team; instagram engagement rate roster pct; youtube subscribers roster; state or region; manager public; date of birth or age; gender or pronouns; relationship or family; audience demographics; YouTube channel; rates; audience
+
+## 1. Summary
+
+Tanvi Sonawane is listed on the Opraah Agency talent roster. Content categories (Likely): Comedy, Family entertainment. Instagram @tanvii.verse: 156715 followers on 2026-12-02. YouTube: NOT APPLICABLE - roster YouTube URL is blank. City: Pune. No named brand with paid proof was found in the content checked.
+
+## 2. Fact Sheet
+
+| field | value | confidence | source | date_checked |
+|---|---|---|---|---|
+| name | Tanvi Sonawane | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| team | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| roster_type | Agency talent | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| roster_row | 1150 | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| instagram_handle | @tanvii.verse | Verified | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| instagram_followers_live_exact | 156715 | Verified | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| instagram_followers_roster | 161000 | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| instagram_engagement_rate_roster_pct | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| instagram_bio | Actor \\| Comedy \\| Sketches 🎭 Turning observation into entertainment Business - tanvii@creatorsgram.online Mgmt : @creatorsgram | Verified | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| youtube_status | NOT APPLICABLE - roster YouTube URL is blank | Unknown | roster 2026-11-16 (local file) | 2026-12-02 |
+| youtube_subscribers_roster | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| city | Pune | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| state_or_region | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| categories | Comedy, Family entertainment | Likely | keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed) | 2026-12-02 |
+| tags | comedy sketches, mostly hindi domestic, family, everyday-life humour | Likely | keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed) | 2026-12-02 |
+| manager_public | UNKNOWN | Unknown | - | 2026-12-02 |
+| public_contact_email | tanvii@creatorsgram.online | Verified | Instagram bio: https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| date_of_birth_or_age | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-02 |
+| gender_or_pronouns | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-02 |
+| relationship_or_family | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-02 |
+| audience_demographics | UNKNOWN | Unknown | not published; needs creator platform insights | 2026-12-02 |
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Fact Sheet
+
+- **Name:** Tanvi Sonawane
+- **Instagram:** https://www.instagram.com/tanvii.verse
+- **Live profile followers:** about 160K - Verified, live profile
+- **Live display name:** Tanvi Sonwane
+- **Verified status:** Verified - live profile shows verified badge
+- **Roster exact followers:** 161000 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Pune - Confidence: Likely, see Location section.
+- **Public contact (roster only):** Not listed in roster - roster Email field is blank for this row. No contact is invented from the bio.
+- **Bio (public, paraphrased):** Actor who makes comedy sketches, turning everyday observation into entertainment; bio lists business and management contacts.
+- **Content focus:** Comedy sketches, mostly Hindi domestic / family / everyday-life humour
+- **Deduplication check:** exclusive_duplicate: No - handle not in Exclusive roster. This is from the overlap field provided for this audit, not assumed from a separate roster search in this session.
+- **Roster Type:** Agency talent - Likely, roster Type field. Roster lists Agency: CreatorsGram, which matches the live bio management reference.
+- **YouTube:** See YouTube section below. Roster YouTube field is blank, so audit is NOT APPLICABLE. No YouTube paid deal is claimed.
+
+#### Location - City Only
+
+- **location_city:** Pune
+- **How decided:** Roster Pune, bio no location city field. Likely from roster. IG display is Tanvi Sonwane.
+- **Roster location:** Pune (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Likely, not Verified, because it rests on roster / bio, not on a live profile city field.
+
+## 3. Entities
+
+```yaml
+creator:
+  id: creator-nx-802
+  name: "Tanvi Sonawane"
+  team: "UNKNOWN"
+platforms:
+  - type: instagram
+    handle: "tanvii.verse"
+    url: "https://www.instagram.com/tanvii.verse/"
+place:
+  city: "Pune"
+  state_or_region: "UNKNOWN"
+managers: []
+brands_disclosed: []
+brands_likely: []
+collaborators_instagram: ["@elvara.core", "@zeemusiccompany"]
+accounts_mentioned_in_video_titles: []
+```
+
+## 4. Platforms and Public Links
+
+### Instagram profile
+
+| field | value |
+|---|---|
+| url | https://www.instagram.com/tanvii.verse/ |
+| observed | 2026-12-02 |
+| followers | 156715 |
+| following | 264 |
+| media count | - |
+| full name | Tanvi Sonwane |
+| bio | Actor \\| Comedy \\| Sketches 🎭 Turning observation into entertainment Business - tanvii@creatorsgram.online Mgmt : @creatorsgram |
+| website | https://yt.openinapp.co/a4bfk |
+| verified badge | yes |
+| private | no |
+
+### Public links the creator lists
+
+| url | where found |
+|---|---|
+| https://yt.openinapp.co/a4bfk | Instagram profile (2026-12-02) |
+
+Linked accounts other than the roster Instagram / YouTube are listed only; their content is not audited.
+
+### Cross-file check (Exclusive roster, 16 Nov)
+
+- No match by Instagram handle or exact name.
+
+## 5. Categories and Tags
+
+- **Categories (Likely):** Comedy, Family entertainment
+- **Tags (Likely):** comedy sketches, mostly hindi domestic, family, everyday-life humour
+- **Basis:** keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed)
+- **YouTube-assigned topics:** NONE / NOT APPLICABLE
+
+## 6. Content DNA
+
+- **Instagram formats (latest 30 collected):** reel 20, carousel 9, image 1
+- **Instagram cadence:** 2026-05-06 to 2026-11-27, about 1.0 posts per week
+- **Top Instagram hashtags:** #viral (34), #fyp (28), #funny (22), #comedy (21), #outfit (10), #bestie (9), #trend (7), #ootd (6), #biggboss (4), #yung (3), #trending (3), #villain (2), #pose (2), #besties (2), #diwali (1)
+- **Recent Instagram caption openings:**
+  - Sab villain khud akele krega 😭
+  - Undercover bahu 😈
+  - Tu pehnta hai mangalsutra 👹
+  - Ishq karne ka iraada nahi tha, par ab kya karein, hum hain hi itne pyaare 🥰🧡
+  - Hey Siri, you are late to post Navratri photos 🖤
+  - You better tell me you love me 🤍
+  - Khudpe pani dal leti hu 🙂
+  - Me kya sharmaji ka beta hai kya 🥰
+
+## 7. Instagram Audit
+
+- **Research audit (30 Nov - 1 Dec 2026, captions / video narratives):** A=0, B=0, C=30, total=30
+- **Caption scan of scraper posts (2026-12-02):** A=0, B=0, C=30, not checked=0, total=30. Rule-based on caption text, with A/B rows hand-reviewed on 30 Nov; the app's "Paid partnership" label and spoken mentions are not visible to it.
+
+### Latest 30 Instagram posts (scraper)
+
+| DATE | URL | FORMAT | BRAND | SCAN TYPE | EARLIER AUDIT | LIKES | COMMENTS | VIEWS | CAPTION |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-27 | https://www.instagram.com/p/DgPoUG_harg/ | reel | - | C | C | 276 | 16 | 13087 | Sab villain khud akele krega 😭 .. .. #viral #funny #comedy #trend #villain |
+| 2026-11-22 | https://www.instagram.com/p/DgCwYqdhb2_/ | reel | - | C | C | 807 | 22 | 32003 | Undercover bahu 😈 .. .. #villain #fyp #viral #funny #trend |
+| 2026-11-07 | https://www.instagram.com/p/DfcSu-jhP-O/ | reel | - | C | C | 63563 | 367 | 1559183 | Tu pehnta hai mangalsutra 👹 .. .. #bestie #funny #comedy #fyp #viral |
+| 2026-11-06 | https://www.instagram.com/p/DfZwWGoiXkv/ | carousel | - | C | C | - | - | - | Ishq karne ka iraada nahi tha, par ab kya karein, hum hain hi itne pyaare 🥰🧡 .. .. .. #diwali #diwalivibes #fyp #outfit #viral |
+| 2026-10-22 | https://www.instagram.com/p/Deyqk3qjIuZ/ | carousel | - | C | C | - | - | - | Hey Siri, you are late to post Navratri photos 🖤 .. #navratri #fyp #viral #ootd #outfit |
+| 2026-10-18 | https://www.instagram.com/p/Deovk1TDK0-/ | carousel | - | C | C | - | - | - | You better tell me you love me 🤍 .. .. #ootd #fyp #viral #outfit #viral |
+| 2026-10-02 | https://www.instagram.com/p/DeBGTEXBpxG/ | reel | - | C | C | 7557 | 42 | 298330 | Khudpe pani dal leti hu 🙂 .. .. #funny #comedy #viral #fyp #trend |
+| 2026-09-28 | https://www.instagram.com/p/Dd2zHWahNBd/ | reel | - | C | C | 93506 | 742 | 1187503 | Me kya sharmaji ka beta hai kya 🥰 .. .. #biggboss #yung #viral #funny #comedy |
+| 2026-09-27 | https://www.instagram.com/p/Ddy76RyhlL9/ | reel | - | C | C | - | - | - | Aapatti rehri chaipatti rehri abhich bata do ☕️ .. .. #biggboss #viral #funny #comedy #yung ( yung DSA, yung, rapper yung, biggboss 20, bigg boss funny moments, yung biggboss ) |
+| 2026-09-22 | https://www.instagram.com/p/Ddl0sQ8JtbU/ | reel | - | C | C | - | - | - | Commando power mil gai hai swimming pool chus lunga supp 🤪 .. .. #biggboss #viral #funny #comedy #qazi ( Qazi touqeer, qazi in biggboss, biggboss 20, bigg boss funny moments, qazi funny moments ) |
+| 2026-09-19 | https://www.instagram.com/p/DdeEgHZpVog/ | reel | - | C | C | - | - | - | Me kya sharma ji ka beta hu kya 🥰 .. .. #biggboss #viral #funny #comedy #yung ( yung DSA, yung , rapper yung, biggboss 20 , bigg boss funny moments, yung biggboss ) |
+| 2026-09-18 | https://www.instagram.com/p/DdbT1oRCVt3/ | carousel | - | C | C | - | - | - | Say 🧀 ! .. #outfit #pose #viral #fyp #smile |
+| 2026-08-19 | https://www.instagram.com/p/DcOI4_sBPsl/ | reel | - | C | C | - | - | - | Tum galat samjh rhi ho last cheating hai 😭 .. .. #viral #fyp #funny #comedy #relatable |
+| 2026-08-16 | https://www.instagram.com/p/DcGIHn1CSgt/ | carousel | - | C | C | - | - | - | Yellow theory it is 🍯 .. .. #fyp #outfit #lookoftheday #glow #viral |
+| 2026-08-14 | https://www.instagram.com/p/DcBRUiCspA6/ | reel | - | C | C | - | - | - | Nails nails nails 💅 Tag your nails paglu friend .. Nails by - @the_nailsnation9 .. #viral #funny #comedy #fyp #besties |
+| 2026-07-22 | https://www.instagram.com/p/DbGEE0npjxO/ | reel | - | C | C | - | - | - | Tu pehnta hai mangalsutra👹 Repost because why not .. .. .. #viral #funny #comedy #besties #fyp |
+| 2026-07-21 | https://www.instagram.com/p/DbDdyKghKkv/ | reel | - | C | C | - | - | - | Psychotic uncle 👹 .. .. #viral #trend #funny #comedy #lockup |
+| 2026-07-20 | https://www.instagram.com/p/DbAiDpMiQdE/ | carousel | - | C | C | - | - | - | Little late to try this style but who cares i am still here ✨🌸 .. .. .. #fyp #hair #glowup #ootd #viral |
+| 2026-07-17 | https://www.instagram.com/p/Da5Jm_WDC1z/ | carousel | - | C | C | - | - | - | Me and my black dress against the whole world 🖤 .. .. #black #dress #outfit #fyp #ootd |
+| 2026-07-15 | https://www.instagram.com/p/Da0BDPSpGnK/ | reel | - | C | C | - | - | - | Silvatta kaha rakha hai maaji 👹 Repost because why not .. .. #bestie #fyp #viral #funny #comedy |
+| 2026-07-13 | https://www.instagram.com/p/DavMDoLBbDq/ | reel | - | C | C | - | - | - | I am the main character psycho uncle 🕺 @netflix_in @netflixindiareality .. .. #fyp #comedy #funny #trend #viral |
+| 2026-07-05 | https://www.instagram.com/p/DaZ1AaPsZwI/ | image | - | C | - | - | - | - | Sooo dedicated even proposal doesn’t matter 🤌🏻✨ If you’re looking for someone who can make creative content for you brand and position it on the social media in a way that nobody can ignore it and everybody simply starts falling in love with your Brand ELVARA is here for you ! D… |
+| 2026-06-12 | https://www.instagram.com/p/DZfCyKmOPGe/ | reel | - | C | - | - | - | - | Fridge aata hi hoga 😭 .. Repost ( why not?) .. #funny #comedy #trend #viral #fyp |
+| 2026-06-07 | https://www.instagram.com/p/DZSM_rmMM_b/ | reel | - | C | - | - | - | - | Me bhi sans nhi lunga 👹 .. .. .. #bestie #fyp #viral #funny #comedy |
+| 2026-05-26 | https://www.instagram.com/p/DYzfXnECVTH/ | carousel | - | C | - | - | - | - | You need to watch all the videos 🥺 What an event it was … @visitsaudi .. .. .. #viral #traveler #outfit #fyp #ootd |
+| 2026-05-20 | https://www.instagram.com/p/DYj0fK4BMe7/ | reel | - | C | - | - | - | - | Achaar ke liye YT video dekh rhi thi 👹 .. .. .. #bestie #fyp #viral #funny #comedy |
+| 2026-05-16 | https://www.instagram.com/p/DYZtPcwiVUf/ | carousel | - | C | - | - | - | - | Flashy 5.0x yk .. .. .. #viral #fyp #outfit #baddie #trending |
+| 2026-05-13 | https://www.instagram.com/p/DYRzulmsAU2/ | reel | - | C | - | 860008 | 5367 | 20424671 | Tu pehnta hai mangalsutra 👹 .. .. #bestie #fyp #viral #funny #comedy |
+| 2026-05-09 | https://www.instagram.com/p/DYHfxvLBVJh/ | reel | - | C | - | - | - | - | Meri biwi hai 👹 .. .. .. #bestie #funny #comedy #fyp #viral |
+| 2026-05-06 | https://www.instagram.com/p/DX_wkdvpj1K/ | reel | - | C | - | - | - | - | Saree nhi mil rhi hai maaji 👹 .. .. .. #bestie #funny #comedy #fyp #viral |
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Performance
+
+- **IG ER (roster):** Not listed in roster - Likely, roster IG ER (%) field is blank for this row, not recomputed from live data.
+- **Last 30 avg likes (available):** 27406.7 - Verified, own feed posts where like count was returned. Like counts were returned for 30 of 30 posts; others had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 215.1 - Verified, own feed posts
+- **Last 30 engagement proxy:** 17.16% - Likely, (avg available likes + avg comments) / roster followers 161000. Proxy only, not platform-reported ER.
+- **Avg IG views:** Not provided in roster. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-07-13 to 2026-11-27
+- **Reel vs Post ratio (Last 30 feed):** 23 Reels : 7 Posts
+- **YouTube (roster):** No channel listed in roster. See YouTube section for verification status.
+
+##### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-07-15 - 220000 likes, 1700 comments - https://www.instagram.com/reel/Da0BDPSpGnK/ - The video is a short comedic skit labeled 'My bestie as a wife.' A woman in a bright yellow traditional salwar kameez with gold em
+- 2026-07-22 - 180000 likes, 1500 comments - https://www.instagram.com/reel/DbGEE0npjxO/ - A woman in a bright yellow traditional kurta performs a solo comedic skit labeled 'My bestie as a wife pt.5'. She begins distresse
+- 2026-09-19 - 120000 likes, 700 comments - https://www.instagram.com/reel/DdeEgHZpVog/ - A young woman with long braids, dressed in black, plays a comedic teacher character labeled 'When Yung DSA is your teacher.' Stand
+
+#### Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 0. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, generic beauty / fashion / comedy content are C. Count: 30
+
+##### A-posts: None in Last 30.
+
+Three borderline candidates checked by direct view_posts: the nails skit coauthored by a nails studio (2026-08-14), the laptop-as-prop skit (2026-11-11), and the Red Bull jersey skit (2026-08-19). No #ad / paid partnership / sponsored / discount / promo / use-code language was found in the direct checks, and none is a full single-brand demo / review / haul / integration, so all are C.
+
+##### B-posts: None in Last 30.
+
+The nails skit is coauthored by a nails studio, but the content is a generic comedy skit about life after getting nails done, not a demo / review / haul of that studio's service, so it is C, not B.
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | https://www.instagram.com/reel/DgPoUG_harg/ | No single-brand demo | C | A young woman sits on a large brown beanbag chair in a room lit with red light, performing a comedic skit under the on-screen text |
+| 2026-11-22 | https://www.instagram.com/reel/DgCwYqdhb2_/ | No single-brand demo | C | A young woman with a long braid, wearing a yellow kurta and patterned skirt, sits on a large brown beanbag chair in a room lit wit |
+| 2026-11-11 | https://www.instagram.com/reel/Dfe3lYfhnFo/ | No single-brand demo | C | A young woman in a bright yellow traditional outfit is seated on a grey couch using a black ASUS ROG laptop. An off-camera male vo |
+| 2026-11-08 | https://www.instagram.com/reel/DfetSlqBkaY/ | No single-brand demo | C | A young woman films a 'Get Ready With Me For Diwali' video in her bedroom. She begins in a black tank top, speaking energetically  |
+| 2026-11-07 | https://www.instagram.com/reel/DfcSu-jhP-O/ | No single-brand demo | C | A woman in a bright yellow traditional Indian kurta performs a comedic skit titled 'My bestie as a wife pt.5'. The video opens wit |
+| 2026-11-06 | https://www.instagram.com/p/DfZwWGoiXkv/ | No single-brand demo | C | The carousel consists of five nighttime portrait photographs of a woman posing on a balcony with city lights blurred in the backgr |
+| 2026-11-06 | https://www.instagram.com/reel/DfZt98KB2X_/ | No single-brand demo | C | A young woman in a bright yellow salwar kameez performs a comedy skit titled 'My bestie as a wife Pt.4'. She begins seated on a re |
+| 2026-11-05 | https://www.instagram.com/reel/DfXJG4lBBDO/ | No single-brand demo | C | A woman in a bright yellow traditional salwar kameez performs a comedic skit labeled 'My bestie as a wife pt.3'. She enters holdin |
+| 2026-11-04 | https://www.instagram.com/reel/DfUkYklBo3C/ | No single-brand demo | C | A young woman wearing a bright yellow salwar kameez with gold embroidery and carrying a brown handbag performs a comedic skit indo |
+| 2026-11-03 | https://www.instagram.com/reel/DfR_iFnhqKw/ | No single-brand demo | C | A woman in a bright yellow traditional salwar kameez performs a short comedy skit titled 'My bestie as a wife.' Initially smiling  |
+| 2026-10-23 | https://www.instagram.com/reel/De1V9NKJ8q0/ | No single-brand demo | C | A woman in a bright yellow traditional kurta performs a comedic skit labeled 'My bestie as a wife pt.5'. The scene opens with her  |
+| 2026-10-22 | https://www.instagram.com/reel/Dey6PhBsL0g/ | No single-brand demo | C | A young woman films a 'GRWM' (Get Ready With Me) video in a room decorated with yellow marigold garlands. She begins wearing an ov |
+| 2026-10-22 | https://www.instagram.com/p/Deyqk3qjIuZ/ | No single-brand demo | C | The carousel shows a young woman posing in a black sequined saree with silver traditional jewelry (large earrings, necklace, and b |
+| 2026-10-18 | https://www.instagram.com/p/Deovk1TDK0-/ | No single-brand demo | C | The carousel consists of four still images taken inside a modern cafe with green leather banquettes and illuminated bookshelf wall |
+| 2026-10-03 | https://www.instagram.com/reel/DeBGTEXBpxG/ | No single-brand demo | C | A single actress portrays an 'extra nice bahu' in a comedic Hindi-language skit set in a modern Indian home. Wearing a red blouse  |
+| 2026-09-30 | https://www.instagram.com/reel/Dd6ckLuhCYO/ | No single-brand demo | C | This is a comedic skit titled 'When Yung DSA is your teacher.' A young woman with long braids, wearing a black sweatshirt, plays a |
+| 2026-09-29 | https://www.instagram.com/reel/Dd2zHWahNBd/ | No single-brand demo | C | The video is a short comedy skit titled 'When Yung DSA is your teacher.' A young woman with long braids, dressed in a black sweats |
+| 2026-09-27 | https://www.instagram.com/reel/Ddy76RyhlL9/ | No single-brand demo | C | A single performer with long braided hair wearing a black sweatshirt stands in front of a whiteboard with 'Dengue' written on it,  |
+| 2026-09-22 | https://www.instagram.com/reel/Ddl0sQ8JtbU/ | No single-brand demo | C | A single performer plays a caricatured teacher named 'QAZI' in a classroom setting with a whiteboard. Dressed in a black graphic t |
+| 2026-09-19 | https://www.instagram.com/reel/DdeEgHZpVog/ | No single-brand demo | C | A young woman with long braids, dressed in black, plays a comedic teacher character labeled 'When Yung DSA is your teacher.' Stand |
+| 2026-09-18 | https://www.instagram.com/p/DdbT1oRCVt3/ | No single-brand demo | C | The carousel is a four-image set taken at night in an outdoor patio restaurant with warm hanging lights and greenery in the backgr |
+| 2026-08-19 | https://www.instagram.com/reel/DcOI4_sBPsl/ | No single-brand demo | C | A single performer in a red and black Red Bull jersey acts out a comedic skit titled 'That one boy after getting caught cheating.' |
+| 2026-08-16 | https://www.instagram.com/p/DcGIHn1CSgt/ | No single-brand demo | C | The carousel is a four-image fashion showcase posted by creator Tanvi Sonwane (@tanvii.verse) on August 16, 2026, centered on the  |
+| 2026-08-14 | https://www.instagram.com/reel/DcBRUiCspA6/ | No single-brand demo | C | A young woman in a white lace dress performs a short-form comedy skit titled 'Girls after getting nails done.' Throughout multiple |
+| 2026-07-22 | https://www.instagram.com/reel/DbGEE0npjxO/ | No single-brand demo | C | A woman in a bright yellow traditional kurta performs a solo comedic skit labeled 'My bestie as a wife pt.5'. She begins distresse |
+| 2026-07-21 | https://www.instagram.com/reel/DbDdyKghKkv/ | No single-brand demo | C | A young man in a red hoodie sits barefoot on a beige couch looking at his phone. On-screen text reads 'When you watch too much loc |
+| 2026-07-20 | https://www.instagram.com/p/DbAiDpMiQdE/ | No single-brand demo | C | The carousel consists of three still photographs posted together on July 20, 2026 by creator Tanvi Sonwane (@tanvii.verse), an act |
+| 2026-07-17 | https://www.instagram.com/p/Da5Jm_WDC1z/ | No single-brand demo | C | The carousel presents a series of mirror selfies by creator Tanvi Sonwane (@tanvii.verse) showcasing a black dress outfit, unified |
+| 2026-07-15 | https://www.instagram.com/reel/Da0BDPSpGnK/ | No single-brand demo | C | The video is a short comedic skit labeled 'My bestie as a wife.' A woman in a bright yellow traditional salwar kameez with gold em |
+| 2026-07-13 | https://www.instagram.com/reel/DavMDoLBbDq/ | No single-brand demo | C | A young woman and man sit on a beige couch in a living room decorated with fruit-themed wall art. The woman is initially on her ph |
+
+## 8. YouTube Audit
+
+- **Status:** NOT APPLICABLE - roster YouTube URL is blank
+- No channel is attributed. A/B/C counts do not exist; do not read this as zero deals.
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### YouTube - Full Rule Applied
+
+- **youtube_handle:** (blank - no channel listed in roster)
+- **youtube_audit:** NOT APPLICABLE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: blank (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** NOT APPLICABLE - do NOT read as 0
+- **youtube_last_30_B:** NOT APPLICABLE
+- **youtube_last_30_C:** NOT APPLICABLE
+- **youtube_historical_paid_list:** NOT APPLICABLE - no verified paid list, no YT paid deal claimed
+
+##### Why YT is NOT APPLICABLE
+
+- Roster YouTube field is blank, so YouTube audit is NOT APPLICABLE under the roster rule. The live bio website is an open-in-app link, which may point to video content, but no YouTube channel was listed in the roster and no YouTube videos were audited, so no YouTube counts are claimed.
+- Full YT Last 30 audit requires scraping 30/30 verified channel video descriptions (Long + Shorts separately, title + description + pinned comment + spoken segment). That scrape was NOT completed in this batch, because no channel was listed in the roster. Per the rule, YT audit is therefore marked NOT APPLICABLE (or INCOMPLETE if a channel were listed), and NO YT A = 0 claim is made.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16.
+
+##### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field, live Instagram profile bio / website fields.
+- **What was searched:** No YouTube video-description scrape was completed, because the roster lists no channel.
+- **What would be needed to resolve:** A verified channel handle / ID, then a YouTube Data API call to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video.
+
+##### YouTube Last 30 table
+
+No table - NOT APPLICABLE. No verified channel videos audited, no YT A/B/C counts claimed.
+
+## 9. Brand History
+
+- **Brands with disclosure / proof token (A):** none named
+- **Likely promotions, undisclosed (B):** none named
+
+No A or B item in the content checked.
+
+### Brand accounts tagged or mentioned on Instagram (scraper rules; a tag or mention is NOT proof of payment)
+
+| brand | kind of evidence | posts | latest date | latest URL |
+|---|---|---|---|---|
+| Netflix India | mention | 1 | 2026-07-13 | https://www.instagram.com/p/DavMDoLBbDq/ |
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 0 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** NOT APPLICABLE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+## 10. Creator Collaborations
+
+| kind | account | times | latest date | latest URL |
+|---|---|---|---|---|
+| Instagram co-author / collab post | @elvara.core | 1 | 2026-07-05 | https://www.instagram.com/p/DaZ1AaPsZwI/ |
+| Instagram co-author / collab post | @zeemusiccompany | 1 | 2025-12-21 | https://www.instagram.com/p/DShXiU7kwqj/ |
+
+A collaborator account may be a brand or media page, not a creator.
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field, excluding the creator's own handle):** sanetanvii, the_nailsnation9
+- **Other external creator collabs in Last 30:** See coauthor list above. No brand collab post is claimed from outside Last 30.
+
+## 11. Audience
+
+UNKNOWN - age, gender and geography of the audience are not published. Needs the creator's Instagram insights / YouTube Analytics access.
+
+## 12. Brand Safety
+
+Text-only keyword check of captions, titles and descriptions. Videos were not watched. This is NOT a safety clearance.
+
+No keyword match.
+
+- Disclosure gaps (B items): 0. Impact: confirm with creator / manager whether paid or gifted.
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Brand Safety
+
+- No B-posts in Last 30, no disclosure gap in Last 30. Brand Safety matches Last 30: Yes - A=0, B=0.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only. Note: Some comedy skits use exaggerated domestic / marital humour and loud confrontational delivery - check tone if used for family brands.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate.
+- YouTube Brand Safety: NOT APPLICABLE - no verified channel audit, no YT disclosure gap claimed.
+
+## 13. Triples
+
+| subject | predicate | object | confidence | source | date |
+|---|---|---|---|---|---|
+| Tanvi Sonawane | name | Tanvi Sonawane | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | team | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | roster type | Agency talent | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | roster row | 1150 | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | instagram handle | @tanvii.verse | Verified | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | instagram followers live exact | 156715 | Verified | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | instagram followers roster | 161000 | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | instagram engagement rate roster pct | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | youtube status | NOT APPLICABLE - roster YouTube URL is blank | Unknown | roster 2026-11-16 (local file) | 2026-12-02 |
+| Tanvi Sonawane | youtube subscribers roster | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | city | Pune | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | state or region | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Tanvi Sonawane | manager public | UNKNOWN | Unknown | - | 2026-12-02 |
+| Tanvi Sonawane | public contact email | tanvii@creatorsgram.online | Verified | Instagram bio: https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | date of birth or age | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-02 |
+| Tanvi Sonawane | gender or pronouns | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-02 |
+| Tanvi Sonawane | relationship or family | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-02 |
+| Tanvi Sonawane | audience demographics | UNKNOWN | Unknown | not published; needs creator platform insights | 2026-12-02 |
+| Tanvi Sonawane | has category | Comedy | Likely | keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed) | 2026-12-02 |
+| Tanvi Sonawane | has category | Family entertainment | Likely | keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed) | 2026-12-02 |
+| Tanvi Sonawane | has tag | comedy sketches | Likely | keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed) | 2026-12-02 |
+| Tanvi Sonawane | has tag | mostly hindi domestic | Likely | keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed) | 2026-12-02 |
+| Tanvi Sonawane | has tag | family | Likely | keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed) | 2026-12-02 |
+| Tanvi Sonawane | has tag | everyday-life humour | Likely | keyword rules applied on 2026-12-01 to the earlier content-audit note (not manually reviewed) | 2026-12-02 |
+| Tanvi Sonawane | has content pillar (hashtag) | #viral | Likely | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | has content pillar (hashtag) | #fyp | Likely | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | has content pillar (hashtag) | #funny | Likely | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | has content pillar (hashtag) | #comedy | Likely | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | has content pillar (hashtag) | #outfit | Likely | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | collaborated with (Instagram co-author) | @elvara.core | Verified | https://www.instagram.com/p/DaZ1AaPsZwI/ | 2026-07-05 |
+| Tanvi Sonawane | collaborated with (Instagram co-author) | @zeemusiccompany | Verified | https://www.instagram.com/p/DShXiU7kwqj/ | 2025-12-21 |
+| Tanvi Sonawane | instagram_research_audit_A | 0 | Likely | earlier dossier audit | 2026-11-26 |
+| Tanvi Sonawane | instagram_research_audit_B | 0 | Likely | earlier dossier audit | 2026-11-26 |
+| Tanvi Sonawane | instagram_research_audit_C | 30 | Likely | earlier dossier audit | 2026-11-26 |
+| Tanvi Sonawane | instagram_caption_scan_A | 0 | Likely | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | instagram_caption_scan_B | 0 | Likely | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+| Tanvi Sonawane | instagram_caption_scan_C | 30 | Likely | https://www.instagram.com/tanvii.verse/ | 2026-12-02 |
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Triples (22+)
+
+- (Tanvi Sonawane, has Instagram handle, @tanvii.verse) - Verified - live profile https://www.instagram.com/tanvii.verse
+- (Tanvi Sonawane, has roster Instagram followers, 161000) - Likely - roster exact count as of 2026-11-16, live profile shows about 160K
+- (Tanvi Sonawane, has live Instagram followers, about 160K) - Verified - live profile https://www.instagram.com/tanvii.verse
+- (Tanvi Sonawane, has public contact from roster, not listed in roster) - Likely - roster Email field is blank for this row
+- (Tanvi Sonawane, is based in city, Pune) - Likely - see Location section
+- (Tanvi Sonawane, creates content about, Comedy sketches, mostly Hindi domestic / family / everyday-life humour) - Likely - content audit of Last 30 feed posts
+- (Tanvi Sonawane, has Last 30 feed Reel count, 23) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Tanvi Sonawane, has Last 30 feed Post count, 7) - Verified - own feed posts
+- (Tanvi Sonawane, has Last 30 average available likes, 27406.7) - Verified - own feed posts where like count was returned, partial
+- (Tanvi Sonawane, has Last 30 average comments, 215.1) - Verified - own feed posts
+- (Tanvi Sonawane, has roster IG engagement rate, not listed in roster) - Likely - roster IG ER (%) field is blank for this row
+- (Tanvi Sonawane, has Last 30 engagement proxy, 17.16%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Tanvi Sonawane, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for candidates, see A-posts above
+- (Tanvi Sonawane, has Likely undisclosed single-brand demos in Last 30 Instagram, 0) - Likely - content audit, B-posts above
+- (Tanvi Sonawane, has Not-sponsored posts in Last 30 Instagram, 30) - Likely - content audit, C = no single-brand demo
+- (Tanvi Sonawane, is in Non-Exclusive roster, yes) - Likely - roster row for @tanvii.verse
+- (Tanvi Sonawane, exclusive_duplicate, No - handle not in Exclusive roster) - Likely - overlap field provided for this audit
+- (Tanvi Sonawane, has roster type, Agency talent) - Likely - roster Type field
+- (Tanvi Sonawane, has coauthors in Last 30, sanetanvii, the_nailsnation9) - Likely - own-post coauthor field
+- (Tanvi Sonawane, has brand-safety disclosure gap, no B-posts in Last 30) - Likely - Brand Safety section matches Last 30 B-posts
+- (Tanvi Sonawane, HAS_YOUTUBE, NOT_APPLICABLE_ROSTER_BLANK) - Likely - roster YouTube field is blank, audit NOT APPLICABLE
+- (Tanvi Sonawane, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - NOT APPLICABLE, no YT paid deal claimed
+- (Tanvi Sonawane, has posting cadence, 30 feed posts, 2026-07-13 to 2026-11-27) - Verified - own feed post dates
+- (Tanvi Sonawane, has top Last 30 post, https://www.instagram.com/reel/Da0BDPSpGnK/) - Verified - own post with highest likes in Last 30
+
+## 14. JSON
+
+```json
+{
+ "creator_number": "NX-802",
+ "roster_row": 1150,
+ "name": "Tanvi Sonawane",
+ "team": "UNKNOWN",
+ "roster_type": "Agency talent",
+ "instagram_handle": "@tanvii.verse",
+ "instagram_url": "https://www.instagram.com/tanvii.verse/",
+ "youtube_url": "UNKNOWN",
+ "youtube_status": "NOT APPLICABLE - roster YouTube URL is blank",
+ "city": "Pune",
+ "state_or_region": "UNKNOWN",
+ "categories": [
+  "Comedy",
+  "Family entertainment"
+ ],
+ "tags": [
+  "comedy sketches",
+  "mostly hindi domestic",
+  "family",
+  "everyday-life humour"
+ ],
+ "category_confidence": "Likely",
+ "instagram_followers_roster": "161000",
+ "instagram_followers_live": 156715,
+ "instagram_followers_live_date": "2026-12-02",
+ "youtube_subscribers_roster": "UNKNOWN",
+ "youtube_subscribers_live": "UNKNOWN",
+ "disclosed_brands": [],
+ "safety_keyword_flags": 0,
+ "also_in_exclusive_file": false,
+ "last_updated": "2026-12-02",
+ "managers": [],
+ "public_contact": [
+  "tanvii@creatorsgram.online"
+ ],
+ "instagram": {
+  "research_audit": {
+   "A": 0,
+   "B": 0,
+   "C": 30,
+   "total": 30
+  },
+  "caption_scan": {
+   "A": 0,
+   "B": 0,
+   "C": 30,
+   "total": 30
+  }
+ },
+ "youtube": {
+  "status": "NOT APPLICABLE - roster YouTube URL is blank"
+ },
+ "likely_brands": [],
+ "brand_safety": "no keyword match; not a clearance",
+ "unknown_fields": [
+  "team",
+  "instagram_engagement_rate_roster_pct",
+  "youtube_subscribers_roster",
+  "state_or_region",
+  "manager_public",
+  "date_of_birth_or_age",
+  "gender_or_pronouns",
+  "relationship_or_family",
+  "audience_demographics"
+ ]
+}
+```
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-802",
+  "creator_name": "Tanvi Sonawane",
+  "instagram_handle": "@tanvii.verse",
+  "profile_url": "https://www.instagram.com/tanvii.verse",
+  "location_city": "Pune",
+  "roster_instagram_followers_exact": 161000,
+  "roster_ig_er_percent": "",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 0,
+  "instagram_last_30_C": 30,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "",
+  "youtube_audit": "NOT APPLICABLE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "NOT APPLICABLE",
+  "youtube_last_30_B": "NOT APPLICABLE",
+  "youtube_last_30_C": "NOT APPLICABLE",
+  "youtube_historical_paid_list": [],
+  "exclusive_duplicate": "No - handle not in Exclusive roster"
+}
+```
+
+## 15. UNKNOWN Log
+
+| field | status | searched / why |
+|---|---|---|
+| team | UNKNOWN | roster 2026-11-16 (local file) |
+| instagram_engagement_rate_roster_pct | UNKNOWN | roster 2026-11-16 (local file) |
+| youtube_subscribers_roster | UNKNOWN | roster 2026-11-16 (local file) |
+| state_or_region | UNKNOWN | roster 2026-11-16 (local file) |
+| manager_public | UNKNOWN | - |
+| date_of_birth_or_age | UNKNOWN | recorded only if publicly stated by the creator |
+| gender_or_pronouns | UNKNOWN | recorded only if publicly stated by the creator |
+| relationship_or_family | UNKNOWN | recorded only if publicly stated by the creator |
+| audience_demographics | UNKNOWN | not published; needs creator platform insights |
+| youtube audit | NOT APPLICABLE - roster YouTube URL is blank | roster URL only; similar-name channels are never attributed |
+
+## 16. Chatbot Q&A
+
+**Q: Who is this creator?**
+A: Tanvi Sonawane is listed on the Opraah Agency talent roster. Content categories (Likely): Comedy, Family entertainment. Instagram @tanvii.verse: 156715 followers on 2026-12-02.
+
+**Q: Which team handles the creator?**
+A: UNKNOWN (roster).
+
+**Q: Has the creator worked with any brand?**
+A: No named brand with paid proof in the content checked.
+
+**Q: Where is the creator based?**
+A: City: Pune. Source is the roster (Likely).
+
+**Q: How to contact?**
+A: Public contact: tanvii@creatorsgram.online (Instagram bio).
+
+**Q: How many followers?**
+A: Instagram 156715 on 2026-12-02. YouTube: NOT APPLICABLE - roster YouTube URL is blank.
+
+**Q: What content does the creator make?**
+A: Comedy, Family entertainment, comedy sketches, mostly hindi domestic, family, everyday-life humour
+
+**Q: Who has the creator collaborated with?**
+A: @elvara.core, @zeemusiccompany
+
+**Q: Is the creator brand safe?**
+A: No keyword match in text; videos not watched, so not cleared.
+
+**Q: When did the creator last post?**
+A: Instagram: 2026-11-27 (collected posts). YouTube: UNKNOWN.
+
+**Q: What is the audience demographic?**
+A: UNKNOWN - not published.
+
+## 17. Audit and Counts
+
+| audit | A | B | C | total | check |
+|---|---|---|---|---|---|
+| Instagram research audit | 0 | 0 | 30 | 30 | match |
+| Instagram caption scan | 0 | 0 | 30 | 30 | match |
+
+- Posts where the caption scan and earlier audit disagree: 0
+
+## 18. Details Found Only in Earlier Drafts (lower priority, not re-verified)
+
+None.
+
+## 19. Sources
+
+Local files (not public URLs): exclusive and non-exclusive rosters dated 2026-11-16; Instagram scraper database; YouTube Data API responses fetched 2026-12-02.
+
+- https://www.instagram.com/tanvii.verse/
+- https://www.instagram.com/tanvii.verse
+- https://yt.openinapp.co/a4bfk
+- https://www.instagram.com/p/DgPoUG_harg/
+- https://www.instagram.com/p/DgCwYqdhb2_/
+- https://www.instagram.com/p/DfcSu-jhP-O/
+- https://www.instagram.com/p/DfZwWGoiXkv/
+- https://www.instagram.com/p/Deyqk3qjIuZ/
+- https://www.instagram.com/p/Deovk1TDK0-/
+- https://www.instagram.com/p/DeBGTEXBpxG/
+- https://www.instagram.com/p/Dd2zHWahNBd/
+- https://www.instagram.com/p/Ddy76RyhlL9/
+- https://www.instagram.com/p/Ddl0sQ8JtbU/
+- https://www.instagram.com/p/DdeEgHZpVog/
+- https://www.instagram.com/p/DdbT1oRCVt3/
+- https://www.instagram.com/p/DcOI4_sBPsl/
+- https://www.instagram.com/p/DcGIHn1CSgt/
+- https://www.instagram.com/p/DcBRUiCspA6/
+- https://www.instagram.com/p/DbGEE0npjxO/
+- https://www.instagram.com/p/DbDdyKghKkv/
+- https://www.instagram.com/p/DbAiDpMiQdE/
+- https://www.instagram.com/p/Da5Jm_WDC1z/
+- https://www.instagram.com/p/Da0BDPSpGnK/
+- https://www.instagram.com/p/DavMDoLBbDq/
+- https://www.instagram.com/p/DaZ1AaPsZwI/
+- https://www.instagram.com/p/DZfCyKmOPGe/
+- https://www.instagram.com/p/DZSM_rmMM_b/
+- https://www.instagram.com/p/DYzfXnECVTH/
+- https://www.instagram.com/p/DYj0fK4BMe7/
+- https://www.instagram.com/p/DYZtPcwiVUf/
+- https://www.instagram.com/p/DYRzulmsAU2/
+- https://www.instagram.com/p/DYHfxvLBVJh/
+- https://www.instagram.com/p/DX_wkdvpj1K/
+- https://www.instagram.com/reel/Da0BDPSpGnK/
+- https://www.instagram.com/reel/DbGEE0npjxO/
+- https://www.instagram.com/reel/DdeEgHZpVog/
+- https://www.instagram.com/reel/DgPoUG_harg/
+- https://www.instagram.com/reel/DgCwYqdhb2_/
+- https://www.instagram.com/reel/Dfe3lYfhnFo/
+- https://www.instagram.com/reel/DfetSlqBkaY/
+- https://www.instagram.com/reel/DfcSu-jhP-O/
+- https://www.instagram.com/reel/DfZt98KB2X_/
+- https://www.instagram.com/reel/DfXJG4lBBDO/
+- https://www.instagram.com/reel/DfUkYklBo3C/
+- https://www.instagram.com/reel/DfR_iFnhqKw/
+- https://www.instagram.com/reel/De1V9NKJ8q0/
+- https://www.instagram.com/reel/Dey6PhBsL0g/
+- https://www.instagram.com/reel/DeBGTEXBpxG/
+- https://www.instagram.com/reel/Dd6ckLuhCYO/
+- https://www.instagram.com/reel/Dd2zHWahNBd/
+- https://www.instagram.com/reel/Ddy76RyhlL9/
+- https://www.instagram.com/reel/Ddl0sQ8JtbU/
+- https://www.instagram.com/reel/DcOI4_sBPsl/
+- https://www.instagram.com/reel/DcBRUiCspA6/
+- https://www.instagram.com/reel/DbDdyKghKkv/
+- https://www.instagram.com/reel/DavMDoLBbDq/
+- https://www.instagram.com/p/DShXiU7kwqj/
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/tanvii.verse
+- Roster exact followers / IG ER / YouTube: non-exclusive-roster file dated 2026-11-16, row for @tanvii.verse (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: https://www.instagram.com/reel/DcBRUiCspA6/, https://www.instagram.com/reel/Dfe3lYfhnFo/, https://www.instagram.com/reel/DcOI4_sBPsl/
+- YouTube: No roster YouTube URL listed. No YouTube search-result URL is listed as proof of live exact counts because no channel was listed in the roster and no YT audit was completed.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.
+
+
+## Appendix. Original source file nonexclusive-nx-802-tanvii-verse.md (full text, unchanged)
+
+> Kept exactly as supplied so nothing is lost. Where it disagrees with the sections above, the sections above are newer (exact follower counts, official YouTube data, caption checks). Corrections: YouTube placeholders such as 'INCOMPLETE / UNKNOWN' are replaced by the official YouTube data above. Rounded follower counts are replaced by exact counts above.
+
+#### Metadata block as supplied
+
+```yaml
+creator_id: "NX-802"
+creator_name: "Tanvi Sonawane"
+instagram_handle: "@tanvii.verse"
+profile_url: "https://www.instagram.com/tanvii.verse"
+location_city: "Pune"
+location_confidence: "Likely"
+roster_instagram_followers_exact: "161000"
+live_instagram_followers_rounded: "160K"
+roster_ig_er_percent: ""
+public_contact_bio_only: ""
+content_category: "Likely - Comedy, from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=0, C=30, total=30, feed POST/REEL only"
+youtube_handle: ""
+youtube_audit: "NOT APPLICABLE"
+youtube_last_30_A: "NOT APPLICABLE"
+youtube_last_30_B: "NOT APPLICABLE"
+youtube_last_30_C: "NOT APPLICABLE"
+exclusive_duplicate: "No - handle not in Exclusive roster"
+roster_type: "Agency talent"
+```
+
+
+#### Creator NX-802 - Tanvi Sonawane (@tanvii.verse)
+
+##### Fact Sheet
+
+- **Name:** Tanvi Sonawane
+- **Instagram:** https://www.instagram.com/tanvii.verse
+- **Live profile followers:** about 160K - Verified, live profile
+- **Live display name:** Tanvi Sonwane
+- **Verified status:** Verified - live profile shows verified badge
+- **Roster exact followers:** 161000 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Pune - Confidence: Likely, see Location section.
+- **Public contact (roster only):** Not listed in roster - roster Email field is blank for this row. No contact is invented from the bio.
+- **Bio (public, paraphrased):** Actor who makes comedy sketches, turning everyday observation into entertainment; bio lists business and management contacts.
+- **Content focus:** Comedy sketches, mostly Hindi domestic / family / everyday-life humour
+- **Deduplication check:** exclusive_duplicate: No - handle not in Exclusive roster. This is from the overlap field provided for this audit, not assumed from a separate roster search in this session.
+- **Roster Type:** Agency talent - Likely, roster Type field. Roster lists Agency: CreatorsGram, which matches the live bio management reference.
+- **YouTube:** See YouTube section below. Roster YouTube field is blank, so audit is NOT APPLICABLE. No YouTube paid deal is claimed.
+
+##### Performance
+
+- **IG ER (roster):** Not listed in roster - Likely, roster IG ER (%) field is blank for this row, not recomputed from live data.
+- **Last 30 avg likes (available):** 27406.7 - Verified, own feed posts where like count was returned. Like counts were returned for 30 of 30 posts; others had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 215.1 - Verified, own feed posts
+- **Last 30 engagement proxy:** 17.16% - Likely, (avg available likes + avg comments) / roster followers 161000. Proxy only, not platform-reported ER.
+- **Avg IG views:** Not provided in roster. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-07-13 to 2026-11-27
+- **Reel vs Post ratio (Last 30 feed):** 23 Reels : 7 Posts
+- **YouTube (roster):** No channel listed in roster. See YouTube section for verification status.
+
+###### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-07-15 - 220000 likes, 1700 comments - https://www.instagram.com/reel/Da0BDPSpGnK/ - The video is a short comedic skit labeled 'My bestie as a wife.' A woman in a bright yellow traditional salwar kameez with gold em
+- 2026-07-22 - 180000 likes, 1500 comments - https://www.instagram.com/reel/DbGEE0npjxO/ - A woman in a bright yellow traditional kurta performs a solo comedic skit labeled 'My bestie as a wife pt.5'. She begins distresse
+- 2026-09-19 - 120000 likes, 700 comments - https://www.instagram.com/reel/DdeEgHZpVog/ - A young woman with long braids, dressed in black, plays a comedic teacher character labeled 'When Yung DSA is your teacher.' Stand
+
+##### Location - City Only
+
+- **location_city:** Pune
+- **How decided:** Roster Pune, bio no location city field. Likely from roster. IG display is Tanvi Sonwane.
+- **Roster location:** Pune (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Likely, not Verified, because it rests on roster / bio, not on a live profile city field.
+
+##### Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 0. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, generic beauty / fashion / comedy content are C. Count: 30
+
+###### A-posts: None in Last 30.
+
+Three borderline candidates checked by direct view_posts: the nails skit coauthored by a nails studio (2026-08-14), the laptop-as-prop skit (2026-11-11), and the Red Bull jersey skit (2026-08-19). No #ad / paid partnership / sponsored / discount / promo / use-code language was found in the direct checks, and none is a full single-brand demo / review / haul / integration, so all are C.
+
+###### B-posts: None in Last 30.
+
+The nails skit is coauthored by a nails studio, but the content is a generic comedy skit about life after getting nails done, not a demo / review / haul of that studio's service, so it is C, not B.
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | https://www.instagram.com/reel/DgPoUG_harg/ | No single-brand demo | C | A young woman sits on a large brown beanbag chair in a room lit with red light, performing a comedic skit under the on-screen text |
+| 2026-11-22 | https://www.instagram.com/reel/DgCwYqdhb2_/ | No single-brand demo | C | A young woman with a long braid, wearing a yellow kurta and patterned skirt, sits on a large brown beanbag chair in a room lit wit |
+| 2026-11-11 | https://www.instagram.com/reel/Dfe3lYfhnFo/ | No single-brand demo | C | A young woman in a bright yellow traditional outfit is seated on a grey couch using a black ASUS ROG laptop. An off-camera male vo |
+| 2026-11-08 | https://www.instagram.com/reel/DfetSlqBkaY/ | No single-brand demo | C | A young woman films a 'Get Ready With Me For Diwali' video in her bedroom. She begins in a black tank top, speaking energetically  |
+| 2026-11-07 | https://www.instagram.com/reel/DfcSu-jhP-O/ | No single-brand demo | C | A woman in a bright yellow traditional Indian kurta performs a comedic skit titled 'My bestie as a wife pt.5'. The video opens wit |
+| 2026-11-06 | https://www.instagram.com/p/DfZwWGoiXkv/ | No single-brand demo | C | The carousel consists of five nighttime portrait photographs of a woman posing on a balcony with city lights blurred in the backgr |
+| 2026-11-06 | https://www.instagram.com/reel/DfZt98KB2X_/ | No single-brand demo | C | A young woman in a bright yellow salwar kameez performs a comedy skit titled 'My bestie as a wife Pt.4'. She begins seated on a re |
+| 2026-11-05 | https://www.instagram.com/reel/DfXJG4lBBDO/ | No single-brand demo | C | A woman in a bright yellow traditional salwar kameez performs a comedic skit labeled 'My bestie as a wife pt.3'. She enters holdin |
+| 2026-11-04 | https://www.instagram.com/reel/DfUkYklBo3C/ | No single-brand demo | C | A young woman wearing a bright yellow salwar kameez with gold embroidery and carrying a brown handbag performs a comedic skit indo |
+| 2026-11-03 | https://www.instagram.com/reel/DfR_iFnhqKw/ | No single-brand demo | C | A woman in a bright yellow traditional salwar kameez performs a short comedy skit titled 'My bestie as a wife.' Initially smiling  |
+| 2026-10-23 | https://www.instagram.com/reel/De1V9NKJ8q0/ | No single-brand demo | C | A woman in a bright yellow traditional kurta performs a comedic skit labeled 'My bestie as a wife pt.5'. The scene opens with her  |
+| 2026-10-22 | https://www.instagram.com/reel/Dey6PhBsL0g/ | No single-brand demo | C | A young woman films a 'GRWM' (Get Ready With Me) video in a room decorated with yellow marigold garlands. She begins wearing an ov |
+| 2026-10-22 | https://www.instagram.com/p/Deyqk3qjIuZ/ | No single-brand demo | C | The carousel shows a young woman posing in a black sequined saree with silver traditional jewelry (large earrings, necklace, and b |
+| 2026-10-18 | https://www.instagram.com/p/Deovk1TDK0-/ | No single-brand demo | C | The carousel consists of four still images taken inside a modern cafe with green leather banquettes and illuminated bookshelf wall |
+| 2026-10-03 | https://www.instagram.com/reel/DeBGTEXBpxG/ | No single-brand demo | C | A single actress portrays an 'extra nice bahu' in a comedic Hindi-language skit set in a modern Indian home. Wearing a red blouse  |
+| 2026-09-30 | https://www.instagram.com/reel/Dd6ckLuhCYO/ | No single-brand demo | C | This is a comedic skit titled 'When Yung DSA is your teacher.' A young woman with long braids, wearing a black sweatshirt, plays a |
+| 2026-09-29 | https://www.instagram.com/reel/Dd2zHWahNBd/ | No single-brand demo | C | The video is a short comedy skit titled 'When Yung DSA is your teacher.' A young woman with long braids, dressed in a black sweats |
+| 2026-09-27 | https://www.instagram.com/reel/Ddy76RyhlL9/ | No single-brand demo | C | A single performer with long braided hair wearing a black sweatshirt stands in front of a whiteboard with 'Dengue' written on it,  |
+| 2026-09-22 | https://www.instagram.com/reel/Ddl0sQ8JtbU/ | No single-brand demo | C | A single performer plays a caricatured teacher named 'QAZI' in a classroom setting with a whiteboard. Dressed in a black graphic t |
+| 2026-09-19 | https://www.instagram.com/reel/DdeEgHZpVog/ | No single-brand demo | C | A young woman with long braids, dressed in black, plays a comedic teacher character labeled 'When Yung DSA is your teacher.' Stand |
+| 2026-09-18 | https://www.instagram.com/p/DdbT1oRCVt3/ | No single-brand demo | C | The carousel is a four-image set taken at night in an outdoor patio restaurant with warm hanging lights and greenery in the backgr |
+| 2026-08-19 | https://www.instagram.com/reel/DcOI4_sBPsl/ | No single-brand demo | C | A single performer in a red and black Red Bull jersey acts out a comedic skit titled 'That one boy after getting caught cheating.' |
+| 2026-08-16 | https://www.instagram.com/p/DcGIHn1CSgt/ | No single-brand demo | C | The carousel is a four-image fashion showcase posted by creator Tanvi Sonwane (@tanvii.verse) on August 16, 2026, centered on the  |
+| 2026-08-14 | https://www.instagram.com/reel/DcBRUiCspA6/ | No single-brand demo | C | A young woman in a white lace dress performs a short-form comedy skit titled 'Girls after getting nails done.' Throughout multiple |
+| 2026-07-22 | https://www.instagram.com/reel/DbGEE0npjxO/ | No single-brand demo | C | A woman in a bright yellow traditional kurta performs a solo comedic skit labeled 'My bestie as a wife pt.5'. She begins distresse |
+| 2026-07-21 | https://www.instagram.com/reel/DbDdyKghKkv/ | No single-brand demo | C | A young man in a red hoodie sits barefoot on a beige couch looking at his phone. On-screen text reads 'When you watch too much loc |
+| 2026-07-20 | https://www.instagram.com/p/DbAiDpMiQdE/ | No single-brand demo | C | The carousel consists of three still photographs posted together on July 20, 2026 by creator Tanvi Sonwane (@tanvii.verse), an act |
+| 2026-07-17 | https://www.instagram.com/p/Da5Jm_WDC1z/ | No single-brand demo | C | The carousel presents a series of mirror selfies by creator Tanvi Sonwane (@tanvii.verse) showcasing a black dress outfit, unified |
+| 2026-07-15 | https://www.instagram.com/reel/Da0BDPSpGnK/ | No single-brand demo | C | The video is a short comedic skit labeled 'My bestie as a wife.' A woman in a bright yellow traditional salwar kameez with gold em |
+| 2026-07-13 | https://www.instagram.com/reel/DavMDoLBbDq/ | No single-brand demo | C | A young woman and man sit on a beige couch in a living room decorated with fruit-themed wall art. The woman is initially on her ph |
+
+##### Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field, excluding the creator's own handle):** sanetanvii, the_nailsnation9
+- **Other external creator collabs in Last 30:** See coauthor list above. No brand collab post is claimed from outside Last 30.
+
+##### Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 0 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** NOT APPLICABLE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+##### YouTube - Full Rule Applied
+
+- **youtube_handle:** (blank - no channel listed in roster)
+- **youtube_audit:** NOT APPLICABLE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: blank (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** NOT APPLICABLE - do NOT read as 0
+- **youtube_last_30_B:** NOT APPLICABLE
+- **youtube_last_30_C:** NOT APPLICABLE
+- **youtube_historical_paid_list:** NOT APPLICABLE - no verified paid list, no YT paid deal claimed
+
+###### Why YT is NOT APPLICABLE
+
+- Roster YouTube field is blank, so YouTube audit is NOT APPLICABLE under the roster rule. The live bio website is an open-in-app link, which may point to video content, but no YouTube channel was listed in the roster and no YouTube videos were audited, so no YouTube counts are claimed.
+- Full YT Last 30 audit requires scraping 30/30 verified channel video descriptions (Long + Shorts separately, title + description + pinned comment + spoken segment). That scrape was NOT completed in this batch, because no channel was listed in the roster. Per the rule, YT audit is therefore marked NOT APPLICABLE (or INCOMPLETE if a channel were listed), and NO YT A = 0 claim is made.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16.
+
+###### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field, live Instagram profile bio / website fields.
+- **What was searched:** No YouTube video-description scrape was completed, because the roster lists no channel.
+- **What would be needed to resolve:** A verified channel handle / ID, then a YouTube Data API call to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video.
+
+###### YouTube Last 30 table
+
+No table - NOT APPLICABLE. No verified channel videos audited, no YT A/B/C counts claimed.
+
+##### Triples (22+)
+
+- (Tanvi Sonawane, has Instagram handle, @tanvii.verse) - Verified - live profile https://www.instagram.com/tanvii.verse
+- (Tanvi Sonawane, has roster Instagram followers, 161000) - Likely - roster exact count as of 2026-11-16, live profile shows about 160K
+- (Tanvi Sonawane, has live Instagram followers, about 160K) - Verified - live profile https://www.instagram.com/tanvii.verse
+- (Tanvi Sonawane, has public contact from roster, not listed in roster) - Likely - roster Email field is blank for this row
+- (Tanvi Sonawane, is based in city, Pune) - Likely - see Location section
+- (Tanvi Sonawane, creates content about, Comedy sketches, mostly Hindi domestic / family / everyday-life humour) - Likely - content audit of Last 30 feed posts
+- (Tanvi Sonawane, has Last 30 feed Reel count, 23) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Tanvi Sonawane, has Last 30 feed Post count, 7) - Verified - own feed posts
+- (Tanvi Sonawane, has Last 30 average available likes, 27406.7) - Verified - own feed posts where like count was returned, partial
+- (Tanvi Sonawane, has Last 30 average comments, 215.1) - Verified - own feed posts
+- (Tanvi Sonawane, has roster IG engagement rate, not listed in roster) - Likely - roster IG ER (%) field is blank for this row
+- (Tanvi Sonawane, has Last 30 engagement proxy, 17.16%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Tanvi Sonawane, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for candidates, see A-posts above
+- (Tanvi Sonawane, has Likely undisclosed single-brand demos in Last 30 Instagram, 0) - Likely - content audit, B-posts above
+- (Tanvi Sonawane, has Not-sponsored posts in Last 30 Instagram, 30) - Likely - content audit, C = no single-brand demo
+- (Tanvi Sonawane, is in Non-Exclusive roster, yes) - Likely - roster row for @tanvii.verse
+- (Tanvi Sonawane, exclusive_duplicate, No - handle not in Exclusive roster) - Likely - overlap field provided for this audit
+- (Tanvi Sonawane, has roster type, Agency talent) - Likely - roster Type field
+- (Tanvi Sonawane, has coauthors in Last 30, sanetanvii, the_nailsnation9) - Likely - own-post coauthor field
+- (Tanvi Sonawane, has brand-safety disclosure gap, no B-posts in Last 30) - Likely - Brand Safety section matches Last 30 B-posts
+- (Tanvi Sonawane, HAS_YOUTUBE, NOT_APPLICABLE_ROSTER_BLANK) - Likely - roster YouTube field is blank, audit NOT APPLICABLE
+- (Tanvi Sonawane, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - NOT APPLICABLE, no YT paid deal claimed
+- (Tanvi Sonawane, has posting cadence, 30 feed posts, 2026-07-13 to 2026-11-27) - Verified - own feed post dates
+- (Tanvi Sonawane, has top Last 30 post, https://www.instagram.com/reel/Da0BDPSpGnK/) - Verified - own post with highest likes in Last 30
+
+##### Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-802",
+  "creator_name": "Tanvi Sonawane",
+  "instagram_handle": "@tanvii.verse",
+  "profile_url": "https://www.instagram.com/tanvii.verse",
+  "location_city": "Pune",
+  "roster_instagram_followers_exact": 161000,
+  "roster_ig_er_percent": "",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 0,
+  "instagram_last_30_C": 30,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "",
+  "youtube_audit": "NOT APPLICABLE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "NOT APPLICABLE",
+  "youtube_last_30_B": "NOT APPLICABLE",
+  "youtube_last_30_C": "NOT APPLICABLE",
+  "youtube_historical_paid_list": [],
+  "exclusive_duplicate": "No - handle not in Exclusive roster"
+}
+```
+
+##### Brand Safety
+
+- No B-posts in Last 30, no disclosure gap in Last 30. Brand Safety matches Last 30: Yes - A=0, B=0.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only. Note: Some comedy skits use exaggerated domestic / marital humour and loud confrontational delivery - check tone if used for family brands.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate.
+- YouTube Brand Safety: NOT APPLICABLE - no verified channel audit, no YT disclosure gap claimed.
+
+##### Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/tanvii.verse
+- Roster exact followers / IG ER / YouTube: non-exclusive-roster file dated 2026-11-16, row for @tanvii.verse (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: https://www.instagram.com/reel/DcBRUiCspA6/, https://www.instagram.com/reel/Dfe3lYfhnFo/, https://www.instagram.com/reel/DcOI4_sBPsl/
+- YouTube: No roster YouTube URL listed. No YouTube search-result URL is listed as proof of live exact counts because no channel was listed in the roster and no YT audit was completed.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.

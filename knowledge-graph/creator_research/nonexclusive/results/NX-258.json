@@ -1,0 +1,23 @@
+{
+ "id": "NX-258",
+ "name": "Harshita Chandra",
+ "reported_minor": false,
+ "identity_note": "Instagram @relate_with_harshitaa (Harshita chandra) matches the roster handle and bio.",
+ "summary": "Harshita Chandra (@relate_with_harshitaa) is a relatable-content creator with about 50-52K Instagram followers and around 100 posts. Her bio gives Patna, Bihar as her location (the roster lists Uttar Pradesh) and mentions a YouTube audience of 9K+. No press coverage was found.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio mentions a '9K+ YouTube Family'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/relate_with_harshitaa/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her as a relatable content creator based in Patna, Bihar.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/relate_with_harshitaa/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @relate_with_harshitaa with about 52K followers and 102 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/relate_with_harshitaa/reels/"}
+ ],
+ "not_found": [
+  "The YouTube channel URL is not in the digest.",
+  "No press, awards, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

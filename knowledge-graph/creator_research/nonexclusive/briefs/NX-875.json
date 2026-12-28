@@ -1,0 +1,29 @@
+{
+ "id": "NX-875",
+ "name": "Saloni Sharma",
+ "team": "Glam",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "iiamsaloni",
+  "followers": 320582,
+  "bio": "lowkey good at everything𓍯\nFashion | Beauty | Lifestyle \n💌: salonisharma4409@gmail.com\ndm for the collaborations 📮"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-04-29",
+    "text": "kidda fir?",
+    "url": "https://www.instagram.com/p/DXuLkNCEa0B/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/iiamsaloni?stkn=OWgzem4xdWljN3dp&utm_source=qr",
+  "instagram_followers": 319005,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

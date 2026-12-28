@@ -1,0 +1,26 @@
+{
+ "id": "NX-1150",
+ "name": "Mohit Saini",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2021-08-18",
+   "detail": "Headline (Telangana Today): Sailing Week: Mohit Saini corners glory in Laser Standard class - Telangana Today",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekxFMnZhTzhjek9kUkdHZ3ZOSVUzQmU2MWU5MTFQNy1ncDNMRENLSHJLOFJ6aTd5cXhINl9aV3VWSGJNY2lSd0JqR0F0c2lJZk12UWpCMVdndFZ2T1JlRVppNHZoTGU2a1JmU29rWWMzWUZxWjNUYlVZM2lFMUdPdzl1dE9LWHFqSGg4aFN4SHlSLXM?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "NX-773",
+  "name": "William Patrick",
+  "reported_minor": false,
+  "identity_note": "Exchange4media explicitly names William Patrick and embeds @wils_pat; creator identity confirmed, unrelated William Patrick results excluded.",
+  "summary": "William Patrick (@wils_pat) creates comedy sketches and conversational Reels. Exchange4media reports collaborations with Garnier Men India, Kurkure and Ather. Those are press-reported promotional relationships with payment and disclosure still unverified. Regional agency coverage describes his work as Tamil content.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "Exchange4media describes @wils_pat as an actor and comedy creator making skits and direct-to-camera Reels.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.exchange4media.com/influence-zone-news/from-pearle-maaney-to-ahaana-krishna-who-are-south-indias-top-10-influencers-139373.html",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2026",
+      "detail": "Agency feature identifies @wils_pat as a Tamil content creator from Chennai; current city requires team confirmation.",
+      "confidence": "Likely",
+      "checked": "agency article read",
+      "url": "https://idiotic.media/top-regional-influencers-in-india-to-partner-with/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "-",
+      "detail": "Exchange4media reports collaborations with Garnier Men India, Kurkure and Ather; payment/disclosure not established (B), not proof of paid endorsement.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.exchange4media.com/influence-zone-news/from-pearle-maaney-to-ahaana-krishna-who-are-south-indias-top-10-influencers-139373.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [],
+  "news": [
+    {
+      "date": "2023-06-28",
+      "detail": "ABP credits @wils_pat for sharing a viral rain video; people in the video are not established as his relatives.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://news.abplive.com/trending/elderly-woman-protects-son-from-rain-while-getting-drenched-herself-leaves-internet-emotional-1612163",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered handle, brands, interview/award and controversy; no substantiated controversy or named award located. Not safety clearance.",
+    "No original disclosure for the three press-reported brand collaborations located.",
+    "Public directories disagree on location; no roster-location overwrite or inferred audience geography."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 4
+}

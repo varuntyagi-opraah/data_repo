@@ -1,0 +1,48 @@
+{
+ "id": "NX-987",
+ "name": "Shilpa",
+ "team": "UNKNOWN",
+ "city_on_roster": "Kerala",
+ "instagram": {
+  "handle": "_glow_withmee",
+  "followers": 24169,
+  "bio": "Skincare enthusiasts🤍\nDM for collabs 📩"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@storyofshilpa",
+  "title": "Storyofshilpa",
+  "subscribers": 826,
+  "description": "Hello gooys..,it's me shilpa welcome to my youtube channel it's all about Lifestyle, beauty, travel❤️"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-16",
+    "text": "GIVEAWAY CLOSED Winners: @devika__viju @byy.diiya @pathz_fathy @_glowwithsana_ @thazi_zz 5 lucky beauty lover is about to win a bundle of ma",
+    "url": "https://www.instagram.com/p/DcH_jo_zaWS/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-05-21",
+    "text": "🥹അങ്ങനെ കുറേ നാളുകൾക്ക് ശേഷം ഞങ്ങൾ കണ്ടുമുട്ടി 🫠💗🫂#viral #friends #minivlog #engagement #funny",
+    "url": "https://www.youtube.com/watch?v=Rk-Lf_-F62Q"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-06-05",
+    "text": "ഉടായിപ്പ് Alert ‼️‼️ scam💯❗️ Link Copy paste Trend👎 #trendingnow #instagram",
+    "url": "https://www.instagram.com/p/DZNVh6hvDj7/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/_glow_withmee?utm_source=ig_web_button_share_sheet&igsi=ZDNlZDc0MzIxNw==",
+  "instagram_followers": 23403,
+  "youtube_url": "youtube.com/@storyofshilpa?si=deNb9ucw6dkZej8D",
+  "youtube_subscribers": 828
+ },
+ "possible_duplicate_roster_rows": []
+}

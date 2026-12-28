@@ -1,0 +1,50 @@
+{
+ "id": "NX-845",
+ "name": "Juhith Reddy",
+ "reported_minor": false,
+ "identity_note": "Instagram @juhith_reddy13 matches the roster handle and bio; Instagram's topic page names the same handle.",
+ "summary": "Juhith Reddy (@juhith_reddy13, about 174K Instagram followers) is a lifestyle, travel and vlogging creator from Telangana with a YouTube channel of about 852K subscribers per roster. Her bio says she is building @thridhavarnam, which Instagram's summary describes as her business with festival saree collections. No press coverage, brand deals or controversies appeared in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Her bio says she is building @thridhavarnam; Instagram's topic summary describes it as her business with festival saree collections.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/juhith_reddy13/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram's topic page describes her as a lifestyle and travel creator from Telangana whose vlogs cover morning routines and office work.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/popular/juhith-reddy/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @juhith_reddy13, about 174K followers and 958 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/juhith_reddy13/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @juhithvlogs2915 listed on the roster (about 852K subscribers); bio cites an 800K+ YouTube squad.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@juhithvlogs2915"
+  }
+ ],
+ "not_found": [
+  "No press, awards, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "NX-778", "name": "Shivani Rawat", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram handle @ifeeldrama (Delhi). Search results named a New York-based film producer Shivani Rawat (ShivHans Pictures) and several actresses named Shivani; these are namesakes and nothing was attributed from them.",
+ "summary": "Shivani Rawat runs the Instagram account @ifeeldrama ('Drama Queen', about 213K followers per brief), posting relatable family and Indian-wedding comedy sketches. Her Instagram bio claims a YouTube audience of 600K+ and a Snapchat audience of 100K+. A YouTube channel at @ifeeldrama titled 'I Feel drama' exists, but its link to her could not be confirmed from the page. No press coverage, brand deals, awards or controversies were found in public web search.",
+ "achievements": [
+  {"date":"-","detail":"Her Instagram bio states 600K+ YouTube and 100K+ Snapchat audiences (self-reported).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/ifeeldrama/"}
+ ],
+ "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @ifeeldrama, comedy/relatable family sketches (about 213K followers per brief).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/ifeeldrama/"},
+  {"date":"-","detail":"YouTube channel @ifeeldrama titled 'I Feel drama'; same handle and her bio mentions YouTube, but subscriber count and links not readable - candidate, not confirmed by the roster.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/@ifeeldrama"}
+ ],
+ "not_found": [
+  "Search for ifeeldrama + Shivani Rawat returned only namesakes (film producer Shivani Rawat, actresses Shivani Tomar/Raghuvanshi).",
+  "Search for the I Feel Drama YouTube channel returned only general articles about YouTube drama channels.",
+  "YouTube page fetch showed only the title; subscriber count, description and links not visible.",
+  "Snapchat handle not identified.",
+  "No press-reported brand deals, awards or controversies found.",
+  "Wedding/relative-themed reels in the brief are comedy sketches; not recorded as family facts."
+ ],
+ "searches_run": 2
+}

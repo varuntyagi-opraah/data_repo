@@ -1,0 +1,30 @@
+{
+ "id": "NX-S-515",
+ "name": "Shiva Jyothi",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @jyothakka describes itself as Shiva Jyothi (Savithri), Telugu anchor, Teenmar and Ishmart News anchor, Bigg Boss Telugu 3 contestant; press articles name the same Bigg Boss Season 3 contestant and anchor. No Instagram on roster; no candidate Instagram recorded because two independent signals were not found.",
+ "summary": "Shiva Jyothi is a Telugu TV anchor and actress, known for the Teenmar and Ishmart News segments and as a contestant on Bigg Boss Telugu season 3 (2019). She runs the YouTube channel Jyothakka (about 1.4 million subscribers) with vlogs, home tours and product reviews. Her channel posts show a 2015 marriage and a recent pregnancy and baby. In November 2025 an old clip of her remarks on Tirumala free meals resurfaced and drew criticism; she apologised.",
+ "achievements": [],
+ "background": [
+  {"date":"2019","detail":"Appeared as a contestant on Bigg Boss Telugu season 3, known earlier as an anchor on Teenmar and Ishmart News.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@jyothakka"}
+ ],
+ "family": [
+  {"date":"2026-04-26","detail":"Channel video marks an 11th wedding anniversary with her child; she describes a love marriage. Husband not named in sources read.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=IEte-WPPHtg"}
+ ],
+ "vehicles": [
+  {"date":"2021-01-15","detail":"Channel video about replacing a Baleno with a new Creta.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=vnA9FYogGP4"}
+ ],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2025-11-23","detail":"Deccan Chronicle reported that a self-recorded clip resurfaced in which she called Tirumala annaprasadam 'costly prasadam' while in the Srivani break-darshan queue. Devotees criticised it online and objected to filming reels at the temple. She apologised on social media, saying her words were misinterpreted and that 'rich' referred to the Rs 10,000 ticket. No police complaint or formal action was reported.","confidence":"Likely","checked":"article read","url":"https://www.deccanchronicle.com/southern-states/andhra-pradesh/bigg-boss-fame-shiva-jyothi-remarks-on-tirumala-annaprasadam-draw-ire-online-1919027"},
+  {"date":"2023-11-17","detail":"Her own channel posted a video about a dispute with packers and movers during a house shift in which police had to attend; details not read.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Y73cVDOwgIo"}
+ ],
+ "news": [
+  {"date":"2019","detail":"Heated on-show arguments during Bigg Boss Telugu 3 nominations were covered by IBTimes (headline only).","confidence":"Unverified","checked":"headline only","url":"https://www.ibtimes.co.in/this-how-viewers-reacted-shiva-jyothis-heated-argument-vithika-varun-bigg-boss-telugu-3-807163"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Jyothakka, about 1.4 million subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@jyothakka"}
+ ],
+ "not_found": ["No press-reported brand deals found.", "No official Instagram confirmed.", "Bigg Boss placement not confirmed; IBTimes returned 403 and was not retried."],
+ "searches_run": 1
+}

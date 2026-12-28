@@ -1,0 +1,26 @@
+{
+ "id": "NX-1049",
+ "name": "Vaishnavi Gupta",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-11-17",
+   "detail": "Headline (YouTube): #KHATU SHYAM BIRTHDAY SPECIAL l #VAISHNAVI GUPTA l NAZARA KHATU DHAM KAl - YouTube",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QUldNYjhQTC10QVBzWnpvQkxqbkN1WEowTFpqWWZhUElwRTVjemZyZkRwQ0FnLXNFV1gxaldjRS1mUmstWjUzU3lhWHVfa3MwOTRWbFI4MHA3M0Vk?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "NX-S-304",
+ "name": "Ayush Sharma",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @theayushsharma (about 835K subscribers, Jharkhand). Search results mostly concern Bollywood actor Aayush Sharma (Salman Khan's brother-in-law), a namesake; Instagram @ayushhh_sharma (2M followers, actor/digital creator) shows no link to the YouTube channel or Jharkhand, so it is not attributed. Possible duplicate NX-S-290 (Ayushi Sharma) is a different name and was not merged.",
+ "summary": "Ayush Sharma is listed on the roster with a YouTube channel @theayushsharma (about 835K subscribers) and the region Jharkhand. No press coverage or other accounts could be confidently tied to this channel in the digest; all named press coverage concerns the Bollywood actor Aayush Sharma, a different person.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @theayushsharma (about 835,000 subscribers per roster).",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@theayushsharma"
+  }
+ ],
+ "not_found": [
+  "Bollywood actor Aayush Sharma (Wikipedia, HT, TOI, Indian Express, NDTV, News18) is a namesake; excluded.",
+  "QuickReel CTO Ayush Sharma (ayeush.com) is a namesake; excluded.",
+  "Instagram @ayushhh_sharma (2M followers) not linked to the roster channel by any second signal; not recorded.",
+  "Possible duplicate NX-S-290 (Ayushi Sharma) not merged."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

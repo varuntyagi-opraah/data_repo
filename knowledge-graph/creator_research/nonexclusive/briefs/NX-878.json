@@ -1,0 +1,34 @@
+{
+ "id": "NX-878",
+ "name": "Workwithakankshab",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bengaluru",
+ "instagram": {
+  "handle": "akanksha_buchke",
+  "followers": 44794,
+  "bio": "Senior Software Engineer @intuit | Ex TCS\nI code, teach & take interviews\n✉️workwithakankshab@gmail.com\nFollow for Java, DSA, AI, Jobs, interviews"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-20",
+    "text": "Comment “Spring” to get PDF 📝 Your Spring Boot CRUD project alone won’t make your resume stand out. If you want to target higher-paying back",
+    "url": "https://www.instagram.com/p/Det75dCtoLc/"
+   },
+   {
+    "date": "2025-04-12",
+    "text": "Honoured to receive the “Iconic Creator of the Year” Award by the Global Startup Summit. Thank you @globalstartupsummit for the invitation t",
+    "url": "https://www.instagram.com/p/DIYIll0SA1I/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/akanksha_buchke",
+  "instagram_followers": 43631,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

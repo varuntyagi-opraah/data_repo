@@ -1,0 +1,71 @@
+{
+ "id": "NX-1110",
+ "name": "Ritu",
+ "team": "OpenAI",
+ "city_on_roster": "Pune",
+ "instagram": {
+  "handle": "revenue.engineer",
+  "followers": 63071,
+  "bio": "⚙️ GTM Engineer w/o coding skills\n🌍 Building systems that make USD\n👇 Get the recorded workshop here\n📩Managed by: @hookmedia.mgmt\n📮Ritu@hookmediamgmt.in"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@revenue.engineer",
+  "title": "Revenue Engineer",
+  "subscribers": 373,
+  "description": "I build GTM engines\nOutbound systems, cold email campaigns, and \nlead generation infrastructure, and AI agents for B2B companies.\n\nThis channel documents the entire process, live. No theory. No tool \ndemos. Real businesses, real outbound campaigns, real numbers.\n\nCurrently building: A complete GTM system for BnS Community, India's \nfirst verified peer network for manufacturing founders. Every step \ndocumented publicly - from ICP research to cold email campaigns to \nconversion tracking.\n\n📩 Want to talk? Email me on:\nritu2025zap@gmail.com\n\nNew episodes dropping regularly. Subscribe to follow the"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-09-24",
+    "text": "I never said “I love you” to my parents. Until we had six months left with mumma. In middle-class families like mine, love is chai made with",
+    "url": "https://www.instagram.com/p/Ddqk8miO_p1/"
+   },
+   {
+    "date": "2026-09-07",
+    "text": "the curse of wanting too much 🥲 Ambition doesn’t feel like doing more. Some days it feels like sitting frozen with 5 ideas open and zero ene",
+    "url": "https://www.instagram.com/p/Dc_ZgouOjYb/"
+   },
+   {
+    "date": "2026-08-19",
+    "text": "When I sat back and reflected at what did I actually do differently to go from 10LPA to 80LPA Simple answer came up- AI. But not the way mos",
+    "url": "https://www.instagram.com/p/DcNohqcOcqN/"
+   },
+   {
+    "date": "2026-08-05",
+    "text": "Comment “BLUEPRINT” and I’ll send you the prompt to find your superpower! 🦸 🦸‍♀️ AI won’t make you rich. But AI + what you already know will",
+    "url": "https://www.instagram.com/p/Dbpw4aJDvdB/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-09-24",
+    "text": "I never said “I love you” to my parents. Until we had six months left with mumma. In middle-class families like mine, love is chai made with",
+    "url": "https://www.instagram.com/p/Ddqk8miO_p1/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://instagram.com/revenue.engineer/",
+  "instagram_followers": 63122,
+  "youtube_url": "https://youtube.com/@Revenue.Engineer",
+  "youtube_subscribers": 352
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-945",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-S-221",
+   "name": "Ritu",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "NX-315",
+ "name": "Amar Babar",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "babar_amar",
+  "followers": 51106,
+  "bio": "• Marathi Mulga | Relatable Comedy 😎\n• Real life jokes & couple fun\n• Follow for daily laughs 🎭\n• Subscribe to my YouTube channel for more ⬇️"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-29",
+    "text": "Tag & share with that married friend 😁 #married #friend #relatable #explore #husband",
+    "url": "https://www.instagram.com/p/DfEeJV8N5Fc/"
+   },
+   {
+    "date": "2026-10-26",
+    "text": "Only married people can understand 😁 #married #relatable #couple #relationship #explore",
+    "url": "https://www.instagram.com/p/De_LVY6NSdb/"
+   },
+   {
+    "date": "2026-10-21",
+    "text": "Tag & share with your spouse 😁 #married #couple #relatable #husbandandwife #explore",
+    "url": "https://www.instagram.com/p/DeyQcM2NGbg/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/babar_amar/",
+  "instagram_followers": 51000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,61 @@
+{
+ "id": "NX-058",
+ "name": "Vaibhav Dixit",
+ "reported_minor": false,
+ "identity_note": "Instagram search results for @vaibhavdixit_india match the roster handle and bio (Mumbai, @playground_global finalist).",
+ "summary": "Vaibhav Dixit (@vaibhavdixit_india) is a Mumbai-based Instagram creator with about 340K followers. His bio says he was a finalist on Playground and invites followers to watch him on Netflix via @mtvroadies. He is managed by @its.preettyy.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio describes him as a @playground_global finalist.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/vaibhavdixit_india/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Mumbai as his location and says he is managed by @its.preettyy.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.pixnoy.com/profile/vaibhavdixit_india/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio says 'Watch me on Netflix- @mtvroadies', indicating an appearance linked to MTV Roadies.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/vaibhavdixit_india/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @vaibhavdixit_india, about 340K followers and 1,473 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/vaibhavdixit_india/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @vaibhavdixit_india.",
+   "confidence": "Verified",
+   "checked": "search result",
+   "url": "https://www.threads.com/@vaibhavdixit_india"
+  }
+ ],
+ "not_found": [
+  "Economic Times 'Vaibhav Dixit' topic pages (Adani Cement leadership, cricket league) refer to namesakes; left out.",
+  "IDCrawl lists several other Vaibhav Dixit accounts; not attributed.",
+  "No press coverage, awards or controversies naming the handle found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

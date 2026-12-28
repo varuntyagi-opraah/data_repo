@@ -1,0 +1,42 @@
+{
+ "id": "NX-804",
+ "name": "Anurag Sharma",
+ "team": "UNKNOWN",
+ "city_on_roster": "Jaipur",
+ "instagram": {
+  "handle": "therealanurag_11",
+  "followers": 251164,
+  "bio": "अदाकार ✨\n🎥 Entertainment.. Entertainment..Entertainment\nManaged by @opraah.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-09-24",
+    "text": "Ye kya ho gaya bhai 😭😭 ( Indian wedding , Baddie , Women , Men , Married life , couples , comedy , Genz girl , iykyk ) #reelsinstagram #badd",
+    "url": "https://www.instagram.com/p/Ddq7YcBzgCa/"
+   },
+   {
+    "date": "2026-09-17",
+    "text": "Thank you Bappa 🙏🏻🤌 ( Ganpati , Bappa , Crush , marriage, married life, Husband wife , couples ) #reelsinstagram #instadaily #crush #married",
+    "url": "https://www.instagram.com/p/DdYwYLnz4LN/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/therealanurag_11/",
+  "instagram_followers": 221000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-020",
+   "name": "Anurag Sharma",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

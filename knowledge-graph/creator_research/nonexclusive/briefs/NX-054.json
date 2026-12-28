@@ -1,0 +1,42 @@
+{
+ "id": "NX-054",
+ "name": "Abhishek Soni",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "abhishek_soni321",
+  "followers": 237341,
+  "bio": "Radhe Radhe🙏\nActor🎭 ✨7\n🎥Lights 📷Camera 🎬Action 🗣🎤 \nInsta Managed by - @pranimedia\nContact@pranimedia.com\nyoutube channel 👇🏻"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-06-15",
+    "text": "Experience the grandeur of Udaipur right here at Hotel Gautam✨📍LONAVALA @hotelgautam_lon_goa_mwr Whether it’s a dream wedding 🥰 a special ce",
+    "url": "https://www.instagram.com/p/DZm52aOoJjg/"
+   },
+   {
+    "date": "2026-06-02",
+    "text": "The Beach House 🌴❤️ • Perfect Sundowner Spot in Mumbai: Golden hour shots with the sea in the backdrop. •Beach wedding with upto 700 Capacit",
+    "url": "https://www.instagram.com/p/DZFWMGgI8Fj/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://instagram.com/abhishek_soni321?igshid=MzRlODBiNWFlZA==",
+  "instagram_followers": 205000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-291",
+   "name": "Abhishek Soni",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "NX-870",
+ "name": "Zessica Harison",
+ "reported_minor": false,
+ "identity_note": "Instagram account @zessica_harison (display name 'Zessica Harison Official') matches the roster handle and bio. The Rana Naidu headline uses the same uncommon full name in an acting context, so it is treated as Likely.",
+ "summary": "Zessica Harison is a Mumbai-based actor with about 100K Instagram followers on @zessica_harison. Her Instagram bio lists the TV shows Naagin 6 and Mangal Lakshmi and NYFW. Her collaborations are managed by @blubox_media. A Times of India headline names her in the cast of the series Rana Naidu.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her as an actor and says her collaborations are managed by @blubox_media.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/zessica_harison/"},
+  {"date": "2023-07-28", "detail": "A biography site lists Zessica Harison as a Hindi actress credited with 1 movie and 1 TV show.", "confidence": "Unverified", "checked": "biography site", "url": "https://nettv4u.com/celebrity/hindi/movie-actress/zessica-harison"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date": "-", "detail": "Her Instagram bio lists the TV shows Naagin 6 and Mangal Lakshmi among her credits.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/zessica_harison/"},
+  {"date": "2022-09-26", "detail": "A Times of India headline about the 'Rana Naidu' trailer names Zessica Harison alongside Ashish Vidyarthi and Surveen Chawla.", "confidence": "Likely", "checked": "headline only", "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOR2FtbGF4OUJSZ2s5UlE3Y3VXaW1FQVhHekV5b1VwLXQ2aU1Ba0RXVFYtWWlxNk5ydVlqZmxZXzlmd2VNS2ZOVVZYVjdnUDFjRXJ4OXNGLUh3ZmRkaVhnZ0k2RlRLZ3R6LWVuSG5vZzVoeTF2WXFKUlhuSlpPT2V5M0c1Sm9pbXVTdklaMGVxYmNkM2oyM2RGV1BRWUhnOWVsbXZIdlQwN1Fqc0FFakNVUzJ6d0ZKeXA1eXlkQk1uT1FfSEpWclladTFnWEVUVUdXVEhBeDh1cy1RcXFtaGtXbUtIYzk3NzJpRklRN3F1cUREcldUREFiMGRCMHVtUVhSRVF4ZDVaUmxFM0dHWVNNcjUwRHFkMmhhZlU5bWMxMWdnazdDWUs3MVJ5VQ?oc=5"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Official Instagram account @zessica_harison with about 104K followers and 998 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/zessica_harison/"}
+ ],
+ "not_found": [
+  "The bio lists NYFW, OnePlus, Swiggy, Oppo, G-Shock and Tata Sierra, but the digest does not say what the work was, so none are recorded as brand deals.",
+  "No press coverage of brand campaigns, awards, controversies or personal background was found in the digest.",
+  "Only the headline was available for the Rana Naidu item; the article itself was not read."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

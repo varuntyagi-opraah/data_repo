@@ -1,0 +1,18 @@
+{
+ "id": "NX-S-289", "name": "Trigun (Tera Trigun)", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @teratrigun (Tera Trigun). Roster shows 22.5M subscribers in the brief and 17.5M on the roster row; a Social Blade search snippet showed about 19.9M, so counts conflict. Creator posts school and wedding comedy sketches; age is unknown and he may be under 18, so only professional channel facts are recorded. No Instagram on the roster; none confirmed.",
+ "summary": "Tera Trigun is a Hindi comedy YouTube channel (Shorts and vlogs) with school-life, police and wedding sketches. The creator posted receiving the Golden Play Button in November 2024 and the Diamond Play Button in April 2026. Search snippets show the channel created in January 2017. No press coverage, brand campaigns or controversies were found.",
+ "achievements": [
+  {"date":"2026-04-09","detail":"Channel posted a Short about receiving the YouTube Diamond Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=l4gqIYiPj8I"},
+  {"date":"2024-11-15","detail":"Channel posted a vlog about opening the Golden Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=nj2AZUIkrzY"}
+ ],
+ "background": [
+  {"date":"2017-01-30","detail":"Social Blade lists the channel as created on 30 January 2017, with about 925 videos (snapshot, count may be dated).","confidence":"Unverified","checked":"search summary","url":"https://socialblade.com/youtube/handle/teratrigun/videos"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Tera Trigun (@teratrigun); business contact is listed in the channel description.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@teratrigun"}
+ ],
+ "not_found": ["Two searches returned no press, interview, brand or controversy results for this creator; results were unrelated.","Social Blade page fetch returned 403 and was not retried.","Age unknown; treated as possibly under 18."],
+ "searches_run": 2
+}

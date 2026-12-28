@@ -1,0 +1,36 @@
+{
+ "id": "NX-084",
+ "name": "Tech Jodi",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "techjodii",
+  "followers": 17749,
+  "bio": "Main @techjodiofficial \nExploring tech together 🤭\n500k+ subscribers and counting on YouTube ⬇️"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-07-24",
+    "text": "Comment ‘Link’ to get this product! Heating Mat vs Camping Stove... which one actually cooks better? 🍳🔥 Both can heat your food, but there’s",
+    "url": "https://www.instagram.com/p/DbLUPFLNPi-/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-06-25",
+    "text": "Tired of spam calls and scammers? 📞🤖 Equal AI is a call assistant app that can answer calls on your behalf, screen unknown callers, and help",
+    "url": "https://www.instagram.com/p/DaAdlwgNICc/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/techjodii/",
+  "instagram_followers": 18000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,61 @@
+{
+ "id": "NX-004",
+ "name": "Gaurav Gera",
+ "reported_minor": false,
+ "identity_note": "Instagram @gauravgera (bio 'Dhurandhar') matches the roster; Indian Express topic page describes actor Gaurav Gera as 'Dhurandhar fame', matching the bio.",
+ "summary": "Gaurav Gera is an Indian actor on Instagram as @gauravgera (about 673K followers). Indian Express coverage in 2026 calls him 'Dhurandhar fame' and says he has received newfound respect after the film's success. He earlier played Bhola in the Kingdom of Dreams musical 'Jhumroo'. Interviews mention a journey from dance to TV. No controversies were found in the digest.",
+ "achievements": [
+  {
+   "date": "2026-04",
+   "detail": "Indian Express describes him as 'Dhurandhar fame actor' and reports newfound respect after Dhurandhar's success.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://indianexpress.com/about/gaurav-gera/"
+  },
+  {
+   "date": "2016",
+   "detail": "An ANI report says he earlier played Bhola in the Kingdom of Dreams musical 'Jhumroo' (Anshuman Jha took over the role in 2016).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://indianexpress.com/about/gaurav-gera/"
+  }
+ ],
+ "background": [
+  {
+   "date": "2026-04",
+   "detail": "An interview reported on his journey from dance to TV.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://indianexpress.com/about/gaurav-gera/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-05",
+   "detail": "Indian Express reported that filmmaker Farah Khan visited his Mumbai home in an episode of her vlog.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://indianexpress.com/about/gaurav-gera/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @gauravgera, about 673K followers, 2,322 posts; bio 'Dhurandhar'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/gauravgera/"
+  }
+ ],
+ "not_found": [
+  "@iamgauravgera (859 followers) is a namesake and was excluded.",
+  "TOI, NDTV, Bollywood Hungama and Times Now topic pages gave no specific facts in the digest.",
+  "No brand deals, family or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

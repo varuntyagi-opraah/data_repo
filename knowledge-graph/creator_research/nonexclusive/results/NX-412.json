@@ -1,0 +1,11 @@
+{
+ "id": "NX-412", "name": "Natasha Salian", "reported_minor": false,
+ "identity_note": "The only confirmed account is the roster Instagram handle natashasalian (bio: 'Haa bhai sabh sorted hai', Mumbai). No web page found refers to this creator by name or handle.",
+ "summary": "Natasha Salian is a Mumbai-based Instagram creator (@natashasalian) with about 144K followers, according to the brief. Two web searches found no press coverage, interviews, brand campaigns, awards or controversies that clearly refer to her. Pitch teams should rely on her own Instagram profile for current information.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @natashasalian (roster account), with a bio giving Mumbai as her location.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/natashasalian/"}
+ ],
+ "not_found": ["Searches for 'Natasha Salian' with Instagram/Mumbai and for the handle and bio phrase found no pages about this creator. The results were about other creators named Natasha (Luthra, Baruah and others), which are namesakes and were not used.", "No press-reported brand deals, awards, controversies, YouTube channel or other official accounts were found."],
+ "searches_run": 2
+}

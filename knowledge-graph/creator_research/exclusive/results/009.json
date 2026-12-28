@@ -1,0 +1,23 @@
+{
+ "id": "009",
+ "name": "NAMEER AKBER",
+ "reported_minor": false,
+ "identity_note": "Only the brief's own channel and Instagram data (Scalpo, @fx.scalpo, @scalpo.gg) could be tied to this creator. Two searches returned nothing naming Scalpo, so no third-party page was attributed. Age is not stated anywhere found; no sign of being a minor, but not confirmed.",
+ "summary": "Scalpo is a GTA V gaming creator on YouTube (about 7.9M subscribers per the brief) with an Instagram account of about 138K followers, managed by Opraah. His recent uploads are GTA 5 police and challenge videos, many with his brother. No press coverage, brand deals, awards or controversies were found in searches.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel Scalpo (@fx.scalpo) with about 7.9M subscribers, per the channel data in the brief.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@fx.scalpo"}
+ ],
+ "not_found": [
+  "Two searches (name/handle, and Scalpo with subscriber count) returned only generic GTA YouTuber lists; no page about this creator.",
+  "No press, interviews, awards, brand deals or controversies found.",
+  "Game-related titles such as 'won supercar' or 'police' in the brief are in-game content, not real events; not recorded."
+ ],
+ "searches_run": 2
+}

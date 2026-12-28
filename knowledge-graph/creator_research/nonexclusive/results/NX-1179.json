@@ -1,0 +1,17 @@
+{
+ "id": "NX-1179", "name": "Anjana Bisht", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @iam_anjanaa___ under the name Anjana Bisht with the same bio, plus post mirrors (imginn) for the same handle.",
+ "summary": "Anjana Bisht (@iam_anjanaa___) is a Haldwani-listed Instagram creator from Uttarakhand with about 56K followers. Her bio describes 'soft life', relatable reels and simple fashion. Posts include ethnic wear (lehenga) content and Nainital-tagged photos. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio describes her as an 'Uttarakhand girl' making soft life, relatable reels and simple fashion content.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/iam_anjanaa___/"},
+  {"date": "2026-02-01", "detail": "Posted a photo captioned 'When a picture brings back a memory' tagged #nainital.", "confidence": "Verified", "checked": "own post (mirror snippet)", "url": "https://imginn.com/p/DUPVisIAcjI/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @iam_anjanaa___, about 56K followers and 233 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/iam_anjanaa___/"}
+ ],
+ "not_found": ["No news, awards or brand campaigns in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

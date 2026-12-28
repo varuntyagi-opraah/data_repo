@@ -1,0 +1,44 @@
+{
+ "id": "NX-1090",
+ "name": "Mandy",
+ "reported_minor": false,
+ "identity_note": "Only the Instagram profile @bemandy11 (Mandy28) matches the roster handle. 'Mandy News' and 'The Mandy Network' results are unrelated namesakes.",
+ "summary": "Mandy (@bemandy11, shown as Mandy28) describes herself as an actor and creator making relatable skits and daily nostalgia content, with about 260K Instagram followers and about 2,030 posts. The roster lists a YouTube channel @bemandy11 with about 664K subscribers. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio: 'actor & creator, relatable skits & daily nostalgia'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/bemandy11/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @bemandy11 (Mandy28), about 260K followers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/bemandy11/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @bemandy11 listed on the roster with about 664K subscribers; not opened.",
+   "confidence": "Likely",
+   "checked": "roster listing",
+   "url": "https://www.youtube.com/@bemandy11"
+  }
+ ],
+ "not_found": [
+  "Mandy News and Mandy Network results are unrelated namesakes.",
+  "No press coverage, brand deals, awards or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "NX-888",
+ "name": "Anchored in Germany Robin & Vanshika",
+ "reported_minor": false,
+ "identity_note": "Instagram result for @vansshhiiikaa (Vanshika) carries the same bio as the roster. The roster name suggests a couple brand 'Anchored in Germany' with Robin, but no source in the digest confirms the partner's name.",
+ "summary": "Vanshika (@vansshhiiikaa, about 63K Instagram followers) is an Indian creator from Himachal who moved to Germany. Her bio says she works as a project manager and is married to a sailor, and she shares couple and family content. Her bio links to YouTube and insurance links.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio says she moved from Himachal, India to Germany and works as a project manager.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vansshhiiikaa/"}
+ ],
+ "family": [
+  {"date": "-", "detail": "Bio says she 'fell for a sailor' and shares couple goals and family moments, so her partner appears in content.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vansshhiiikaa/"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @vansshhiiikaa (Vanshika), about 63K followers and 186 posts; bio links to a YouTube channel.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vansshhiiikaa/"}
+ ],
+ "not_found": ["Partner's name (Robin, per roster label) not confirmed by any source in the digest.", "YouTube channel URL not present in the digest.", "No news, brand campaigns, awards or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

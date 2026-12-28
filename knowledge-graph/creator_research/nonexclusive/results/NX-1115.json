@@ -1,0 +1,17 @@
+{
+ "id": "NX-1115", "name": "Kiya", "reported_minor": false,
+ "identity_note": "Instagram @shemeanssocial (profile name 'Kiya⚡️Social media manager + Marketing strategist | SMM coach') matches the roster.",
+ "summary": "Kiya runs the Instagram account @shemeanssocial (about 104K followers, over 1,040 posts) as a social media manager, marketing strategist and SMM coach. Her bio says she left a corporate job to become a founder, offers Instagram growth and management for personal brands, and is building @shemeanssocial_school. The roster lists Pune and a YouTube channel with about 455 subscribers. No press coverage or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio says she is a corporate dropout turned founder offering Instagram growth and management for personal brands, and is building @shemeanssocial_school.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/shemeanssocial/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @shemeanssocial, about 104K followers and 1,040-1,042 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/shemeanssocial/"},
+  {"date":"-","detail":"YouTube channel @shemeanssocial listed on the roster with about 455 subscribers.","confidence":"Likely","checked":"roster","url":"https://www.youtube.com/@shemeanssocial"}
+ ],
+ "not_found": ["Full name not found.","No news articles, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

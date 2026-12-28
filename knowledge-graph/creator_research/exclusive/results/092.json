@@ -1,0 +1,23 @@
+{
+ "id": "092", "name": "Saurabh Gandhi", "reported_minor": false,
+ "identity_note": "Podcast listings 'Psychology In Hindi Saurabh Gandhi' match the channel's earlier name (Psychology in Hindi) given in the YouTube description in the brief. A different person, career consultant Saurabh Nanda, appears in TEDx results and was excluded.",
+ "summary": "Saurabh Gandhi runs the Hindi YouTube channel (formerly Psychology in Hindi, about 1.56M subscribers) and Instagram saurabhgandhii (about 709K followers) on psychology, money, fitness and mindset, with a men's-focused angle. Listings describe him as a psychology content creator and CBT practitioner and name his business as Gandhi University (Boy to Man workshop, money and productivity courses). His bio claims two TEDx talks, which no outside source confirmed. No press brand deals or controversies were found.",
+ "achievements": [
+  {"date":"-","detail":"Instagram bio says '2x Ted Speaker'; no TEDx listing found to confirm.","confidence":"Unverified","checked":"own post","url":"https://www.instagram.com/saurabhgandhii/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Hosts the Psychology In Hindi podcast; listings call him a psychology expert, CBT practitioner and men's psychology content creator.","confidence":"Likely","checked":"search summary","url":"https://podcasts.apple.com/us/podcast/id1472370879"}
+ ],
+ "family": [
+  {"date":"2025-06-01","detail":"Channel video titled 'I am getting married (to my school crush)'; spouse not named here.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=oGEAKpOKwJs"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [
+  {"date":"-","detail":"Runs Gandhi University, offering the Boy to Man live workshop, a GOD-MODE communication workshop, a money workshop and a productivity course.","confidence":"Unverified","checked":"search summary","url":"https://podcastai.com/shows/faedq3-psychology-in-hindi"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Saurabh Gandhi, about 1.56M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@saurabhgandhii"},
+  {"date":"-","detail":"Psychology In Hindi podcast on Apple Podcasts and other platforms.","confidence":"Likely","checked":"search summary","url":"https://podcasts.apple.com/us/podcast/id1472370879"}
+ ],
+ "not_found": ["No TEDx talk listing found for him (TEDx results were other speakers).","No press brand deals, awards or controversies found.","Some content covers contested topics (e.g. a semen retention episode, 'Women Are Accidentally Killing Masculinity' video); these are content topics, no reported dispute found.","Brief 'award' rows are video titles about mindset, not awards."],
+ "searches_run": 3
+}

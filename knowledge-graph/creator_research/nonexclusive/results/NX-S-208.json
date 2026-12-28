@@ -1,0 +1,38 @@
+{
+ "id": "NX-S-208",
+ "name": "Onespottech",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @onespottech matches the PlayerSells stats page for @onespottech.",
+ "summary": "Onespot Tech (YouTube @onespottech) is an English-language tech channel that joined YouTube in November 2017. A stats site listed about 747K subscribers, 139M total views and 366 videos in July 2026. The roster lists Mumbai. No press coverage was found.",
+ "achievements": [
+  {
+   "date": "2026-07-12",
+   "detail": "Stats site lists about 747K subscribers, 139M total views and 366 videos, ranked #128 in Tech.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://playersells.com/best-youtube-channels/onespottech"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "2017-11",
+   "detail": "YouTube channel Onespot Tech (@onespottech), joined November 2017.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://playersells.com/best-youtube-channels/onespottech"
+  }
+ ],
+ "not_found": [
+  "GitHub 'onespottech', X account OneSpot Technologies (2012) and YouTube @OnespotTech-od8xf (4 subscribers) are unrelated or unconfirmed and not recorded.",
+  "Instagram account (roster 263K) not found in the digest.",
+  "No news, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

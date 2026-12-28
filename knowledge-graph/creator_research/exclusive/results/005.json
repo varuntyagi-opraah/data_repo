@@ -1,0 +1,34 @@
+{
+ "id": "005",
+ "name": "Pranjal Pamwar",
+ "reported_minor": false,
+ "identity_note": "Only the creator's own Instagram bio and YouTube channel description from the brief were available; the brief spells the name Pamwar while the bio email suggests Panwar. Searches returned only namesakes, none used.",
+ "summary": "Pranjal is a creator with about 400K Instagram followers (@yktv.pranjal) and a smaller YouTube channel, Pranjal hehe, with about 34.8K subscribers and a talk-style description. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel Pranjal hehe, about 34.8K subscribers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@pranjalhehenoo"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @yktv.pranjal, about 400K followers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/yktv.pranjal/"
+  }
+ ],
+ "not_found": [
+  "Two searches (handle, name, channel name) returned only namesakes; no press, awards, brand deals or controversies; no age information found."
+ ],
+ "searches_run": 2
+}

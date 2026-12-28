@@ -1,0 +1,75 @@
+{
+ "id": "NX-S-311",
+ "name": "Paayal Jain",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @thepaayaljain (4.28M subs, Delhi). The channel 'The Paayal Jain' describes itself as run by sisters Paayal Jain and Tena Jaiin. Instagram @thepaayaljain uses the same handle and name. Duplicate roster row NX-513 'Paayal' (same channel). The FamousBirthdays/afmag link to the Humm Tumm channel is not confirmed as the same person.",
+ "summary": "Paayal Jain runs the YouTube channel The Paayal Jain together with her sister Tena Jaiin, posting family-friendly entertainment content. Her Instagram @thepaayaljain (about 778K followers) describes her as an actor, creator and TEDx speaker and lists a second account @paayaltenashortvideos1. Biography sites link her to the comedy-romance channel Humm Tumm with Bhavesh Manglanii, which is not confirmed.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes her as a TEDx speaker.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/thepaayaljain/"
+  }
+ ],
+ "background": [
+  {
+   "date": "1995",
+   "detail": "Birth year reported as 1995 by a biography site.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/paayal-jain.html"
+  },
+  {
+   "date": "-",
+   "detail": "Biography sites describe her as one half of the Humm Tumm YouTube channel with Bhavesh Manglanii, posting comedy-romance vlogs and sketches.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://afmag.net/people/189760/paayal-jain"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Runs the channel with her sister Tena Jaiin, who appears in the content.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/channel/UC0QKe0NgW-b0oZvnB5vqiJw"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel The Paayal Jain, run by sisters Paayal Jain and Tena Jaiin.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/channel/UC0QKe0NgW-b0oZvnB5vqiJw"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @thepaayaljain (about 778K followers), same handle as the roster channel; candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/thepaayaljain/"
+  },
+  {
+   "date": "-",
+   "detail": "Second Instagram account @paayaltenashortvideos1 listed in her Instagram bio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/thepaayaljain/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, brand deals or controversies found.",
+  "Instagram bio claims 19 million YouTube subs, which does not match the roster's 4.28M; may count several channels.",
+  "Humm Tumm connection not confirmed against the roster channel."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

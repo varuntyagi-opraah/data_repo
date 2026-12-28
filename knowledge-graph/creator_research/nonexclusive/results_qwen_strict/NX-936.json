@@ -1,0 +1,46 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Shreya Jaiswal is the founder of @fawkessolutions.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/the_unconventional_ca/"
+  },
+  {
+   "date": "-",
+   "detail": "Shreya Jaiswal's content niche includes Finance, Business, and Podcasting.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/the_unconventional_ca/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Shreya Jaiswal's primary Instagram account is @the_unconventional_ca with 351K followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/the_unconventional_ca/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific brand partnerships or ambassador roles",
+  "Detailed professional background beyond founder status",
+  "Family information",
+  "Vehicle ownership"
+ ],
+ "reported_minor": false,
+ "id": "NX-936",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

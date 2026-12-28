@@ -1,0 +1,14 @@
+{
+ "id": "215", "name": "Mayank", "reported_minor": false,
+ "identity_note": "Only a creator-statistics directory page matching the channel 'Insane Gaming With Mayank' (@officiallmayank) was found; no press page names the creator or confirms the Patiala location. No age evidence found; channel has existed since 2017.",
+ "summary": "Mayank runs the Hindi gaming channel Insane Gaming With Mayank (@officiallmayank), mainly GTA V gameplay series, started 27 October 2017 and listed at about 911k subscribers in July 2026 by a directory (the brief shows 930k). His Instagram is @ig.realmayank. No press coverage, awards, brand deals or controversies were found. Items in the brief tagged as incidents, vehicles and trophies are in-game GTA video titles, not real events.",
+ "achievements": [
+  {"date":"2026-07","detail":"Channel listed at about 911k subscribers by a creator-analytics directory; channel description says it began on 27 Oct 2017.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/insanegamingwithmayank/youtube"}
+ ],
+ "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Insane Gaming With Mayank (@officiallmayank).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@officiallmayank"}
+ ],
+ "not_found": ["Two searches (channel name with Patiala; channel with real name/award/brand) found no articles about the creator.","Brief's 'award', 'vehicle' and 'incident' items are GTA gameplay video titles, not real-life facts; ignored.","A 2025 video 'Finally Got Married' exists on his channel but was not opened, so no family fact recorded.","Patiala location not confirmed."],
+ "searches_run": 2
+}

@@ -1,0 +1,30 @@
+{
+ "id": "NX-621", "name": "Fukra Insan", "reported_minor": false,
+ "identity_note": "Brief gives Instagram fukra_insaan; press names the creator as Abhishek Malhan aka Fukra Insaan, Bigg Boss OTT finalist and brother of Nischay and Prerna Malhan.",
+ "summary": "Fukra Insaan is Abhishek Malhan, a YouTuber who was a finalist on Bigg Boss OTT (2023) and has about 12.8M Instagram followers per the brief. He is the brother of creators Nischay Malhan (Triggered Insaan) and Prerna Malhan (Wanderers Hub). Press has covered a June 2025 dispute with creator Sufi Motiwala over remarks called homophobic, and January 2026 viral chats that he called fake. He has appeared in music releases, including a 2024 Tony Kakkar collaboration. Details on brand deals were not found in reputable press.",
+ "achievements": [
+  {"date":"2023","detail":"Reported as a finalist (runner-up per a search summary of a Wikipedia mirror) on Bigg Boss OTT.","confidence":"Unverified","checked":"search summary","url":"https://www.wikiwand.com/en/articles/Abhishek_Malhan"},
+  {"date":"2024-06-20","detail":"Music video 'Shikayat' with Tony Kakkar released.","confidence":"Unverified","checked":"search summary","url":"https://pro.imdb.com/title/tt33014443/images"}
+ ],
+ "background": [
+  {"date":"-","detail":"A Wikipedia mirror is said to list him as a former CEO of the cleaning brand Mr. Bond; not opened.","confidence":"Unverified","checked":"search summary","url":"https://wikipedia.com/wiki/Fukra_Insaan"}
+ ],
+ "family": [
+  {"date":"-","detail":"Brother Nischay Malhan (Triggered Insaan) was engaged to Ruchika Rathore in December 2024 and married in 2025; sister is Prerna Malhan of Wanderers Hub.","confidence":"Likely","checked":"headline only","url":"https://www.freepressjournal.in/amp/entertainment/youtuber-nischay-malhan-aka-triggered-insaan-engaged-to-ruchika-rathore-see-photos"},
+  {"date":"-","detail":"Reports of an engagement with Jiya Shankar were denied by him ('That chapter ended').","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/amp/entertainment/that-chapter-ended-abhishek-malhan-aka-fukra-insaan-slams-reports-of-engagement-with-jiya-shankar"},
+  {"date":"-","detail":"Music video with Manisha Rani was reported as upcoming, per Navbharat.","confidence":"Unverified","checked":"headline only","url":"https://navbharatlive.com/entertainment/abhishek-malhan-and-manisha-rani-music-video-is-coming-soon-fukra-insaan-gave-hint-831867.html"}
+ ],
+ "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2025-06","detail":"After Nischay Malhan's wedding, creator Sufi Motiwala criticised Abhishek for remarks in a roast video that Sufi and outlets described as homophobic slurs. Sufi responded on Instagram stories. An article dated 2025-06-19 said no formal apology had been issued; later outcome not checked.","confidence":"Unverified","checked":"search summary","url":"https://www.bollywoodshaadis.com/articles/fukra-insaan-abhishek-malhan-calls-sufi-motiwala-chakka-64871"},
+  {"date":"2026-01-14","detail":"Unverified chats claiming to show him messaging a girl circulated on Reddit and social media. He said on Instagram stories the chats were fake, citing Android emojis while he uses an iPhone. The article reports no legal action and no verified source; the girl's age was not stated.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/bhai-expose-ho-gaya-bigg-boss-ott-fame-abhishek-malhan-aka-fukra-insaan-breaks-silence-on-chat-leak-controversy-watch-video"},
+  {"date":"-","detail":"A feud with Elvish Yadav after Bigg Boss OTT was reported, described as later clarified as a misunderstanding.","confidence":"Unverified","checked":"search summary","url":"https://wikipedia.com/wiki/Fukra_Insaan"},
+  {"date":"2023","detail":"A video with an incense stick in his mouth was seen by some as disrespectful to Hindu religious sentiment; he said it was part of a trend.","confidence":"Unverified","checked":"search summary","url":"https://wikipedia.com/wiki/Fukra_Insaan"}
+ ],
+ "news": [
+  {"date":"-","detail":"Comment on Samay Raina's roast of Kusha Kapila reported.","confidence":"Unverified","checked":"headline only","url":"https://www.bollywoodshaadis.com/amp-articles/fukra-insaan-aka-reacts-to-kusha-kapilas-ugly-roast-by-samay-raina-on-her-divorce-54922"}
+ ],
+ "accounts": [],
+ "not_found": ["No reputable press on brand deals or ambassador roles found.","A search summary mentioned a brand 'FOKUS'; second search could not confirm it.","Wikipedia and Wikiwand pages could not be read (404/403); not retried another way.","Official YouTube channel name and other accounts not confirmed."],
+ "searches_run": 3
+}

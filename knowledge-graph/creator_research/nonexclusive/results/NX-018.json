@@ -1,0 +1,28 @@
+{
+ "id": "NX-018",
+ "name": "DEBINA BANERJEE",
+ "reported_minor": false,
+ "identity_note": "Handle debinabon bio (Mommy, Actor, content creator, Founder #debinadecodes) matches the actress Debina Bonnerjee (born 1983); the Instagram bio and Wikipedia both point to the same person, wife of actor Gurmeet Choudhary.",
+ "summary": "Debina Bonnerjee is an Indian television actress born in 1983 in Kolkata, known for playing Sita in Ramayan (2008-2009). She finished first runner-up on Nach Baliye 6 and Pati Patni Aur Panga (both with husband Gurmeet Choudhary) and third runner-up on Khatron Ke Khiladi 5. She has about 2.7M Instagram followers and runs a Debina Decodes content series. No press-reported brand deals or controversies were found in the searches done.",
+ "achievements": [
+  {"date":"2013","detail":"First runner-up on Nach Baliye 6 (2013-2014) with husband Gurmeet Choudhary.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Debina_Bonnerjee"},
+  {"date":"2014","detail":"Third runner-up on Fear Factor: Khatron Ke Khiladi 5.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Debina_Bonnerjee"},
+  {"date":"2025","detail":"First runner-up on Pati Patni Aur Panga with Gurmeet Choudhary; also listed for Laughter Chefs season 3 (2025-2026).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Debina_Bonnerjee"}
+ ],
+ "background": [
+  {"date":"1983","detail":"Born in Kolkata, West Bengal. First TV role was in the Tamil serial Mayavi (2005-2007); best known as Sita/Lakshmi in Ramayan (2008-2009). Other TV: Chidiya Ghar, Santoshi Maa; film Khamoshiyan (2015).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Debina_Bonnerjee"},
+  {"date":"2024","detail":"Runs a podcast/content series called Debina Decodes, discussed in a Filmibeat interview.","confidence":"Likely","checked":"headline only","url":"https://www.filmibeat.com/television/news/2024/debina-bonnerjee-reveals-how-she-came-up-with-podcast-idea-as-she-addresses-lifes-real-challenges-414139.html"}
+ ],
+ "family": [
+  {"date":"2011-02-15","detail":"Married actor Gurmeet Choudhary (public figure); they have two young daughters, who appear in her posts.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Debina_Bonnerjee"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @debinabon; bio also lists @thedebinnabonnerjeeshow and the #debinadecodes series.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/debinabon/"}
+ ],
+ "not_found": ["No press-reported brand deals or ambassadorships found.","No controversies, apologies or legal matters found.","YouTube channel for Debina Decodes mentioned by a scraped listing only; not confirmed, not recorded as an account.","Second search returned only unrelated brand-ambassador stories."],
+ "searches_run": 3
+}

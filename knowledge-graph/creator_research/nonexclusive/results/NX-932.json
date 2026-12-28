@@ -1,0 +1,13 @@
+{
+ "id": "NX-932", "name": "Sonia Nain", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @itsunscriptedwithsonia. The profile has no display name or bio. The YouTube channel is taken from the roster.",
+ "summary": "Sonia Nain runs 'itsunscriptedwithsonia' on YouTube (about 178K subscribers on the roster) and on Instagram (about 49K followers, 875 posts). The roster lists Madhya Pradesh. The Instagram bio is empty, and no press coverage was found in the digest.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @itsunscriptedwithsonia with about 49K followers, 3 following and 875 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/itsunscriptedwithsonia/"},
+  {"date": "-", "detail": "YouTube channel @itsunscriptedwithsonia listed on the roster with about 178K subscribers.", "confidence": "Likely", "checked": "roster listing", "url": "https://www.youtube.com/@itsunscriptedwithsonia"}
+ ],
+ "not_found": ["The Instagram bio is empty, and no other source in the digest names the creator.", "No news, awards, brand press or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

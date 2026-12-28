@@ -1,0 +1,52 @@
+{
+ "id": "NX-521",
+ "name": "Mohit Dubey",
+ "reported_minor": false,
+ "identity_note": "Instagram @historicboymohit (display name Mohit Dubey) matches the roster handle and bio. Mohit Dalia (@thehistoryboy_) is a different history creator and was excluded.",
+ "summary": "Mohit Dubey (@historicboymohit) is a heritage and history creator whose bio says he shows 'the Bharat our ancestors built', with about 399K Instagram followers and 583K YouTube subscribers per roster. His bio claims 1M+ followers across platforms and gives Kashi as his location. No press coverage, brand deals or controversies appeared in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio claims 1M+ followers across platforms.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/historicboymohit/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio says he shows 'the Bharat our ancestors built' and lists Kashi as his location.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/historicboymohit/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @historicboymohit, about 399K followers and 90 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/historicboymohit/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @historicboymohit listed on the roster (about 583K subscribers).",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@historicboymohit"
+  }
+ ],
+ "not_found": [
+  "@thehistoryboy_ (Mohit Dalia) is a different creator; excluded.",
+  "No press, awards, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

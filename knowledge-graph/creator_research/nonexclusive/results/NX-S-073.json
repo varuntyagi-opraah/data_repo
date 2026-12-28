@@ -1,0 +1,20 @@
+{"id":"NX-S-073","name":"Nishank Swami","reported_minor":false,
+"identity_note":"Roster row has no handle, only the name and 247K followers. Several biography sites describe one Nishank Swami, a filmmaker who appeared on Temptation Island India; an Instagram account @nishankswami (233K followers, 'Director | Filmmaker Founder @adzione') matches the follower size and the Adzione company named by biography sites. Identity not confirmed by the roster.",
+"summary":"Nishank Swami is described by biography sites as an Indian filmmaker and entrepreneur working on music videos, short films and digital ads. Biography sites say he took part in Jio Cinema's Temptation Island India in 2023 with his girlfriend, actress Chetna Pande. A candidate Instagram account @nishankswami has about 233K followers and names him founder of @adzione. All biographical facts here come from biography sites and are unverified.",
+"achievements":[],
+"background":[
+{"date":"2023","detail":"Biography sites report he participated in Jio Cinema's reality web show Temptation Island India in 2023.","confidence":"Unverified","checked":"biography site","url":"https://wikibio.in/nishank-swami/"},
+{"date":"2017","detail":"Biography site says his career began in 2017 as a designated partner at Adzione Plus Creatives L.L.P.","confidence":"Unverified","checked":"biography site","url":"https://megasor.com/nishank-swami/"},
+{"date":"-","detail":"Biography site says he was born in Gola Gokaran Nath, Lakhimpur Kheri, Uttar Pradesh.","confidence":"Unverified","checked":"biography site","url":"https://megasor.com/nishank-swami/"},
+{"date":"-","detail":"Biography site describes him as a filmmaker and entrepreneur working across music videos, short films, digital advertisements and branded content.","confidence":"Unverified","checked":"biography site","url":"https://trippdiary.com/blog/nishank-swami/"}
+],
+"family":[
+{"date":"2023","detail":"Biography sites say he appeared on Temptation Island India with his girlfriend, actress and model Chetna Pande.","confidence":"Unverified","checked":"biography site","url":"https://wikibio.in/nishank-swami/"}
+],
+"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[
+{"date":"-","detail":"Candidate, not confirmed by the roster: Instagram @nishankswami (233K followers) with bio 'Director | Filmmaker Founder @adzione', matching follower size and the Adzione company named by biography sites.","confidence":"Unverified","checked":"search summary","url":"https://www.instagram.com/nishankswami/"},
+{"date":"-","detail":"Candidate Facebook page 'Nishank Swami' listed as a digital creator with about 2,599 followers.","confidence":"Unverified","checked":"search summary","url":"https://www.facebook.com/nishankswami/"}
+],
+"not_found":["No news outlet coverage in the digest; all background is from biography sites.","Full birth date omitted per rules.","No brand deals or controversies found."],
+"searches_run":0,"method":"digest (script-collected search results and page extracts)"}

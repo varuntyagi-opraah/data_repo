@@ -1,0 +1,28 @@
+{
+  "id": "NX-1050",
+  "name": "Chirag Mehta Team",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @chirag_mehta_ig. The result for @chiragmehtavidz tags that account but does not establish account ownership.",
+  "summary": "Chirag Mehta describes himself as a YouTuber on the roster-matched Instagram account. No attributable press or campaign was found.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio describes Chirag Mehta as a YouTuber.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/chirag_mehta_ig/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "The @chiragmehtavidz post tags the roster handle but does not prove a second official account."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

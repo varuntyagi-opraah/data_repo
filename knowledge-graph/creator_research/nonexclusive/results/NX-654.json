@@ -1,0 +1,37 @@
+{
+ "id": "NX-654",
+ "name": "Admino Gaming",
+ "reported_minor": false,
+ "identity_note": "Instagram @admino_gaming shows name Tanishk Singh with the roster bio; Kick channel AdminoGaming has the same gaming name.",
+ "summary": "Esports creator Admino Gaming (@admino_gaming, about 359K Instagram followers), display name Tanishk Singh. Bio says he is an esports athlete with @godlike.in (GodLike Esports). He streams on Kick as AdminoGaming. Age not reported, so only professional details are recorded.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes him as an Esports Athlete with @godlike.in.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/admino_gaming/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "2026-12-07",
+   "detail": "Streams on Kick as AdminoGaming.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://kick.com/adminogaming/videos/01a25031-7bf0-7825-9554-20227b6bdeb5"
+  }
+ ],
+ "not_found": [
+  "Age not reported; personal details withheld.",
+  "No tournament results, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

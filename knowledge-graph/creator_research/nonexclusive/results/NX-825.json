@@ -1,0 +1,16 @@
+{
+ "id": "NX-825", "name": "AKHIL CHOWDARY", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @_akhil_arena_ (display name Akhil Chowdary) matches the roster bio. The news headlines about Akhil Chowdary Unnam (a lawyer) are about a namesake.",
+ "summary": "Akhil Chowdary (@_akhil_arena_) is a Hyderabad-listed gaming and lifestyle creator with about 218K Instagram followers and 134 posts. His bio, partly in Telugu, centres on Free Fire. The bio line 'I am back' suggests he recently returned to posting. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists gaming and lifestyle content, mentions Free Fire in a Telugu-language line, and says 'I am back'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_akhil_arena_/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @_akhil_arena_ with about 218K followers, 48 following and 134 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/_akhil_arena_/"}
+ ],
+ "not_found": ["Headlines from Bar and Bench (2024) and Sciences Po (2018) are about lawyer Akhil Chowdary Unnam, a namesake, and were not used.", "No YouTube channel, news, brand press or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "NX-685",
+ "name": "Aastha",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram handle @aasthaa.6 (about 617-677K followers). No web source found referring to this handle. Possible duplicate roster row EX-039 'Aastha Soni' (same Instagram handle); surname not confirmed by any source found, facts not merged.",
+ "summary": "Aastha (@aasthaa.6) is an Instagram creator listed on the roster in Delhi and Jaipur with about 677K followers. Her bio tags a second account, @aasthafied_, and lists a collaboration email. Recent reels include wedding-themed comedy. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @aasthaa.6 (roster account).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/aasthaa.6/"},
+  {"date": "-", "detail": "Second Instagram @aasthafied_ is tagged in the @aasthaa.6 bio.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/aasthafied_/"}
+ ],
+ "not_found": [
+  "Searched the handles aasthaa.6 / aasthafied and 'Aastha Soni' with Jaipur/Delhi: no press coverage, interviews, brand deals, awards or controversies found.",
+  "Similar-name creators found (@aasthaaa Aastha Agnihotri, @aastha.spark, @aasthaasharmaofficial, @mischiefmumma Aastha Agarwal, Aastha Shah) are namesakes; not used.",
+  "Wedding-themed reel captions ('shaadi') are content, not personal events."
+ ],
+ "searches_run": 2
+}

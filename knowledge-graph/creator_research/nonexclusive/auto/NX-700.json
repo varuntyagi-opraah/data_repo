@@ -1,0 +1,64 @@
+{
+ "id": "NX-700",
+ "name": "Aditya Bhadoria",
+ "reported_minor": false,
+ "identity_note": "Wikidata Q109941777 lists this creator's own Instagram username adityabhadoriaa, so the identity is Verified.",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Occupation per Wikidata: actor.",
+   "confidence": "Verified",
+   "checked": "Wikidata (identity matched by own account id)",
+   "url": "https://www.wikidata.org/wiki/Q109941777"
+  },
+  {
+   "date": "-",
+   "detail": "Born 1995 in Madhya Pradesh (Wikidata; year and city only).",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q109941777"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/adityabhadoriaa/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/adityabhadoriaa/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.facebook.com/aditya.bhadoria1",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.facebook.com/aditya.bhadoria1"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/adityabhadoriaa/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/adityabhadoriaa/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.facebook.com/aditya.bhadoria1",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.facebook.com/aditya.bhadoria1"
+  }
+ ],
+ "not_found": [
+  "No news headline with the full name/handle (Google News RSS, 2026-12-10)."
+ ],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "NX-S-222",
+ "name": "Anushka",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @littleanushkavlogs (about 953K subscribers) and Jharkhand. The 'Little Anushka Vlogs' channel and the linked 'Little Anushka Shorts' channel match. Age is unknown and the channel name suggests she may be young, so the minor rule was applied: only channel facts recorded. All Anushka Sharma results are namesakes.",
+ "summary": "Anushka runs the YouTube channel Little Anushka Vlogs (about 953K subscribers on the roster), sharing daily vlogs, beauty, fashion and fun moments, plus a shorts channel for dance and behind-the-scenes clips. No press coverage was found.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Channel Little Anushka Vlogs has about 953K subscribers per the roster; vidIQ hosts a channel profile.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://vidiq.com/youtube-stats/channel/@littleanushkavlogs/about/"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel Little Anushka Vlogs: daily vlogs, beauty, fashion and fun moments.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/channel/UCdQgkA195GHjNr3b0eW5aHg"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel Little Anushka Shorts (@little.anushka_), dance and BTS shorts, pointing to the vlog channel.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@little.anushka_"
+  }
+ ],
+ "not_found": [
+  "Age unknown; minor rule applied, no personal, family or location details recorded.",
+  "All news results concern actor Anushka Sharma or cricketer Anushka Sharma; namesakes excluded.",
+  "No Instagram handle confirmed; no brand campaigns found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

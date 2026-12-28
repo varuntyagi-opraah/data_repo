@@ -1,0 +1,29 @@
+{
+ "id": "NX-1184",
+ "name": "Netrika Rai",
+ "reported_minor": false,
+ "identity_note": "Instagram account @netrika.vlogs matches the roster handle, name and Jhansi location. The HashFame profile uses the same handle.",
+ "summary": "Netrika Rai (@netrika.vlogs) is a Jhansi-based food and lifestyle creator with about 79K Instagram followers and a YouTube channel (@crazyfoodbynetrika, about 5.8K subscribers per the roster). Her bio calls her a 'BOI Recognized Creator'. A creator marketplace profile lists travel and food-review content in Hindi and English and says she is self-managed.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio describes her as a 'BOI Recognized Creator'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/netrika.vlogs/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes food and lifestyle content and gives Jhansi as her location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/netrika.vlogs/"},
+  {"date": "-", "detail": "A creator marketplace profile lists travel, city guides and food reviews in Hindi and English, content creation as her full-time profession, and says she is self-managed.", "confidence": "Unverified", "checked": "biography site", "url": "https://hashfame.com/@netrika.vlogs"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @netrika.vlogs with about 79K followers and about 2,089 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/netrika.vlogs/"},
+  {"date": "-", "detail": "The roster lists her YouTube channel @crazyfoodbynetrika with about 5.8K subscribers.", "confidence": "Likely", "checked": "roster", "url": "https://www.youtube.com/@crazyfoodbynetrika"}
+ ],
+ "not_found": [
+  "The HashFame profile says '24 brands connected in past 6 months' but names no brands; no brand campaigns recorded.",
+  "No press, awards or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

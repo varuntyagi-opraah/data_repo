@@ -1,0 +1,65 @@
+{
+ "id": "135",
+ "name": "Rahul Singha",
+ "team": "Gaming",
+ "city_on_roster": "West Bengal",
+ "instagram": {
+  "handle": "rahulokkk",
+  "followers": 5735,
+  "bio": "Managed By @opraah.in \nGamer 🎮\nVlogger 📷\nSiliguri 📍"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@thebanglagamer",
+  "title": "The Bangla Gamer",
+  "subscribers": 1400000,
+  "description": "Managed By @opraafx\n\n\nThe Bangla Gamer\nIm Making Gaming Videos on bangla Language\n\n\nContact - collabbanglagamer@gmail.com\n\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-07-03",
+    "text": "Winner ?🏆 🇵🇹 🇧🇷 🇦🇷",
+    "url": "https://www.instagram.com/p/DaVbgN-EyeB/"
+   },
+   {
+    "date": "2022-06-16",
+    "text": "Silver Play Button CHOR - Part 2",
+    "url": "https://www.youtube.com/watch?v=ia2eTu6aAFg"
+   },
+   {
+    "date": "2022-04-12",
+    "text": "I Draw MY Silver Play Button - I Am Artist Part 4 || The Bangla Gamer",
+    "url": "https://www.youtube.com/watch?v=pu1Bu51Il_g"
+   },
+   {
+    "date": "2022-01-28",
+    "text": "Silver Play Button CHOR - ft. @SokherGamer || The Bangla Gamer",
+    "url": "https://www.youtube.com/watch?v=atvUz3ld21g"
+   }
+  ],
+  "family": [
+   {
+    "date": "2023-12-18",
+    "text": "I Made My New House - Ender Dragon VS The Bangla Gamer -EP 3",
+    "url": "https://www.youtube.com/watch?v=kASY8l6psRo"
+   },
+   {
+    "date": "2021-08-19",
+    "text": "My New House RANCH SIMULATOR - PART 6 || The Bangla Gamer",
+    "url": "https://www.youtube.com/watch?v=hj7MJd5hRi0"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2022-03-04",
+    "text": "Siren Police Arrested Me || The Bangla Gamer",
+    "url": "https://www.youtube.com/watch?v=ybf_4Jmd0Vk"
+   },
+   {
+    "date": "2021-07-10",
+    "text": "POLICE SIMULATOR || BANGLA GAMEPLAY || The Bangla Gamer",
+    "url": "https://www.youtube.com/watch?v=QEgBRret3n8"
+   }
+  ]
+ }
+}

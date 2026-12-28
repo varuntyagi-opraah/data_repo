@@ -1,0 +1,66 @@
+{
+ "id": "NX-S-463",
+ "name": "Commerce and fun",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@commerceandfun",
+  "title": "Commerce and Fun",
+  "subscribers": 286000,
+  "description": "Welcome to the newest hub for commerce and fun on YouTube! \n\nAre you a high school student looking to ace your board exams? Look no further! Our channel is your one-stop destination for engaging and informative lectures on Business Studies, Economics, Accounts, Maths, and English for classes 11 and 12.\n\nDive into the world of commerce with expert educators who make learning a blast! From understanding complex economic theories to mastering accounting principles, we've got you covered.\n\nBut hey, it's not all about textbooks and lectures! Prepare to have fun along the way with interactive quizze"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-03-16",
+    "text": "Class 12th Economics | Winner Series Questions + PYQ (Most Predictable Questions) | Ankit Sir",
+    "url": "https://www.youtube.com/watch?v=87JEL9wVGCE"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-08-16",
+    "text": "Last Change Ye moka fir nhi ayega #scienceandfun #education #commerce",
+    "url": "https://www.youtube.com/watch?v=L44ZJ8CIw8E"
+   },
+   {
+    "date": "2026-05-21",
+    "text": "Swiggy and Zomato Scam ? | Valuation Of Goodwill #commerce #accountancy #zomato #swiggy",
+    "url": "https://www.youtube.com/watch?v=NNS-Y5sLths"
+   },
+   {
+    "date": "2026-05-19",
+    "text": "Accountant ho fir bhi Galti | Past adjustment Class 12th #commerce #accountancy #adjustment",
+    "url": "https://www.youtube.com/watch?v=LtveNExspCk"
+   },
+   {
+    "date": "2026-05-12",
+    "text": "Itne Saare paise fir bhi dhukhi hu ? Capital Receipts #commerce #accountancy #revenue",
+    "url": "https://www.youtube.com/watch?v=PcFa3zi2xbo"
+   },
+   {
+    "date": "2025-12-19",
+    "text": "₹99 Course Scam Hai? | #ushanksir #commerceandfun #commerce #accounts #maths",
+    "url": "https://www.youtube.com/watch?v=vGssK-EmkMQ"
+   },
+   {
+    "date": "2025-12-03",
+    "text": "Restaurant Bill Ka Scam? Service Charge vs Service Tax! #tax #commerce",
+    "url": "https://www.youtube.com/watch?v=V9lmGsvJnL0"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@commerceandfun",
+  "youtube_subscribers": 260000
+ },
+ "possible_duplicate_roster_rows": []
+}

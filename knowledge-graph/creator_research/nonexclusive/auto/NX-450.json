@@ -1,0 +1,78 @@
+{
+ "id": "NX-450",
+ "name": "Shashank Sanghvi",
+ "reported_minor": false,
+ "identity_note": "Wikidata Q114289670 lists this creator's own Instagram username iamshashh, so the identity is Verified.",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Occupation per Wikidata: travel blogger.",
+   "confidence": "Verified",
+   "checked": "Wikidata (identity matched by own account id)",
+   "url": "https://www.wikidata.org/wiki/Q114289670"
+  },
+  {
+   "date": "-",
+   "detail": "Born 1989 in Mumbai (Wikidata; year and city only).",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q114289670"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Spouse per Wikidata: Dimpi Sanghvi (public figure with own Wikidata entry;; Wikidata shows no end date, check if current).",
+   "confidence": "Likely",
+   "checked": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q114289670"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2022-01-10",
+   "detail": "Headline (The New Indian Express): Influencer Shashank Sanghvi feels it's his responsibility to do justice to brand partners - The New Indian Express",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdmpyTjUwZEs5SFpUdGRvYVV2RDcyX2JwcWFxbU13cUxOcEJ5S3ZvY09FNGV5VkttNlFLaEt4U1g3aVR2TVd6SXhkenYyOExHcXd2S0dEU0hCSjdNdHRQbkY2MEFLa0U1eDdPU19aWjExNnhvN3JycXhRMDhUc1FQVk9qRWl3TWhmMGRsODluSll2N19zTlgwNGQ2REtQNjN3bjlEaVhZMVdoU2ZXSF9NcnVzdHl1SnJvOGVTM0cwLUIxZ015Y0E1UHB4MTlyTDdVaTB0ME1EVS1WM3pObWZGbVp2TEhCQ3YxX0pIMNIB-gFBVV95cUxQMjR4VkJCZXBnbHdla3RvR3Vna2VKMFkwZEhuSm5Yckw0Q2YxNzJfczZrRE5mRHRKZVQzTEMzdS1fQUxfTkhZWkd3T0FXQVMyQ29qRDBqYm1pS2h5RGpOYVFtdHdDenhBd2RHTjBZdXJJOHRIT211SEJfWTAxbFduYlFHSjNWbzBBaFd5dWo2RUxRNVZqYy1jdkljcWxzQWdMLXZyS1lmWnJxYmhJTmF3Mlh5ZHUzQ19jQ1lwVkU0SUNUYy1fX1dnQjBpeEhhZW1UczlfUFVSeGN3YXVwdjBMOVRnU1NmdkhFNlJadXAyZW1Qd2x3Vnd3WE13?oc=5"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/iamshashh/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/iamshashh/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.facebook.com/shashank.sanghvi1",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.facebook.com/shashank.sanghvi1"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/iamshashh/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/iamshashh/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.facebook.com/shashank.sanghvi1",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.facebook.com/shashank.sanghvi1"
+  }
+ ],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

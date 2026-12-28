@@ -1,0 +1,17 @@
+{
+ "id": "NX-975", "name": "VINAYAK SHARMA", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @chonkynayak under the name Vinayak Sharma with the same bio; a second account @zhonkynayak points back to @chonkynayak. News headlines (Vampiii aka Vinayak Sharma from Ujjain, a tennis player, a documentary producer, a Byteridge CEO) are namesakes.",
+ "summary": "Vinayak Sharma (@chonkynayak) is a football-focused Instagram creator with about 55K followers who posts content under the name Chonkyy. His bio lists him as cofounder of @chaosclub.uh, says he is building @matchfit.india, and states he is managed by @official.unseenhours. He also runs a smaller secondary account, @zhonkynayak. No press coverage of this creator was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio lists him as cofounder of @chaosclub.uh, building @matchfit.india, making content as 'Chonkyy', and managed by @official.unseenhours.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/chonkynayak/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @chonkynayak, about 55K followers and 358 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/chonkynayak/"},
+  {"date": "-", "detail": "Secondary Instagram @zhonkynayak (about 517 followers) whose bio says 'football content - @chonkynayak'.", "confidence": "Likely", "checked": "profile search snippet", "url": "https://www.instagram.com/zhonkynayak/"}
+ ],
+ "not_found": ["Headlines about 'Vampiii aka Vinayak Sharma' (Ujjain creator), tennis player Kaza Vinayak Sharma, a crime documentary producer and Byteridge CEO are namesakes; left out.", "Bio mentions @astra_vastra but does not say it is a paid partnership; not recorded as a brand deal.", "No awards found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

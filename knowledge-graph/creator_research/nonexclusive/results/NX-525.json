@@ -1,0 +1,38 @@
+{
+ "id": "NX-525",
+ "name": "Deepa",
+ "reported_minor": false,
+ "identity_note": "Instagram profile @khanna.deepa (display name Deepa Khanna Shah) matches the roster handle and bio. A Rotary News item about a Deepa Khanna in Moradabad is a namesake and was excluded.",
+ "summary": "Deepa Khanna Shah (@khanna.deepa) is an astrology creator with about 483K Instagram followers. Her bio describes her as a voice in astrology covering Vastu, numerology and tarot, linked to Sarkar Institute Of Astrology & Occult Sciences. The roster lists her in Surat. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio presents her as an astrologer (Astrology, Vastu, Numerology, Tarot) associated with Sarkar Institute Of Astrology & Occult Sciences.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/khanna.deepa/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @khanna.deepa (Deepa Khanna Shah), about 483K followers and 1,300 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/khanna.deepa/"
+  }
+ ],
+ "not_found": [
+  "No press articles, awards, brand deals or controversies found in the digest.",
+  "Rotary News 'Deepa Khanna' (Rotary governor, Moradabad) and IDCrawl 'Deepa Khan' are namesakes; excluded.",
+  "Phone numbers in the bio are not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

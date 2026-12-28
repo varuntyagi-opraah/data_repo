@@ -1,0 +1,37 @@
+{
+ "id": "NX-S-501",
+ "name": "Additie Malik",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name. A paparazzi reel names Additie Malik as wife of actor Mohitt Maalik; unusual spelling makes a match plausible but not confirmed.",
+ "summary": "Additie Malik is reported in a paparazzi reel as the wife of TV actor Mohitt Maalik; the couple attended the Esquire Diwali Party in November 2026. No Instagram handle confirmed in the digest.",
+ "achievements": [],
+ "background": [],
+ "family": [
+  {
+   "date": "2026-11-04",
+   "detail": "Paparazzi reel describes her as the wife of actor Mohitt Maalik.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/reel/DfWfTljxNuX/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-11-04",
+   "detail": "Attended the Esquire Diwali Party with husband Mohitt Maalik.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/reel/DfWfTljxNuX/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "No Instagram handle found in the digest.",
+  "ABP Live topic page had no readable content about her."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "NX-1102", "name": "VishnuPriya Sidshnu", "reported_minor": false,
+ "identity_note": "Channel @sidshnuofficial (Sidshnu) is named in the brief as the couple's channel; sponsor tracker and search summary match the channel and couple. Searches for the actress alone returned namesakes (Ritu Varma, Vishnu Priya Bhimeneni), which were excluded.",
+ "summary": "Vishnupriya is a Telugu TV actress and co-founder of a business (per her Instagram bio), who runs the Sidshnu YouTube channel with her husband Siddharth Varma, produced under Tamada Media. The channel has about 1.6M subscribers and posts vlogs, lifestyle and prank content. Third-party trackers list sponsored videos for Himalaya, Mamaearth, Neutriderm and others. No controversies were found.",
+ "achievements": [
+  {"date":"2026","detail":"Sidshnu channel at about 1.6M subscribers with about 128K average views per upload.","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/sidshnuofficial"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel description says Vishnupriya has acted in Telugu serials including Abhishekam, Trinayani and Janakikalaganaledhu, and Siddharth Varma in Rakthasambandham and Mattigaajulu; the couple also did reality shows together.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@sidshnuofficial"}
+ ],
+ "family": [
+  {"date":"-","detail":"Married to Siddharth Varma, who co-runs the channel; they post anniversary vlogs (latest listed Feb 2026). They have a young child who appears in videos (not named here).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=nfm60ik8tqM"}
+ ],
+ "vehicles": [
+  {"date":"2025-12-27","detail":"Channel posted a new car purchase vlog; earlier one in Jan 2022. Models not confirmed.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=BYHl6Brdm_E"}
+ ],
+ "brand_press": [
+  {"date":"2026","detail":"SponsorRadar detects sponsored videos for Himalaya (6), Mamaearth, Neutriderm, Emmadi Silver Jewellery and others; inferred from video content, not press-confirmed. Tamada Media is the channel's producer.","confidence":"Unverified","checked":"article read","url":"https://sponsorradar.com/channels/sidshnuofficial"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Sidshnu (@sidshnuofficial), about 1.6M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@sidshnuofficial"},
+  {"date":"-","detail":"Instagram bio lists her as co-founder of @houseofshivasam.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/vishnupriyaaofficial/"}
+ ],
+ "not_found": ["No press articles, awards or controversies found; the 2023 'police case' and 2025 'accident prank' video titles look like content and were not treated as incidents.","Search results were dominated by namesakes."],
+ "searches_run": 2
+}

@@ -1,0 +1,51 @@
+{
+ "id": "NX-742",
+ "name": "Shreyashi Shah",
+ "reported_minor": false,
+ "identity_note": "Instagram @shreyashiiii2 matches the roster bio; a biography site names Shreyashi Shah with this handle. @shreyashi_shah_ (957 followers) is a namesake.",
+ "summary": "Shreyashi Shah (@shreyashiiii2, display name 'shrek') is a Mumbai-listed Instagram creator with about 125K followers, making humour, lifestyle and trend reels. Her bio says she is managed by @socialclubs.in and lists a spam account. A biography site says she went viral in 2026.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Her Instagram bio says she is managed by @socialclubs.in.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/shreyashiiii2/"
+  },
+  {
+   "date": "2026",
+   "detail": "A biography site describes her as an Indian Instagram creator of lifestyle, entertainment and humour reels who went viral in 2026.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/shreyashi-shah/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @shreyashiiii2 (display name 'shrek'), about 125K followers, 134 posts.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/shreyashiiii2/"
+  },
+  {
+   "date": "-",
+   "detail": "Spam/second Instagram account @shreyspam_._ is listed in her bio.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/shreyashiiii2/"
+  }
+ ],
+ "not_found": [
+  "No news articles, awards or reported brand campaigns found.",
+  "@shreyashi_shah_ is a namesake account and was left out."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

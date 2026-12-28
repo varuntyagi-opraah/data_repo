@@ -1,0 +1,76 @@
+{
+ "id": "NX-S-177",
+ "name": "Rajiv Makhni",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 2100000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@techmakhnified",
+  "title": "Tech Makhnified",
+  "subscribers": 128000,
+  "description": "Tech Makhnified is the new home of eminent TV Tech Journalist Rajiv Makhni. It is your one stop point for the latest in tech, Unboxings, Reviews, Tips n' Tricks and much more. It's Tech, but with a Twist."
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2021-03-23",
+    "text": "Apple iPhones vs Android Phones. The battle of the ages. I'm finally going to pick a winner!",
+    "url": "https://www.youtube.com/watch?v=FaV4ZUYXYt0"
+   },
+   {
+    "date": "2021-03-08",
+    "text": "Forbes Drift Review. The 16K Wireless Portable Vacuum + Blower with a Twist.",
+    "url": "https://www.youtube.com/watch?v=QMWbTjNdgyw"
+   },
+   {
+    "date": "2021-01-15",
+    "text": "The Most Innovative Products of 2020. TM TECH AWARDS 2020.",
+    "url": "https://www.youtube.com/watch?v=DknVCA7Bs6w"
+   },
+   {
+    "date": "2021-01-12",
+    "text": "The Absolute Best Phones of 2020; TM Tech Awards 2020",
+    "url": "https://www.youtube.com/watch?v=EwXGPLdiXdw"
+   },
+   {
+    "date": "2021-01-09",
+    "text": "TM Tech Awards 2020: The best Truly Wireless Earbuds of 2020",
+    "url": "https://www.youtube.com/watch?v=aGmWhXTn-f8"
+   },
+   {
+    "date": "2021-01-08",
+    "text": "TM Tech Awards 2020: Best Laptops of 2020 for the budget conscious",
+    "url": "https://www.youtube.com/watch?v=9hWsTkOZWmI"
+   },
+   {
+    "date": "2021-01-05",
+    "text": "TM Tech Awards 2020 for Best Phones under Rs 50,000",
+    "url": "https://www.youtube.com/watch?v=-RM-uesOF7k"
+   },
+   {
+    "date": "2021-01-02",
+    "text": "TM Tech Awards 2020; BEST LAPTOPS OF 2020 - Part 1",
+    "url": "https://www.youtube.com/watch?v=n4wayI91Lpg"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2021-03-03",
+    "text": "Counterfeit software! Are you using it without even knowing it? Data, Passwords can get stolen",
+    "url": "https://www.youtube.com/watch?v=IW_67HzTK8w"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 2100000,
+  "youtube_url": "https://youtube.com/@techmakhnified?si=VoW4t6ZHPg8onuOa",
+  "youtube_subscribers": 128000
+ },
+ "possible_duplicate_roster_rows": []
+}

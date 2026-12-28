@@ -1,0 +1,16 @@
+{
+ "id": "NX-264", "name": "Sampurna Dasgupta", "reported_minor": false,
+ "identity_note": "Instagram @sampurna_slays and Threads @sampurna_slays match the roster handle and name.",
+ "summary": "Sampurna Dasgupta (@sampurna_slays) is a content creator with about 35K Instagram followers; the roster lists Kolkata. Her bio claims 20K+ YouTube subscribers (channel URL not in the digest) and invites paid collaborations. No press coverage was found.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio states 20k+ on YouTube (channel not identified in the digest).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sampurna_slays/"}
+ ],
+ "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @sampurna_slays with about 35K followers and 217 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sampurna_slays/"},
+  {"date": "-", "detail": "Threads account @sampurna_slays with about 426 followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@sampurna_slays"}
+ ],
+ "not_found": ["YouTube channel URL not in digest.", "No press, brand campaigns or controversies found.", "Bio contact email not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

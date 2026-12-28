@@ -1,0 +1,36 @@
+{
+ "id": "NX-402",
+ "name": "Arpit",
+ "team": "UNKNOWN",
+ "city_on_roster": "Pune",
+ "instagram": {
+  "handle": "arpitdailyvlogs",
+  "followers": 168271,
+  "bio": "“ निरंतर अभ्यास “\nObserving life, Exaggerating slightly\n📍Kota-Pune \nKnow me 👉 @arpit10.01\nManaged by - @opraah.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/arpitdailyvlogs/",
+  "instagram_followers": 130000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-056",
+   "name": "Arpit Sharma",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  },
+  {
+   "label": "NX-S-131",
+   "name": "Arpit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

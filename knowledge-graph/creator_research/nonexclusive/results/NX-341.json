@@ -1,0 +1,22 @@
+{
+ "id": "NX-341",
+ "name": "AR Vines03",
+ "reported_minor": false,
+ "identity_note": "Instagram result for @ar.vines03 matches the roster bio. Age is not reported, so personal details (hometown, name details) are kept out as a precaution.",
+ "summary": "AR.Vines03 (@ar.vines03) is a comedy reels account from Uttar Pradesh with about 63K Instagram followers and over 600 posts. The bio points to a YouTube channel named AR.Vines. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "2026-10-13", "detail": "Posts comedy reels on Instagram.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/reel/DecYtKEOL25/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @ar.vines03, about 63K followers and 618 posts; bio references a YouTube channel 'AR.Vines'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ar.vines03/"}
+ ],
+ "not_found": ["Age not reported; town-level details from the bio omitted under the possible-minor rule.", "YouTube channel URL not present in the digest.", "No news, awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

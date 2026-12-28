@@ -1,0 +1,29 @@
+{
+ "id": "NX-665",
+ "name": "Shreeman Legend",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "shreemanlegend",
+  "followers": 1541430,
+  "bio": "Youtuber | Entertainer | Streamer \n🌐First PUBG Mobile Live Streamer From India\n2M+YouTube Fam\nManaged By Tanvee.D"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-15",
+    "text": "They came agonisingly close to the trophy last time! 🧿 Can they make this their redemption season? Auction Live on- 18th Nov, 2 PM onwards Y",
+    "url": "https://www.instagram.com/p/DfyrCUXHIel/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shreemanlegend/?hl=en",
+  "instagram_followers": 1300000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

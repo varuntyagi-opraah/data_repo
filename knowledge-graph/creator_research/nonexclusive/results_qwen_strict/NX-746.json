@@ -1,0 +1,44 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Kapurthala, Punjab.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/purewalparamjit/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram profile describes the creator as 'organic'.",
+   "confidence": "Verified",
+   "checked": "Creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/purewalparamjit/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @purewalparamjit has 348,000 followers, 393 following, and 485 posts.",
+   "confidence": "Verified",
+   "checked": "Creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/purewalparamjit/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific film credits or professional background beyond the 'organic' label",
+  "Clear confirmation if the punjabimania.com 'Paramjit Purewal' (film industry) is the same person as the Instagram creator 'Paramjit Singh'"
+ ],
+ "reported_minor": false,
+ "id": "NX-746",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

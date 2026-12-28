@@ -1,0 +1,44 @@
+{
+ "identity_note": "The digest contains conflicting data: the roster lists the creator in 'Reewa' (likely a typo for Rewa) with 671k IG followers, while the Instagram search result shows a verified account 'ansh_rajpal_' with 339k views on a specific reel and tags for 'rewa' and 'bagheli' (local language), confirming the location. The Snapchat account '@rajpalansh' is also identified. The roster's 'Reewa' is treated as 'Rewa' based on the Instagram tag evidence.",
+ "summary": "Ansh Rajpal is a social media creator based in Rewa, India, known for comedy and relatable content. He maintains a presence on Instagram and Snapchat, where he shares vlog-style stories about hostel life and daily routines.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Rewa, India.",
+   "confidence": "Verified",
+   "checked": "Instagram tag",
+   "url": "https://www.instagram.com/popular/ansh-rajpal-latest-news/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @ansh_rajpal_ (verified).",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/popular/ansh-rajpal-latest-news/"
+  },
+  {
+   "date": "-",
+   "detail": "Snapchat handle is @rajpalansh.",
+   "confidence": "Verified",
+   "checked": "Snapchat profile",
+   "url": "https://www.snapchat.com/@rajpalansh"
+  }
+ ],
+ "not_found": [
+  "Roster lists city as 'Reewa' but Instagram tags confirm 'Rewa'.",
+  "Roster lists 671,000 IG followers, but the provided Instagram URL is a 'popular' page, not the direct profile, so exact current follower count is not verified in the digest text.",
+  "YouTube channel details are missing from the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-154",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

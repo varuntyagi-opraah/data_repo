@@ -1,0 +1,46 @@
+{
+ "id": "NX-1013",
+ "name": "Neha Riyaz",
+ "team": "UNKNOWN",
+ "city_on_roster": "Kerala",
+ "instagram": {
+  "handle": "neha_riyaazz",
+  "followers": 22087,
+  "bio": "Beauty/ Fashion/ Lifestyle \nBe the women who inspires without saying a word❤️\nDM for collarbration✨\n📨 nehariyazz123@gmail.com"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@nehariyaazz",
+  "title": "Nehariyaazz",
+  "subscribers": 6120,
+  "description": ""
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-07",
+    "text": "A second chance won’t change what someone chooses to repeat🫂❤️",
+    "url": "https://www.instagram.com/p/DeMH4FfuQ-O/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2025-12-30",
+    "text": "My cousin’s Engagement vlog part-1",
+    "url": "https://www.youtube.com/watch?v=02kCbCvk2e8"
+   },
+   {
+    "date": "2025-06-17",
+    "text": "Travel vlog(Back to home for wedding preparations)✨",
+    "url": "https://www.youtube.com/watch?v=ZnpP4ZryLUQ"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/neha_riyaazz?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+  "instagram_followers": 21959,
+  "youtube_url": "https://youtube.com/@nehariyaazz?si=xKmPa6uZtM0tAi4G",
+  "youtube_subscribers": 6090
+ },
+ "possible_duplicate_roster_rows": []
+}

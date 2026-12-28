@@ -1,0 +1,18 @@
+{
+ "id": "NX-761", "name": "Naina Sisodiya", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @nainasisodiya1 shows the same bio as the roster (Delhi, modelling, dance, comedy).",
+ "summary": "Naina Sisodiya (@nainasisodiya1) is a Delhi-based Instagram creator with about 231K followers and 626 posts. Her bio describes her content as modelling, dance and comedy. Her bio also claims an audience of 3.5 million on the Moj app. No press coverage was found in the digest.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio states she is 'Impacting 3.5 Million lives on Moj', a self-reported Moj audience claim.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nainasisodiya1/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Instagram bio describes her as a digital creator doing modelling, dance and comedy, based in Delhi, India.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nainasisodiya1/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @nainasisodiya1 with about 231K followers, 188 following and 626 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nainasisodiya1/"}
+ ],
+ "not_found": ["No news articles, brand press, awards or interviews in the digest.", "Instagram @nainasisodiya4201 (745 followers, empty bio) is a similar-name account and was not attributed.", "No Moj profile URL in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

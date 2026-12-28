@@ -1,0 +1,22 @@
+{
+ "id": "NX-871",
+ "name": "Ashish kuwar",
+ "reported_minor": false,
+ "identity_note": "Instagram result for @techxashish (Ashish Kuwar) matches the roster bio. A separate account @techy__ashish (Ashish Kuwar, 163K followers, tech) has the same name and niche but is not linked by any source, so it is not attributed.",
+ "summary": "Ashish Kuwar runs @techxashish (about 62K Instagram followers), a tech account posting daily reels on mobiles, AI and apps. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio describes the account as TechxAshish covering mobile, AI and apps with daily reels.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/techxashish/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @techxashish (Ashish Kuwar), about 62K followers and 95 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/techxashish/"}
+ ],
+ "not_found": ["@techy__ashish (Ashish Kuwar, 163K followers, managed by @nickpat_media) may be the same person but no source links the two accounts; not recorded.", "No news, brand campaigns, awards or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

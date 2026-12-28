@@ -1,0 +1,29 @@
+{
+ "id": "NX-1136",
+ "name": "Vaishnavi",
+ "team": "OpenAI",
+ "city_on_roster": "Lucknow",
+ "instagram": {
+  "handle": "fulltuz",
+  "followers": 48629,
+  "bio": "Masti nhi rukhni chahiye mitarr\nthe multiverse of bhak\n📩 fulltuz@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/fulltuz?igsh=emxic3Jua20waXRk",
+  "instagram_followers": 48830,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-330",
+   "name": "Vaishnavi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

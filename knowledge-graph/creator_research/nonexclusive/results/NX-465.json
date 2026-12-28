@@ -1,0 +1,26 @@
+{
+ "id": "NX-465",
+ "name": "Akshay Astro",
+ "reported_minor": false,
+ "identity_note": "Instagram account @acharyaakshaysharma (display name 'Acharya Akshay Sharma') matches the roster handle and bio.",
+ "summary": "Acharya Akshay Sharma (@acharyaakshaysharma) is a Noida-listed astrology creator with about 99K Instagram followers. His bio covers Vedic astrology, vastu, life coaching, palmistry and face reading. He claims more than 15 years of experience and offers a paid subscription. The digest has no press coverage of him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio lists Vedic astrology, vastu, life coaching, palmistry and face reading, and claims more than 15 years of experience.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/acharyaakshaysharma/"},
+  {"date": "-", "detail": "His Instagram bio advertises a paid subscription for exclusive content ('Dark Secrets').", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/acharyaakshaysharma/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @acharyaakshaysharma (Acharya Akshay Sharma) with about 99K followers and 276 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/acharyaakshaysharma/"}
+ ],
+ "not_found": [
+  "The digest only has the Instagram profile. No press, awards, brand campaigns, other accounts or controversies were found.",
+  "The phone number in the bio was deliberately not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

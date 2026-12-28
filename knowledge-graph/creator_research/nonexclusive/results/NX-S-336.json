@@ -1,0 +1,82 @@
+{
+ "id": "NX-S-336",
+ "name": "Sparsh Shrivastava",
+ "reported_minor": false,
+ "identity_note": "Roster row has no handle, only the name, Mumbai and 366K followers. Sources describe the Mumbai-based actor Sparsh Shrivastava; the link to the roster row rests on the distinctive full name and city only, so facts are marked Likely or Unverified.",
+ "summary": "Sparsh Shrivastava is an Indian actor known for playing Deepak Kumar in Laapataa Ladies and for the series Jamtara. He began as a child dancer and won the dance reality show Chak Dhoom Dhoom in 2010. In late 2026 he plays the antagonist in the Telugu film Vrushakarma opposite Naga Chaitanya. The match to this roster row is by name and city only.",
+ "achievements": [
+  {
+   "date": "2010",
+   "detail": "He won the dance reality show Chak Dhoom Dhoom as a child performer.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/sparsh-shrivastava/"
+  },
+  {
+   "date": "2024",
+   "detail": "He played Deepak Kumar in Kiran Rao's film Laapataa Ladies, which earned him wide praise.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sparsh-shrivastava-on-becoming-the-terrifying-villain-of-vrushakarma-i-was-choking-myself-to-make-that-happen/articleshow/136484719.cms"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Wikipedia says he was born in Rajakhera, Dholpur district, Rajasthan, and lives in Mumbai.",
+   "confidence": "Unverified",
+   "checked": "article read (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sparsh_Shrivastava"
+  },
+  {
+   "date": "-",
+   "detail": "He spent his early years in Agra, Uttar Pradesh, before moving to Mumbai, and has said he had no formal acting training.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/sparsh-shrivastava/"
+  },
+  {
+   "date": "-",
+   "detail": "His screen work includes the series Jamtara and Dupahiya.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://mystarsbio.com/sparsh-shrivastava/"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Wikipedia reports that his mother lives with him in Mumbai while other family members stay in Agra.",
+   "confidence": "Unverified",
+   "checked": "article read (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sparsh_Shrivastava"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026",
+   "detail": "Times of India reports he pushed himself physically to play the villain in Vrushakarma, nearly passing out during one take.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sparsh-shrivastava-on-becoming-the-terrifying-villain-of-vrushakarma-i-was-choking-myself-to-make-that-happen/articleshow/136484719.cms"
+  },
+  {
+   "date": "2026-11-26",
+   "detail": "The Vrushakarma trailer, his Telugu debut, was released showing him as the antagonist facing Naga Chaitanya's character.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://mystarsbio.com/sparsh-shrivastava/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Roster gives no Instagram handle; no official account confirmed in the digest.",
+  "Full date of birth, religion and named private relatives on biography sites left out per rules.",
+  "No brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

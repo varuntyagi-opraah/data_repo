@@ -1,0 +1,13 @@
+{"id":"097","name":"Shubham Londhe","reported_minor":false,
+"identity_note":"Linked via his own site portfolio.trainwithshubham.com and trainwithshubham.com, which name Shubham Londhe as founder of TrainWithShubham, matching the YouTube channel and Instagram bio. Adult professional.",
+"summary":"Shubham Londhe is a Pune-based DevOps and cloud educator who teaches in Hindi through the TrainWithShubham YouTube channel (about 201k subscribers) and Instagram (about 52k followers). His bio says he is a Google Developer Expert, ex-AWS, and a developer relations engineer at Temporal. He sells paid DevOps cohorts and courses and offers workshops and talks for colleges and teams. No press coverage, named brand deals, or controversies were found.",
+"achievements":[{"date":"-","detail":"Instagram bio states he is a Google Developer Expert (GDE) and claims a 350k community in India; not confirmed by Google's directory in this search.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/trainwithshubham__/"},
+{"date":"2023","detail":"Ran KubeWeek challenge with swag prizes and TWS scholarship giveaways for DevOps batches on his channel.","confidence":"Verified","checked":"headline only","url":"https://www.youtube.com/watch?v=ws4YWmylrDc"}],
+"background":[{"date":"-","detail":"Bio lists ex-Amazon/AWS and DevRel at Temporal; his site calls him Founder, DevRel, DevOps and Cloud educator, based in India.","confidence":"Verified","checked":"own post","url":"https://portfolio.trainwithshubham.com/"},
+{"date":"-","detail":"Founder of TrainWithShubham, which runs paid cohorts (10+ batches) and courses such as DevOps Interview Pro.","confidence":"Likely","checked":"article read","url":"https://www.trainwithshubham.com/courses/DevOps-Interview-Pro-66fd53cae481c66a152b8c17"}],
+"family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[{"date":"-","detail":"YouTube TrainWithShubham, about 201k subscribers, Hindi DevOps and cloud tutorials.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@trainwithshubham"},
+{"date":"-","detail":"GitHub organisation for TrainWithShubham.","confidence":"Likely","checked":"search summary","url":"https://github.com/trainwithshubham"},
+{"date":"-","detail":"Public Telegram channel.","confidence":"Unverified","checked":"search summary","url":"https://t.me/s/trainwithshubham/942"}],
+"not_found":["No press, interviews, awards, or controversies found; his portfolio lists no awards or named brand collaborations.","GDE status not independently confirmed.","One course-site testimonial complained of no reply from the instructor; a single anecdote, not recorded as a controversy."],
+"searches_run":2}

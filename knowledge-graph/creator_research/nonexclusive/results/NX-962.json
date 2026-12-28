@@ -1,0 +1,70 @@
+{
+  "id": "NX-962",
+  "name": "Madhu Gowda",
+  "reported_minor": false,
+  "identity_note": "Roster @madhu_0006 and linked @madhugowda06 match the creator name and references to Nikhil Nisha in supplied channel data; Grynow explicitly matches the Instagram handle. Unrelated producer and professional profiles excluded.",
+  "summary": "Madhu Gowda is a Kannada vlog creator using @madhu_0006 and @madhugowda06. A regional agency page reproduces Prince Jewellery, GRT and MetaShot promotions under the exact handle. Recent press revisits a 2025 Kabini driving incident and quotes her denying involvement in a separate alleged hit-and-run concerning Nikhil. Paid campaign terms and current legal outcomes remain unknown.",
+  "achievements": [
+    {
+      "date": "2022-08-16",
+      "detail": "Previously collected own YouTube upload is titled Received My Silver Play Button; records a self-reported channel milestone, not an independently audited subscriber count.",
+      "confidence": "Verified",
+      "checked": "own upload title in supplied brief; current fetch unavailable",
+      "url": "https://www.youtube.com/watch?v=y0nYrx6st2Y",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "-",
+      "detail": "Grynow's exact @madhu_0006 entry reproduces promotions for Prince Jewellery, GRT jewellery and MetaShot. Dates, original disclosure and payment were not established; promotional associations only (B).",
+      "confidence": "Likely",
+      "checked": "agency page read; exact creator section checked",
+      "url": "https://www.grynow.in/blog/top-religion-and-spirituality-influencers-in-karnataka-on-instagram.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [
+    {
+      "date": "2026-11-01",
+      "detail": "Asianet reports a resurfaced video of her driving at Kabini backwaters; it quotes Mysuru police saying this was a 2025 incident for which a case and legal action had already occurred. No new 2026 case or conviction established in this pass.",
+      "confidence": "Likely",
+      "checked": "Kannada article read; translated summary",
+      "url": "https://kannada.asianetnews.com/amp/tv-talk/youtuber-madhu-gowda-kabini-forest-old-video-viral-after-nikhil-gowda-hit-and-run-case-mysuru-sat/articleshow-q0ro503",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2026-11-03",
+      "detail": "Asianet quotes Madhu saying she was not present and did not initially know about the separate alleged hit-and-run involving Nikhil. That allegation is against him; it is not attributed to her.",
+      "confidence": "Likely",
+      "checked": "Kannada article read; translated summary",
+      "url": "https://kannada.asianetnews.com/entertainment/madhu-gowda-responds-for-the-first-time-regarding-youtuber-nikhil-gowda-hit-and-run-case/articleshow-9vb5no5",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "news": [],
+  "accounts": [
+    {
+      "date": "2026-12-02",
+      "detail": "Supplied creator profile links YouTube @madhugowda06 and mentions @nidhu_vastra; mention alone does not confirm business ownership.",
+      "confidence": "Verified",
+      "checked": "previously collected creator profile and official-channel data in supplied brief",
+      "url": "https://www.instagram.com/madhu_0006/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "not_found": [
+    "Five searches covered identity, campaigns, awards and current incidents; original Instagram and Silver Play Button video fetches failed and were not retried.",
+    "The McDonald's #AD result belongs to Kiccha Sudeepa in an adjacent agency-page row, not Madhu; excluded.",
+    "No confirmed ownership of Nidhu Vastra, original paid disclosure or current judicial disposition established.",
+    "No income estimates, health/pregnancy details or private relatives recorded."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 5
+}

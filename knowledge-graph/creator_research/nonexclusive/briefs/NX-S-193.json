@@ -1,0 +1,21 @@
+{
+ "id": "NX-S-193",
+ "name": "Tech Unique",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "",
+  "followers": 877,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 877,
+  "youtube_url": "https://youtube.com/@iamtechunique?si=_2fAcL4mVDd52E3-",
+  "youtube_subscribers": 66700
+ },
+ "possible_duplicate_roster_rows": []
+}

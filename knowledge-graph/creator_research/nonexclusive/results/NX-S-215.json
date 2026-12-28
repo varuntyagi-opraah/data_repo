@@ -1,0 +1,117 @@
+{
+ "id": "NX-S-215",
+ "name": "Fukra Insaan (Abhishek Malhan)",
+ "reported_minor": false,
+ "identity_note": "Roster gives 'Fukra Insaan', Delhi, 12.5M IG followers. The Fukra Insaan YouTube channel and multiple outlets identify the creator as Abhishek Malhan from Delhi. Possible duplicate roster row NX-621 'Fukra Insan'.",
+ "summary": "Fukra Insaan is the online name of Abhishek Malhan, a Delhi-based YouTuber, singer and reality-TV personality known for challenge videos, comedy and vlogs. He launched the Fukra Insaan channel in July 2019 and was runner-up on Bigg Boss OTT 2. In 2026 he was announced for Prime Video's The Traitors Season 2. His brother is fellow YouTuber Triggered Insaan.",
+ "achievements": [
+  {
+   "date": "2023",
+   "detail": "Runner-up on Bigg Boss OTT 2.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.indiatimes.com/entertainment/the-traitors-s2-who-is-abhishek-malhan-meet-the-popular-creator-and-bigg-boss-ott-runner-up/articleshow/133047336.html"
+  },
+  {
+   "date": "2026",
+   "detail": "Main Fukra Insaan channel reported at more than 13 million subscribers by mid-2026, with a separate gaming/live channel.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://rapturemuse.com/persons/abhishek-malhan"
+  },
+  {
+   "date": "-",
+   "detail": "Released music videos including 'Judaiyaan' with Jiya Shankar.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://rapturemuse.com/persons/abhishek-malhan"
+  }
+ ],
+ "background": [
+  {
+   "date": "1997",
+   "detail": "Born in 1997 as Abhishek Malhan (birth year as reported).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://ha.wikipedia.org/wiki/Abhishek_Malhan"
+  },
+  {
+   "date": "2019-07",
+   "detail": "Launched the Fukra Insaan YouTube channel in July 2019, focused on challenge, prank, roast and reaction videos.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "-",
+   "detail": "Studied at Lancer Convent School, New Delhi and earned a B.Com from Delhi College of Arts and Commerce.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "-",
+   "detail": "Cites global creators such as MrBeast and KSI as inspiration for high-budget challenge videos.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://gowikibio.com/abhishek-malhan-fukra-insaan-biography-roadies-2026/"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "His elder brother Nischay Malhan is the YouTuber Triggered Insaan.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.indiatimes.com/entertainment/the-traitors-s2-who-is-abhishek-malhan-meet-the-popular-creator-and-bigg-boss-ott-runner-up/articleshow/133047336.html"
+  },
+  {
+   "date": "-",
+   "detail": "His mother Dimple Malhan is a YouTuber known for cooking and family vlogs.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  },
+  {
+   "date": "-",
+   "detail": "His sister Prerna Malhan runs the travel channel Wanderers Hub.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://wikigama.org/wiki/Fukra_Insaan"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-08-08",
+   "detail": "Announced as a contestant on Prime Video's The Traitors Season 2.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.indiatimes.com/entertainment/the-traitors-s2-who-is-abhishek-malhan-meet-the-popular-creator-and-bigg-boss-ott-runner-up/articleshow/133047336.html"
+  },
+  {
+   "date": "2026",
+   "detail": "Biography site headline links him to Roadies 2026.",
+   "confidence": "Unverified",
+   "checked": "headline only",
+   "url": "https://gowikibio.com/abhishek-malhan-fukra-insaan-biography-roadies-2026/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official YouTube channel Fukra Insaan; its about text links Instagram @fukra_insaan and mentions a second YouTube channel and a Discord server.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/channel/UClfos9f7uDdoun8ZyE9jYFg"
+  }
+ ],
+ "not_found": [
+  "No brand deals, vehicles or controversies found in the digest.",
+  "Topic pages (ABP, Times Now, Filmibeat) gave no specific stories."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

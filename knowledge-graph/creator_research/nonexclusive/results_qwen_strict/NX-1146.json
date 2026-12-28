@@ -1,0 +1,40 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @alt.mehak has approximately 302,000 to 306,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/alt.mehak/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram profile bio includes the text 'Awesomesauce' and a public email address.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/alt.mehak/"
+  }
+ ],
+ "not_found": [
+  "Full name confirmation beyond handle",
+  "Professional background or niche details",
+  "Specific achievements or awards",
+  "Brand partnerships or ambassador roles",
+  "Controversies or news events",
+  "YouTube channel details",
+  "Age or birth date"
+ ],
+ "reported_minor": false,
+ "id": "NX-1146",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

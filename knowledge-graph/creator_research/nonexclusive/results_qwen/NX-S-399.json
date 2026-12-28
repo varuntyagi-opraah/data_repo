@@ -1,0 +1,106 @@
+{
+ "identity_note": "The search results identify Ritika Nayak as a Telugu film actress and model, not a social-media creator with a specific content niche. The roster lists an Instagram handle with 1.2M followers, but the provided digest does not confirm this handle belongs to the actress or provide a specific content category. The actress is confirmed to have a popular Instagram account, but the specific handle '@-' in the roster is a placeholder. No specific social-media creator named Ritika Nayak with a distinct digital content niche (e.g., tech, food, vlogging) is found in the digest; the results refer exclusively to the film actress.",
+ "summary": "Ritika Nayak is an Indian actress and model who works predominantly in the Telugu film industry. She made her debut in the 2022 film Ashoka Vanamlo Arjuna Kalyanam and gained wider recognition with the 2025 pan-Indian film Mirai. She is based in Hyderabad and was born in Delhi.",
+ "achievements": [
+  {
+   "date": "2022",
+   "detail": "Made her feature film debut in Ashoka Vanamlo Arjuna Kalyanam, which was her breakthrough film.",
+   "confidence": "Verified",
+   "checked": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ritika_Nayak"
+  },
+  {
+   "date": "2022",
+   "detail": "Nominated for SIIMA Award for Best Female Debut – Telugu for her role in Ashoka Vanamlo Arjuna Kalyanam.",
+   "confidence": "Verified",
+   "checked": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ritika_Nayak"
+  },
+  {
+   "date": "2025-09",
+   "detail": "Starred in the pan-Indian fantasy action-adventure film Mirai, which became her highest-grossing release.",
+   "confidence": "Verified",
+   "checked": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ritika_Nayak"
+  },
+  {
+   "date": "2026-08",
+   "detail": "Industry observers noted her flawless record in Telugu films following the release of Korean Kanakaraju.",
+   "confidence": "Likely",
+   "checked": "Ragalahari",
+   "url": "https://www.ragalahari.com/tollywood-news-2026-august/177646/ritika-nayak-continues-her-perfect-run-but-thats-not-enough"
+  }
+ ],
+ "background": [
+  {
+   "date": "2000-10-26",
+   "detail": "Born in Delhi, India, into an Odia family.",
+   "confidence": "Verified",
+   "checked": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ritika_Nayak"
+  },
+  {
+   "date": "-",
+   "detail": "Completed schooling from Delhi Police Public School, Safdurjung Enclave.",
+   "confidence": "Verified",
+   "checked": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ritika_Nayak"
+  },
+  {
+   "date": "-",
+   "detail": "Graduated from Shyama Prasad Mukherji College for Women.",
+   "confidence": "Verified",
+   "checked": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ritika_Nayak"
+  },
+  {
+   "date": "-",
+   "detail": "Currently based in Hyderabad.",
+   "confidence": "Likely",
+   "checked": "AllYourChoice",
+   "url": "https://www.allyourchoice.co.in/celebrity/ritika-nayak/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-10-27",
+   "detail": "Introduced as the character Padamataveedhi Janaki in Sundeep Kishan's film Powerpeta.",
+   "confidence": "Verified",
+   "checked": "m9.news",
+   "url": "https://www.m9.news/movienews/ritika-nayak-introduced-in-sundeep-kishans-powerpeta/"
+  },
+  {
+   "date": "2026-07-31",
+   "detail": "Stated in an interview that her first priority is Telugu cinema.",
+   "confidence": "Verified",
+   "checked": "New Indian Express",
+   "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Jul/31/teluguinterviews2026jul29ritika-nayak-my-first-priority-is-telugu-cinema"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Has a popular Instagram account.",
+   "confidence": "Likely",
+   "checked": "Famous Birthdays",
+   "url": "https://www.famousbirthdays.com/people/ritika-nayak.html"
+  }
+ ],
+ "not_found": [
+  "Specific Instagram handle (roster lists '@-')",
+  "YouTube channel name or subscriber count",
+  "Specific social media content category or niche",
+  "Confirmation that the 1.2M Instagram followers belong to the actress",
+  "Family details (parents/siblings are not publicly known or disclosed)",
+  "Vehicles",
+  "Brand partnerships or ambassador roles"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-399",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

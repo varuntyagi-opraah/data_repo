@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-315",
+ "name": "Devika Gupta",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @devikagupta029 (3.15M subscribers). The channel description links Instagram @devika029 and the press release and aggregator pages match the same roast/reaction channel. Roster holds no Instagram handle; no duplicate roster rows.",
+ "summary": "Devika Gupta is a Delhi/Noida-based YouTuber known for roast, reaction and viral-news commentary videos, with about 3.1M subscribers on her main channel. A press release says she has Silver and Gold Play Buttons and runs additional reaction and Shorts channels. Her own videos cover creator controversies and scams as commentary. No press-reported brand deals, awards articles or controversies about her were found; aggregator sites list a few sponsored videos.",
+ "achievements": [
+  {"date":"2022-05-31","detail":"Her own video announces receiving the YouTube Golden Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=6hwxDwxyyIk"},
+  {"date":"-","detail":"A press release states she holds three Silver and two Gold Play Buttons and runs three channels (main, reactions, Shorts); promotional, not independent.","confidence":"Unverified","checked":"article read","url":"https://www.freepressjournal.in/press-release/meet-devika-gupta-the-youtuber-turning-clean-roasting-into-a-digital-phenomenon"}
+ ],
+ "background": [
+  {"date":"-","detail":"Press release says she is from Noida and went viral in 2019 with the catchphrase 'Aisa kaise chalega didi/bhaiya', later popularising 'clean roasting' on YouTube.","confidence":"Unverified","checked":"article read","url":"https://www.freepressjournal.in/press-release/meet-devika-gupta-the-youtuber-turning-clean-roasting-into-a-digital-phenomenon"},
+  {"date":"-","detail":"Channel description: roasts, reactions, viral trends and controversy commentary.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@devikagupta029"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026","detail":"SponsorRadar (automated detection, not confirmed by brands) lists sponsored videos with Pocket Broker, Binomo and HAP.","confidence":"Unverified","checked":"search summary","url":"https://sponsorradar.com/channels/devikagupta029"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @devika029, linked in the YouTube channel description.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@devikagupta029"},
+  {"date":"-","detail":"Snapchat imdevika029 appears in search results; not opened.","confidence":"Unverified","checked":"search summary","url":"https://www.snapchat.com/add/imdevika029"}
+ ],
+ "not_found": ["No news reports on brand deals, controversies or awards about her found in 2 searches.","Her own videos cover other people's controversies; those are not controversies about her.","Education not found."],
+ "searches_run": 2
+}

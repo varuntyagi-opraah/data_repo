@@ -1,0 +1,74 @@
+{
+ "id": "NX-S-314",
+ "name": "Shivam Trivedi",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @shivam3vedi (1.22M subs, Delhi). Instagram @shivam3vedi bio states '1.2M subs on Youtube' and describes roasts, reactions and rants, matching the roster channel. Namesakes excluded: a PhD researcher at Ulm University and a Purdue student.",
+ "summary": "Shivam Trivedi is a Delhi-based YouTuber known for roast, rant, reaction and review videos, especially roasts of Bollywood films and TV. His channel has about 1.2M subscribers and his Instagram @shivam3vedi about 52K followers. Biography sites report he was born in 1997 in New Delhi and studied B.Tech at Amity University.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Biography site reports more than 265 million views for his roasts of Bollywood and TV plus original sketches.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/shivam-trivedi.html"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes his content as roasts, reactions and rants, citing 1.2M YouTube subscribers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/shivam3vedi/"
+  },
+  {
+   "date": "1997",
+   "detail": "Born in 1997 in New Delhi (birth year as reported).",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/video-creator/shivam-trivedi"
+  },
+  {
+   "date": "-",
+   "detail": "Reported to have studied at St. Angel's Senior Secondary School, New Delhi and done a B.Tech at Amity University.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/video-creator/shivam-trivedi"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "His sister has appeared with him in a Roadies XX 'Chuglee Session' video.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/shivam3vedi1997"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel Shivam Trivedi.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/shivam3vedi1997"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @shivam3vedi, about 52K followers, bio cites the 1.2M-sub YouTube channel; candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/shivam3vedi/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, brand deals or controversies found.",
+  "Namesakes excluded: Dr. Shivam Trivedi (Ulm PhD) and Shivam Trivedi (Purdue student)."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

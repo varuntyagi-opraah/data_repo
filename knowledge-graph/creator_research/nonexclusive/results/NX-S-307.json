@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-307", "name": "Bobby Ustad", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @bobbyustad (5.73M subscribers per brief), whose own description lists contact and an Instagram handle. A third-party stats site gave a different creator name and Instagram handle; not relied on. Age unknown; the channel is adult-oriented commentary and the creator has bought a house and car from YouTube earnings per video titles, so treated as adult, but not confirmed.",
+ "summary": "Bobby Ustad is a Hindi YouTube channel run from Delhi that posts clean roast and commentary videos on viral trends, influencers and scams. The channel has about 5.7 million subscribers and joined YouTube in April 2019. Video titles show it covers influencer news such as Thara Bhai Jogindar and has collaborated with creators such as Technical Gamerz and Exam Payal. No press coverage of brand deals or controversies was found.",
+ "achievements": [
+  {"date":"2022-08-14","detail":"Posted a video about receiving the YouTube Gold Play Button (1 million subscribers) with a collaborator, OG Ustad.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=bniAi1QNscQ"},
+  {"date":"2026","detail":"Channel at roughly 5.7 million subscribers and about 2.2 billion total views (third-party stats, Aug 2025 data for views).","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/@bobbyustad/youtube"}
+ ],
+ "background": [
+  {"date":"2019-04-13","detail":"YouTube channel joined April 2019; family-friendly roast and commentary in Hindi, per channel description.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@bobbyustad"},
+  {"date":"-","detail":"A third-party profile site names the creator as Ahmad Riyaz; single source only.","confidence":"Unverified","checked":"search summary","url":"https://app.favikon.com/public/profile/bobby-ustad-6a2f49e3b6727dd9194f6323/"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date":"2023-04-10","detail":"Posted a video titled 'Bought My Dream Car From Youtube Money'; model not checked.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Jx4TqjA9AFc"}
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram bobbyustad.yt, listed in the channel's own description. A third-party site lists @bobby_ustad instead; conflict not resolved.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@bobbyustad"},
+  {"date":"2022-08-14","detail":"Related channel referenced in video: OG Ustad (collaborator channel, relationship not checked).","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=bniAi1QNscQ"}
+ ],
+ "not_found": ["Two searches run; no press coverage of brand deals, awards, controversies or interviews found.","Search results were dominated by unrelated India's Got Latent coverage; none attributed to this creator.","Channel video titles about scams and influencers are commentary on others, not incidents involving him."],
+ "searches_run": 2
+}

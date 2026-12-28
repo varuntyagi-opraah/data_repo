@@ -1,0 +1,53 @@
+{
+ "identity_note": "The search results contain multiple distinct entities named 'Tech Unboxing'. The roster specifies a Mumbai-based creator with IG @- (130k) and YT @techunboxing007 (1.08M). The Facebook result for 'TechUnboxing007' matches the YouTube handle suffix and mentions a Hyundai Bayon drive, which aligns with the tech/auto niche. The website tech-unboxing.in and the YouTube channel 'Tech Unboxing Videos' (host Gil Davis) appear to be different entities or namesakes and are excluded. The Instagram handle in the roster is listed as '@-', which is a placeholder or error, so no specific IG handle is confirmed from the digest.",
+ "summary": "Tech Unboxing is a tech content creator based in Mumbai with approximately 1.08 million YouTube subscribers. The creator reviews consumer electronics such as TVs and has participated in automotive content, including a drive of the Hyundai Bayon.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Roster",
+   "url": "https://www.facebook.com/TechUnboxing007/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "2026-11-26",
+   "detail": "Took the Hyundai Bayon for a drive and explored its Dual Curved Panoramic Displays and Generative AI Voice features.",
+   "confidence": "Verified",
+   "checked": "Facebook Post",
+   "url": "https://www.facebook.com/TechUnboxing007/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @techunboxing007 has 1,080,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster",
+   "url": "https://www.youtube.com/@techunboxing007"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram account has 130,000 followers.",
+   "confidence": "Verified",
+   "checked": "Roster",
+   "url": "https://www.facebook.com/TechUnboxing007/"
+  }
+ ],
+ "not_found": [
+  "Specific Instagram handle (roster lists '@-')",
+  "Full name of the creator",
+  "Team details",
+  "Specific brand partnerships other than the Hyundai Bayon drive mentioned in the Facebook snippet"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-171",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

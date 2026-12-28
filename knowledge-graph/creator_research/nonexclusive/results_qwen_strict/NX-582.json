@@ -1,0 +1,45 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Bangalore (Blr) and previously in Bombay (Bom).",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/_.vishnupriyaaa_/"
+  },
+  {
+   "date": "-",
+   "detail": "Content niche includes Travel, Lifestyle, and Fashion.",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/_.vishnupriyaaa_/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @_.vishnupriyaaa_.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/_.vishnupriyaaa_/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific follower count verification from search results (roster says 374109, but no search result confirms this number)",
+  "Full name confirmation beyond the handle",
+  "City of birth or current residence beyond 'Bom/Blr' in bio"
+ ],
+ "reported_minor": false,
+ "id": "NX-582",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

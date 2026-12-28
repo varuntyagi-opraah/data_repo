@@ -1,0 +1,59 @@
+{
+ "id": "NX-844",
+ "name": "dia gautam",
+ "reported_minor": false,
+ "identity_note": "Instagram @diagautamm and Threads @diagautamm (Dia Vikram Gautam) match the roster. The Famous Birthdays profile matches the name and creator niche. Her bio gives age 19, so she is treated as an adult; only professional facts recorded.",
+ "summary": "Dia Gautam is a Delhi-based creator with about 238K Instagram followers and a YouTube channel listed at about 819K subscribers. Her bio gives her age as 19 and invites paid collaborations only. Famous Birthdays says she vlogged from Unacademy's Aarambh event in Bengaluru in 2024. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio gives age 19 and 'del' (Delhi).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/diagautamm/"
+  },
+  {
+   "date": "2024",
+   "detail": "Famous Birthdays says she shared a vlog from Unacademy's Aarambh event in Bengaluru, meeting creators including Triggered Insaan and Mythpat.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/dia-gautam.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @diagautamm, about 238K followers and 432 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/diagautamm/"
+  },
+  {
+   "date": "2026-08",
+   "detail": "Threads @diagautamm (Dia Vikram Gautam), about 8.1K followers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.threads.com/@diagautamm"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @diagautam listed on the roster with about 819K subscribers; not opened.",
+   "confidence": "Likely",
+   "checked": "roster listing",
+   "url": "https://www.youtube.com/@diagautam"
+  }
+ ],
+ "not_found": [
+  "Birth date on Famous Birthdays not recorded (rule).",
+  "@dia__gautam is an unrelated account.",
+  "No press coverage, brand campaigns or controversies found; family and personal details not sought because she was recently a minor."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

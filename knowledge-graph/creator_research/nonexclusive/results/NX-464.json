@@ -1,0 +1,38 @@
+{
+ "id": "NX-464",
+ "name": "Adah Sharma",
+ "reported_minor": false,
+ "identity_note": "Instagram handle adah_ki_adah (10M followers, bio 'Actor') matches the Bollywood and Telugu actress Adah Sharma; press pages cite the same actress of The Kerala Story.",
+ "summary": "Adah Sharma is a Mumbai-born actress who debuted in the horror film 1920 (2008) and later worked in Hindi, Telugu and Tamil films and TV. She led The Kerala Story (2023), reported as India's highest-grossing female-led film, and Bastar: The Naxal Story (2024). Press has reported brand roles with Nescafe, Garmin and Hilary Rhoda, plus a 2025 anti-drugs campaign. The Kerala Story brought criticism of the film and online trolling, which she answered publicly.",
+ "achievements": [
+  {"date":"2008","detail":"Debuted at 16 in 1920; Filmfare Best Female Debut nomination and Stardust Exciting New Face (Female) win reported for 2009.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Adah_Sharma"},
+  {"date":"2023","detail":"Lead in The Kerala Story, reported as India's highest-grossing female-led film (about 375 crore rupees per Wikipedia).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Adah_Sharma"},
+  {"date":"2024","detail":"Iconic Gold Awards Best Actress (Critics Choice) and Zee Cine Awards Best Actor Female listed for The Kerala Story.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Adah_Sharma"}
+ ],
+ "background": [
+  {"date":"1992","detail":"Born in Mumbai; attended Auxilium Convent High School, Bandra; trained in Kathak, also gymnastics and Silambam.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Adah_Sharma"},
+  {"date":"2014-2025","detail":"Films include Hasee Toh Phasee, Heart Attack, Commando 2 and 3, Selfiee, Bastar: The Naxal Story and Tumko Meri Kasam; TV includes Pukaar and Reeta Sanyal.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Adah_Sharma"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2025-12","detail":"Named face of the Youth for Change Bharat 'Say No to Drugs' campaign launched in Indore.","confidence":"Unverified","checked":"search summary","url":"https://www.lokmattimes.com/entertainment/adah-sharma-named-face-of-say-no-to-drugs-campaign-real-highs-come-from-living-sober-says-actress-a475"},
+  {"date":"2018","detail":"Garmin India fitness-tech campaign reported as an endorsement.","confidence":"Unverified","checked":"search summary","url":"https://koimoi.com/bollywood-news/adah-sharma-to-endorse-german-brand-garmin"},
+  {"date":"2017","detail":"Reported as the face of Nescafe coffee ads.","confidence":"Unverified","checked":"search summary","url":"https://www.business-standard.com/article/news-ians/adah-sharma-to-front-ads-of-coffee-brand-117090701141_1.html"},
+  {"date":"-","detail":"Hilary Rhoda named her face of its festive campaign 'Iss Festive Thoda Aurr' (date not confirmed).","confidence":"Unverified","checked":"search summary","url":"https://bwretailworld.com/beauty/cosmetics-skin-care/hilary-rhoda-names-adah-sharma-face-of-festive-campaign"}
+ ],
+ "controversies": [
+  {"date":"2023-05","detail":"Critics called The Kerala Story propaganda, alleging it made false claims about conversions of Kerala women; she defended the film as about ISIS recruitment. Cast also reported receiving threats; calls for a ban came from some politicians. Outcome not established here.","confidence":"Unverified","checked":"search summary","url":"https://www.outlookindia.com/art-entertainment/adah-sharma-to-those-calling-the-kerala-story-a-propaganda-film-google-two-words-isis-and-brides--news-284283"},
+  {"date":"2024-03-26","detail":"After attending an Iftar party on 24 March 2024, X users criticised her over The Kerala Story; she replied that terrorists are villains, not Muslims.","confidence":"Likely","checked":"article read","url":"https://www.siasat.com/terrorists-are-villains-not-muslims-adah-sharma-reacts-to-trolls-post-iftar-party-2999534/"},
+  {"date":"2023-05-14","detail":"She and director Sudipto Sen were in a road accident on the way to a promotion in Karimnagar; she said the team was safe. She was the affected party.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/amp/entertainment/the-kerala-story-actress-adah-sharma-director-sudipto-sen-meet-with-accident-amid-death-threats"}
+ ],
+ "news": [
+  {"date":"2023-05","detail":"Trolled by some users for tweeting about The Kerala Story in Tamil.","confidence":"Unverified","checked":"headline only","url":"https://businesstoday.in/latest/trends/story/thats-not-malayalam-netizens-troll-adah-sharma-for-tweeting-the-kerala-story-in-tamil-380332-2023-05-07"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram adah_ki_adah, about 10M followers; bio points to her official YouTube page (URL not found).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/adah_ki_adah/"},
+  {"date":"-","detail":"X account @adah_sharma cited on Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Adah_Sharma"}
+ ],
+ "not_found": ["YouTube channel URL not located","Family/relationships not researched (none public beyond private relatives)","Lokmat Times page returned 403; not retried","No apology found"],
+ "searches_run": 2
+}

@@ -1,0 +1,37 @@
+{
+ "id": "NX-770",
+ "name": "Govind Singh",
+ "reported_minor": false,
+ "identity_note": "Instagram search results for @oyee_gudduuu match the roster handle and bio.",
+ "summary": "Govind Singh (@oyee_gudduuu) is a comedy creator on Instagram with about 351K followers whose bio reads 'Trying to make you laugh'.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio reads 'Trying to make you laugh', indicating comedy content.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/oyee_gudduuu/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @oyee_gudduuu, about 351K followers and 483 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/oyee_gudduuu/"
+  }
+ ],
+ "not_found": [
+  "Aaj Tak and NDTV pages refer to politicians named Govind Singh; left out.",
+  "No news, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

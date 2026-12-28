@@ -1,0 +1,31 @@
+{
+ "id": "NX-781",
+ "name": "Dishi Jain",
+ "reported_minor": false,
+ "identity_note": "Roster handle @dishi.jain5 matches the Instagram profile. A biography site describes an Indian content creator named Dishi Jain without citing the handle, so it is marked Unverified. Fortune India author Dishi Jain is a namesake.",
+ "summary": "Dishi Jain (@dishi.jain5) is a Delhi-based creator with about 820K Instagram followers. Her bio says 'itrana is my passion'. A biography site describes her as a comedy, prank and relatable-lifestyle creator who went viral around 2021, but this is not confirmed by other sources. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "2021",
+   "detail": "Biography site describes her as an Indian content creator known for comedy sketches, prank videos and lifestyle content, viral since 2021.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/dishi-jain/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Fortune India author Dishi Jain is a namesake (business journalist).",
+  "@dishi._.jain is not confirmed as hers.",
+  "No news coverage, brand partnerships or controversies found.",
+  "Biography site says education and family details are not public."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

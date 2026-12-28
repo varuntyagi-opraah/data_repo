@@ -1,0 +1,12 @@
+{
+ "id": "NX-489", "name": "NITISHA", "reported_minor": false,
+ "identity_note": "Instagram @tishachopraaa (display name Nitisha Chopra) matches the roster handle and bio. A publicbiography.com page on a 'Nitisha Chopra' gives no handle and was excluded; an Uttarakhand news item about BJP block chief Nitisha Shah is a namesake.",
+ "summary": "Nitisha Chopra (@tishachopraaa) has about 37K Instagram followers; the roster lists Mumbai. Her bio references a second account, @nitishasdigicam. No press coverage referring to her was found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @tishachopraaa (Nitisha Chopra) with about 37K followers and 501 posts; bio lists a second account @nitishasdigicam.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/tishachopraaa/"}
+ ],
+ "not_found": ["Biography-site page on Nitisha Chopra not attributed (no handle match).", "Nitisha Shah caste-certificate story is a namesake.", "Bio contact email not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

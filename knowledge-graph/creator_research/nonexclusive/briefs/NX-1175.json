@@ -1,0 +1,29 @@
+{
+ "id": "NX-1175",
+ "name": "Sonam",
+ "team": "Samsung",
+ "city_on_roster": "Roorkee",
+ "instagram": {
+  "handle": "bby_queen_67_",
+  "followers": 356704,
+  "bio": "Live life Enjoy “\nDM for paid Promotion"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-09-14",
+    "text": "🚨 GURUGRAM ROAD RAGE INCIDENT 🚨 A woman rider has alleged that she was chased and deliberately hit by a white Maruti Suzuki Ciaz on Golf Cou",
+    "url": "https://www.instagram.com/p/DdS8CxbyZgc/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/bby_queen_67_?utm_source=qr",
+  "instagram_followers": 355981,
+  "youtube_url": "https://youtube.com/@free_saurabh?si=qzNboyuDSKQNRe06",
+  "youtube_subscribers": 5470
+ },
+ "possible_duplicate_roster_rows": []
+}

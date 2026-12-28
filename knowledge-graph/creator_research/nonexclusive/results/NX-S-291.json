@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-291",
+ "name": "Abhishek Soni",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @abhisoniii (442K, Jaipur). The digest returned no results; possible duplicate NX-054 (same name) noted but not merged.",
+ "summary": "The digest returned no results for this creator. Only the roster data (YouTube @abhisoniii, about 442K subscribers, Jaipur) is known.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @abhisoniii listed on the roster with about 442K subscribers.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@abhisoniii"
+  }
+ ],
+ "not_found": [
+  "Digest searches returned 0 results.",
+  "Possible duplicate roster row NX-054 (Abhishek Soni, same name) not merged."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

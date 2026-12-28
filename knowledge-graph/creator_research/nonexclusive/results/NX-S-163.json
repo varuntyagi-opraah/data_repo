@@ -1,0 +1,25 @@
+{
+ "id": "NX-S-163",
+ "name": "Desi Gabru tech",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @desigabrutech (about 89K subscribers) and no Instagram handle. The YouTube channel page and a Facebook page share the exact name and tech niche.",
+ "summary": "Desi Gabru Tech is a Hindi tech YouTube channel from UP with about 89K subscribers, describing itself as 'all about tech'. A Facebook page of the same name has about 26.8K likes. No official Instagram account was identified.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "The YouTube channel describes itself as 'all about tech' and asks viewers to subscribe for 'Khatarnaak Videos'.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/c/DesiGabruTech/videos"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Facebook page 'Desi Gabru Tech' ('all about Quality Tech Videos') with about 26,778 likes.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.facebook.com/desigabrutech/"}
+ ],
+ "not_found": [
+  "No official Instagram account found in the digest.",
+  "Creator's personal name not found; no press, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

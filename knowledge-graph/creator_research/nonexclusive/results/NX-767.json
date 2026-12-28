@@ -1,0 +1,51 @@
+{
+ "id": "NX-767",
+ "name": "Sahil Bhatia",
+ "reported_minor": false,
+ "identity_note": "Instagram results for @verified_defalter_ match the roster handle and bio; a Social Blade YouTube page uses the same handle (verified_defalter).",
+ "summary": "Sahil Bhatia (@verified_defalter_) is an Instagram creator with about 297K followers, managed by @creators.clout. His bio says his YouTube has passed 1 lakh subscribers, and a YouTube channel named Sahil Bhatia-SHALU uses the matching handle.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio says his YouTube channel has passed 1 lakh subscribers.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/verified_defalter_/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio says he is managed by @creators.clout.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/verified_defalter_/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @verified_defalter_, about 297K followers and 1,192 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/verified_defalter_/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel 'Sahil Bhatia-SHALU' with handle verified_defalter, tracked on Social Blade.",
+   "confidence": "Likely",
+   "checked": "stats site",
+   "url": "https://socialblade.com/youtube/handle/verified_defalter"
+  }
+ ],
+ "not_found": [
+  "No news, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

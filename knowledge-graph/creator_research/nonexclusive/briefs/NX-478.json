@@ -1,0 +1,37 @@
+{
+ "id": "NX-478",
+ "name": "TANISHA",
+ "team": "UNKNOWN",
+ "city_on_roster": "Ahemdabad",
+ "instagram": {
+  "handle": "taniiissha",
+  "followers": 47747,
+  "bio": "lil miss finance girl 🗝️♡︎☻︎✧🪞\ndigital creator | fashion, beauty & lifestyle\ncreative direction • social media • branding\n🇮🇳🇬🇧"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-08-05",
+    "text": "Never Before. Never Again. some outfits are just timeless and with @riyaassat I stepped into timeless elegance, where every piece beautifull",
+    "url": "https://www.instagram.com/p/DbsFPTtq_kj/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/taniiissha/?utm_source=ig_web_button_share_sheet",
+  "instagram_followers": 47200,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-205",
+   "name": "Tanisha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

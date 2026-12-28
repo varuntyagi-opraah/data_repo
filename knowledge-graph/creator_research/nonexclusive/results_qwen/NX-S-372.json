@@ -1,0 +1,62 @@
+{
+ "identity_note": "The creator is Vibhu Varshney, known online as 'Guddu Bhaiya' and 'Dilse Paneer'. The digest confirms he is a comedy content creator and vlogger. Note: The roster lists IG @- with 1.2M followers, but the digest identifies his active handle as @dilsepaneer with 1M followers. A duplicate entry NX-S-308 exists with the same name.",
+ "summary": "Vibhu Varshney is an Indian comedy content creator and vlogger known for his YouTube channels and Instagram presence. He is recognized for his 'Guddu Bhaiya' persona and content featuring relatable scenarios and cultural references. He appeared in the television series Ashish Chanchlani Vines in 2023.",
+ "achievements": [
+  {
+   "date": "2023",
+   "detail": "Appeared as the character Badbu in the television series Ashish Chanchlani Vines.",
+   "confidence": "Likely",
+   "checked": "reputable outlet",
+   "url": "https://starsunfolded.com/vibhu-varshney/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "He is a comedy content creator who produces humorous videos on YouTube and Instagram featuring relatable everyday scenarios.",
+   "confidence": "Verified",
+   "checked": "aggregator site",
+   "url": "https://app.favikon.com/public/profile/vibhu-varshney-6392985344a6c2032cd551cf/"
+  },
+  {
+   "date": "-",
+   "detail": "He is known for running two YouTube channels, including one focused on vlogs.",
+   "confidence": "Likely",
+   "checked": "aggregator site",
+   "url": "https://www.famousbirthdays.com/people/vibhu-varshney.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "His Instagram handle is @dilsepaneer with 1M followers.",
+   "confidence": "Verified",
+   "checked": "creator's own account",
+   "url": "https://www.instagram.com/dilsepaneer/"
+  },
+  {
+   "date": "-",
+   "detail": "His YouTube channel handle is @VibhuVarshney.",
+   "confidence": "Verified",
+   "checked": "creator's own account",
+   "url": "https://www.youtube.com/@VibhuVarshney"
+  }
+ ],
+ "not_found": [
+  "City",
+  "Team",
+  "Full birth date (only year 1994 found)",
+  "Net worth",
+  "Family details",
+  "Vehicle details"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-372",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

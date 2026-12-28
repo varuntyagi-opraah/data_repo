@@ -1,0 +1,12 @@
+{
+ "id": "NX-251", "name": "Jb Bruce", "reported_minor": false,
+ "identity_note": "Instagram @bruce_39o matches the roster handle and bio.",
+ "summary": "Jb Bruce (@bruce_39o) has about 36K Instagram followers; the roster lists Chennai. The bio gives no content niche, and the digest has no press coverage.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @bruce_39o with about 36K followers and 226 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bruce_39o/"}
+ ],
+ "not_found": ["Content niche and real name not stated in digest.", "No press, awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

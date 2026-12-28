@@ -1,0 +1,30 @@
+{
+ "id": "NX-1164",
+ "name": "Ishika Farma",
+ "reported_minor": false,
+ "identity_note": "Instagram @ishika.farma and YouTube @IshikaFarmayt match the roster handle, channel and bio (SRCC, Gurugram, fashion/beauty/lifestyle). The eatmy.news interview names Ishika Farma with the same niche; the name is distinctive.",
+ "summary": "Ishika Farma (@ishika.farma) is a Gurugram-based fashion, beauty and lifestyle UGC creator with about 58K Instagram followers and a small YouTube channel. She is an SRCC graduate (2021) who moved from a corporate career to full-time content creation. A July 2026 online interview profiled her focus on authentic storytelling and brand collaborations.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes fashion, beauty and lifestyle UGC content, gives Gurugram as her location and lists SRCC'21.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ishika.farma/"},
+  {"date": "-", "detail": "Her YouTube channel describes her as an SRCC graduate turned full-time content creator covering fashion, beauty, lifestyle and travel.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@IshikaFarmayt"},
+  {"date": "2026-07", "detail": "An online interview says she moved from balancing a corporate career with content creation to becoming a full-time fashion, beauty and lifestyle creator.", "confidence": "Unverified", "checked": "article read", "url": "https://www.eatmy.news/2026/07/ishika-farma-authentic-content-creator-interview.html"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date": "2026-07-17", "detail": "eatmy.news published an interview with her titled around authenticity in content creation.", "confidence": "Unverified", "checked": "article read", "url": "https://www.eatmy.news/2026/07/ishika-farma-authentic-content-creator-interview.html"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @ishika.farma with about 58K followers and 638 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/ishika.farma/"},
+  {"date": "-", "detail": "YouTube channel @IshikaFarmayt (about 552 subscribers per the roster).", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@IshikaFarmayt"}
+ ],
+ "not_found": [
+  "The interview mentions brand collaborations but names no brands; none recorded.",
+  "No awards or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

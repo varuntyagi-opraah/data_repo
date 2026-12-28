@@ -1,0 +1,53 @@
+{
+ "id": "NX-872",
+ "name": "Kareena Tekwani",
+ "reported_minor": false,
+ "identity_note": "Roster handle @kareena.t matches the Instagram profile (Jaipur, beauty and fashion, Forbes India Top 100 Digital Stars '24); the eatmy.news interview names Kareena Tekwani as a Jaipur-based beauty creator. @kareenatekwani (133 followers) is a different account.",
+ "summary": "Kareena Tekwani (@kareena.t) is a Jaipur-based makeup, skincare and fashion creator with about 313K Instagram followers and about 505K YouTube subscribers. She was featured in Forbes India's Top 100 Digital Stars list in 2024. In a 2026 interview she described growing her channel from a college hobby into honest, budget-friendly beauty content. No controversies were found.",
+ "achievements": [
+  {
+   "date": "2024",
+   "detail": "Bio lists her as one of Forbes India's Top 100 Digital Stars 2024.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kareena.t/"
+  },
+  {
+   "date": "2024-10-15",
+   "detail": "Forbes India headline features Kareena Tekwani.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWozT2lIelJWTzBWbHhZai05VjItXzdIbTI5bFFrMlJOLVdiYms0QXI3aWs3S2pTVFdnSndKYXJ5RXpnVjBjQnRtNm41amFVTkFiSGxSR2t4d2g0RUt1LWpWNjA4TnpIVzRfNmtUN1Zfajh0ZEVlZ1NlT3BaVExGTXhHbW55UQ?oc=5"
+  }
+ ],
+ "background": [
+  {
+   "date": "2026-03-02",
+   "detail": "Interview describes her as a Jaipur-based beauty, fashion and lifestyle creator whose work grew from a college hobby into budget-friendly, honest beauty content; she called the Forbes feature one of her biggest milestones.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://www.eatmy.news/2026/03/kareena-tekwani-blindly-following.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @kareenatekwani (about 505,000 subscribers per roster).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@kareenatekwani"
+  }
+ ],
+ "not_found": [
+  "No press-reported brand partnerships or controversies found.",
+  "Instagram @kareenatekwani (133 followers) is not confirmed as hers.",
+  "Business email in bio not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

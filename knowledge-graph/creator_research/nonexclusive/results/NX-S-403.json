@@ -1,0 +1,53 @@
+{
+ "id": "NX-S-403",
+ "name": "MAANASA CHOUDHARY",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and 743K followers. Results consistently describe Telugu/Tamil film actress Maanasa Choudhary; tied to the roster row on the distinctive name only, so rows are capped at Unverified.",
+ "summary": "Maanasa Choudhary (earlier credited as Manasa Chowdary) is an Indian film actress who started in 2022. IMDb lists her for Bubblegum (2023), Lucky Baskhar (2024) and Aaryan (2025). The link to the roster row rests on name only.",
+ "achievements": [
+  {
+   "date": "2023-2025",
+   "detail": "IMDb lists her for Bubblegum (2023), Lucky Baskhar (2024) and Aaryan (2025).",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.imdb.com/name/nm13867316/"
+  },
+  {
+   "date": "2022-2023",
+   "detail": "Biography page lists earlier credits Emoji (2022) and Mustafa Mustafa (2023), and notes she was earlier known as Manasa Chowdary.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.bollywoodbiography.in/maanasa-choudhary.html"
+  }
+ ],
+ "background": [
+  {
+   "date": "2000",
+   "detail": "Biography site says she was born in 2000 in Chennai and began her career in 2022.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.wikibiostar.com/profile/maanasa-choudhary/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-12-15",
+   "detail": "Gallery page shows her at the Bubblegum trailer launch event.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.ragalahari.com/stars/profile/97828/maanasa-choudhary.aspx"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "No Instagram handle found in the digest to confirm the roster row.",
+  "Full date of birth appears on IMDb and biography sites; only the year is recorded.",
+  "No brand deals, controversies or personal news found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

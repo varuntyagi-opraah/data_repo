@@ -1,0 +1,69 @@
+{
+ "id": "NX-669",
+ "name": "Khyati Sharma",
+ "reported_minor": false,
+ "identity_note": "Roster handle @itsmekhyatiii; secondary account @alsokhyatiii and the eatmy.news interview both name the handle.",
+ "summary": "Khyati Sharma (@itsmekhyatiii), known for the tagline 'That Long Hair Girl', makes funny, relatable and lifestyle content, with about 569K Instagram followers. Her bio lists Delhi and Bangalore and claims about 5.2 lakh YouTube subscribers. She runs a second Instagram account, @alsokhyatiii, and is on Threads. A biography site says she also works in IT.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Instagram bio claims about 5.2 lakh YouTube subscribers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/itsmekhyatiii/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Delhi and Bangalore and describes funny, relatable and lifestyle content under the tagline 'That Long Hair Girl'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/itsmekhyatiii/"
+  },
+  {
+   "date": "-",
+   "detail": "Biography site says she balances a corporate IT career with content creation and went viral around 2024.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.timotamo.com/celebrities/khyati-sharma/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-02",
+   "detail": "Blog eatmy.news published an interview with her, interviewed by Monika Bhardwaj, describing her as an actor, model and digital creator.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.eatmy.news/2026/02/khyati-sharma-i-want-my-audience-to.html"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Second Instagram account @alsokhyatiii (about 38K followers) names @itsmekhyatiii as her main account.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/alsokhyatiii/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @itsmekhyatiii.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.threads.com/@itsmekhyatiii"
+  }
+ ],
+ "not_found": [
+  "Times of India 'Khyati Sharma' topic page not confirmed to be about this creator; left out.",
+  "YouTube channel URL not found in digest.",
+  "Biography-site claims about family and dating left out.",
+  "No brand deals or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

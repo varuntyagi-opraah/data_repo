@@ -1,0 +1,90 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "TEDx Speaker",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/momwearsprada/"
+  },
+  {
+   "date": "-",
+   "detail": "NDTV Mom Influencer",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/momwearsprada/"
+  },
+  {
+   "date": "-",
+   "detail": "TOI Parent Voice",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/momwearsprada/"
+  },
+  {
+   "date": "-",
+   "detail": "Mentor for Mrs India",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/momwearsprada/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Co-Founder of @racksretail",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/momwearsprada/"
+  },
+  {
+   "date": "-",
+   "detail": "Co-Founder of @leagueofchampions_sv",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/momwearsprada/"
+  },
+  {
+   "date": "-",
+   "detail": "Based in Delhi",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/momwearsprada/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-05-14",
+   "detail": "Shared her trials and tribulations as a mother and an influencer in an interview regarding the quirky side of motherhood.",
+   "confidence": "Likely",
+   "checked": "Reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://thecsrjournal.in/quirky-motherhood-momwearsprada-mother-influencer-mothers-day-interview-talk"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @momwearsprada with 395,110 followers",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/momwearsprada/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific brand partnerships or sponsored campaigns",
+  "Family details",
+  "Vehicles",
+  "Controversies"
+ ],
+ "reported_minor": false,
+ "id": "NX-1084",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

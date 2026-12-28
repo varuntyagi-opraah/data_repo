@@ -1,0 +1,52 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has over 3 million YouTube subscribers.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/sachin_rawat_16/"
+  },
+  {
+   "date": "-",
+   "detail": "Has over 4 million Facebook followers.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/sachin_rawat_16/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Noida.",
+   "confidence": "Verified",
+   "checked": "roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/sachin_rawat_16/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @sachin_rawat_16 with 418K followers.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/sachin_rawat_16/"
+  }
+ ],
+ "not_found": [
+  "Search results for 'Sachin Rawat' returned multiple profiles for a freelance science writer based in Bangalore (e.g., on Science News, AAAS, Complexity Science Hub), which are namesakes and not the Noida-based YouTuber.",
+  "Specific YouTube channel name or URL was not provided in the digest, only subscriber count via Instagram bio.",
+  "Full name confirmation beyond the handle was not possible due to the prevalence of the namesake science writer in search results."
+ ],
+ "reported_minor": false,
+ "id": "NX-771",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

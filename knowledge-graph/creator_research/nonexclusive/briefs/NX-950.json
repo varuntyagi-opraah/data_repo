@@ -1,0 +1,29 @@
+{
+ "id": "NX-950",
+ "name": "Megha",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "_megha_ponnamma",
+  "followers": 49397,
+  "bio": "Trusting the divine plan🪬\nMysore📍Bangalore \nDm for paid collb"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/_megha_ponnamma?igsh=emhoZmN5amJtYzV2",
+  "instagram_followers": 13700,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-322",
+   "name": "Megha",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

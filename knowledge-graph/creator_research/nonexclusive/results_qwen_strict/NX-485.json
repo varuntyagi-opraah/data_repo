@@ -1,0 +1,68 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has over 560k YouTube subscribers as stated in her Instagram bio.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/_mansi_kukreja/"
+  },
+  {
+   "date": "-",
+   "detail": "Is an Instagram verified profile.",
+   "confidence": "Likely",
+   "checked": "Socialveins profile data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/_mansi_kukreja"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Dehradun, with presence in Delhi and Mumbai.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/_mansi_kukreja/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Building the brand @kanyaaccessories.store.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/_mansi_kukreja/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @_mansi_kukreja with 275K followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/_mansi_kukreja/"
+  },
+  {
+   "date": "-",
+   "detail": "Has a Threads profile linked to @_mansi_kukreja.",
+   "confidence": "Likely",
+   "checked": "Socialveins profile data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/_mansi_kukreja"
+  }
+ ],
+ "not_found": [
+  "YouTube channel name and subscriber count (bio mentions 560k+ but no specific channel URL provided in digest)",
+  "Specific brand partnerships or sponsored campaigns (only brand building mentioned)",
+  "Net worth or income details",
+  "Education details"
+ ],
+ "reported_minor": false,
+ "id": "NX-485",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

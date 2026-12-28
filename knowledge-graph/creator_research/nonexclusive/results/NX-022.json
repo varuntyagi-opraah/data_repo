@@ -1,0 +1,89 @@
+{
+ "id": "NX-022",
+ "name": "NIKITIN DHEER",
+ "reported_minor": false,
+ "identity_note": "Instagram @nikitindheer (display name in Devanagari, निकितिन धीर) matches the roster; Wikipedia and news pages refer to actor Nikitin Dheer by full name.",
+ "summary": "Nikitin Dheer is an Indian actor in Hindi and Telugu films and Hindi television, on Instagram as @nikitindheer (about 608K followers). Wikipedia says he debuted in Jodhaa Akbar (2008) and is known as Astika in Naagarjuna and Thangabali in Chennai Express. He played Ravan in Shrimad Ramayan (launched January 2024) and appears in Raktanchal 3. He is the son of Mahabharat actor Pankaj Dheer, who died after a cancer battle, and is married to TV actress Kratika Sengar.",
+ "achievements": [
+  {
+   "date": "2008",
+   "detail": "Made his acting debut in the film Jodhaa Akbar.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Nikitin_Dheer"
+  },
+  {
+   "date": "-",
+   "detail": "Known for playing Astika in Naagarjuna and the villain Thangabali in Chennai Express (per Wikipedia and cited headlines).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Nikitin_Dheer"
+  },
+  {
+   "date": "2023-12",
+   "detail": "Announced as Ravan in Shrimad Ramayan, launching 1 January 2024.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/topic/Nikitin-Dheer/news"
+  },
+  {
+   "date": "-",
+   "detail": "Hindustan Times exclusive on Raktanchal 3, a revenge drama, mentions his involvement.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.hindustantimes.com/topic/nikitin-dheer"
+  }
+ ],
+ "background": [],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Married TV actress Kratika Sengar in an arranged marriage; the couple had a baby girl (per Wikipedia citations).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Nikitin_Dheer"
+  },
+  {
+   "date": "-",
+   "detail": "His father, Mahabharat actor Pankaj Dheer, died at 68 after a cancer battle; Nikitin posted a tribute calling him 'best dad'.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.hindustantimes.com/topic/nikitin-dheer"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Recalled Dharmendra calling from the ICU after Pankaj Dheer's death.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.hindustantimes.com/topic/nikitin-dheer"
+  },
+  {
+   "date": "-",
+   "detail": "Criticised paparazzi as 'vultures' over coverage of Dharmendra's health.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.hindustantimes.com/topic/nikitin-dheer"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @nikitindheer, about 608K followers, 114 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/nikitindheer/"
+  }
+ ],
+ "not_found": [
+  "@nikitindheer_ (14 followers) is not the creator.",
+  "Exact dates for the Pankaj Dheer and Dharmendra headlines were not given (relative dates only).",
+  "No brand deals or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

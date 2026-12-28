@@ -1,0 +1,44 @@
+{
+ "id": "NX-811",
+ "name": "Yash Raj Mehra",
+ "reported_minor": false,
+ "identity_note": "Instagram @bas_yash_yar (display name Yash raj mehra) matches the roster. Only profile listings were found.",
+ "summary": "Yash Raj Mehra posts on Instagram as @bas_yash_yar (about 580K followers) and lists Delhi and Mumbai as his locations. His bio points to a YouTube channel. A small fan page describes him as a comedian and actor. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Delhi / Mumbai as his locations and links a YouTube channel.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/bas_yash_yar/"
+  },
+  {
+   "date": "-",
+   "detail": "A fan page (@bas_yash_yar_, 41 followers) describes him as a comedian and actor.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/bas_yash_yar_/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @bas_yash_yar, about 580K followers, 634 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/bas_yash_yar/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel URL not in the digest.",
+  "No press, brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

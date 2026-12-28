@@ -1,0 +1,39 @@
+{
+ "id": "NX-533",
+ "name": "Sahil Gaikwad",
+ "reported_minor": false,
+ "identity_note": "Roster handle @sahil_gaikwad_official and roster YouTube @the_sahil_gaikwad; the Instagram bio references a 366K+ YouTube audience, consistent with the roster channel.",
+ "summary": "Sahil Gaikwad (@sahil_gaikwad_official) is a Pune/Sangli creator making comedy and family content, with about 148K Instagram followers and about 369K YouTube subscribers. His bio describes him as an engineer and says he is managed by @markenza.in.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Pune and Sangli, describes him as an engineer making comedy and family content, and names @markenza.in as management.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/sahil_gaikwad_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @the_sahil_gaikwad (roster; bio cites a 366K+ YouTube audience).",
+   "confidence": "Likely",
+   "checked": "roster and own bio",
+   "url": "https://www.youtube.com/@the_sahil_gaikwad"
+  }
+ ],
+ "not_found": [
+  "Cinematographer Sahil Gaikwad (sahilgaikwad.com) is a namesake; left out.",
+  "Loksatta report on a Dombivli murder case involving a 'Sahil Gaikwad' is a namesake; left out.",
+  "Instagram @chef_sahilgaikwad_official is a different person; left out.",
+  "No press coverage, brand deals or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

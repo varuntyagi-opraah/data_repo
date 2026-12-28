@@ -1,0 +1,69 @@
+{
+  "id": "NX-603",
+  "name": "Reenu Debnath",
+  "reported_minor": false,
+  "identity_note": "The Hollywood Reporter India explicitly identifies @reenu_debnath and resolves the earlier interview identity doubt. This pass records professional information only; exact current age was not independently verified.",
+  "summary": "Reenu Debnath creates observational comedy and character sketches. The Hollywood Reporter India included her in its Creator A-List 2026 and reported her 2025 MAAC Breakthrough Star award. WhosThat360 confirms her Entertaining Video of 2025 award. Named paid campaigns still need direct disclosure evidence.",
+  "achievements": [
+    {
+      "date": "2026",
+      "detail": "Included in The Hollywood Reporter India's Creator A-List 2026; the feature explicitly gives @reenu_debnath.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.hollywoodreporterindia.com/features/insight/creator-a-list-2026-15-indian-content-creators-who-made-a-mark-this-year",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2025",
+      "detail": "The Hollywood Reporter India reports a Breakthrough Star of the Year award at MAAC's 24FPS Creators Fest.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.hollywoodreporterindia.com/features/insight/creator-a-list-2026-15-indian-content-creators-who-made-a-mark-this-year",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2025",
+      "detail": "Award organiser confirms she received Entertaining Video of 2025 at WhosNext2025; report published 5 January 2026.",
+      "confidence": "Verified",
+      "checked": "official organiser page read",
+      "url": "https://www.whosthat360.com/videos/reenu-debnath-wins-entertaining-video-of-2025-award-at-whosnext2025-1043221",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "background": [
+    {
+      "date": "2025-07-07",
+      "detail": "Interview describes starting content in 2020, moving to observational comedy in 2023 and doing her own scripting, filming and editing.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.shethepeople.tv/interviews/reenu-debnath-small-town-creator-interview-9393858",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "2026-12-02",
+      "detail": "Roster Instagram @reenu_debnath is explicitly matched by the Hollywood Reporter feature.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.hollywoodreporterindia.com/features/insight/creator-a-list-2026-15-indian-content-creators-who-made-a-mark-this-year",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "not_found": [
+    "Five new searches covered interview, brand campaigns, awards, controversies and representation; no substantiated controversy found. Absence is not safety clearance.",
+    "An AI-generated campaign page mentioned Himalaya and Realme, but no original disclosure or official campaign evidence was located; neither is added as paid work.",
+    "Professional-only record retained pending age confirmation; no personal details recorded.",
+    "Earlier research and its notes will be preserved in a dated archive before replacement."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 5
+}

@@ -1,0 +1,21 @@
+{
+ "id": "NX-S-019", "name": "Sweety Mahavadiya", "reported_minor": false,
+ "identity_note": "Roster row has no handle; name, state (Gujarat) and ~157K Instagram followers only. Candidate Instagram @sweety_mahavadiya matches on several signals: exact (uncommon) full name as profile name, verified badge, Ahmedabad, Gujarat location in bio, and follower size of the same order (205K now; Modash listed ~154K in March 2026). Recorded as a candidate, not confirmed by the roster. No duplicate roster rows listed.",
+ "summary": "Sweety Mahavadiya is a Gujarat creator on the roster with about 157K Instagram followers. A verified Instagram account, @sweety_mahavadiya (about 205K followers), based in Ahmedabad and posting fashion, beauty, travel and fitness content, very likely belongs to her but is not confirmed by the roster. Influencer-analytics site Modash ranks this account among Ahmedabad beauty creators. No press coverage, press-reported brand deals, awards or controversies were found.",
+ "achievements": [
+  {"date": "2026", "detail": "Listed #2 in Modash's 'Top 20 Ahmedabad Beauty Influencers on Instagram' ranking (analytics-site listing).", "confidence": "Unverified", "checked": "biography site", "url": "https://www.modash.io/find-influencers/india/ahmedabad/beauty"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Candidate account bio describes fashion, beauty, travel and fitness content and gives Ahmedabad, Gujarat as location.", "confidence": "Likely", "checked": "own post", "url": "https://www.instagram.com/sweety_mahavadiya/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @sweety_mahavadiya, verified badge, about 205K followers, Ahmedabad; candidate, not confirmed by the roster.", "confidence": "Likely", "checked": "own post", "url": "https://www.instagram.com/sweety_mahavadiya/"}
+ ],
+ "not_found": [
+  "Exact-name search returned no press, interviews, brand-deal coverage, awards or controversies; only unrelated people (Sweety Mamodia, Sweety Walia, Sweety Gandhi).",
+  "Other Ahmedabad creators in results (Sweety Joshi, Sweety Mishra in Surat) are different people.",
+  "No YouTube, Facebook or X account found."
+ ],
+ "searches_run": 2
+}

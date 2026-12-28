@@ -1,0 +1,21 @@
+{
+ "id": "NX-S-263",
+ "name": "Abhishek",
+ "reported_minor": false,
+ "identity_note": "The roster row has only the first name 'Abhishek', a Haryana location and no handle or follower count. Every search result is about namesakes (Abhishek Bachchan, Abhishek Pathak and others), so nothing could be attributed.",
+ "summary": "Abhishek is a Haryana-listed roster creator with no handle, channel or follower count on the roster. The digest contains no source that can be tied to this creator.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "Results were about namesakes (actor Abhishek Bachchan, filmmaker Abhishek Pathak, a TV character, a YouTube channel 'Abhishek Creator'); all left out.",
+  "A first name alone is not enough to identify the creator; a handle or surname is needed."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

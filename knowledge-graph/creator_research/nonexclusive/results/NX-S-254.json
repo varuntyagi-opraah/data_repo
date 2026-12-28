@@ -1,0 +1,18 @@
+{
+ "id": "NX-S-254", "name": "Ahsan", "reported_minor": false,
+ "identity_note": "No Instagram on the roster. Anchored on the roster YouTube channel Tech To Ahsan (@techtoahsan). A search result for a different channel, 'Technical Ahsan', was not linked to this creator and was excluded. The creator's age is not known, so personal details (vehicle, location) are left out as a precaution and only channel facts are recorded.",
+ "summary": "Ahsan runs the Hindi tech YouTube channel Tech To Ahsan (about 175-181K subscribers), which covers tech tips and tricks, unboxings and reviews. By the channel's own milestone log, it started from zero subscribers in June 2021. No press coverage, brand-deal reporting or controversies were found, and no official Instagram could be confirmed.",
+ "achievements": [
+  {"date":"2021-06-15","detail":"The channel description logs its YouTube journey as starting at 0 subscribers on 15/06/2021 and reaching 500 subscribers by 15/06/2022.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@techtoahsan"},
+  {"date":"-","detail":"The channel had about 181K subscribers in platform data (175K on the roster).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@techtoahsan"}
+ ],
+ "background": [
+  {"date":"-","detail":"The channel posts Hindi tech information, tips and tricks, unboxings and reviews, and says it uses only original videos based on the creator's own experience.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@techtoahsan"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Tech To Ahsan' (@techtoahsan), the roster channel.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@techtoahsan"}
+ ],
+ "not_found": ["One search ('Tech To Ahsan' YouTube Seoni) found no press, interviews or awards. A 'Technical Ahsan' channel and an 'asliahsanbhai' channel in the results are not shown to be the same creator, so they were excluded.", "No official Instagram found with two agreeing signals. None recorded.", "The fetched YouTube channel page returned only its title, with no linked accounts.", "An own video (2024-12-16) mentions buying a Kia Carens. It is not recorded because the creator's age is unknown."],
+ "searches_run": 1
+}

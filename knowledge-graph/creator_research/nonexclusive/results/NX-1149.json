@@ -1,0 +1,45 @@
+{
+ "id": "NX-1149",
+ "name": "Ankit Kumar",
+ "reported_minor": false,
+ "identity_note": "Instagram @brr.4u (Ankit kumar) matches the roster. All press results for 'Ankit Kumar' (journalists at Jagran, India.com, India Today; cricketers; chess player; IAF officer) are namesakes. Possible duplicate roster row NX-S-008 (same name only); not merged.",
+ "summary": "Ankit Kumar runs the Hindi comedy account @brr.4u with about 860K Instagram followers and about 1,110 posts; his bio gives Meerut as location and invites paid promotion enquiries. The roster lists a YouTube channel @brr4u with about 274K subscribers. No press coverage tied to the handle was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio presents a comedy account and gives Meerut as location.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/brr.4u/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @brr.4u, about 864K followers and about 1,111 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/brr.4u/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @brr4u listed on the roster with about 274K subscribers; not opened.",
+   "confidence": "Likely",
+   "checked": "roster listing",
+   "url": "https://www.youtube.com/@brr4u"
+  }
+ ],
+ "not_found": [
+  "News and author pages for 'Ankit Kumar' are namesakes (journalists, cricketers, chess player, IAF officer, Rapido petition); excluded.",
+  "No brand campaigns, awards or controversies tied to @brr.4u found.",
+  "Possible duplicate NX-S-008 not checked or merged."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

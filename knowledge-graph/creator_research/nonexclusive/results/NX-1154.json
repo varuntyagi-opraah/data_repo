@@ -1,0 +1,17 @@
+{
+ "id": "NX-1154", "name": "Ananay Gupta", "reported_minor": false,
+ "identity_note": "Roster accounts are Instagram @ananayguptaa and YouTube @ananayguptavlogs. The YouTube description links the Instagram handle. Facts come only from his own channel posts and bios. Web search found no pages about him.",
+ "summary": "Ananay Gupta is a New Delhi-based entertainment creator who makes scripted short films, mini web series and comedy sketches. His Instagram is @ananayguptaa (about 133K followers) and his YouTube is @ananayguptavlogs (about 15K subscribers). His recurring 2026 Instagram series 'Rent a boyfriend' credits co-cast members in captions. Items in the brief tagged as 'award', 'incident' or 'family' are plot lines of scripted videos, not real events.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"His YouTube description calls him a shorts creator making web series, short films and sometimes comedy, with vlogs and behind-the-scenes content planned.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@ananayguptavlogs"},
+  {"date":"2026-07-01","detail":"He runs a scripted Instagram series 'Rent a boyfriend' whose captions credit co-cast members, for example @ritikaaanegiiii and @tanviii.x.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DaQOOuIB6D3/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @ananayguptaa, roster account.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/ananayguptaa/"},
+  {"date":"-","detail":"YouTube channel 'Ananay Gupta' (@ananayguptavlogs), roster account with about 15K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@ananayguptavlogs"}
+ ],
+ "not_found": ["A search for 'Ananay Gupta' with short films, web series and Instagram found no press, interviews, brand campaigns, awards or controversies. Namesakes (Anuj Gupta, Souvik Gupta, Kartikye Gupta) were excluded.", "Brief items tagged award, incident and family (for example the RCB date video and the 'Shadi ke baad job' video) are fictional sketch content and were not recorded as real events."],
+ "searches_run": 1
+}

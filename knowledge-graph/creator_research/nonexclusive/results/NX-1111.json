@@ -1,0 +1,28 @@
+{
+  "id": "NX-1111",
+  "name": "Kartik",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @kartik.vashisht. Kartik Aaryan news and similarly named accounts refer to other people.",
+  "summary": "Kartik Vashisht describes his content as skincare, haircare and lifestyle for Indian men. No attributable press or campaign was found.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio describes skincare, haircare and lifestyle content for Indian men.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/kartik.vashisht/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded Kartik Aaryan news and @kartikvashishtt."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

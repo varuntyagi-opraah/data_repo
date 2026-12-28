@@ -1,0 +1,68 @@
+{
+ "id": "NX-047",
+ "name": "Urvi Shetty",
+ "reported_minor": false,
+ "identity_note": "Instagram @urvishetty (search snippet) matches the roster bio; StarsUnfolded profile matches the INTM win.",
+ "summary": "Model Urvi Shetty (@urvishetty, about 360K Instagram followers) won MTV's India's Next Top Model and appeared on Temptation Island India. Bio lists her as an ambassador for Isopure India and managed by @talkingtalentreps.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Won MTV's India's Next Top Model (INTM).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/urvishetty/"
+  },
+  {
+   "date": "2018",
+   "detail": "StarsUnfolded says she won India's Next Top Model on MTV India in 2018.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsunfolded.com/urvi-shetty/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Appeared on Temptation Island India.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/urvishetty/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Bio lists her as Ambassador for @isopure_india.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/urvishetty/"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio says she is managed by @talkingtalentreps.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/urvishetty/"
+  },
+  {
+   "date": "2023",
+   "detail": "Reddit user u/UrviShetty took part in a Temptation Island India subreddit AMA.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.reddit.com/user/urvishetty/"
+  }
+ ],
+ "not_found": [
+  "Firstpost tag page had no readable content in the digest.",
+  "No controversies found.",
+  "@_urvishetty18_ and @urvishetty.26 are unrelated small accounts; left out."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

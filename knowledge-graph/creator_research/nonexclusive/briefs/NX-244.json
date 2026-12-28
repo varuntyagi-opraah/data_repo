@@ -1,0 +1,36 @@
+{
+ "id": "NX-244",
+ "name": "Abhishek Kohli",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi/NCR",
+ "instagram": {
+  "handle": "realabhikohli",
+  "followers": 25308,
+  "bio": "KMC‘20\nContent maker💡\nSocial media influencer 🎭"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-23",
+    "text": "When a forever single guy gets married 😱🤦🏻‍♀️ . . . . #kanikasuyal #comedy #funny #couple #viral",
+    "url": "https://www.instagram.com/p/DgFnlgNhVrC/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-08-03",
+    "text": "Preparing my Bestfriend fir a date with Baddie 😒🤦🏻‍♀️ . . . . #kanikasuyal #comedy #funny #vines #viral",
+    "url": "https://www.instagram.com/p/DblJ8qqhp0l/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/realabhikohli/",
+  "instagram_followers": 21000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

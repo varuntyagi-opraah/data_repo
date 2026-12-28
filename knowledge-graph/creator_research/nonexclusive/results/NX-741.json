@@ -1,0 +1,27 @@
+{
+ "id": "NX-741",
+ "name": "Anish Dadhich",
+ "reported_minor": false,
+ "identity_note": "Instagram account @anishdadhichh matches the roster handle and Delhi bio. A News18 Hindi (Kota) story and a News Minimalist summary profile an Anish Dadhich who failed NEET and built a company after hotel management studies; they do not name the handle, and the creator's bio says 'Engineer', so the match is not clear and they were not used. Possible duplicate roster row NX-S-129 'Anish Dhadhich' was not merged.",
+ "summary": "Anish Dadhich (@anishdadhichh) is a Delhi-based creator with about 48K Instagram followers who describes himself as an engineer, entrepreneur and creator. His bio says he is 'cooking' @dadhichtrips, a travel venture. The digest has no press coverage that clearly refers to him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as an engineer, entrepreneur and creator based in Delhi.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/anishdadhichh/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @anishdadhichh with about 48K followers and over 1,100 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/anishdadhichh/"},
+  {"date": "-", "detail": "His bio links to @dadhichtrips, a travel account he says he is building.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/anishdadhichh/reels/"}
+ ],
+ "not_found": [
+  "News18 Hindi and News Minimalist stories (Feb 2026) about an Anish Dadhich from Kota who failed NEET and founded a company may be a namesake (hotel management background vs 'Engineer' bio, no handle named); left out.",
+  "No awards, brand campaigns or controversies were found.",
+  "The contact email in his bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

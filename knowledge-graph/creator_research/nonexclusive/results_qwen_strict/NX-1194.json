@@ -1,0 +1,66 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Dehradun, India, with a secondary location noted as Pune (PNQ) in her bio.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mansi__negi488/"
+  },
+  {
+   "date": "-",
+   "detail": "Categorized as a digital creator on social media platforms.",
+   "confidence": "Likely",
+   "checked": "Aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/mansi__negi488"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Listed as part of the Samsung team in the creator roster.",
+   "confidence": "Likely",
+   "checked": "Internal roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "-"
+  }
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @mansi__negi488 with 290,069 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mansi__negi488/"
+  },
+  {
+   "date": "-",
+   "detail": "Collaboration inquiries are directed to the handle @withh.aayush.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mansi__negi488/"
+  },
+  {
+   "date": "-",
+   "detail": "A secondary, less active Instagram account is @mansifiedd.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mansi__negi488/"
+  }
+ ],
+ "not_found": [
+  "World Athletics profile for Mansi Negi (athlete, namesake)",
+  "News regarding Uttarakhand CM awarding Rs 1 lakh to athlete Mansi Negi (namesake)",
+  "News regarding athlete Mansi Negi winning a medal in China (namesake)"
+ ],
+ "reported_minor": false,
+ "id": "NX-1194",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

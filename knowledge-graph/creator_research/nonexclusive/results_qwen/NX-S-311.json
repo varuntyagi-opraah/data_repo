@@ -1,0 +1,75 @@
+{
+ "identity_note": "Creator is Paayal Jain, known for the YouTube channel 'Humm Tumm' with her sister Tena Jain. The roster lists a YouTube channel with 4.28M subs, but the Instagram bio claims 19M subs, indicating a significant discrepancy or potential confusion with a different account/channel version. A strong duplicate match exists for 'Paayal' (NX-513) sharing the same YouTube channel.",
+ "summary": "Paayal Jain is an Indian content creator and actor who co-hosts the popular YouTube channel Humm Tumm with her sister Tena Jain. She is known for vlogs and sketches blending comedy and romance, and has been a TEDx speaker. Her Instagram profile lists her as an actor and creator with a large following.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Paayal Jain is a TEDx Speaker.",
+   "confidence": "Verified",
+   "checked": "Instagram bio",
+   "url": "https://www.instagram.com/thepaayaljain/"
+  },
+  {
+   "date": "-",
+   "detail": "One of her videos surpassed 15 million views within a single year.",
+   "confidence": "Likely",
+   "checked": "Reputable outlet (afmag.net)",
+   "url": "https://afmag.net/people/189760/paayal-jain"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Paayal Jain is an Indian content creator and actor.",
+   "confidence": "Verified",
+   "checked": "Famous Birthdays / Instagram",
+   "url": "https://www.famousbirthdays.com/people/paayal-jain.html"
+  },
+  {
+   "date": "-",
+   "detail": "She is one half of the popular Humm Tumm YouTube channel, posting vlogs and sketches that blend comedy and romance.",
+   "confidence": "Verified",
+   "checked": "Famous Birthdays",
+   "url": "https://www.famousbirthdays.com/people/paayal-jain.html"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Paayal Jain has a sister named Tena Jain, with whom she co-hosts their YouTube channel.",
+   "confidence": "Verified",
+   "checked": "YouTube channel description",
+   "url": "https://www.youtube.com/channel/UC0QKe0NgW-b0oZvnB5vqiJw"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @thepaayaljain with 778K followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/thepaayaljain/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is The Paayal Jain (https://www.youtube.com/@thepaayaljain).",
+   "confidence": "Verified",
+   "checked": "Roster / YouTube",
+   "url": "https://www.youtube.com/@thepaayaljain"
+  }
+ ],
+ "not_found": [
+  "No specific brand partnerships or sponsored campaigns were mentioned in the provided digest.",
+  "No controversies or legal issues were mentioned.",
+  "No specific vehicle ownership details were found.",
+  "The roster lists 0 Instagram followers, which contradicts the verified Instagram profile showing 778K followers; the roster data appears outdated or incorrect."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-311",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "NX-402", "name": "Arpit", "reported_minor": false,
+ "identity_note": "Anchored on Instagram handle arpitdailyvlogs (bio: 'Kota-Pune', 'Know me @arpit10.01'). Roster row EX-056 (Arpit Sharma) shares the same handle and is likely the same person; NX-S-131 (Arpit) is a weak name-only match and was not merged.",
+ "summary": "Arpit runs the Instagram account arpitdailyvlogs (about 168K followers per the brief), a slice-of-life vlog page whose bio reads 'Observing life, Exaggerating slightly' and gives Kota-Pune as location. His bio points to a second, personal account @arpit10.01. Web searches found no press coverage, brand deals, awards or controversies.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram bio of arpitdailyvlogs links to a second account @arpit10.01 ('Know me').", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/arpitdailyvlogs/"}
+ ],
+ "not_found": [
+  "Searched 'arpitdailyvlogs' with Kota/Pune and 'arpit10.01': no news articles, interviews, brand-deal press, awards or controversies found.",
+  "Only an auto-generated influencer stats page (socialveins) appeared; not used.",
+  "Many unrelated namesakes named Arpit (developers, other vloggers) appeared and were excluded.",
+  "Last name not confirmed from this creator's own sources (roster duplicate EX-056 says Arpit Sharma)."
+ ],
+ "searches_run": 2
+}

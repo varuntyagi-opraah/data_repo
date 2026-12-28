@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-513",
+ "name": "ABHIJEET SINGH",
+ "team": "UNKNOWN",
+ "city_on_roster": "Jaipur",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/channel/UC-u1AZJ9mW8-EVNEgNq8hIQ",
+  "youtube_subscribers": 578
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-250",
+   "name": "Abhijeet Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

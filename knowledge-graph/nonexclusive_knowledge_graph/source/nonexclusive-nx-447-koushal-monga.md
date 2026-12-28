@@ -1,0 +1,223 @@
+---
+creator_id: "NX-447"
+creator_name: "Koushal Monga"
+instagram_handle: "@koushal_monga"
+profile_url: "https://www.instagram.com/koushal_monga"
+location_city: "Unknown"
+location_confidence: "Unknown"
+roster_instagram_followers_exact: "475380"
+live_instagram_followers_rounded: "470K"
+roster_ig_er_percent: "5.36"
+public_contact_bio_only: "koushal.business02@gmail.com"
+content_category: "Likely - from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=0, C=30, total=30, feed POST/REEL only"
+youtube_handle: "None listed in roster"
+youtube_audit: "NOT APPLICABLE"
+youtube_last_30_A: "NOT APPLICABLE"
+youtube_last_30_B: "NOT APPLICABLE"
+youtube_last_30_C: "NOT APPLICABLE"
+exclusive_duplicate: "No - handle not in Exclusive roster"
+roster_type: "Non-Exclusive"
+---
+
+# Creator NX-447 - Koushal Monga (@koushal_monga)
+
+## Fact Sheet
+
+- **Name:** Koushal Monga
+- **Instagram:** https://www.instagram.com/koushal_monga
+- **Live profile followers:** about 470K - Verified, live profile
+- **Roster exact followers:** 475380 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Unknown - Confidence: Unknown, see Location section.
+- **Public contact (bio only):** koushal.business02@gmail.com
+- **Bio (public):** Motivational line, notes 19M+ on YouTube, gives a vlog account handle, and names management.
+- **Content focus:** Hindi comedy skits, family / rich-vs-middle-class comedy
+- **Deduplication check:** Overlap field for this creator is false. Marked as "No - handle not in Exclusive roster" in frontmatter. Not confirmed by a separate Exclusive-roster scan in this file.
+- **YouTube:** See YouTube section below. No YouTube channel listed in the roster row. Audit NOT APPLICABLE on roster basis; live bio mentions YouTube separately, see YouTube section - that bio mention was NOT audited and no YT counts are claimed.
+
+## Performance
+
+- **IG ER (roster):** 5.36 % - Likely, roster field, not recomputed from live data.
+- **Last 30 avg likes (available):** 13621.7 - Verified, own feed posts where like count was returned. Like counts were returned for 29 of 30 posts; one post had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 36.4 - Verified, own feed posts
+- **Last 30 engagement proxy:** 2.87% - Likely, (avg available likes + avg comments) / roster followers 475380. Proxy only, not platform-reported ER. Avg likes is over 29 posts, avg comments over 30 posts - see note above.
+- **Avg IG views:** Not provided in roster. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-09-25 to 2026-11-27
+- **Reel vs Post ratio (Last 30 feed):** 28 Reels : 2 Posts
+- **YouTube (roster):** No channel listed. See YouTube section for verification status.
+
+### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-10-04 - 150000 likes, 180 comments - https://www.instagram.com/reel/DeED16NOLpg/ - A comedy skit where a man shows off in front of a friend, touring a house and showing luxury items, with a dream punchline.
+- 2026-09-26 - 61000 likes, 130 comments - https://www.instagram.com/reel/DdvgpqPI9DS/ - A comedic skit with a rat-filter character crawling on the floor near food items.
+- 2026-10-28 - 50000 likes, 160 comments - https://www.instagram.com/reel/DfBu-nuiDyI/ - A comedy skit about welcoming a very large friend with a suitcase to the house.
+
+## Location - City Only
+
+- **location_city:** Unknown
+- **How decided:** Roster row used has a blank Location field, and bio gives no city. The content includes a school visit, but that is not used as a home city.
+- **Roster location:** Blank in the roster row used (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Unknown, not Verified, because the roster row used has no location and no live profile city field was available.
+
+## Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 0. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, generic comedy / fashion / beauty / gaming content are C. Count: 30
+
+### A-posts: None in Last 30.
+
+No A-post was found in the direct view_posts checks of single-brand candidates.
+
+### B-posts: None in Last 30.
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | https://www.instagram.com/reel/DgPZ-rvCDvh/ | No single-brand demo | C | A single creator plays both roles in a comedy skit titled 'Brown Dad X GTA 6'. A teenage son excitedly tells his father that GTA 6 |
+| 2026-11-25 | https://www.instagram.com/reel/DgLBBCBCGXy/ | No single-brand demo | C | This video captures highlights from an Indian wedding at night, presented from the perspective of the groom's brother. It opens ou |
+| 2026-11-22 | https://www.instagram.com/reel/DgCOyUiiPWI/ | No single-brand demo | C | A young man on a black scooter arrives at his old school, identified by signage as B.N.C.A.M. Bal Mandir Model Senior Secondary Sc |
+| 2026-11-21 | https://www.instagram.com/reel/DgAkkI6i4RM/ | No single-brand demo | C | The video is a short, indoor social media clip set in a well-lit room with wood-paneled walls, an arched mirror, and a standing fa |
+| 2026-11-21 | https://www.instagram.com/reel/DgAAKD7CeWm/ | No single-brand demo | C | The video is a shaky, handheld nighttime recording at an outdoor Indian street market or fair. The main focus is a young boy in a  |
+| 2026-11-19 | https://www.instagram.com/reel/Df5p3UcSZok/ | No single-brand demo | C | A young man wearing a red long-sleeve shirt and light-colored pants stands alone on a dark, empty road at night under streetlights |
+| 2026-11-19 | https://www.instagram.com/reel/Df5TWd4yuMk/ | No single-brand demo | C | The video opens with a young man with curly hair wearing a red sweatshirt and jeans driving a car, smiling and gesturing while on- |
+| 2026-11-14 | https://www.instagram.com/reel/DfueXVgCLSY/ | No single-brand demo | C | Labeled 'Children's Day Special,' the video follows a group of approximately seven to eight young children, mostly girls aged roug |
+| 2026-11-11 | https://www.instagram.com/reel/Dfl6Vo0ChTa/ | No single-brand demo | C | At night during Diwali, a group of four boys are shown on a decorated residential street playing with handheld sparklers and small |
+| 2026-11-09 | https://www.instagram.com/reel/DfgvMU8CtnC/ | No single-brand demo | C | This is a short comedy skit set around Diwali, featuring one actor playing multiple roles. The video opens with the 'dad' (curly h |
+| 2026-11-08 | https://www.instagram.com/reel/Dfe7L7piB3F/ | No single-brand demo | C | A young man presents his humorous 'Routine During Diwali' in a series of quick cuts. He starts in bed under a floral duvet, then g |
+| 2026-11-08 | https://www.instagram.com/p/DfeApULEjjO/ | No single-brand demo | C | This carousel documents a festive nighttime Diwali 2026 celebration hosted by creator Koushal Monga, combining posed photos and mu |
+| 2026-11-07 | https://www.instagram.com/reel/DfcgPAxiEXO/ | No single-brand demo | C | A single creator performs a two-part comedy skit about Dhanteras shopping. In the first segment titled 'Rich parents on Dhanteras, |
+| 2026-11-03 | https://www.instagram.com/reel/DfRs_ISipLG/ | No single-brand demo | C | This is a Hindi-language comedy skit titled 'Rich Parents vs My Parents when their kid Wants an iPhone Duo.' A single actor plays  |
+| 2026-10-30 | https://www.instagram.com/reel/DfHKcKeCRf6/ | No single-brand demo | C | This is a Hindi-language comedy skit performed by one actor playing multiple roles, contrasting two versions of Karva Chauth celeb |
+| 2026-10-28 | https://www.instagram.com/reel/DfBu-nuiDyI/ | No single-brand demo | C | A comedy skit opens with a thin young man welcoming his very large friend, who arrives with a suitcase, at their home. An on-scree |
+| 2026-10-22 | https://www.instagram.com/reel/DezBzXSi0LS/ | No single-brand demo | C | A single male creator performs a two-part comedy skit, playing all roles. The first half, labeled 'Rich Parents', shows him as a w |
+| 2026-10-21 | https://www.instagram.com/reel/Dev-nHUusaw/ | No single-brand demo | C | The video is a Hindi-language comedy skit titled 'Kanjak Scam Gone Wrong'. It opens with a group of young girls walking down a res |
+| 2026-10-19 | https://www.instagram.com/reel/DeqlHrSigNr/ | No single-brand demo | C | The video opens with a young man asleep in bed while text reads 'The Struggle of Bringing Kanjaks on Ashtami.' A woman dressed in  |
+| 2026-10-17 | https://www.instagram.com/reel/Del-DQxCPfP/ | No single-brand demo | C | This is a short-form comedy skit titled 'Day 1 of Navratri Part-2'. A young man portrays two characters: himself as the son (weari |
+| 2026-10-15 | https://www.instagram.com/reel/Degab7WiDPr/ | No single-brand demo | C | The video is a short comedy skit titled 'Day 1 of Navratri' featuring one actor playing both a young man and his mother. It opens  |
+| 2026-10-14 | https://www.instagram.com/reel/Ded3E-1iAAJ/ | No single-brand demo | C | A short comedic skit labeled 'Trend gone wrong 😭' depicts a young woman and a young man talking on their phones in separate bedroo |
+| 2026-10-10 | https://www.instagram.com/reel/DeTuBjeiDDz/ | No single-brand demo | C | This is Part-2 of a comedy skit titled 'When Middle Class Boy Date A Rich Girl.' A young man in a white shirt and brown pants walk |
+| 2026-10-08 | https://www.instagram.com/reel/DeOhKZkCpk0/ | No single-brand demo | C | The video is a short comedic skit portraying a married couple's daily life, framed by the text 'Pov:-She wanted to marry someone e |
+| 2026-10-07 | https://www.instagram.com/reel/DeMz4vEimnd/ | No single-brand demo | C | A single creator performs a comedic Diwali skit by playing multiple roles. Initially labeled 'Perfect Diwali,' he poses in a maroo |
+| 2026-10-07 | https://www.instagram.com/reel/DeLJY5CCzIM/ | No single-brand demo | C | A young man with curly hair wearing headphones is shown in a picture-in-picture view in the upper right corner, intently watching  |
+| 2026-10-04 | https://www.instagram.com/reel/DeED16NOLpg/ | No single-brand demo | C | A man dressed in all white arrives at a house in a black Mercedes-Benz, pulling a grey Batman-logo suitcase while talking on the p |
+| 2026-09-27 | https://www.instagram.com/reel/DdyIwlsi4N5/ | No single-brand demo | C | A young man and woman sit on a couch in front of a white marble table for a 'Dice Challenge,' as labeled on screen. Behind them ha |
+| 2026-09-26 | https://www.instagram.com/reel/DdvgpqPI9DS/ | No single-brand demo | C | The video is a short comedic skit set in a modern home interior. A young man wearing a black outfit, gloves, and a rat-face filter |
+| 2026-09-25 | https://www.instagram.com/p/Dds0iLTk9vF/ | No single-brand demo | C | The carousel is a four-image lifestyle post by creator Koushal Monga (@koushal_monga). Slide 0 shows him standing beside a palm tr |
+
+## Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field):** hardy_kaushal, vany_averma
+- **Other external creator collabs in Last 30:** See coauthor list above. No brand collab post is claimed from outside Last 30.
+
+## Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 0 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Checked and classified C:** The iPhone Duo skit was checked - a comedy skit using phones as a joke prop / storyline, multi-brand store visit, not a single-brand demo, so C. The middle-class-boy-dates-rich-girl skit was checked - multi-brand content (Starbucks, Bershka / Zara, street stalls), so C. The showing-off skit was checked - multi-brand prop visibility (Mercedes, Batman suitcase, PlayStation, Nivea), so C.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** NOT APPLICABLE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+## YouTube - Full Rule Applied
+
+- **youtube_handle:** None listed in roster
+- **youtube_audit:** NOT APPLICABLE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: blank (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** NOT APPLICABLE - do NOT read as 0
+- **youtube_last_30_B:** NOT APPLICABLE
+- **youtube_last_30_C:** NOT APPLICABLE
+- **youtube_historical_paid_list:** NOT APPLICABLE - no verified paid list, no YT paid deal claimed
+
+### Why YT is NOT APPLICABLE
+
+- Roster YouTube field is blank for this creator, so on roster basis YT audit is NOT APPLICABLE, and NO YT A = 0 claim is made.
+- Live Instagram bio separately mentions 19M+ on YouTube and links a YouTube channel @koushalmonga. That bio mention was NOT audited in this batch: no channel statistics, video list, or descriptions were verified live, so no live exact subscriber / video / view counts are claimed, and no YT A/B/C counts are claimed for that bio-linked channel either.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16. Do NOT use the bio "19M+" figure as a live exact count either.
+
+### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field, live Instagram profile bio / website fields.
+- **What was searched:** No YouTube channel audit was completed because no channel is listed in the roster row; the bio-linked channel was noted but not scraped.
+- **What would be needed to resolve:** YouTube Data API call on the verified channel ID (from the bio-linked channel) to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video.
+
+### YouTube Last 30 table
+
+No table - NOT APPLICABLE on roster basis. No verified channel videos audited, no YT A/B/C counts claimed.
+
+## Triples (22+)
+
+- (Koushal Monga, has Instagram handle, @koushal_monga) - Verified - live profile https://www.instagram.com/koushal_monga
+- (Koushal Monga, has roster Instagram followers, 475380) - Likely - roster exact count as of 2026-11-16, live profile shows about 470K
+- (Koushal Monga, has live Instagram followers, about 470K) - Verified - live profile https://www.instagram.com/koushal_monga
+- (Koushal Monga, has public bio contact, koushal.business02@gmail.com) - Verified - public bio on https://www.instagram.com/koushal_monga
+- (Koushal Monga, is based in city, Unknown) - Unknown - roster row used has blank location, see Location section
+- (Koushal Monga, creates content about, Hindi comedy skits) - Likely - content audit of Last 30 feed posts
+- (Koushal Monga, has Last 30 feed Reel count, 28) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Koushal Monga, has Last 30 feed Post count, 2) - Verified - own feed posts
+- (Koushal Monga, has Last 30 average available likes, 13621.7) - Verified - own feed posts where like count was returned, partial - 29 of 30 posts
+- (Koushal Monga, has Last 30 average comments, 36.4) - Verified - own feed posts
+- (Koushal Monga, has roster IG engagement rate, 5.36%) - Likely - roster field, not recomputed from live data
+- (Koushal Monga, has Last 30 engagement proxy, 2.87%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Koushal Monga, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for candidates, see A-posts above
+- (Koushal Monga, has Likely undisclosed single-brand demos in Last 30 Instagram, 0) - Likely - content audit, B-posts above
+- (Koushal Monga, has Not-sponsored posts in Last 30 Instagram, 30) - Likely - content audit, C = no single-brand demo
+- (Koushal Monga, is in Exclusive roster, no) - Likely - overlap field false, "No - handle not in Exclusive roster"
+- (Koushal Monga, is in Non-Exclusive roster, yes) - Likely - roster row for @koushal_monga, roster_idx 549
+- (Koushal Monga, has coauthors in Last 30, hardy_kaushal, vany_averma) - Likely - own-post coauthor field
+- (Koushal Monga, has brand-safety disclosure gap, no B-posts in Last 30) - Likely - Brand Safety section matches Last 30 B-posts
+- (Koushal Monga, HAS_YOUTUBE, NOT_APPLICABLE) - Likely - no channel listed in roster
+- (Koushal Monga, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - NOT APPLICABLE, no YT paid deal claimed
+- (Koushal Monga, has posting cadence, 30 feed posts, 2026-09-25 to 2026-11-27) - Verified - own feed post dates
+- (Koushal Monga, has top Last 30 post, https://www.instagram.com/reel/DeED16NOLpg/) - Verified - own post with highest likes in Last 30
+- (Koushal Monga, has roster Type, Non-Exclusive) - Likely - roster field
+
+## Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-447",
+  "creator_name": "Koushal Monga",
+  "instagram_handle": "@koushal_monga",
+  "profile_url": "https://www.instagram.com/koushal_monga",
+  "location_city": "Unknown",
+  "roster_instagram_followers_exact": 475380,
+  "roster_ig_er_percent": "5.36",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 0,
+  "instagram_last_30_C": 30,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "None listed in roster",
+  "youtube_audit": "NOT APPLICABLE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "NOT APPLICABLE",
+  "youtube_last_30_B": "NOT APPLICABLE",
+  "youtube_last_30_C": "NOT APPLICABLE",
+  "youtube_historical_paid_list": []
+}
+```
+
+## Brand Safety
+
+- No B-posts in Last 30, no disclosure gap in Last 30. Brand Safety matches Last 30: Yes - A=0, B=0.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate. No B-posts in this window, so this is a general recommendation.
+- YouTube Brand Safety: NOT APPLICABLE - no verified channel audit, no YT disclosure gap claimed.
+
+## Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/koushal_monga
+- Roster exact followers / IG ER / YouTube: non-exclusive-roster file dated 2026-11-16, row for @koushal_monga (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: iPhone Duo https://www.instagram.com/reel/DfRs_ISipLG/, Middle-class-boy skit https://www.instagram.com/reel/DeTuBjeiDDz/, Showing-off skit https://www.instagram.com/reel/DeED16NOLpg/
+- YouTube: No channel listed in roster. Live bio links https://youtube.com/@koushalmonga - noted, not audited, no live exact counts claimed from it.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.

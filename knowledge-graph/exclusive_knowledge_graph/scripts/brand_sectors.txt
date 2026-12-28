@@ -1,0 +1,375 @@
+# Canonical|Sector|regex on the lower-cased brand text (first match wins). Sector = who competes with whom.
+Samsung|Smartphones|samsung|galaxy (?:z|s\d|a\d)
+OPPO|Smartphones|\boppo\b
+realme|Smartphones|realme
+vivo|Smartphones|\bvivo\b
+OnePlus|Smartphones|oneplus|\bpova\b
+Xiaomi / Redmi|Smartphones|xiaomi|redmi
+Motorola|Smartphones|motorola
+Apple|Smartphones|^apple|iphone
+iQOO|Smartphones|iqoo
+Nothing|Smartphones|^nothing (?:phone|ear)
+Ai+ smartphone|Smartphones|ai\+
+Acer|Laptops & PC|\bacer\b
+ASUS|Laptops & PC|\basus\b|rog\b
+HP|Laptops & PC|^hp\b|hp omen
+Lenovo|Laptops & PC|lenovo
+Dell / Alienware|Laptops & PC|\bdell\b|alienware
+MSI|Laptops & PC|^msi\b
+Cosmic Byte|Laptops & PC|cosmic ?byte
+NVIDIA|Laptops & PC|nvidia
+AMD|Laptops & PC|^amd\b
+Intel|Laptops & PC|^intel
+Portronics|Audio & wearables|portronics
+boAt|Audio & wearables|\bboat\b
+Dreame|Home appliances|dreame
+Dyson|Home appliances|dyson
+Philips|Home appliances|philips
+TCL|Home appliances|^tcl\b
+Hisense|Home appliances|hisense
+Voltas Beko|Home appliances|voltas|beko
+Livpure|Home appliances|livpure
+Lifelong|Home appliances|lifelong
+AGARO|Home appliances|agaro
+Airth|Home appliances|airth
+Cricut|Home appliances|cricut
+Digitek|Audio & wearables|digitek
+Dot & Key|Skincare|dot ?& ?key|dotandkey
+Aqualogica|Skincare|aqualogica
+The Derma Co|Skincare|derma ?co
+Minimalist|Skincare|minimalist|beminimalist
+Pilgrim|Skincare|pilgrim
+Foxtale|Skincare|foxtale
+Deconstruct|Skincare|deconstruct
+Bioderma|Skincare|bioderma
+CeraVe|Skincare|cerave
+Cetaphil|Skincare|cetaphil
+La Roche-Posay|Skincare|la roche
+Neutrogena|Skincare|neutrogena
+Sebamed|Skincare|sebamed
+The Ordinary|Skincare|the ordinary
+Beauty of Joseon|Skincare|joseon
+Laneige|Skincare|laneige
+Celimax|Skincare|celimax
+Biodance|Skincare|biodance
+Mamonde|Skincare|mamonde
+d'Alba|Skincare|d.alba
+Seoul Skin|Skincare|seoul ?skin
+Mirabelle Korea|Skincare|mirabelle
+SkinInspired|Skincare|skin ?inspired
+Plum|Skincare|^plum|cerasense
+Chemist at Play|Skincare|chemist at play
+Simple|Skincare|^simple$
+Olay|Skincare|\bolay\b
+Pond's|Skincare|pond.?s
+Vaseline|Skincare|vaseline
+Nivea|Skincare|nivea
+Glow & Lovely|Skincare|glow ?& ?lovely
+Lacto Calamine|Skincare|calamine
+Himalaya|Skincare|himalaya
+Dermatouch|Skincare|dermatouch
+Earth Rhythm|Skincare|earth rhythm
+Just Herbs|Skincare|just herbs
+Sunscreen (unnamed)|Skincare|sunscreen
+Swiss Beauty|Makeup & cosmetics|swiss ?beauty
+Faces Canada|Makeup & cosmetics|faces canada
+SUGAR Cosmetics|Makeup & cosmetics|^sugar\b
+RENEE|Makeup & cosmetics|ren[ée]e
+Maybelline|Makeup & cosmetics|maybelline
+Lakme|Makeup & cosmetics|lakm[eé]
+L'Oréal|Makeup & cosmetics|l.or[ée]al
+Huda Beauty|Makeup & cosmetics|huda
+Insight Cosmetics|Makeup & cosmetics|insight cosmetics
+MARS Cosmetics|Makeup & cosmetics|^mars\b
+Blue Heaven|Makeup & cosmetics|blue heaven
+Typsy Beauty|Makeup & cosmetics|typsy
+House of Makeup|Makeup & cosmetics|house of makeup
+Kay Beauty|Makeup & cosmetics|kay beauty
+Nykaa Cosmetics|Makeup & cosmetics|nykaa cosmetics|nykaa wanderlust
+PAC Cosmetics|Makeup & cosmetics|^pac\b
+Flicka|Makeup & cosmetics|flicka
+Kylie Cosmetics|Makeup & cosmetics|kylie
+Fenty Beauty|Makeup & cosmetics|fenty
+MAC Cosmetics|Makeup & cosmetics|^mac\b
+Guerlain|Makeup & cosmetics|guerlain
+The Pink Foundry|Makeup & cosmetics|pink foundry
+Glam21|Makeup & cosmetics|glam21
+Miss Claire|Makeup & cosmetics|miss claire
+Nat Habit|Skincare|nat habit
+Bellavita|Fragrance|bellavita
+Fraganote|Fragrance|fraganote
+Wild Stone|Fragrance|wild stone
+Denver|Fragrance|denver
+Axe|Fragrance|^axe\b
+Engage|Fragrance|^engage\b
+Park Avenue|Fragrance|park avenue
+Dr. Sheth's|Skincare|sheth
+Mamaearth|Skincare|mamaearth
+WishCare|Haircare|wish ?care
+Traya|Haircare|traya
+Head & Shoulders|Haircare|head ?& ?shoulders
+Garnier|Haircare|garnier
+BBLUNT|Haircare|bblunt
+Streax|Haircare|streax
+Indulekha|Haircare|indulekha
+Parachute|Haircare|parachute
+Kesh King|Haircare|kesh king
+Herbal Essences|Haircare|herbal essences
+Nexxus|Haircare|nexxus
+Scalpe Pro|Haircare|scalpe
+Alps Goodness|Haircare|alps
+Be Bodywise|Haircare|bodywise
+Indian Secrets|Haircare|indian secrets
+Nua|Personal care & hygiene|^nua\b
+Whisper|Personal care & hygiene|whisper
+Pee Safe|Personal care & hygiene|pee ?safe
+V Wash|Personal care & hygiene|v ?wash
+everteen|Personal care & hygiene|everteen
+Evereve|Personal care & hygiene|evereve
+Sofy|Personal care & hygiene|\bsofy\b
+Lux|Personal care & hygiene|^lux\b
+Dove|Personal care & hygiene|^dove\b
+Pears|Personal care & hygiene|pears
+Santoor|Personal care & hygiene|santoor
+Ghar Soaps|Personal care & hygiene|ghar ?(?:soap|ayurved)|headmaster
+Moti soap|Personal care & hygiene|moti soap
+Vicks|Personal care & hygiene|vicks
+BoroPlus|Personal care & hygiene|boroplus
+Colgate|Personal care & hygiene|colgate|closeup
+Oral-B|Personal care & hygiene|oral-?b
+Fiama|Personal care & hygiene|fiama
+Gillette|Personal care & hygiene|gillette
+Old Spice|Personal care & hygiene|old spice
+Beardo|Personal care & hygiene|beardo
+The Man Company|Personal care & hygiene|man company
+Bombay Shaving Company|Personal care & hygiene|bombay shaving
+Reginald Men|Personal care & hygiene|reginald
+Urban Gabru|Personal care & hygiene|urban gabru
+Happi Planet|Personal care & hygiene|happi planet
+Tide|Home & cleaning|^tide\b|vanish|ariel|surf excel|harpic
+Snitch|Fashion & apparel|snitch
+Savana|Fashion & apparel|savana
+NEWME|Fashion & apparel|new ?me\b
+H&M|Fashion & apparel|^h ?& ?m\b
+Nike|Fashion & apparel|^nike
+Rare Rabbit|Fashion & apparel|rare rabbit
+Westside|Fashion & apparel|westside
+Van Heusen|Fashion & apparel|van heusen|peter england|louis philippe
+Powerlook|Fashion & apparel|powerlook
+Bewakoof|Fashion & apparel|bewakoof
+The Souled Store|Fashion & apparel|souled store
+XYXX|Fashion & apparel|xyxx
+DaMENSCH|Fashion & apparel|damensch
+Jockey|Fashion & apparel|jockey
+Enamor|Fashion & apparel|enamor
+Underneath|Fashion & apparel|underneath
+Manyavar|Fashion & apparel|manyavar
+BIBA|Fashion & apparel|^biba
+Nobero|Fashion & apparel|nobero
+The Bear House|Fashion & apparel|bear house
+Radhika Boutique|Fashion & apparel|radhika
+Fashion Factory|Fashion & apparel|fashion factory
+Forever52|Fashion & apparel|forever ?52
+Miraggio|Footwear & bags|miraggio
+American Tourister|Footwear & bags|tourister
+Hidesign|Footwear & bags|hidesign
+ALDO|Footwear & bags|^aldo
+Skechers|Footwear & bags|skechers
+Walkaroo|Footwear & bags|walkaroo
+Michael Kors|Footwear & bags|michael kors|^coach\b
+Malabar Gold & Diamonds|Jewellery & watches|malabar
+Senco Gold & Diamonds|Jewellery & watches|senco
+Tanishq|Jewellery & watches|tanishq
+Rokde Jewellers|Jewellery & watches|rokde
+Limelight Diamonds|Jewellery & watches|limelight
+Titan|Jewellery & watches|^titan\b
+Jaipur Watch Company|Jewellery & watches|jaipur watch
+Fossil|Jewellery & watches|fossil
+Timex|Jewellery & watches|timex
+Jewellery (generic)|Jewellery & watches|jewel|gold|diamond|silver
+Lenskart|Eyewear|lenskart
+Flipkart|E-commerce & quick commerce|flipkart|shopsy
+Amazon|E-commerce & quick commerce|^amazon
+Myntra|E-commerce & quick commerce|myntra
+Meesho|E-commerce & quick commerce|meesho
+Nykaa|E-commerce & quick commerce|^nykaa
+Blinkit|E-commerce & quick commerce|blinkit
+Swiggy Instamart|E-commerce & quick commerce|instamart|swiggy
+Zomato|E-commerce & quick commerce|zomato
+FirstCry|Kids & baby|firstcry
+Hot Wheels|Kids & baby|hot wheels
+Reliance Digital|E-commerce & quick commerce|reliance digital|trends\b
+Cashify|E-commerce & quick commerce|cashify
+DeoDap|E-commerce & quick commerce|deodap
+magicpin|E-commerce & quick commerce|magicpin
+Miniso|E-commerce & quick commerce|miniso
+Citykart|Fashion & apparel|citykart
+Red Label|Food & beverage|red label
+Lipton|Food & beverage|lipton
+Maggi|Food & beverage|maggi|nestl
+Lay's|Food & beverage|lay.?s
+Cadbury|Food & beverage|cadbury|oreo
+Nutella|Food & beverage|nutella|ferrero
+Quaker|Food & beverage|quaker
+Daawat|Food & beverage|daawat|fortune foods|fortune oil
+McDonald's|Food & beverage|mcdonald
+Pizza Hut|Food & beverage|pizza hut|domino
+Burger King|Food & beverage|burger king
+Knorr|Food & beverage|knorr
+Coca-Cola|Food & beverage|coca|diet coke|pepsi|sprite|thums
+Red Bull|Food & beverage|red ?bull
+Sleepy Owl|Food & beverage|sleepy owl
+Good Monk|Food & beverage|good monk
+California Almonds|Food & beverage|almond
+Belgian Waffle|Food & beverage|belgian waffle
+Bingo!|Food & beverage|bingo
+Sandwizzaa|Food & beverage|sandwizzaa
+Rajnigandha|Food & beverage|rajnigandha
+Smirnoff|Alcohol|smirnoff|jim beam|royal stag|blenders|bacardi|kingfisher|budweiser|whisk|vodka|beer
+OZiva|Health & supplements|oziva
+HK Vitals|Health & supplements|hk vitals
+MuscleBlaze|Health & supplements|muscleblaze
+Chicnutrix|Health & supplements|chic ?nutrix
+HealthyHey|Health & supplements|healthyhey
+Gritzo|Health & supplements|gritzo
+Liquid I.V.|Health & supplements|liquid i\.?v
+ENO|Health & supplements|^eno\b
+Plix|Health & supplements|\bplix\b
+Alps Wellness|Health & supplements|wellness
+HDFC Bank|Fintech & insurance|hdfc|icici|sbi\b|axis bank|bank
+LIC|Fintech & insurance|^lic\b|insurance
+Paytm|Fintech & insurance|paytm
+PhonePe|Fintech & insurance|phonepe
+InstaMoney|Fintech & insurance|instamoney|mahindra finance|truebalance|loan
+Bachatt|Fintech & insurance|bachatt|^jar\b|groww|coinswitch|slice\b|onecard|fypmoney|fampay
+ChatGPT / OpenAI|AI & software|chatgpt|openai
+Claude (Anthropic)|AI & software|claude|anthropic
+Google Gemini|AI & software|gemini|google flow|nano ?banana
+Meta AI|AI & software|meta ai
+Wispr Flow|AI & software|wispr
+Adobe|AI & software|adobe|firefly
+Replit|AI & software|replit
+Emergent|AI & software|emergent
+Meshy.ai|AI & software|meshy
+Equal AI|AI & software|equal ?ai|jabali
+Bluehost|AI & software|bluehost|hostinger|godaddy
+Odoo|AI & software|odoo
+Canva|AI & software|canva
+Free Fire (Garena)|Gaming|free ?fire|garena|booyah
+*|Gaming|wwe ?2k|clash of|brawl|farlight|crash bandicoot|genshin|roblox|minecraft|pokemon|efootball|cookie ?run|asphalt|match masters|ludo star|war thunder|gta|rockstar|playstation|xbox|steam
+BGMI|Gaming|bgmi|krafton|pubg
+Google Play Arena|Gaming|google play arena|google play
+Swag.gg|Gaming|swag\.gg
+Call of Duty|Gaming|call of duty|codm
+MOBA Legends|Gaming|moba
+Gangstar: Mirage City|Gaming|gangstar|mirage
+Indus Battle Royale|Gaming|indus
+Stumble Guys|Gaming|stumble
+World of Tanks / Warships|Gaming|world of (?:tanks|warships)
+Coursera|Education|coursera
+Scaler|Education|scaler
+upGrad|Education|upgrad(?!e)
+Duolingo|Education|duolingo
+SpeakX|Education|speakx
+Woxsen University|Education|woxsen|university
+Unacademy / PW|Education|unacademy|physics wallah|byju
+MakeMyTrip|Travel & mobility|makemytrip|kayak|skyscanner|headout|saffronstays|goibibo
+Rapido|Travel & mobility|rapido|uber|ola\b|borzo
+Hyundai|Travel & mobility|hyundai
+Ather|Travel & mobility|ather
+Royal Enfield|Travel & mobility|royal enfield
+Spinny|Travel & mobility|spinny|cars24
+MINI|Travel & mobility|^mini$|mini cooper
+Castrol|Travel & mobility|castrol
+Wakefit|Home & furnishing|wakefit
+Sleepyhead|Home & furnishing|sleepyhead
+The Sleep Company|Home & furnishing|sleep company
+Frido|Home & furnishing|frido
+Staze|Home & furnishing|staze
+Sony SAB|Media & OTT|sony|sab\b
+JioHotstar|Media & OTT|hotstar|netflix|prime video|zee5|sonyliv|youtube|amazon minitv
+Jio|Telecom|^jio$|jio\b|airtel|^vi$|vodafone
+Meesho (generic)|E-commerce & quick commerce|marketplace
+Bare Anatomy|Haircare|bare anatomy
+Hyphen|Makeup & cosmetics|^hyphen
+mCaffeine|Skincare|mcaffeine
+Quench|Skincare|^quench
+Asaya|Skincare|asaya
+Medicube|Skincare|medicube
+Abib|Skincare|^abib
+Mixsoon|Skincare|mixsoon
+Proskire|Skincare|proskire
+Joyun|Skincare|joyun
+JOY|Skincare|^joy$
+Naturali|Haircare|naturali
+Maliao|Haircare|maliao
+Protouch|Personal care & hygiene|protouch
+Elle 18|Makeup & cosmetics|elle ?18
+PHD|Health & supplements|^phd\b
+True Therapy|Health & supplements|true therapy
+Nature Sure|Health & supplements|nature ?sure
+Lovable|AI & software|lovable
+Nodecraft|AI & software|nodecraft
+Pollo.ai|AI & software|pollo
+Matiks|Gaming|matiks
+Boogie Games|Gaming|boogie
+Hilary Rhoda|Jewellery & watches|hilary rhoda
+Muthoot Finance|Fintech & insurance|muthoot
+Flash.co|E-commerce & quick commerce|flash\.co
+DayFresh Hypermarket|E-commerce & quick commerce|dayfresh
+Dressberry|Fashion & apparel|dressberry
+Louis Stitch|Fashion & apparel|louis stitch
+Miduty|Fashion & apparel|miduty|identiti|sotrue
+Zouk|Footwear & bags|^zouk
+Harley-Davidson|Travel & mobility|harley
+Cordelia Cruises|Travel & mobility|cordelia
+Sotbella|Home & furnishing|sotbella
+Assa O Living|Home & furnishing|assa o
+Chicking|Food & beverage|chicking
+Alpino|Food & beverage|alpino
+Yes Madam|Beauty services|yes ?madam
+*|Travel & mobility|resort|hotel|retreat|cruise|stays|holidays|airlines|hostel|travel
+*|Food & beverage|foods|kitchen|cafe|restaurant|bakery|chocolate|snack|\btea\b|coffee|juice|biscuit|masala|namkeen|sweets|ice cream|pizza|burger
+*|Education|university|institute|academy|school|classes|learn|course
+*|Events & services|studio|exhibition|wedding|events|festival
+*|Gaming|games|gaming|esports
+*|AI & software|\.ai$|\bai\b|labs\b|software|\bapp\b|\.io$|\.com$
+*|Skincare|skin|serum|derma|glow|sunscreen|face|moistur|cleanser
+*|Makeup & cosmetics|cosmetic|beauty|lip|kajal|mascara|makeup|foundation
+*|Haircare|hair|shampoo|\boil\b
+*|Personal care & hygiene|soap|hygiene|wash|deodorant|intimate
+*|Fashion & apparel|wear|fashion|apparel|clothing|couture|boutique|designers|lehenga|saree|jeans|kurta|denim|threads|lifestyle
+*|Jewellery & watches|jewel|ornament|diamond|gold
+*|Travel & mobility|motors|\bbike|\bcars?\b|\bev\b|scooter
+*|Fintech & insurance|finance|capital|insurance|\bpay\b|\bloan|credit|invest|wealth
+*|Health & supplements|nutrition|vitamin|protein|ayurved|wellness|health|supplement
+*|Home & furnishing|furnish|mattress|decor|interio|living|sleep
+*|Home appliances|appliance|purifier|vacuum|\btv\b|electronics
+Buywow|Health & supplements|buywow
+AarLa Milano|Makeup & cosmetics|aarla
+Aisle|Dating apps|^aisle|happn|hinge|bumble|tinder
+ARTMEN|Fashion & apparel|artmen|the artment|crocs
+Audible|Media & OTT|audible|crunchyroll
+Avaada|Energy|avaada|ledvanc
+Brillare|Haircare|brillare
+Britannia|Food & beverage|britannia|jimmy.?s|mr\.? makhana|real activ|coconut|atta|supply6|vim\b
+COSIQ|Skincare|cosiq
+CRED|Fintech & insurance|^cred$
+Fiverr|AI & software|fiverr|wondershare|swifdoo|syntaxai|seedance|ultahost|hacktoberfest|\.tech|omnidimension|google search|monid|veltrix
+Infinix|Smartphones|infinix
+Helios|Fashion & apparel|helios|libas|indian garage|tigc
+Hero MotoCorp|Travel & mobility|hero ?moto|tata nexon|tata aeris|tata motors
+Hinge|Dating apps|hinge
+Mustang BOSS|Audio & wearables|mustang|neosapien
+MPL|Gaming|^mpl$|real cricket|crafton|pokétcg|poketcg|cavern smp|wrathx|lilypad
+Sensodyne|Personal care & hygiene|sensodyne|tresemm|the body shop|yves rocher|waterscience
+Terra|Fitness apps|^terra$|^whoop
+Nxt Edit|Fashion & apparel|nxt ?edit|drip n dip|tshirtwala|furr|arata|ikonic|lumio|tenxyou|phitku
+Olympe India|Events & services|olymp
+Cult|Fitness apps|^cult$|cult\.fit
+CuriousJr|Education|curious ?jr|quizlet|relevel|skillshare
+Kwality Wall's|Food & beverage|kwality
+Maison Moi|Fashion & apparel|maison moi
+Neuro|Health & supplements|^neuro$|neurogum
+POPclub|Fintech & insurance|popclub|apex
+simsim|E-commerce & quick commerce|simsim

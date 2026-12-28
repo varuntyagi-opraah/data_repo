@@ -1,0 +1,27 @@
+{
+ "id": "NX-571",
+ "name": "Kimaya",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads accounts @kimaya.k03 (display name Kimaya kadam) match the roster handle and bio. The account @kimayachiyap03 names @kimaya.k03 as its main account. Kimaya Real Estate (Orlando) is unrelated.",
+ "summary": "Kimaya kadam (@kimaya.k03) is a Mumbai-based model with about 96K Instagram followers. She also has a Threads account and a smaller secondary Instagram, @kimayachiyap03, which calls @kimaya.k03 its main account. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio reads 'Mumbai Model'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kimaya.k03/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @kimaya.k03 with about 96K followers and 183 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kimaya.k03/"},
+  {"date": "-", "detail": "Threads account @kimaya.k03 under the name Kimaya kadam.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@kimaya.k03"},
+  {"date": "-", "detail": "Secondary Instagram account @kimayachiyap03 ('No Filter'), whose bio names @kimaya.k03 as the main account.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kimayachiyap03/"}
+ ],
+ "not_found": [
+  "Kimaya Real Estate (Orlando) is unrelated and was left out.",
+  "No press, awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

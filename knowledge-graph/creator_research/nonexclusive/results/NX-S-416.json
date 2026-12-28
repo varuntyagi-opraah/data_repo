@@ -1,0 +1,75 @@
+{
+ "id": "NX-S-416",
+ "name": "Sushanth Anumolu",
+ "reported_minor": false,
+ "identity_note": "Roster has only the full name SUSHANTH ANUMOLU and 681K followers; the name is distinctive and matches the Telugu actor Sushanth. His Instagram (named iamsushanth by one biography site) is not confirmed by two signals.",
+ "summary": "Sushanth Anumolu, known as Sushanth, is a Telugu film actor from the Akkineni family who debuted in Kalidasu (2008) and made his web debut in Maa Neella Tank (2022). He played a supporting role in Ala Vaikunthapurramuloo, for which a biography site reports a Santosham award. Cinema Express reported his 10th film announcement in March 2025. No brand deals or controversies were found.",
+ "achievements": [
+  {
+   "date": "2008",
+   "detail": "Made his acting debut with Kalidasu (2008).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Sushanth"
+  },
+  {
+   "date": "2022",
+   "detail": "Made his web debut with Maa Neella Tank (2022).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Sushanth"
+  },
+  {
+   "date": "-",
+   "detail": "A biography site says he won Best Supporting Actor at the 20th Santosham Film Awards for Ala Vaikunthapurramuloo.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/sushanth-anumolu.html"
+  }
+ ],
+ "background": [
+  {
+   "date": "1986",
+   "detail": "Wikipedia gives birth year 1986 in Hyderabad.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Sushanth"
+  },
+  {
+   "date": "-",
+   "detail": "A blog says he worked as an electrical engineer in the US before acting.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://alldatmatterz.com/article/90978/who-is-sushanth-anumolu-the-engineer-turned-actor-returns-after-4-years"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Wikipedia says he is the grandson of Akkineni Nageswara Rao and nephew of Nagarjuna.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Sushanth"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-03-18",
+   "detail": "Cinema Express reported his 10th film was announced with a first look.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.cinemaexpress.com/topic/sushanth-anumolu"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Instagram 'iamsushanth' named by one biography site only; not recorded as an account.",
+  "Parents' names not recorded; net worth not recorded.",
+  "No brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

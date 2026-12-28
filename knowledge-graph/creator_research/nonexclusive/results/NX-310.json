@@ -1,0 +1,12 @@
+{
+ "id": "NX-310", "name": "Ankita", "reported_minor": false,
+ "identity_note": "Instagram profile @muhfhatanki (display name Ankita, ~87-88K followers) matches the roster handle and follower count.",
+ "summary": "Ankita posts on Instagram as @muhfhatanki with about 88K followers. Her bio describes @muhfhatanki as a secondary page and names @ankitakatyalreal as her main account. The digest held no press coverage.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "The @muhfhatanki bio names @ankitakatyalreal as her main Instagram account.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/muhfhatanki/"}
+ ],
+ "not_found": ["No news, interviews, awards, brand press or controversies in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

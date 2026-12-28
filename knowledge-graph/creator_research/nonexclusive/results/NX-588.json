@@ -1,0 +1,23 @@
+{
+ "id": "NX-588", "name": "Cipia Artul", "reported_minor": false,
+ "identity_note": "Matched by Instagram handle @cipiaartul on the Motion creator profile and her own Instagram posts in the brief. No press coverage found.",
+ "summary": "Cipia Artul (@cipiaartul) is an Indian fashion and lifestyle Instagram creator with about 200K followers. Her bio says she is based in Bengaluru and Delhi. Her content covers wedding-guest and ethnic outfits, styling and vlogs, and her posts tag fashion and jewellery labels. An ad-intelligence site lists past partnerships with Myntra, Nykaa Fashion, Ray-Ban Meta and others, but no press coverage confirms them.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio describes fashion content and gives locations as Bengaluru and Delhi ('blr | del').","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/cipiaartul/"}
+ ],
+ "family": [
+  {"date":"2026-11-19","detail":"Her mother appears in wedding styling content; the caption mentions 'styling tips by mom'.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Df9DSvMOowd/"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Motion's ad-intelligence profile lists brands she has worked with, including Kushals, FableStreet, Zouk, Gonoise, Nykaa Fashion, Mochi, Myntra, Ray-Ban Meta, Meta, Crepdog Crew and Secret Alchemist. No press reports confirm these.","confidence":"Unverified","checked":"biography site","url":"https://motionapp.com/creator/cipia-artul/"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Elev8or media-kit profile for @cipiaartul, which lists her as a Delhi-based fashion and beauty creator.","confidence":"Unverified","checked":"search summary","url":"https://www.elev8or.io/c/cipiaartul"}
+ ],
+ "not_found": ["No press articles, interviews, awards or controversies found in 2 searches.","No YouTube channel or other official accounts found.","The name 'Noopur Artul' appears in a post's tags; the relationship is not confirmed, so it is not recorded."],
+ "searches_run": 2
+}

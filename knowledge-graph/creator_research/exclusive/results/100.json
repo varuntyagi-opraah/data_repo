@@ -1,0 +1,18 @@
+{
+ "id": "100", "name": "Shivam Mishra", "reported_minor": false,
+ "identity_note": "Only the creator's own channel (YouTube @microotech007) and brief-supplied posts match. Searches returned only unrelated people (Technical Guruji, Praveen Mishra, other Shivams), none attributed. Appears adult (professional tech reviewer).",
+ "summary": "Shivam Mishra runs MicrooTech, a Hindi smartphone, gadget and EV review channel (about 805K YouTube subscribers; Instagram microotech007, about 1.21M followers), listed on the roster in Indore. His Instagram bio claims a 'Tech Creator 2025' title from NavaBharat, which could not be corroborated. His own video from May 2026 shows attendance at the Flipkart Smartphone Awards with a Motorola phone review. No press coverage, brand-deal reports or controversies were found.",
+ "achievements": [
+  {"date":"2025","detail":"Instagram bio claims 'Tech Creator 2025 - NavaBharat'; no independent source found for the award or the organiser.","confidence":"Unverified","checked":"own post","url":"https://www.youtube.com/@microotech007"}
+ ],
+ "background": [], "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2026-05-05","detail":"Own video: attended Flipkart Smartphone Awards and reviewed Motorola phones; sponsorship status not stated in the title.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Oj38zKhfUVE"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel MicrooTech: smartphone reviews, gadget unboxings, EV updates and tech news in Hindi.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@microotech007"}
+ ],
+ "not_found": ["No press articles, awards coverage, brand-deal reports or controversies found","'NavaBharat' Tech Creator 2025 award not found anywhere","Videos titled 'Most Controversial Phone' and a police/licence video are product or skit titles, not controversies about the creator"],
+ "searches_run": 3
+}

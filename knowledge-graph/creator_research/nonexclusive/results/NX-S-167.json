@@ -1,0 +1,53 @@
+{
+ "id": "NX-S-167",
+ "name": "Geeky tamizha",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @geekytamizha (290K, Chennai). Talentrack and a Facebook page named Geekytamizha describe a Tamil tech YouTuber with the same name.",
+ "summary": "Geeky Tamizha is a Chennai-based Tamil-language tech YouTuber with about 290K subscribers, covering gadgets, apps, unboxings, reviews and tutorials. In October 2026 the channel's Facebook page said he attended ASUS's 'Beyond Incredible' creator event in Chennai. No controversies were found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Talent listing describes Geekytamizha as a Tamil-language tech YouTuber creating unboxings, reviews, comparisons and tutorials.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.talentrack.in/seller/Geeky-Tamizha-4219"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-10-19",
+   "detail": "Facebook post says he attended the Beyond Incredible with ASUS creator event in Chennai with other creators and subscribers.",
+   "confidence": "Likely",
+   "checked": "own post",
+   "url": "https://www.facebook.com/Geekytamizha/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @geekytamizha listed on the roster with about 290K subscribers.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@geekytamizha"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page Geekytamizha.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/Geekytamizha/"
+  }
+ ],
+ "not_found": [
+  "Creator's real name not found.",
+  "ASUS event was an attendance post, not described as a paid partnership.",
+  "Second Facebook profile 'Geeky Tamizha Geeky' not confirmed; excluded. X handle @Geekytamizha_ seen only in a merged search title; not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

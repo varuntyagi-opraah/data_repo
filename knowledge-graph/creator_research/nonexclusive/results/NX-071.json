@@ -1,0 +1,17 @@
+{
+ "id": "NX-071", "name": "Akriti Agarwal", "reported_minor": false,
+ "identity_note": "Instagram handle akritiagarwal7 (3M+ followers); press articles describe Akriti Agarwal as a 3M+ follower influencer and match her own 2026-03-08 engagement post. Birth year reported as 2003, so an adult.",
+ "summary": "Akriti Agarwal is a Mumbai-based fashion, lifestyle and dance creator with about 3 million Instagram followers who started posting during the COVID lockdown. She became widely covered in March 2026 when she announced an engagement to cricketer Prithvi Shaw; the engagement was reported ended in September 2026. She is reported to be moving into acting with the film Trimukha. No press-reported brand deals were found.",
+ "achievements": [{"date":"2026","detail":"Reported to be making her acting debut in the psychological thriller Trimukha.","confidence":"Likely","checked":"article read","url":"https://newsable.asianetnews.com/amp/sports/who-is-akriti-agarwal-meet-prithvi-shaw-fiance-and-rising-digital-star-from-lucknow-articleshow-gnr62ez"}],
+ "background": [{"date":"2003","detail":"Born 2003 in Lucknow, moved to Mumbai as a teenager; studied Bachelor of Management Studies at Nirmala Memorial Foundation College, Mumbai; began as an influencer during the COVID-19 lockdown with dance and lip-sync videos.","confidence":"Likely","checked":"article read","url":"https://newsable.asianetnews.com/amp/sports/who-is-akriti-agarwal-meet-prithvi-shaw-fiance-and-rising-digital-star-from-lucknow-articleshow-gnr62ez"}],
+ "family": [
+  {"date":"2026-03-08","detail":"Announced engagement to cricketer Prithvi Shaw (public figure) on Instagram.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DVnrOQnCMYr/"},
+  {"date":"2026-09-18","detail":"Engagement reported called off; she posted a note saying they mutually chose to part due to different goals and asked for privacy.","confidence":"Likely","checked":"article read","url":"https://www.pinkvilla.com/sports-life/prithvi-shaw-and-akriti-agarwal-part-ways-cricketer-and-his-fiancee-call-off-their-6-month-engagement-drop-a-note-1405481"}],
+ "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2026-07","detail":"Cryptic Instagram Stories about being 'cheated' led to online speculation about Prithvi Shaw; she then said he was not the target of the remarks. No cheating was confirmed.","confidence":"Unverified","checked":"search summary","url":"https://gulfnews.com/sport/cricket/prithvi-shaws-fiancee-issues-statement-after-viral-cheating-post-1.500599774"}],
+ "news": [{"date":"2026-03-08","detail":"Engagement to Prithvi Shaw widely covered by Indian media.","confidence":"Likely","checked":"headline only","url":"https://www.freepressjournal.in/lifestyle/who-is-akriti-agarwal-prithvi-shaw-engaged-to-influencer-with-over-3-million-followers"}],
+ "accounts": [{"date":"-","detail":"Article says she also runs a YouTube channel with vlogs and lifestyle content (channel not confirmed; roster brief lists none).","confidence":"Unverified","checked":"article read","url":"https://newsable.asianetnews.com/amp/sports/who-is-akriti-agarwal-meet-prithvi-shaw-fiance-and-rising-digital-star-from-lucknow-articleshow-gnr62ez"}],
+ "not_found": ["No press-reported brand deals found","No awards found","Trimukha release details not confirmed","Qoruz analytics page had conflicting follower figures, not used"],
+ "searches_run": 2
+}

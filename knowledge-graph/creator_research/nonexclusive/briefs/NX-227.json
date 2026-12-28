@@ -1,0 +1,54 @@
+{
+ "id": "NX-227",
+ "name": "Khushi",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "khushi_makkar_",
+  "followers": 25160,
+  "bio": "Welcome to my cult.\n📍 Delhi | Mumbai\nDm for collabs/ugc"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "vehicle": [
+   {
+    "date": "2026-09-19",
+    "text": "The new Jawa 42 All Stars- Strike Three is here, bringing a bolder, sportier take on the Modern Classic. @jawamotorcycles 🏍️🖤 [bike, new bik",
+    "url": "https://www.instagram.com/p/Dddeh7YxgwT/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-12",
+    "text": "Ananya jaa chuki hai Bangalore…Samar ne decision le liya hai…. Parr Kahaani abhi baaki hai!? Kisi new person ki entry ya fir koi plot twist ",
+    "url": "https://www.instagram.com/p/DeZTGkNunDe/"
+   },
+   {
+    "date": "2026-09-08",
+    "text": "Ananya- Samar ki love story mai twist?? Ya fir yeh samar ka plan tha?? Kya hai aage ki kahaani…jaanne ke liye follow krlo…. [Friendship, Rel",
+    "url": "https://www.instagram.com/p/DdCD0kIMZ2y/"
+   },
+   {
+    "date": "2026-08-15",
+    "text": "Kya Ananya ko bhi Samar se pyaar hai? Yaa fir Samar one sided love mai reh jaaega???? Kya lagta hai pottery date pr ptaa lgaate hai!! Follow",
+    "url": "https://www.instagram.com/p/DcEmRNkOwC-/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/khushi_makkar_/",
+  "instagram_followers": 18000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-575",
+   "name": "Khushi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

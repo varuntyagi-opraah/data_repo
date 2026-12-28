@@ -1,0 +1,23 @@
+{
+ "id": "NX-S-419", "name": "SHARWANAND", "reported_minor": false,
+ "identity_note": "Roster row has only the name and 1.3M Instagram followers, no handle. Matched by name to Telugu actor Sharwanand (Myneni Sharwanand); follower scale is plausible but not confirmed by the roster. No duplicate rows.",
+ "summary": "Sharwanand (born 1984, Vijayawada) is a Telugu film actor and producer with some Tamil work, known for Run Raja Run, Malli Malli Idi Rani Roju, Mahanubhavudu and Oke Oka Jeevitham. He won SIIMA Best Male Debut (2012) and a Nandi Special Jury Award (2015). He first drew attention in a Thums Up advertisement with Chiranjeevi. No controversies were found.",
+ "achievements": [
+  {"date":"2012","detail":"SIIMA Award for Best Male Debut (Tamil) for Engeyum Eppodhum.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sharwanand"},
+  {"date":"2015","detail":"Nandi Special Jury Award for Malli Malli Idi Rani Roju; also nominated for Filmfare Best Actor (Telugu) for Run Raja Run.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sharwanand"}
+ ],
+ "background": [
+  {"date":"1984","detail":"Born in Vijayawada; educated at Hyderabad Public School and B.Com at Wesley Degree College, Secunderabad. Debut Aidho Tareekhu (2003-04); stardom with Vennela (2005) and Amma Cheppindi (2006); producer debut Ko Ante Koti (2012) under Sarvaa Arts.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sharwanand"}
+ ],
+ "family": [
+  {"date":"2023","detail":"Married Rakshitha Reddy on 3 June 2023 in Jaipur (not a public figure per sources).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sharwanand"},
+  {"date":"-","detail":"Cousin of actor Ram Pothineni (per search summary).","confidence":"Unverified","checked":"search summary","url":"https://en.wikipedia.org/wiki/Sharwanand"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"First gained media attention through a Thums Up advertisement with Chiranjeevi.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sharwanand"}
+ ],
+ "controversies": [], "news": [], "accounts": [],
+ "not_found": ["First search returned only unrelated brand-ambassador stories","No controversies or accidents found","Official Instagram handle not confirmed","Wikipedia lists no social accounts","Recent brand deals not found"],
+ "searches_run": 2
+}

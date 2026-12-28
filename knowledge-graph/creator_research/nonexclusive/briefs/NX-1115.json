@@ -1,0 +1,41 @@
+{
+ "id": "NX-1115",
+ "name": "Kiya",
+ "team": "OpenAI",
+ "city_on_roster": "Pune",
+ "instagram": {
+  "handle": "shemeanssocial",
+  "followers": 103663,
+  "bio": "🤍 Corporate dropout → Founder\n📲 Instagram growth + MGMT for personal brands\n🫶🏼 Building @shemeanssocial_school\n💌 hello@shemeanssocial.com"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@shemeanssocial",
+  "title": "She Means Social",
+  "subscribers": 455,
+  "description": "Hi! I’m Kiya - founder of She Means Social and Social Media Manager's School, a growing community of freelancers, social media managers, creators, and online business owners. On this channel, I share simple, actionable tips to help you grow your business and your Instagram. \n\nHit subscribe and let’s build the business (and life) you actually love \n📩 Got a collab idea or business inquiry? Email me at: hello@shemeanssocial.com\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2024-11-21",
+    "text": "Sorry but these won’t help to generate leads🙂⬇️",
+    "url": "https://www.youtube.com/watch?v=sjQOjarp090"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-10-07",
+    "text": "Save this Instagram growth checklist🫶🏼👇🏼 ⚡️ONCE A DAY: • Upload 2-3 stories • Engage with 5 posts you like • Save new reels for inspiration ",
+    "url": "https://www.instagram.com/p/DeMXOWFu5y6/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://instagram.com/shemeanssocial",
+  "instagram_followers": 103139,
+  "youtube_url": "https://youtube.com/@shemeanssocial?si=95mWfedpXoRxcXb3",
+  "youtube_subscribers": 445
+ },
+ "possible_duplicate_roster_rows": []
+}

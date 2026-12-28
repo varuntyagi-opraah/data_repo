@@ -1,0 +1,30 @@
+{
+ "id": "NX-899", "name": "Ramshasultanwork", "reported_minor": false,
+ "identity_note": "Sources match the handle ramsha.sultan.khan and the YouTube channel Ramsha Sultan (@ramshasultankhan). Results about Pakistani actress Ramsha Khan were excluded as a namesake.",
+ "summary": "Ramsha Sultan is an India-based Muslim lifestyle and Islamic storytelling creator with about 3.9M YouTube subscribers and about 1.6M Instagram followers. She started on YouTube in 2017 with beauty and lifestyle videos and became known for a Ramadan series. A trade profile calls her India's first hijabi influencer. She also talks about women's empowerment, menstrual health and mental health. No press-reported brand deals or controversies were found beyond trolling and her own videos about online critics.",
+ "achievements": [
+  {"date":"2024-09-16","detail":"Posted a video thanking viewers for 3 million YouTube subscribers (Golden Play Button).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=CwHXM4AHp8s"},
+  {"date":"2024-11-19","detail":"Hosted a podcast episode with Dubai businessman Rizwan Sajan.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DCi6Jgdh5BU/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Described as raised in a nuclear family, active in debate and poetry, and a national-level volleyball player; holds an Electronics and Communication Engineering degree and moved to YouTube in 2017.","confidence":"Likely","checked":"article read","url":"https://thereelstars.com/?p=17705"},
+  {"date":"2026-08-26","detail":"Posted content from Aligarh Muslim University, followed by an AMU vlog in October 2026.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Dcgo80WSqa0/"}
+ ],
+ "family": [
+  {"date":"2025-01-01","detail":"Posted that she and her husband marked 5 years of marriage and have a baby daughter; husband not named as a public figure.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DER18S_yqX8/"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2025-12-05","detail":"Makeup tutorial video tagging Purplle (appears to be a brand collaboration, not confirmed as paid).","confidence":"Unverified","checked":"own post","url":"https://www.youtube.com/watch?v=sP5VnbVYYkc"}
+ ],
+ "controversies": [
+  {"date":"-","detail":"An article says she has faced online trolling, which she says she handles by focusing on supporters. She has posted videos replying to critics ('Haram Police'). No legal matter or apology found.","confidence":"Likely","checked":"article read","url":"https://thereelstars.com/?p=17705"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Ramsha Sultan, about 3.95M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@ramshasultankhan"},
+  {"date":"-","detail":"Instagram @ramsha.sultan.khan; a 2025 article also lists a Facebook page (about 285K followers).","confidence":"Likely","checked":"article read","url":"https://thereelstars.com/?p=17705"}
+ ],
+ "not_found": ["No press-reported brand deals, awards or news coverage found; second search returned only unrelated AMU news.", "Hometown not found.", "Namesake Pakistani actress Ramsha Khan excluded."],
+ "searches_run": 2
+}

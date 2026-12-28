@@ -1,0 +1,21 @@
+{
+ "id": "NX-370", "name": "Bharti Arya", "reported_minor": false,
+ "identity_note": "Instagram search result and posts for the roster handle @fly.with.ambhar (display name Bharti Arya) match the roster bio.",
+ "summary": "Bharti Arya runs @fly.with.ambhar, a Mumbai-based couple account with about 216K Instagram followers and 745 posts. The bio presents 'Bharti, Tech Girl' and 'Aman, Sky Boy' with the line 'Your reason to believe in love'. Posts refer to Aman as her husband. A mirror of one post claims a video passed 30M views.",
+ "achievements": [
+  {"date": "2026-07-25", "detail": "A post caption mirrored by imginn says '30M and counting', apparently referring to a video's view count.", "confidence": "Unverified", "checked": "search summary", "url": "https://imginn.com/p/DbPeKUKIe5x/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Instagram bio presents the account as a couple page, 'Bharti, Tech Girl' and 'Aman, Sky Boy', based in Mumbai, open to PR and collaborations by DM.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/fly.with.ambhar/"}
+ ],
+ "family": [
+  {"date": "-", "detail": "Her husband Aman (as named in the bio) appears on the shared couple account; captions refer to him as 'my husband'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/fly.with.ambhar/"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @fly.with.ambhar with about 216K followers, 21 following and 745 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/fly.with.ambhar/"}
+ ],
+ "not_found": ["The husband's surname and profession beyond the 'Sky Boy' label are not stated in the digest.", "No news, awards, brand press or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-387",
+ "name": "Gaurav Arya",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi/NCR",
+ "instagram": {
+  "handle": "gauravaryatv",
+  "followers": 134552,
+  "bio": "🙂‍↔️ Relationship & Dating Humor\n📍Delhi | DM For Collabs 📨\n☕️ Managed by @nocturnnal.in \n🧱 Building @thegrowthxcontent @gauravtalks.mp3"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/gauravaryatv/",
+  "instagram_followers": 109000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-149",
+   "name": "Gaurav Arya",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

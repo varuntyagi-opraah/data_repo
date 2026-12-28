@@ -1,0 +1,38 @@
+{
+ "id": "NX-518",
+ "name": "Anuj",
+ "reported_minor": false,
+ "identity_note": "Instagram @rathoreanuj_ (display name Anuj Rathore) matches the roster handle. Roster lists a possible weak duplicate EX-038 (same single-word name); not merged.",
+ "summary": "Anuj Rathore is a content creator on Instagram as @rathoreanuj_ (about 467K followers, 386 posts), based in Delhi / Mumbai per bio. Roster lists YouTube @rathore_anuj (83.1K). No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes him as a content creator based in Delhi / Mumbai.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/rathoreanuj_/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @rathoreanuj_, display name Anuj Rathore, about 467K followers, 386 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/rathoreanuj_/"
+  }
+ ],
+ "not_found": [
+  "Roster bio carries a 'Buy Bajaj Life Insurance' link; the digest does not describe it as a partnership, so it is not recorded as a brand deal.",
+  "A reel URL in the results showed only a sign-up page and was not used.",
+  "No press, family or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

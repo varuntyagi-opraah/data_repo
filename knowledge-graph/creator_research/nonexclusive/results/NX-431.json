@@ -1,0 +1,45 @@
+{
+ "id": "NX-431",
+ "name": "Nikhil Lalwani",
+ "reported_minor": false,
+ "identity_note": "Instagram search results for @bushman_nikh_india match the roster handle and bio.",
+ "summary": "Nikhil Lalwani (@bushman_nikh_india) is a Mumbai-listed Instagram creator with about 363K followers making pranks, games and challenge content. His bio says he was featured on Sony TV's Wheel of Fortune and invites brand promotion and event collaboration enquiries.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes his content as pranks, games and challenges.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/bushman_nikh_india/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio says he was featured on Sony TV's Wheel of Fortune.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/bushman_nikh_india/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @bushman_nikh_india, about 363K followers and 423 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/bushman_nikh_india/"
+  }
+ ],
+ "not_found": [
+  "WSJ profile of Nikhil Lalwani, CEO of ANI Pharmaceuticals, is a namesake; left out.",
+  "No press coverage of the Wheel of Fortune appearance found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

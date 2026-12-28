@@ -1,0 +1,53 @@
+{
+ "id": "NX-S-292",
+ "name": "Anmol Sachar",
+ "reported_minor": false,
+ "identity_note": "Roster gives YouTube @anmolsachar (about 1.06M subscribers) and Mumbai. The Facebook page anmolsachar posts about the 1M milestone with #AnmolKeYaar, and search snippets for X, Snapchat and Instagram @anmolsachar describe the same Mumbai comedy creator; those snippets only had redirect links, so they are not cited.",
+ "summary": "Anmol Sachar is a Mumbai comedy creator and actor whose YouTube channel has about 1.06M subscribers; he marked the 1 million milestone with a #AnmolKeYaar thank-you post. A biography site says he started his career working with Ashish Chanchalani. He also has an Instagram account @anmolsachar (about 507K followers per a search snippet) and a Facebook page.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Facebook post thanking fans (#AnmolKeYaar) for reaching the 1 million milestone.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.facebook.com/anmolsachar/"
+  }
+ ],
+ "background": [
+  {
+   "date": "1994",
+   "detail": "Biography site says he started his career with Ashish Chanchalani and reports birth year 1994 in Ulhasnagar, Mumbai.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/digital-creator/anmol-sachar"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @anmolsachar (roster), about 1.06M subscribers.",
+   "confidence": "Likely",
+   "checked": "roster listing",
+   "url": "https://www.youtube.com/@anmolsachar"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page Anmol Sachar.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.facebook.com/anmolsachar/"
+  }
+ ],
+ "not_found": [
+  "Instagram @anmolsachar (about 507K followers, bio 'Creator | Actor', TV & Movies account @watchwithanmol), X @anmolsachar and Snapchat @anmolsachar appeared only with redirect links; not recorded as rows.",
+  "Full birth date on IMDb and biography sites not recorded (rule).",
+  "No press coverage, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

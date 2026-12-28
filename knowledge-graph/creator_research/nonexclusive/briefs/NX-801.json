@@ -1,0 +1,29 @@
+{
+ "id": "NX-801",
+ "name": "Sandeep Singh",
+ "team": "UNKNOWN",
+ "city_on_roster": "Amritsar, Punjab",
+ "instagram": {
+  "handle": "sandeepsingh__13",
+  "followers": 409080,
+  "bio": "📍AMRITSAR,PUNJAB\nSc👻: sandeep0257\n✉️ sandeepsingh.collab@gmail.com\nManaged by - @opraah.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/sandeepsingh__13/",
+  "instagram_followers": 413000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-015",
+   "name": "Sandeep Singh",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

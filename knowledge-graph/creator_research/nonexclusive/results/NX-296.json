@@ -1,0 +1,26 @@
+{
+ "id": "NX-296",
+ "name": "Jay Bhatt",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads accounts @thejaybhatt (Jay Bhatt) match the roster handle and Gujarat location. ABC News, healthcare, wrestling, auditor and Times of India actor-interview items about Jay Bhatt are namesakes or unconfirmed and were left out.",
+ "summary": "Jay Bhatt (@thejaybhatt) is a Gujarat-based comedy creator with about 51K Instagram followers and around 1,270 posts. His Threads bio calls him a part-time content creator and part-time editor making content in Gujarati and 'Bawa Hindi', and mentions a YouTube channel, JB Show, with 10K+ subscribers. His Instagram bio lists @jenish_7711 as management.",
+ "achievements": [
+  {"date": "2026-07", "detail": "His Threads bio states his YouTube channel JB Show has 10K+ subscribers.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@thejaybhatt"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His Threads bio describes him as a part-time content creator and part-time editor making Gujarati and 'Bawa Hindi' content.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@thejaybhatt"},
+  {"date": "-", "detail": "His Instagram bio gives Gujarat as his location and lists @jenish_7711 as management.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/thejaybhatt/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @thejaybhatt with about 51K followers and 1,271 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/thejaybhatt/"},
+  {"date": "2026-07", "detail": "Threads account @thejaybhatt with about 5.6K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@thejaybhatt"}
+ ],
+ "not_found": [
+  "The JB Show YouTube channel URL is not in the digest.",
+  "Times of India interviews with an actor named Jay Bhatt (2020, 2023) are not clearly this creator; left out.",
+  "No awards, brand campaigns or controversies found; the email in his bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

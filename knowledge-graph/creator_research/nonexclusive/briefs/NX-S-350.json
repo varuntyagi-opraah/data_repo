@@ -1,0 +1,36 @@
+{
+ "id": "NX-S-350",
+ "name": "Manisha Rani",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "",
+  "followers": 13100000,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 13100000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-664",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  },
+  {
+   "label": "NX-S-076",
+   "name": "Manisha Rani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "NX-S-290",
+ "name": "Ayushi Sharma",
+ "reported_minor": false,
+ "identity_note": "Roster gives only YouTube @realhybrid_ashi. Instagram @hybrid_ashi has the same name Ayushi Sharma and a matching handle; treated as a candidate only. Possible duplicate roster row NX-S-304 (Ayush Sharma) not merged.",
+ "summary": "Comedy creator Ayushi Sharma with YouTube channel @realhybrid_ashi (about 390K subscribers). A matching Instagram account @hybrid_ashi (about 1M followers) describes comedy with a mom-daughter duo format and mentions @blubox_media. Age not reported, so only professional details are recorded.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes comedy content in a mom-daughter duo format and claims 3M+ followers across platforms.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/hybrid_ashi/reels/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @hybrid_ashi (about 1M followers), candidate, not confirmed by the roster; name matches and handle matches the YouTube handle.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/hybrid_ashi/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram bio of @hybrid_ashi lists a second account @its.ashiworld and @blubox_media.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.pixnoy.com/profile/hybrid_ashi/"
+  }
+ ],
+ "not_found": [
+  "Jaipur LLB student Ayushi Sharma murder case (businessleague.in, tv9hindi, ntvtelugu) is a namesake; left out.",
+  "Economic Times reporter Ayushi Sharma is a namesake; left out.",
+  "Age not reported; personal details withheld."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

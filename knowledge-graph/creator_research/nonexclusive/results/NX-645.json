@@ -1,0 +1,28 @@
+{
+  "id": "NX-645",
+  "name": "Just Jelly",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @ig_justjelly. The underscore-prefixed account and generic news hits do not match.",
+  "summary": "Jelly identifies as an esports athlete associated with Team Apex Gaming. No attributable press or campaign was found.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio identifies Jelly as an esports athlete with @team.apexgaming.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/ig_justjelly/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded generic Just Jelly news and the different @_ig_justjelly account."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

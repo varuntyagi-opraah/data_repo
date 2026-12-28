@@ -1,0 +1,42 @@
+{
+ "id": "NX-S-160",
+ "name": "Miss tech",
+ "team": "UNKNOWN",
+ "city_on_roster": "Indore",
+ "instagram": {
+  "handle": "",
+  "followers": 565000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@misstech07-u3j",
+  "title": "Misstech07",
+  "subscribers": 243000,
+  "description": "➤ I promise to deliver the best content out there.\n:) Thanks for Your valuable time!\n\nFollow us on Instagram - https://www.instagram.com/misstech07?xtok=MTM4NTZweW05MTY4OQ==\n\nFor partnership and brand related Query - workmisstech@gmail.com"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-09-01",
+    "text": "I review Most Controversial Honor Robot Phone @techmasterhq",
+    "url": "https://www.youtube.com/watch?v=6TKdgp2SqC4"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 565000,
+  "youtube_url": "https://youtube.com/@misstech07-u3j",
+  "youtube_subscribers": 244000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-099",
+   "name": "Shreya Patidar",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

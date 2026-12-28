@@ -1,0 +1,49 @@
+{
+ "id": "NX-462",
+ "name": "Shikha Kumari",
+ "reported_minor": false,
+ "identity_note": "Wikidata Q123598763 lists this creator's own Instagram username shikha_siri, so the identity is Verified.",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Occupation per Wikidata: actor.",
+   "confidence": "Verified",
+   "checked": "Wikidata (identity matched by own account id)",
+   "url": "https://www.wikidata.org/wiki/Q123598763"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-09-09",
+   "detail": "Headline (Filmibeat): Shikha Kumari Redefines Elegance in a Chic White Ensemble - Filmibeat",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnlnVWduR3R1d2ozNURLUGZZcksyQy1oc29Gd3A0RHpJVkF1TUx2ZmNzRDFBVC1lWTNrZFV2Vm0xUFZ1SldIdWNERjE3WmhBd3hrMW84Sk1FVkwwRk9zQTZOOTdKay1YT0FFbWgxWjdEcXZKUWQzaVpSYTdCWW5CZDJVLUdvU1hSSkpMcWUyN08?oc=5"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/shikha_siri/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/shikha_siri/"
+  },
+  {
+   "date": "-",
+   "detail": "Official account listed on Wikidata: https://www.instagram.com/shikha_siri/",
+   "confidence": "Verified",
+   "checked": "Wikidata",
+   "url": "https://www.instagram.com/shikha_siri/"
+  }
+ ],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

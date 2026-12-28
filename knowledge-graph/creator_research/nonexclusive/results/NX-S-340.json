@@ -1,0 +1,103 @@
+{
+ "id": "NX-S-340",
+ "name": "Chum Darang",
+ "reported_minor": false,
+ "identity_note": "Roster gives the distinctive name Chum Darang, Mumbai, about 677K followers; Wikipedia, IMDb and news pages refer to actress Chum Darang. No handle on the roster; the aggregator handle chum_darang is not independently confirmed. CreatorDB's 'Nepal-based' claim conflicts with other sources.",
+ "summary": "Chum Darang is an Indian model and actress from Pasighat, Arunachal Pradesh, working in Hindi films, TV and streaming. She appeared in Gangubai Kathiawadi and Badhaai Do, and finished in the top five of Bigg Boss 18. Biography sites say she won Miss Tiara India International 2017 and runs Cafe Chu in Pasighat. An aggregator reports a partnership promoting the OPPO Reno 15 Series.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Contestant on Bigg Boss 18; Wikipedia calls her 4th runner-up and cites a headline saying she ended in 5th position.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Chum_Darang"
+  },
+  {
+   "date": "-",
+   "detail": "Appeared in Sanjay Leela Bhansali's Gangubai Kathiawadi.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Chum_Darang"
+  },
+  {
+   "date": "-",
+   "detail": "Co-starred with Bhumi Pednekar in Badhaai Do (per a cited headline).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Chum_Darang"
+  },
+  {
+   "date": "2017",
+   "detail": "Reported winner of Miss Tiara India International 2017.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsunfolded.com/chum-darang/"
+  },
+  {
+   "date": "2010",
+   "detail": "Reported winner of Miss AAPSU in 2010.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsbiohub.in/chum-darang/"
+  }
+ ],
+ "background": [
+  {
+   "date": "1991",
+   "detail": "Born in 1991, per Wikipedia.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Chum_Darang"
+  },
+  {
+   "date": "-",
+   "detail": "Hails from Pasighat, Arunachal Pradesh.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/model/chum-darang"
+  },
+  {
+   "date": "-",
+   "detail": "Reported to run a restaurant called Cafe Chu in Pasighat.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsbiohub.in/chum-darang/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "CreatorDB reports a partnership promoting the OPPO Reno 15 Series ('Apni Roshni Baahar La' campaign) on her Instagram.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://creatordb.app/creatorstats/chum_darang/"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "CreatorDB says she and Priyanka Setia visited Pashupatinath Temple in Nepal while promoting the horror-thriller Khauf.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://creatordb.app/creatorstats/chum_darang/"
+  },
+  {
+   "date": "-",
+   "detail": "CreatorDB says she launched an Instagram travel series, The Travel Tribe, starting with Sikkim.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://creatordb.app/creatorstats/chum_darang/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Instagram handle not confirmed (CreatorDB uses chum_darang; there is no second signal).",
+  "CreatorDB's description of her as 'Nepal-based' conflicts with other sources; not used.",
+  "No controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

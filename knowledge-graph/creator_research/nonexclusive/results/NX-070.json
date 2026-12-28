@@ -1,0 +1,45 @@
+{
+  "id": "NX-070",
+  "name": "Pankaj Joshi (PJ)",
+  "reported_minor": false,
+  "identity_note": "Grynow identifies @pj_3132 and @divya_upadhyay13 in the same creator/campaign entry, matching roster and supplied PJDivya post.",
+  "summary": "Pankaj Joshi, known as PJ, creates entertainment content with Divya Upadhyay. A regional agency page reproduces a bugatti shoes store-visit promotion that tags both roster identities. His supplied bio also mentions the Gujarati account @aapdijodi. Current city and verified paid campaign history remain unresolved.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "2026-12-02",
+      "detail": "Supplied own bio describes Artist, Content Creator and Director and mentions Gujarati account @aapdijodi.",
+      "confidence": "Verified",
+      "checked": "previously collected creator bio in supplied brief",
+      "url": "https://www.instagram.com/pj_3132/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "-",
+      "detail": "Grynow reproduces a bugatti shoes Indore-store promotion explicitly tagging @pj_3132 and @divya_upadhyay13; original disclosure/payment unavailable, so promotional evidence only (B).",
+      "confidence": "Likely",
+      "checked": "agency page read; original Instagram unavailable",
+      "url": "https://www.grynow.in/blog/top-entertainment-influencers-in-gujarat-on-instagram.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered handle, interviews, campaigns, awards and controversies; no substantiated controversy or independent award found.",
+    "Instagram campaign and supplied wedding-post originals were inaccessible; no alternative fetch attempted.",
+    "Directories disagree on Delhi/Indore/Ahmedabad; current base not established.",
+    "Music-video article could not be opened; no new music credit asserted from its summary.",
+    "Same-handle Snapchat page exists, but direct creator cross-link was not established, so no official additional account asserted."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 2
+}

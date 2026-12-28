@@ -1,0 +1,21 @@
+{
+ "id": "NX-1017",
+ "name": "Ritik Kashyap",
+ "reported_minor": false,
+ "identity_note": "Elev8or creator profile URL and page use the exact handle @ritikkashyap3hr with the name Ritik Kashyap; other name matches (Devfolio engineering student, Rikky Kashyap) could not be linked to the handle and were excluded.",
+ "summary": "Ritik Kashyap (@ritikkashyap3hr) is a fashion, lifestyle and travel Instagram creator with about 169k followers per the brief. His current bio says he is managed by @flutch.in. An older Elev8or media-kit page listed him in New Delhi with about 103k followers, claiming 110+ brand collaborations and management by @grapsmarketing. No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Creator media-kit page lists him as a fashion and beauty creator and content strategist based in New Delhi, claiming collaborations with 110+ brands and management by @grapsmarketing (older snapshot, about 103k followers).","confidence":"Unverified","checked":"biography site","url":"https://www.elev8or.io/c/ritikkashyap3hr"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @ritikkashyap3hr (roster account); bio states management by @flutch.in.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/ritikkashyap3hr/"}
+ ],
+ "not_found": [
+  "No press-reported brand deals, awards, interviews or controversies found for the handle or name.",
+  "Roster city is Uttar Pradesh while the Elev8or page says New Delhi; not resolved.",
+  "Name matches (Devfolio engineering student Ritik Kashyap, Elev8or 'Rikky Kashyap' in Bangalore) are not linked to this handle and were excluded."
+ ],
+ "searches_run": 2
+}

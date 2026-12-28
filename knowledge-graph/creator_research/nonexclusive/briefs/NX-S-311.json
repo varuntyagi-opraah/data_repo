@@ -1,0 +1,57 @@
+{
+ "id": "NX-S-311",
+ "name": "Paayal Jain",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@thepaayaljain",
+  "title": "The Paayal Jain",
+  "subscribers": 4280000,
+  "description": "Hello, we are Paayal Jain and Tena Jaiin. We sisters welcome you to our family. Spreading Joy, Love and some wisdom into the world. Bringing big smile on your face with our content. Entertainment, Entertainment , Entertainment and comedy videos for you . Keep loving us and supporting us. Love You Guys \n\nFor Sending Gifts / Fan letters 🎁💐: \nAddress : Kiero Footwear | Pu Footwear Manufacturers in Delhi, India\nBuilding Number-383, MIE Part-A, Bahadurgarh, Haryana 124507\n\n For Business 💌 : paayaljain.biz@gmail.com  "
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2024-11-20",
+    "text": "Indians And Wedding Season | Ft. Tena Jaiin | The Paayal Jain",
+    "url": "https://www.youtube.com/watch?v=ZVn7QG1A188"
+   },
+   {
+    "date": "2022-12-31",
+    "text": "Every Indian Wedding Ever | Ft. Tena Jaiin | The Paayal Jain",
+    "url": "https://www.youtube.com/watch?v=iF2x1IPLDHI"
+   },
+   {
+    "date": "2022-03-01",
+    "text": "Indians During Weddings | Ft. Tena Jaiin | The Paayal Jain",
+    "url": "https://www.youtube.com/watch?v=inViFTy0KEo"
+   },
+   {
+    "date": "2021-09-25",
+    "text": "Every Indian Wedding | Ft. Tena Jaiin | The Paayal Jain",
+    "url": "https://www.youtube.com/watch?v=j5yGPW1DXQw"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@thepaayaljain/",
+  "youtube_subscribers": 4140000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-513",
+   "name": "Paayal",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

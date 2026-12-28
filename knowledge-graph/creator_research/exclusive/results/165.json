@@ -1,0 +1,14 @@
+{
+ "id": "165", "name": "NITIN TYAGI", "reported_minor": false,
+ "identity_note": "Sources are the creator's own Instagram post (ig_gamebeat) and the YouTube channel Game Beat (@gamebeatyoutube) given in the brief. No press page was found that names him. Age was not found; no indication of being under 18, so no minor restriction applied.",
+ "summary": "Nitin Tyagi runs the Hindi Minecraft channel Game Beat (about 748,000 YouTube subscribers) and the Instagram account ig_gamebeat (about 23,000 followers). He received the YouTube Silver Play Button in December 2021 and said Gold was next. His channel lists a business email for sponsorships. Recent videos are Minecraft SMP roleplay about in-game scamming and hacking, which are game content. No press coverage, brand deals or controversies were found.",
+ "achievements": [{"date":"2021-12-12","detail":"Announced receiving the YouTube Silver Play Button (100k subscribers) on Instagram.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/CXakIJ-LQJ6/"}],
+ "background": [{"date":"-","detail":"Channel describes itself as Minecraft videos and tutorials; roster city is Agra (not confirmed by any source found).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@gamebeatyoutube"}],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Game Beat, about 748k subscribers, business email listed in the channel description.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@gamebeatyoutube"},
+  {"date":"-","detail":"Instagram account ig_gamebeat, about 23k followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/ig_gamebeat/"}
+ ],
+ "not_found": ["Searches for press, brand deals, awards, interviews, controversy returned nothing about this creator (only generic Minecraft lists).","The brief's 'scam' and 'hacked' videos are in-game SMP roleplay titles, not real incidents, so not logged as controversies.","YouTube about page fetch failed (parse error); not retried.","Age, education, family, vehicles not found."],
+ "searches_run": 3
+}

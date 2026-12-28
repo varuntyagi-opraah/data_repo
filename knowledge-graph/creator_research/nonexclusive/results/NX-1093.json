@@ -1,0 +1,45 @@
+{
+ "id": "NX-1093",
+ "name": "Muskan",
+ "reported_minor": false,
+ "identity_note": "Instagram @muskanonair matches the roster handle; the website muskanonair.com uses the same brand name and names Muskan Dahiya.",
+ "summary": "Muskan (@muskanonair) is a Gurugram-based host and on-camera creator with about 207K Instagram followers, managed by @thebureau.in. The muskanonair website presents Muskan Dahiya as a communication coach who says she has trained 50,000+ students and sells an ebook and private sessions.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The muskanonair site says Muskan Dahiya is a communication coach who has trained 50,000+ students and offers an ebook and 45-minute private sessions.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://muskanonair.com/about/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @muskanonair, about 207K followers; bio 'I am the best HOST', managed by @thebureau.in.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/muskanonair/"
+  },
+  {
+   "date": "-",
+   "detail": "Website muskanonair.com for her communication coaching.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://muskanonair.com/about/"
+  }
+ ],
+ "not_found": [
+  "News about other people named Muskan (Meerut case, U19 boxer) are namesakes; left out.",
+  "Possible duplicate NX-733 (Muskaan) not merged.",
+  "No brand campaigns, awards or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

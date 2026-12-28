@@ -1,0 +1,46 @@
+{
+ "id": "NX-647",
+ "name": "Khatarnak Ishan",
+ "reported_minor": false,
+ "identity_note": "Instagram @khatarnak.ishan (Ishan Khedkar) matches the roster handle; nettv4u and the QSMP wiki use the same creator name.",
+ "summary": "Khatarnak Ishan (Ishan Khedkar, @khatarnak.ishan) is a Mumbai-based gaming creator with about 260K Instagram followers. His bio lists the channels Onespot Gaming, Khatarnak Ishan, Khatarnak Ishan Live, Onespot Tech and Khatarnak Vlogs, and says he is managed by @wesocializeu.in. A fan wiki lists him as a QSMP 2 member announced in March 2026.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "nettv4u lists Khatarnak Ishan as a Hindi YouTuber also known as Ishan Khedkar.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/youtuber/khatarnak-ishan"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-03-13",
+   "detail": "QSMP fan wiki says Khatarnak Ishan was announced as an Indian member of QSMP 2 and runs the in-game newspaper Q Times.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://qsmp.fandom.com/wiki/Khatarnak_Ishan"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @khatarnak.ishan (Ishan Khedkar), about 260K followers; bio lists Onespot Gaming, Khatarnak Ishan, Khatarnak Ishan Live, Onespot Tech and Khatarnak Vlogs, managed by @wesocializeu.in.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/khatarnak.ishan/"
+  }
+ ],
+ "not_found": [
+  "A search snippet mentions an X post by Ishan Khedkar about a 'court case'; no detail available, not recorded.",
+  "@khatarnak_ishan_yt (2.5K followers) could not be confirmed as his; not recorded.",
+  "No brand campaigns or awards found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

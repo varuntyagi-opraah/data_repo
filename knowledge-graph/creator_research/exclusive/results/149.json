@@ -1,0 +1,50 @@
+{
+ "id": "149",
+ "name": "Alisha Taimoor",
+ "reported_minor": false,
+ "identity_note": "Only the creator's own Instagram bio and YouTube channel description (from the brief) were available; web searches returned only namesakes, which were not used.",
+ "summary": "Alisha Taimoor is a Lucknow-based digital actor and storytelling creator with about 316K Instagram followers. She runs the YouTube channel Taisha Vlogs (about 134K subscribers) with Taimoor Ali Khan, as stated in the channel description. She also has a second Instagram, @iamalishataimoor. No press coverage was found.",
+ "achievements": [],
+ "background": [],
+ "family": [
+  {
+   "date": "2026-10-31",
+   "detail": "Taisha Vlogs posted a 5th anniversary video; channel is run jointly with Taimoor Ali Khan (creator's own channel description).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=pnogOeS7kU8"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-09-20",
+   "detail": "Channel posted a video about getting a UAE influencer licence and nearly being scammed while applying.",
+   "confidence": "Verified",
+   "checked": "headline only",
+   "url": "https://www.youtube.com/watch?v=C-RPpRZnb4Q"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Second Instagram @iamalishataimoor named in her bio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/alishataimoor_/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube Taisha Vlogs, about 134K subscribers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@taishavlogs"
+  }
+ ],
+ "not_found": [
+  "Two searches returned only namesakes; no press, awards, brand deals or controversies found; YouTube video fetch failed (header error)."
+ ],
+ "searches_run": 2
+}

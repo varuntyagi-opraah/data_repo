@@ -1,0 +1,29 @@
+{
+ "id": "NX-1188",
+ "name": "Kaustubhi",
+ "team": "Samsung",
+ "city_on_roster": "Prayagraj",
+ "instagram": {
+  "handle": "roamwithkaustubhi",
+  "followers": 34106,
+  "bio": "📷Travel | Culture | Lifestyle \n📍Prayagraj girl | Roaming India 🇮🇳 \n🏆Red FM | Amar Ujala | Prayagraj Airport | Empowered woman Prayagraj"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-23",
+    "text": "Best wedding collection in Prayagraj @thelabelakriti . 📍Location: near The Legend Hotel, Vinayak Lata Kunj Apartment, Civil Lines, Prayagraj",
+    "url": "https://www.instagram.com/p/DgFowa5hnad/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/roamwithkaustubhi",
+  "instagram_followers": 32300,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

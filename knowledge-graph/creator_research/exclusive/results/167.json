@@ -1,0 +1,23 @@
+{
+ "id": "167",
+ "name": "Jatin Kumar",
+ "reported_minor": false,
+ "identity_note": "Qoruz profile matches the handles gamerrjatin and @gamerjatin (Delhi, NSUT'23 in bio). 'JatinOG' (Ambala, BGMI, Krafton Rising Star) is a different person and was excluded.",
+ "summary": "Jatin Kumar runs the Hindi gaming YouTube channel Gamer Jatin (about 598K subscribers) covering Android and PC games, with Minecraft series visible in his own uploads. His Instagram bio says NSUT'23, suggesting a 2023 graduation, so he appears to be an adult. No press coverage, awards, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"2023","detail":"Instagram bio states NSUT'23, suggesting graduation from NSUT in 2023.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/gamerrjatin/"},
+  {"date":"-","detail":"Analytics profile lists him as Delhi-based, with about 598K YouTube subscribers and 11.4K Instagram followers.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/gamerjatinofficial/youtube"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Gamer Jatin (@gamerjatin), Hindi Android and PC gaming videos.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@gamerjatin"},
+  {"date":"-","detail":"Personal website techinfodiaries.com listed in channel description.","confidence":"Verified","checked":"own post","url":"https://www.techinfodiaries.com/"}
+ ],
+ "not_found": ["No interviews, awards, brand press or controversies found in 2 searches. Brand collaborations on Qoruz are paywalled. Own-post items about Minecraft 'scams' are in-game incidents, not controversies."],
+ "searches_run": 2
+}

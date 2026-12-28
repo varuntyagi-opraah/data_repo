@@ -1,0 +1,33 @@
+{
+ "identity_note": "No search results or page extracts mention the creator's handle, full name, or specific content. The roster lists a YouTube channel with 1.39M subscribers, but no external verification was found in the provided digest.",
+ "summary": "The creator is associated with the YouTube channel @samsameerinsta76, which has approximately 1.39 million subscribers. No further biographical, professional, or news details were found in the search results.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @samsameerinsta76 has 1,390,000 subscribers.",
+   "confidence": "Unverified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@samsameerinsta76"
+  }
+ ],
+ "not_found": [
+  "Full name",
+  "City (roster says Bangalore, but no external confirmation)",
+  "Instagram handle (roster says @- with 0 followers)",
+  "Biographical details",
+  "Professional background",
+  "Brand partnerships",
+  "News coverage"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-104",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

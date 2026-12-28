@@ -1,0 +1,44 @@
+{
+ "id": "NX-1048",
+ "name": "Lokesh Chavakula",
+ "reported_minor": false,
+ "identity_note": "Instagram handle @glowwith_lokesh matches the roster (Hyderabad, ~229K followers); profile name Lokesh Chavakula.",
+ "summary": "Lokesh Chavakula (@glowwith_lokesh) is a Hyderabad-listed men's skincare, grooming and lifestyle creator with about 229K Instagram followers. The roster lists a YouTube channel @glowwithlokesh with about 42.5K subscribers. A Telegram channel named 'Glow With Lokesh' shares grooming and skincare tips.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio: 'Helping you in Enhancing | Skin care | Grooming | Lifestyle'.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/glowwith_lokesh/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Roster lists YouTube channel @glowwithlokesh (about 42.5K subscribers).",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@glowwithlokesh"
+  },
+  {
+   "date": "2026-04",
+   "detail": "Telegram channel 'Glow With Lokesh' (skincare and grooming tips) listed on a directory site; not confirmed as official.",
+   "confidence": "Unverified",
+   "checked": "directory site",
+   "url": "https://tgramlink.com/info/glow-with-lokesh-grooming-skincare-tips"
+  }
+ ],
+ "not_found": [
+  "Times of India 'Lokesh' topic page concerns director Lokesh Kanagaraj, a namesake.",
+  "No press coverage, awards, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

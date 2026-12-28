@@ -1,0 +1,28 @@
+{
+ "id": "NX-1118",
+ "name": "Ankit",
+ "reported_minor": false,
+ "identity_note": "Only the creator's own Instagram bio and posts (from the brief) are used. Two web searches for the handle and email-style name returned only unrelated people named Ankit. Possible duplicate roster row NX-086 (same first name, weak) was not merged.",
+ "summary": "Ankit runs the Instagram account @dev.nd.drive, describing himself as an Indian engineer who shares career, life, AI and tech content. He links a second, personal account @thisis.ankit. Recent posts cover AI industry commentary and a series about job hunting, including a September 2026 episode titled 'layoff'. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio describes him as an Indian engineer sharing career, life, AI and tech content.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/dev.nd.drive/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date": "2026-09-29", "detail": "Posted a reel titled 'ep-3 : layoff' about starting job applications again; whether it describes a real layoff is not stated beyond the caption.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/Dd38irShka9/"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Main Instagram @dev.nd.drive.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/dev.nd.drive/"},
+  {"date": "-", "detail": "Second Instagram @thisis.ankit, linked in bio as 'after hours'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/thisis.ankit/"}
+ ],
+ "not_found": [
+  "Searches for 'dev.nd.drive' and 'devnddrive' found no press, interviews, brand deals, awards or controversies; results were unrelated people named Ankit.",
+  "Roster team value 'OpenAI' could not be confirmed as an employer; not recorded.",
+  "No YouTube channel or surname found."
+ ],
+ "searches_run": 2
+}

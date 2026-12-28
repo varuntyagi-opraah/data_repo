@@ -1,0 +1,41 @@
+{
+ "id": "NX-659",
+ "name": "PN Rose",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "2025-06-09",
+   "detail": "Headline (Social Ketchup): Weekly Roundup: MrBeast hits 400 million subscribers, Desi Gamers and PN Rose score double wins at the Free Fire Max Booyah Awards 2025 - Social Ketchup",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iYUtaZXdIVTIyZHplWG9qS01ndm5zVnp4TDVka09hMkVuX3NPd2VySmhqc3ltSjd4VHFtZGltSFBsbTROaEZVYTBscDAtWDBlNzVwY3p5QnJ4VTl3WE0tY1ZqajBKYnc5MVNmLdIBbEFVX3lxTE1iYUtaZXdIVTIyZHplWG9qS01ndm5zVnp4TDVka09hMkVuX3NPd2VySmhqc3ltSjd4VHFtZGltSFBsbTROaEZVYTBscDAtWDBlNzVwY3p5QnJ4VTl3WE0tY1ZqajBKYnc5MVNmLQ?oc=5"
+  },
+  {
+   "date": "2025-06-11",
+   "detail": "Headline (InsideSport): Desi Gamers and PN Rose Dominate Free Fire MAX Booyah Awards 2025 - InsideSport",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWt1QjlpamlNNC02anp6M1dyUUc2emlrRlpfZ0R6ZTFYQnA3OS0wSkhLMkRfei1wQ25qZWVmZ2hkY2xQR3hFa2czTUpwOTFEd3h1MU00M2xzWWxhcjlIa1BpcjZjMFhUNjNmLVVxSndlVE5NTzhjNElDR19VMEszanBiMFhobFhvUUplVGg4dzZaY21rTXJUSk4yN29FQUFuUXlTd0ZPdjQ0SjVTR0Z3?oc=5"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-05-10",
+   "detail": "Headline (Sportskeeda): PN Rose's Free Fire ID, stats, rank, guild, and more - Sportskeeda",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZkR1Vm5kQmJ6cC1LaEJBM0J6Q1dCUDVUUVBIM0hvT1RhOWx1NVo1WmlRdndnQm93T2Rod0dRSnVfV280c3pVNEhncnlXUDdMdjh0M0tJX0pmbDk0OGxzY252aTdKQjBFdlR2VS0yYWVrU3JZdUEwNVJQS2hXU1phWGlPdw?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

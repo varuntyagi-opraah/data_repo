@@ -1,0 +1,25 @@
+{
+ "id": "NX-1192",
+ "name": "Jay Dubey",
+ "reported_minor": false,
+ "identity_note": "Only the creator's own Instagram bio (from the brief) is used. Two web searches for the handle and the name with Varanasi returned no page about this creator.",
+ "summary": "Jay Dubey runs the Instagram account @banaras_no1, about 152K followers, focused on travel, culture and spiritual India. The bio gives Varanasi as the location, while the roster lists Lucknow. The bio invites brand collaborations. No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists location as Varanasi and content as travel, culture and spiritual India.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/banaras_no1/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @banaras_no1.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/banaras_no1/"}
+ ],
+ "not_found": [
+  "Searches for 'banaras_no1' and 'Jay Dubey' with Banaras/Varanasi found only general Varanasi pages and influencer directories, nothing about this creator.",
+  "No YouTube channel, press brand deals, awards or controversies found.",
+  "Roster city (Lucknow) differs from bio location (Varanasi); not resolved."
+ ],
+ "searches_run": 2
+}

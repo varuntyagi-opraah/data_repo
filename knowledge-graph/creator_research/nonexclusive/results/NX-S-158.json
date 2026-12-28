@@ -1,0 +1,22 @@
+{
+ "id": "NX-S-158", "name": "Micro tech", "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @microotech007 (MicrooTech). Roster row EX-100 (Shivam Mishra, Exclusive set) shares the same YouTube channel, a strong duplicate; the channel's business contact uses the first name Shivam. No facts merged from that row. Age unknown; only professional channel facts are recorded.",
+ "summary": "MicrooTech is a Hindi tech channel (about 804K subscribers) covering smartphone reviews, gadget unboxings, EV updates and tech news, with a roster city of Indore and about 1.1M Instagram followers on the roster. The channel posted that it attended the Flipkart Smartphone Awards in May 2026 and reviewed Motorola phones there. Searches found no press coverage, awards won, or controversies.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Channel description: smartphone reviews, gadget unboxings, EV updates and tech news in Hindi; brand queries go to a business email on the channel's own domain. Roster city is Indore.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@microotech007"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-05-05","detail":"Own video on attending the Flipkart Smartphone Awards and experiencing Motorola phones.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Oj38zKhfUVE"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel MicrooTech, about 804K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@microotech007"},
+  {"date":"-","detail":"Instagram handle microotech007, linked from the channel description; roster shows about 1.1M followers. Candidate, not confirmed by the roster.","confidence":"Likely","checked":"own post","url":"https://www.instagram.com/microotech007"}
+ ],
+ "not_found": ["Two searches returned nothing about this channel or creator","No press articles, awards won, brand-deal reports or controversies found","Titles such as 'most controversial phone' in own videos are product-review framing, not controversies about the creator"],
+ "searches_run": 2
+}

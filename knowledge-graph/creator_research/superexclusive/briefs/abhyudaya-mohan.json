@@ -1,0 +1,62 @@
+{
+ "id": "abhyudaya-mohan",
+ "name": "Abhyudaya Mohan",
+ "reported_minor": false,
+ "instagram": [
+  {
+   "handle": "abhyudaya_mohan",
+   "followers": 1492570,
+   "bio": "Chota Mota YouTuber @slayypoint"
+  }
+ ],
+ "youtube": [],
+ "already_known": {
+  "achievements": [
+   [
+    "2025-10-06",
+    "Co-founder of Slayy Point, featured in The Hollywood Reporter India's Creator A-List 2025",
+    "Likely",
+    "article read",
+    "https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators"
+   ]
+  ],
+  "background": [
+   [
+    "-",
+    "From Mumbai; commerce degree; born 1998 (all reported, unconfirmed)",
+    "Unverified",
+    "biography site, search summary only",
+    "https://sabhkuchinfo.com/abhyudaya-mohan/"
+   ]
+  ],
+  "family": [],
+  "vehicles": [],
+  "controversies": [
+   [
+    "2024-12",
+    "Part of the Slayy Point dispute with Elvish Yadav (see slayy-point)",
+    "Likely",
+    "article read",
+    "https://news24online.com/entertainment/elvish-yadav-seeks-revenge-urges-fans-to-attack-without-restrictions-after-mother-gets-targeted-in-a-roast-by-fellow-creators/407913/"
+   ]
+  ]
+ },
+ "row_format_of_already_known": "date, detail, confidence, how checked, url",
+ "news_already_known": [],
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-03-28",
+    "text": "Chilling with RCB's first trophy winning captain 🤝 super fun day! Can't believe this finally happened after years of supporting RCB... Virat",
+    "url": "https://www.instagram.com/p/DWbHsgMkb2S/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2025-12-17",
+    "text": "Shaadi dump",
+    "url": "https://www.instagram.com/p/DSXbdQzirzg/"
+   }
+  ]
+ }
+}

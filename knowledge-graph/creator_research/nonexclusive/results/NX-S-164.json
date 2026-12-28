@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-164",
+ "name": "Tharun",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @tharuntelugutech (Tharun Telugu Tech); facts come only from the channel's own description and video titles listed in the brief. No Instagram handle on roster; none identified.",
+ "summary": "Tharun runs Tharun Telugu Tech (@tharuntelugutech, about 287K subscribers per brief), a Telugu-language channel of smartphone reviews, gadget unboxings, tech tips and Q&A. A recurring theme is consumer scam awareness, with videos on e-commerce order-cancellation, EMI, telecom and Telegram scams. A May 2026 video reports he attended a Flipkart awards event in Phuket, Thailand. No independent press coverage, brand deals or controversies were found.",
+ "achievements": [
+  {"date": "2026-05-04", "detail": "Posted a video titled 'Flipkart AWARDS In Phuket Thailand', indicating he attended a Flipkart creator awards event there; whether he won an award is not stated in the title.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=ulX-5s-JHVE"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Channel description introduces him as a young 'techno freak' making Telugu smartphone reviews, unboxings and tips (stated age is undated, so not recorded).", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@tharuntelugutech"},
+  {"date": "2021-2026", "detail": "Regularly publishes scam-awareness videos in Telugu, e.g. on Flipkart/Amazon order-cancellation scams, no-cost EMI and Telegram scams.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/watch?v=i0Bori8F94I"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel Tharun Telugu Tech (@tharuntelugutech), about 287K subscribers per brief.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@tharuntelugutech"}
+ ],
+ "not_found": [
+  "Search for 'Tharun Telugu Tech' returned only unrelated people (film director Tharun Bhascker, other Telugu tech channels); no press, interviews or brand deals found.",
+  "'Smartphone Awards 2020' video is his own ranking content, not an award received.",
+  "Roster lists ~55K Instagram followers but no handle; official Instagram not identified."
+ ],
+ "searches_run": 1
+}

@@ -1,0 +1,19 @@
+{
+ "id": "NX-S-183", "name": "Gizmo gyan", "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @gizmogyan (channel description names Anuj, business email on gizmogyan.com). Famousbirthdays and Qoruz pages refer to the Gizmo Gyan channel; the name 'Anuj Batra' comes from a biography site only. No duplicate roster rows.",
+ "summary": "Gizmo Gyan is a Delhi-based Hindi tech and gadget review YouTube channel run by a creator who gives his name as Anuj, with about 1.27-1.3 million subscribers. Content covers smartphone comparisons, deals, telecom and shopping scams. Press coverage of brand deals, awards or controversies was not found in two searches. A candidate Instagram account @gizmogyan has about 34K followers.",
+ "achievements": [], 
+ "background": [
+  {"date":"-","detail":"Biography site says he is Anuj Batra, previously a telephone operator and did graphic design and video editing before the channel; mentions living in Gohana early on.","confidence":"Unverified","checked":"biography site","url":"https://www.famousbirthdays.com/people/anuj-batra.html"},
+  {"date":"-","detail":"Channel listed as based in Delhi, tech and gadgets content.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/gizmo_gyan/youtube"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Gizmo Gyan, roughly 1.27M subscribers on roster.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@gizmogyan"},
+  {"date":"-","detail":"Candidate Instagram @gizmogyan (about 33.5K followers per Qoruz, roster has 34.1K); candidate, not confirmed by the roster.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/gizmo_gyan/youtube"}
+ ],
+ "not_found": ["No press on brand deals, awards, controversies or safety issues found in 2 searches","Name Anuj Batra only from a biography site, not confirmed by the channel","Birth year not found","Brand collaboration data on Qoruz is behind login, not accessed"],
+ "searches_run": 2
+}

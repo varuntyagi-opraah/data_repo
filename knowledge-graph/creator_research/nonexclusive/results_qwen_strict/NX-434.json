@@ -1,0 +1,44 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The creator is based in Kerala.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rashi_drops/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Primary Instagram handle is @rashi_drops with 403,465 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rashi_drops/"
+  },
+  {
+   "date": "-",
+   "detail": "Secondary Instagram handle is @rashi_drops_02.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rashi_drops/"
+  }
+ ],
+ "not_found": [
+  "Rashid Buttar (Wikipedia) is a deceased American physician, not the creator.",
+  "Hafiz Rashid (The New Republic) is a journalist, not the creator.",
+  "Joseph Rashid (SWIOWA News Source) is a pharmacy owner, not the creator."
+ ],
+ "reported_minor": false,
+ "id": "NX-434",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

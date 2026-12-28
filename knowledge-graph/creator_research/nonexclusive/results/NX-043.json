@@ -1,0 +1,17 @@
+{
+ "id": "NX-043", "name": "Jai", "reported_minor": false,
+ "identity_note": "Instagram search results for the roster handle @whatisjai show the display name 'Jai Malhotra' and the same bio as the roster. The YouTube channel is taken from the roster.",
+ "summary": "Jai Malhotra (@whatisjai) is a Mumbai-listed Instagram creator with about 222K followers. His bio lists lifestyle, entertainment, football and food content with the tagline 'Try everything'. His bio says he goes live daily at 7PM. The roster also lists a small YouTube channel (@whatisjai, about 2,970 subscribers).",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists lifestyle, entertainment, football and food content and says 'Live 7PM Daily'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/whatisjai/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @whatisjai under the name Jai Malhotra, about 222K followers and 269 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/whatisjai/"},
+  {"date": "-", "detail": "YouTube channel @whatisjai listed on the roster with about 2,970 subscribers.", "confidence": "Likely", "checked": "roster listing", "url": "https://www.youtube.com/@whatisjai"}
+ ],
+ "not_found": ["No news, interviews, awards, brand press or controversies found in the digest; results for the single name 'Jai' were not attributed."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

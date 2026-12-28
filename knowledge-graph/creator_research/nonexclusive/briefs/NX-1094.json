@@ -1,0 +1,29 @@
+{
+ "id": "NX-1094",
+ "name": "Akshit",
+ "team": "OpenAI",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "oye_chickychicky_oye",
+  "followers": 62906,
+  "bio": "Hi, I quit my marketing job to do marketing for an anda wala @ Mira Road 🐣 \n \n💌 - oyechickychickyoye@gmail.com\n \nSupport my work 💙"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2025-12-23",
+    "text": "I quit my corporate job to do marketing for an anda wala 🐣 but does that mean I can't find rishtas???? #indianwedding #singlelife #bachelor ",
+    "url": "https://www.instagram.com/p/DSm1ut_DK75/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/oye_chickychicky_oye?igsi=MW8xMndhcnByZ2N3bw==",
+  "instagram_followers": 62567,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

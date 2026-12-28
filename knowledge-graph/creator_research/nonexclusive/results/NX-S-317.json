@@ -1,0 +1,15 @@
+{
+ "id":"NX-S-317","name":"Bhupinder Kaur","reported_minor":false,
+ "identity_note":"Anchored on the roster YouTube channel @bhupinderkaur4063 (brief shows 6.7M subscribers; roster shows 5.21M). The brief flags EX-087 (Bhupinder Kaur, Exclusive) as a strong duplicate with the same YouTube channel; facts were not merged. Search results about an actress, singer and other Bhupinder or Bhupi creators were excluded as unrelated. No age found; nothing suggests under 18, but age is unconfirmed.",
+ "summary":"Bhupinder Kaur runs a Punjab-linked lifestyle and vlog YouTube channel (@bhupinderkaur4063) with several million subscribers. Her own channel shows a Golden Play Button video in November 2024 and videos about being scammed (2023 and 2025). Her channel description lists a business email and an Instagram name. No press coverage, brand deals or controversies were found.",
+ "achievements":[{"date":"2024-11-02","detail":"Channel posted a Golden Play Button video, marking 1M+ subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=8B_-QAaWeoI"}],
+ "background":[{"date":"-","detail":"Roster lists Punjab as the city; the channel description gives a business contact and an Instagram name.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@bhupinderkaur4063"}],
+ "family":[],"vehicles":[],"brand_press":[],
+ "controversies":[],
+ "news":[{"date":"2025-03-27","detail":"She posted a video titled 'I got scammed' about being a victim of a scam; a 2023 short called a soft-toy game a scam. Details not reviewed.","confidence":"Likely","checked":"headline only","url":"https://www.youtube.com/watch?v=sAKH-bfxSzg"}],
+ "accounts":[
+ {"date":"-","detail":"YouTube channel @bhupinderkaur4063.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@bhupinderkaur4063"},
+ {"date":"-","detail":"Candidate, not confirmed by the roster: Instagram named Bhupinder_19 in the channel description; follower size and verification not checked, so only one signal.","confidence":"Unverified","checked":"own post","url":"https://www.youtube.com/@bhupinderkaur4063"}],
+ "not_found":["Biography sites found only an unrelated actress","No press brand deals, awards or controversies found","Channel About page fetch returned no usable content","Subscriber count differs between brief (6.7M) and roster (5.21M); a third-party listing shows about 4M, possibly stale"],
+ "searches_run":2
+}

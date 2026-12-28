@@ -1,0 +1,8 @@
+{"id":"NX-S-503","name":"Faisal Khan","reported_minor":false,
+"identity_note":"Roster gives only the name, agency talent type and about 1.5M Instagram followers, with no handle, channel or city. Possible duplicate roster row NX-067 (same name, probable) is noted but no facts were merged. Several unrelated people named Faisal Khan appear online, so nothing was attributed.",
+"summary":"Not enough information to identify this creator. The roster holds only the name and a 1.5M follower count, and a search showed multiple Faisal Khan accounts, one of which (an analytics page for @faisalkhan30) lists about 1.5M followers but cannot be confirmed as this person. No facts are recorded.",
+"achievements":[],"background":[],"family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[
+{"date":"-","detail":"Candidate only, not confirmed by the roster: Instagram faisalkhan30 shows about 1.5M followers on an analytics page, which matches in follower size but only one signal (name plus count) agrees.","confidence":"Unverified","checked":"search summary","url":"https://www.speakrj.com/audit/report/faisalkhan30/instagram"}],
+"not_found":["No handle, channel or city on roster, so identity could not be anchored.","Other same-name creators seen (not attributed): automobile creator Faisal Khan of MotorBeam, and others."],
+"searches_run":1}

@@ -1,0 +1,42 @@
+{
+ "id": "NX-947",
+ "name": "Ashvithi Shetty",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "ashvithi_shetty",
+  "followers": 254919,
+  "bio": "ಅಶ್ವಿತಿ ಶೆಟ್ಟಿ ‌ 🧿🌸\nSwami Koragajja ♥️ \n📍BLR/MLR\nMangalorean ♥️  \nFor ENQUIRIES 📤- DM/E-MAIL\n11:11♥️\nGods Plan✨🧿"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@adhvithiashvithishetty",
+  "title": "Adhvithi Ashvithi Shetty",
+  "subscribers": 16000,
+  "description": ""
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-07-30",
+    "text": "A Special Day Taking mom to our new house | Adhvithi & Ashvithi Shetty #vlog #newhouse",
+    "url": "https://www.youtube.com/watch?v=th69Bl5Pcz4"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ashvithi_shetty?igsh=MTg0bmVybnpnMG9qNQ==",
+  "instagram_followers": 254000,
+  "youtube_url": "http://www.youtube.com/@AdhvithiAshvithiShetty",
+  "youtube_subscribers": 14700
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-948",
+   "name": "Adhvithi Shetty",
+   "set": "Non-Exclusive",
+   "strength": "strong",
+   "why": "same YouTube channel"
+  }
+ ]
+}

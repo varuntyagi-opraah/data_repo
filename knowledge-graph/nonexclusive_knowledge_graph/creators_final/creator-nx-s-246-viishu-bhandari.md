@@ -1,0 +1,901 @@
+---
+creator_number: "NX-S-246"
+roster_row: 921
+name: "Viishu Bhandari"
+team: "UNKNOWN"
+roster_type: "Agency talent"
+instagram_handle: "UNKNOWN"
+instagram_url: "UNKNOWN"
+youtube_url: "https://www.youtube.com/@viishubhandari"
+youtube_status: "AUDITED"
+city: "Delhi"
+state_or_region: "UNKNOWN"
+categories: ["Comedy"]
+tags: ["UNKNOWN"]
+category_confidence: "Unverified"
+instagram_followers_roster: "UNKNOWN"
+instagram_followers_live: "UNKNOWN"
+instagram_followers_live_date: "UNKNOWN"
+youtube_subscribers_roster: "2940000"
+youtube_subscribers_live: "4440000"
+disclosed_brands: []
+safety_keyword_flags: 0
+also_in_exclusive_file: false
+last_updated: "2026-12-10"
+---
+
+# NX-S-246 - Viishu Bhandari
+
+> **How to read this file.** Sections 1-19 hold current facts. Blocks headed "Research notes" are kept from the earlier dossiers; where they disagree with a generated fact or table, the generated one (newer, with a source) wins. Confidence: Verified = live profile or own post; Likely = roster or content review; Unverified; Unknown. A = disclosed / proof token, B = likely promotion with no disclosure (never call it paid), C = no sponsorship signal.
+
+## PITCH CARD (read this first)
+
+| field | value |
+|---|---|
+| Creator | Viishu Bhandari |
+| Set / team | Non-Exclusive / Agency / UNKNOWN |
+| Category (Unverified) | Comedy |
+| Tags | UNKNOWN |
+| City / state (Likely) | Delhi / UNKNOWN |
+| Language (Likely) | Hinglish 62% / English 38% / YouTube audio: Hindi |
+| Instagram | none |
+| YouTube | @viishubhandari 4,440,000 subscribers, median views 2,312,785 |
+| Management | not stated in public bio |
+| Contact route | Public: viishubhandari.biz@gmail.com. Through Opraah management (internal POC is in the roster, not in this file) |
+| Rate card / contract / exclusivity | UNKNOWN - internal; not in any public source |
+| Audience age / gender / geography | UNKNOWN - needs creator's platform insights |
+| Data checked | Instagram not collected; YouTube 2026-12-10; research 2026-12-10 |
+
+**Disclosed or proven brand work (A) - safe to cite as past paid / disclosed work, with proof:**
+
+None with a disclosure or proof token in the content checked.
+
+**Looks promotional but NO disclosure found (B) - do NOT claim as paid; may be a demo, gift or personal purchase:**
+
+None.
+
+Also 2 disclosed and 0 promotional-looking items where the brand name could not be identified (see Brand History).
+
+**Conflict check - sectors with brand work in the last 180 days** (do not pitch a competitor in these sectors without checking):
+
+No brand work with a named brand in this window (or no content checked).
+
+**Brand safety: No keyword flag in the text checked (not a clearance: videos not watched)**
+
+| check | matches | latest examples (date, platform, text, link) |
+|---|---|---|
+| Alcohol | none | - |
+| Betting / gambling / real-money gaming | none | - |
+| Loan / quick-credit app | none | - |
+| Piracy | none | - |
+| Political | none | - |
+| Sexualised / adult | none | - |
+| Strong profanity | none | - |
+| Hate / violence / self-harm | none | - |
+| Child safety | none | - |
+| Misleading-claim wording | none | - |
+
+- Disclosure gaps (B items, latest content): 0. Keyword checks cover 594 captions / titles; videos were not watched.
+
+**UNKNOWN for this creator:** team; instagram handle; instagram followers live exact; instagram followers roster; instagram engagement rate roster pct; instagram bio; state or region; tags; manager public; date of birth or age; gender or pronouns; relationship or family; audience demographics; rates; audience
+
+## 1. Summary
+
+Viishu Bhandari is listed on the Opraah Agency talent roster. Content categories (Unverified): Comedy. No Instagram handle in the roster. YouTube: 4440000 subscribers, 595 videos (2026-12-10). City: Delhi. No named brand with paid proof was found in the content checked.
+
+## Public Profile Research (web, achievements, family, controversies)
+
+Viishu Bhandari runs a YouTube channel of Hindi comedy Shorts: character sketches, relatable skits and reaction videos, with about 4.4M subscribers. The channel posted a Gold Play Button unboxing in July 2025. No press coverage, brand deals or controversies were found. Because his age is unknown, personal details are left out.
+
+### Achievements and awards
+
+| date | detail | confidence | how checked | source |
+|---|---|---|---|---|
+| 2025-07-06 | Posted a YouTube Gold Play Button unboxing video (1M subscriber milestone). | Verified | own post | https://www.youtube.com/watch?v=s7yrNVwXpeY |
+
+### Background
+
+| date | detail | confidence | how checked | source |
+|---|---|---|---|---|
+| - | Channel describes itself as daily funny Shorts with character sketches, relatable content and reaction videos. | Verified | own post | https://www.youtube.com/@viishubhandari |
+
+### Family and relationships (public only)
+
+Nothing found in the research run. This is not proof there is none.
+
+### Vehicles and lifestyle
+
+Nothing found in the research run. This is not proof there is none.
+
+### Brand deals reported in the press
+
+Nothing found in the research run. This is not proof there is none.
+
+### Controversies and incidents
+
+Nothing found in the research run. This is not proof there is none.
+
+### Other news and appearances
+
+Nothing found in the research run. This is not proof there is none.
+
+### Other official accounts
+
+| date | detail | confidence | how checked | source |
+|---|---|---|---|---|
+| - | YouTube channel Viishu Bhandari (@viishubhandari), roster account. | Verified | own post | https://www.youtube.com/@viishubhandari |
+
+### Searched but not found
+
+- Official Instagram not found; searches returned only similar-name accounts, none recorded
+- No press articles, interviews, brand deals or controversies found
+- Age unknown, so family, location and personal content omitted per minor rule
+
+## 2. Fact Sheet
+
+| field | value | confidence | source | date_checked |
+|---|---|---|---|---|
+| name | Viishu Bhandari | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| team | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| roster_type | Agency talent | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| roster_row | 921 | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| instagram_handle | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| instagram_followers_live_exact | UNKNOWN | Unknown | - | - |
+| instagram_followers_roster | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| instagram_engagement_rate_roster_pct | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| instagram_bio | UNKNOWN | Unknown | - | - |
+| youtube_status | AUDITED | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_channel | https://www.youtube.com/@viishubhandari | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_subscribers_live_rounded_by_youtube | 4440000 | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_total_views | [phone removed] | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_total_videos | 595 | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_subscribers_roster | 2940000 | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| city | Delhi | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| state_or_region | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| categories | Comedy | Unverified | roster category only; no content audit | 2026-12-10 |
+| tags | UNKNOWN | Unknown | - | 2026-12-10 |
+| manager_public | UNKNOWN | Unknown | - | 2026-12-10 |
+| public_contact_email | viishubhandari.biz@gmail.com | Verified | YouTube channel description: https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| date_of_birth_or_age | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-10 |
+| gender_or_pronouns | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-10 |
+| relationship_or_family | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-10 |
+| audience_demographics | UNKNOWN | Unknown | not published; needs creator platform insights | 2026-12-10 |
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Fact Sheet
+
+- **Creator:** Viishu Bhandari
+- **Creator ID:** NX-S-246
+- **Instagram handle:** UNKNOWN (blank in roster)
+- **Profile URL:** UNKNOWN
+- **Roster Type:** Agency talent (Likely)
+- **Location (roster):** Delhi (confidence: Likely)
+- **Roster Instagram followers:** UNKNOWN (Likely, unverified - no handle to check against)
+- **Live Instagram followers:** UNKNOWN
+- **Roster IG ER:** UNKNOWN% (Likely, unverified)
+- **Roster avg IG views:** UNKNOWN (Likely, unverified)
+- **Public contact (roster email):** Unknown
+- **Roster Joined:** 13/10/2026
+- **Roster notes:** No other stub shares this name. This name does not appear in the handled set.
+
+#### Location
+
+- **City:** Delhi (roster value, confidence Likely). No live bio to confirm it. Do not treat as Verified.
+
+## 3. Entities
+
+```yaml
+creator:
+  id: creator-nx-s-246
+  name: "Viishu Bhandari"
+  team: "UNKNOWN"
+platforms:
+  - type: youtube
+    channel_id: "UCammppge66hxWDgCMsGlCsg"
+    url: "https://www.youtube.com/@viishubhandari"
+place:
+  city: "Delhi"
+  state_or_region: "UNKNOWN"
+managers: []
+brands_disclosed: []
+brands_likely: []
+collaborators_instagram: []
+accounts_mentioned_in_video_titles: []
+```
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Identity
+
+**Status: STUB - NOT AUDITED.** This file exists because the Non-Exclusive roster lists this creator with **no Instagram handle**. No live profile was fetched, no posts were audited, and no handle, follower count, bio, or brand deal has been invented. **Do not book off this file alone - resolve the Instagram handle first, then run the standard audit.**
+
+## 4. Platforms and Public Links
+
+### Instagram profile
+
+No exact profile snapshot held (collection status: NO HANDLE).
+
+### Public links the creator lists
+
+NOT FOUND.
+
+Linked accounts other than the roster Instagram / YouTube are listed only; their content is not audited.
+
+### Cross-file check (Exclusive roster, 16 Nov)
+
+- No match by Instagram handle or exact name.
+
+## 5. Categories and Tags
+
+- **Categories (Unverified):** Comedy
+- **Tags (Unverified):** UNKNOWN
+- **Basis:** roster category only; no content audit
+- **YouTube-assigned topics:** Entertainment, Film
+
+## 6. Content DNA
+
+- **YouTube formats (last 30):** Short 30
+- **Top YouTube hashtags:** #shortsfeed (30), #shorts (30), #funnyshorts (27), #school (3), #relatable (3), #mom (3), #diwali (3), #dominoid (2), #ad (2), #english (1), #nani (1), #nanighar (1)
+- **Recent YouTube titles:**
+  - Chintu, Mintu Ko Mat Batana 😂🤫 #shortsfeed #shorts
+  - Chess ❌ Carrom ✅ #shortsfeed #shorts
+  - GTA 6, 7, 8, 9, 10 💀🎮 #shorts #shortsfeed
+  - When I Try To Read English 😂💀 #english #school #shortsfeed #funnyshorts #shorts
+  - First Time Nani ke Ghar Akela Ja Ra Hu😂🚀 #shortsfeed #shorts #funnyshorts #nani #nanighar
+  - Homework Ke Bahane × 100 😂💀 #homework #shortsfeed #shorts #funnyshorts #school
+  - The Real Servants of the House 🤣🧹 #shortsfeed #shorts #home #servant #brothers #funnyshorts
+  - POV When Hotel Breakfast Is FREE 😂🏃 #shortsfeed #shorts #funnyshorts #hotel #breakfast #relatable
+- Cadence, languages, performance and top videos: see section 8.
+
+## 7. Instagram Audit
+
+- No posts in the scraper database (status: NO HANDLE).
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Performance
+
+No live performance data exists for this creator in this file. Roster-only values (Likely, unverified):
+
+- **Roster followers:** UNKNOWN
+- **Roster IG ER:** UNKNOWN%
+- **Roster avg IG views:** UNKNOWN
+- **Live followers / avg likes / avg comments / engagement proxy:** UNKNOWN - cannot be computed without a handle and posts.
+- **Top 3 posts:** None audited.
+
+#### Content Audit
+
+**NOT AUDITED.** No Instagram handle, so no posts were fetched and no Last-30 A/B/C classification exists.
+
+- **Last-30 counts:** NOT AUDITED - no handle
+- **A-posts:** None audited.
+- **B-posts:** None audited.
+- **Last-30 table:** No rows - no posts audited.
+
+## 8. YouTube Audit
+
+- **Identity check:** VERIFIED - NAME MATCH - channel name/handle contains roster name 'Viishu Bhandari'
+- **Roster URL used:** https://youtube.com/@viishubhandari/
+- **Source:** YouTube Data API v3 (channels, playlistItems, videos, commentThreads), fetched 2026-12-01
+
+| field | value | confidence | source | date_checked |
+|---|---|---|---|---|
+| youtube_channel | Viishu Bhandari | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_handle | @viishubhandari | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_channel_id | UCammppge66hxWDgCMsGlCsg | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_subscribers_live (YouTube rounds this to 3 significant figures) | 4440000 | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_subscribers_roster_2026_11_16 (roster, not live) | 2940000 | Likely | roster | 2026-11-16 |
+| youtube_total_views | 8526221563 | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_total_videos | 595 | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| youtube_channel_created | 2024-04-11 | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| channel_country_setting (not proof of residence) | IN | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+
+**Channel description (public, as published):** Laugh at me or with me—either way, we’re in this together! 😂 Hi, I’m Viishu Bhandari! I create funny Shorts every day, featuring hilarious character sketches, relatable content, and funny reaction videos. Subscribe and join the fun! Collab: viishubhandari.biz@gmail.com
+
+- **YouTube-assigned topic categories (Likely, machine-assigned by YouTube):** Entertainment, Film
+- **Channel keywords (set by channel owner):** shorts videos funny comedy "yt shorts" "YouTube funny videos" "YouTube shorts" shortsviral shortsforyou trendingshorts youtuber "YouTube videos" "youtube shorts" shortsfeed
+
+### Last 30 counts
+
+- **youtube_last_30_A (proof token found):** 2
+- **youtube_last_30_B (likely commercial, no disclosure found - NOT confirmed paid):** 0
+- **youtube_last_30_C (no sponsorship signal found):** 28
+- **Total audited:** 30 (A+B+C = 30); formats: Short 30
+- **Coverage:** 30/30 titles and full descriptions checked; official paid-promotion flag checked on 30/30; creator-written comments among the top 5 checked on 30/30.
+- **Not checked:** spoken sponsor segments and on-screen text (videos were not watched); the API does not say which comment is pinned.
+- **Limit:** B and C are rule-based with hand review of flagged videos. A dedicated brand review with no link or sponsor wording would show as C.
+
+### Performance (these videos, lifetime numbers as of check date)
+
+- **Date range:** 2026-10-17 to 2026-11-30; about 4.8 uploads per week
+- **Days since last upload:** 10
+- **All (30):** avg views 5260733, median views 2312785, avg likes 41226, avg comments 139, engagement (likes+comments)/views 0.79%
+- **Short (30):** avg views 5260733, median views 2312785, avg likes 41226, avg comments 139, engagement (likes+comments)/views 0.79%
+- **Audio language set on videos:** hi (30); not set on 0
+
+**Top 3 by views:**
+
+- 2026-11-25 - 21549676 views - https://www.youtube.com/watch?v=fazj6wNhZGY - Homework Ke Bahane × 100 😂💀 #homework #shortsfeed #shorts #funnyshorts #school
+- 2026-11-03 - 19300546 views - https://www.youtube.com/watch?v=mDhHtcEeIpQ - Fuljhadi Kha Gaya🧨💥 #shortsfeed #shorts #funnyshorts #fuljhadi #diwali
+- 2026-10-26 - 17135279 views - https://www.youtube.com/watch?v=Dc3IENrq6-o - Almond ❌ Cockroach ✅ 🪳 #shortsfeed #shorts #funnyshorts #cockroach #almond
+
+### YouTube Last 30 table
+
+| DATE | VIDEO URL | BRAND | TYPE | FORMAT | TITLE | VIEWS | LIKES | COMMENTS |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-30 | https://www.youtube.com/watch?v=6Nueh30XxBY | - | C | Short | Chintu, Mintu Ko Mat Batana 😂🤫 #shortsfeed #shorts | 288725 | 6683 | 45 |
+| 2026-11-29 | https://www.youtube.com/watch?v=g-nMra5ZpaY | - | C | Short | Chess ❌ Carrom ✅ #shortsfeed #shorts | 3162974 | 13411 | 58 |
+| 2026-11-28 | https://www.youtube.com/watch?v=GimOGCUz_sQ | - | C | Short | GTA 6, 7, 8, 9, 10 💀🎮 #shorts #shortsfeed | 9661469 | 124576 | 211 |
+| 2026-11-27 | https://www.youtube.com/watch?v=O1O6Bwz7JZA | - | C | Short | When I Try To Read English 😂💀 #english #school #shortsfeed #funnyshorts #shorts | 223558 | 4198 | 79 |
+| 2026-11-26 | https://www.youtube.com/watch?v=51VwSHht7yM | - | C | Short | First Time Nani ke Ghar Akela Ja Ra Hu😂🚀 #shortsfeed #shorts #funnyshorts #nani #nanighar | 313111 | 6112 | 47 |
+| 2026-11-25 | https://www.youtube.com/watch?v=fazj6wNhZGY | - | C | Short | Homework Ke Bahane × 100 😂💀 #homework #shortsfeed #shorts #funnyshorts #school | 21549676 | 147310 | 164 |
+| 2026-11-24 | https://www.youtube.com/watch?v=dXKDfVQYuxI | - | C | Short | The Real Servants of the House 🤣🧹 #shortsfeed #shorts #home #servant #brothers #funnyshor… | 228042 | 4056 | 61 |
+| 2026-11-21 | https://www.youtube.com/watch?v=ses4qU5AgVk | - | C | Short | POV When Hotel Breakfast Is FREE 😂🏃 #shortsfeed #shorts #funnyshorts #hotel #breakfast #r… | 2480415 | 21562 | 98 |
+| 2026-11-19 | https://www.youtube.com/watch?v=lBOjPOuUig0 | - | C | Short | Beach Trip Gone Wrong 🏖️🤣 #shortsfeed #shorts #beach #gonewrong #funnyshorts #trip | 6882247 | 47730 | 100 |
+| 2026-11-18 | https://www.youtube.com/watch?v=JMRxiHhWK7U | - | C | Short | Papa ❌ Jalpara ✅ 🌊 #shortsfeed #shorts #funnyshorts #dad #ocean #sea | 1515785 | 11549 | 70 |
+| 2026-11-17 | https://www.youtube.com/watch?v=u7_HdeLpAFg | - | C | Short | POV: First Time In Plane✈️😨 #shortsfeed #shorts #funnyshorts #plane #relatable | 1418269 | 13085 | 81 |
+| 2026-11-16 | https://www.youtube.com/watch?v=AgKb4DNSgkM | - | C | Short | Cap ❌ Lizard ✅🦎 #shortsfeed #shorts #funnyshorts #cap #lizard | 6257651 | 30240 | 82 |
+| 2026-11-15 | https://www.youtube.com/watch?v=SQ5ebVR7fHQ | - | C | Short | Mental H. Is Being Mental 🧠😭 #shortsfeed #funnyshorts #shorts #mom #relatable | 9170522 | 61958 | 359 |
+| 2026-11-13 | https://www.youtube.com/watch?v=Fj-tnY94JWo | - | C | Short | Meow🐱😂 #shortsfeed #shorts #funnyshorts #cat #meow | 7525116 | 59046 | 210 |
+| 2026-11-12 | https://www.youtube.com/watch?v=Sa7GezapjV4 | - | C | Short | Dum Hai Toh Rok Ke Dikhao 📝😂 #shortsfeed #shorts #funnyshorts #mom #school | 1906274 | 22377 | 82 |
+| 2026-11-11 | https://www.youtube.com/watch?v=m1IiP9FcIco | UNKNOWN BRAND | A | Short | Bhaiya’s New Job!🤣🍕 #shortsfeed #shorts #funnyshorts #dominoid #dominos #ad | 9508414 | 84444 | 201 |
+| 2026-11-10 | https://www.youtube.com/watch?v=D_DKI90lgDQ | - | C | Short | Mumma PS5 Dila Rahi Hai 🤣❤️ #shortsfeed #funnyshorts #ps5 #shorts | 5016285 | 40082 | 135 |
+| 2026-11-06 | https://www.youtube.com/watch?v=xjGK8xz8Dr4 | - | C | Short | Happy Dhanteras: 1KG Gold?! 😱😂 #funnyshorts #shortsfeed #shorts #dhanteras #gold | 1393674 | 24001 | 129 |
+| 2026-11-05 | https://www.youtube.com/watch?v=f7afSrsDiPg | UNKNOWN BRAND | A | Short | Raat Ko 1 Baje 🤣🍕 #shortsfeed #shorts #funnyshorts #ad #Dominoid #dominosindia | 2145155 | 37896 | 172 |
+| 2026-11-03 | https://www.youtube.com/watch?v=mDhHtcEeIpQ | - | C | Short | Fuljhadi Kha Gaya🧨💥 #shortsfeed #shorts #funnyshorts #fuljhadi #diwali | 19300546 | 86047 | 185 |
+| 2026-11-02 | https://www.youtube.com/watch?v=614Q_X1HLZQ | - | C | Short | Homemade Patakhe 😂💥 #shortsfeed #funnyshorts #patakhe #diwali #shorts | 3788566 | 40308 | 108 |
+| 2026-10-31 | https://www.youtube.com/watch?v=_teoekRdXus | - | C | Short | Diwali Morning Be Like 💥🤣 #shortsfeed #shorts #funnyshorts #diwali | 9037746 | 56700 | 260 |
+| 2026-10-29 | https://www.youtube.com/watch?v=hPViPArBBmc | - | C | Short | Chaand Kab Aayega??🌝🍽️ #shortsfeed #shorts #funnyshorts #karvachauth #sun | 8797029 | 82552 | 222 |
+| 2026-10-27 | https://www.youtube.com/watch?v=876j94h78is | - | C | Short | Aunty Ji Ghar Pe Hain 😂 #shortsfeed #shorts #funnyshorts #aunty #auntyji | 2020837 | 27855 | 148 |
+| 2026-10-26 | https://www.youtube.com/watch?v=Dc3IENrq6-o | - | C | Short | Almond ❌ Cockroach ✅ 🪳 #shortsfeed #shorts #funnyshorts #cockroach #almond | 17135279 | 85294 | 152 |
+| 2026-10-24 | https://www.youtube.com/watch?v=U44UG2JS41s | - | C | Short | The Maharaj is up?? 👑👋 #funnyshorts #shortsfeed #shorts #maharaj | 1293284 | 12683 | 149 |
+| 2026-10-23 | https://www.youtube.com/watch?v=vUoCNG6k9xA | - | C | Short | Gharwalo Ki Marks Story 💯📚 #shortsfeed #shorts #marks #story #funnyshorts | 1687722 | 24885 | 171 |
+| 2026-10-22 | https://www.youtube.com/watch?v=FIV6udAAjnk | - | C | Short | Namkeen Kismai Leke Au 😂🪣 #shortsfeed #shorts #funnyshorts #namkeem #guest | 948353 | 13565 | 106 |
+| 2026-10-21 | https://www.youtube.com/watch?v=N1KrF9ppsuY | - | C | Short | Indian Moms Be Like 💀😂 #shortsfeed #funnyshorts #shorts #mom | 2093379 | 30456 | 152 |
+| 2026-10-17 | https://www.youtube.com/watch?v=_9MfkCcDnv4 | - | C | Short | Pen Fighting Tournament 😂🖊️🏆 #shortsfeed #funnyshorts #shorts #pen #penfight #tournament | 1071895 | 16120 | 119 |
+
+### Proof for A and B rows
+
+| DATE | URL | TYPE | BRAND | PROOF TOKEN (quoted) | REVIEW NOTE |
+|---|---|---|---|---|---|
+| 2026-11-11 | https://www.youtube.com/watch?v=m1IiP9FcIco | A | UNKNOWN BRAND | YouTube paid-promotion flag [hasPaidProductPlacement=true]; hashtag #ad [title: Bhaiya’s New Job!🤣🍕 #shortsfeed #shorts #funnyshorts #dominoid #dominos #ad] |  |
+| 2026-11-05 | https://www.youtube.com/watch?v=f7afSrsDiPg | A | UNKNOWN BRAND | hashtag #ad [title: Raat Ko 1 Baje 🤣🍕 #shortsfeed #shorts #funnyshorts #ad #Dominoid #dominosindia] |  |
+
+### YouTube Historical Paid (older than the last 30)
+
+- Searched 564 older uploads: paid-promotion flag and title/description proof tokens.
+- **Matches:** 6 (automated match, not hand-reviewed; may include the creator's own products or affiliate links). Full list: reports/youtube_historical_paid.csv
+
+| DATE | VIDEO URL | PROOF | TITLE |
+|---|---|---|---|
+| 2026-09-24 | https://www.youtube.com/watch?v=8_xeyoGEGMU | hashtag #ad [title: Mar-Gaye-Rita Pizza 😂🍕 #shortsfeed #shorts #funnyshorts #2in1CheeseBurstPizza #dominos #ad] | Mar-Gaye-Rita Pizza 😂🍕 #shortsfeed #shorts #funnyshorts #2in1CheeseBurstPizza #… |
+| 2026-07-25 | https://www.youtube.com/watch?v=MoPQOOdQ6Yw | hashtag #ad [title: Lekin Paise Save Kaise Hore Hai? 🤔💸 #pizza #shortsfeed #shorts #dominos #ad] | Lekin Paise Save Kaise Hore Hai? 🤔💸 #pizza #shortsfeed #shorts #dominos #ad |
+| 2026-06-15 | https://www.youtube.com/watch?v=EfkoLP7z9ho | hashtag #ad [title: MCD ❌ McD ✅🍔 \| Part 2 #shortsfeed #shorts #funnyshorts #mcdonalds #burger #ad] | MCD ❌ McD ✅🍔 \| Part 2 #shortsfeed #shorts #funnyshorts #mcdonalds #burger #ad |
+| 2026-02-07 | https://www.youtube.com/watch?v=8b6FVLEvWOA | YouTube paid-promotion flag [hasPaidProductPlacement=true] | Chess Court Case 😂♟️⚖️ #shortsfeed #shorts #funnyshorts #chess #court |
+| 2026-01-11 | https://www.youtube.com/watch?v=7nicOV3Gb4c | YouTube paid-promotion flag [hasPaidProductPlacement=true] | Blackmail Chess ♟️😂 #shortsfeed #funnyshorts #shorts #chess |
+| 2025-04-22 | https://www.youtube.com/watch?v=K29X9cCExmc | discount/promo code [description: Use code VISHU10 at checkout for an extra 10% OFF! 🔥] | Baahubali ❌ Bhaturewaali ✅ #shortsfeed #shorts #funnyshorts #museum #warriors #… |
+
+### YouTube brand safety
+
+No betting, binary-trading, real-money gaming or loan-app keyword in 594 titles/descriptions. This is a text check only, NOT a safety clearance.
+
+Disclosure gaps to confirm with creator/manager: 0 B video(s) in the last 30.
+
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### YouTube
+
+Roster lists a YouTube channel: https://youtube.com/@viishubhandari/ (roster subscribers 2940000, roster YT ER UNKNOWN%, roster avg YT views UNKNOWN). Audit status: INCOMPLETE - channel not live-verified, no videos audited, no YT A/B/C claimed. The YouTube URL is roster data, not a verified live match.
+
+## 9. Brand History
+
+- **Brands with disclosure / proof token (A):** none named
+- **Likely promotions, undisclosed (B):** none named
+
+| DATE | PLATFORM | BRAND | TYPE | BASIS | URL |
+|---|---|---|---|---|---|
+| 2026-11-11 | YouTube | UNKNOWN BRAND | A | YouTube paid-promotion flag; hashtag #ad | https://www.youtube.com/watch?v=m1IiP9FcIco |
+| 2026-11-05 | YouTube | UNKNOWN BRAND | A | hashtag #ad | https://www.youtube.com/watch?v=f7afSrsDiPg |
+
+Older YouTube proof-token matches: 6 (table in section 8).
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Brand History
+
+UNKNOWN - no posts audited. No brand deals claimed.
+
+## 10. Creator Collaborations
+
+None found in the collected posts.
+
+A collaborator account may be a brand or media page, not a creator.
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Creator Collabs
+
+UNKNOWN - no posts audited.
+
+## 11. Audience
+
+UNKNOWN - age, gender and geography of the audience are not published. Needs the creator's Instagram insights / YouTube Analytics access.
+
+## 12. Brand Safety
+
+Text-only keyword check of captions, titles and descriptions. Videos were not watched. This is NOT a safety clearance.
+
+No keyword match.
+
+- Disclosure gaps (B items): 0. Impact: confirm with creator / manager whether paid or gifted.
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Brand Safety
+
+- **Cannot verify.** No handle and no posts audited, so nothing about this creator's content, disclosures, or safety can be confirmed from this file.
+- **Do not book** off this stub alone. Resolve the handle with the creator or agency, confirm identity (display name vs roster name), then run the standard audit before any booking.
+- Roster follower / ER / view figures are unverified claims until a live profile is checked.
+
+## 13. Triples
+
+| subject | predicate | object | confidence | source | date |
+|---|---|---|---|---|---|
+| Viishu Bhandari | name | Viishu Bhandari | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | team | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | roster type | Agency talent | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | roster row | 921 | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | instagram handle | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | instagram followers live exact | UNKNOWN | Unknown | - | - |
+| Viishu Bhandari | instagram followers roster | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | instagram engagement rate roster pct | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | youtube status | AUDITED | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | youtube channel | https://www.youtube.com/@viishubhandari | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | youtube subscribers live rounded by youtube | 4440000 | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | youtube total views | [phone removed] | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | youtube total videos | 595 | Verified | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | youtube subscribers roster | 2940000 | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | city | Delhi | Likely | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | state or region | UNKNOWN | Unknown | roster 2026-11-16 (local file) | 2026-11-16 |
+| Viishu Bhandari | manager public | UNKNOWN | Unknown | - | 2026-12-10 |
+| Viishu Bhandari | public contact email | viishubhandari.biz@gmail.com | Verified | YouTube channel description: https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | date of birth or age | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-10 |
+| Viishu Bhandari | gender or pronouns | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-10 |
+| Viishu Bhandari | relationship or family | UNKNOWN | Unknown | recorded only if publicly stated by the creator | 2026-12-10 |
+| Viishu Bhandari | audience demographics | UNKNOWN | Unknown | not published; needs creator platform insights | 2026-12-10 |
+| Viishu Bhandari | has category | Comedy | Unverified | roster category only; no content audit | 2026-12-10 |
+| Viishu Bhandari | has YouTube topic | Entertainment | Likely | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | has YouTube topic | Film | Likely | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | youtube_last_30_A | 2 | Likely | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | youtube_last_30_B | 0 | Likely | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+| Viishu Bhandari | youtube_last_30_C | 28 | Likely | https://www.youtube.com/@viishubhandari | 2026-12-10 |
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Triples
+
+| Subject | Predicate | Object |
+| --- | --- | --- |
+| Viishu Bhandari | roster_type | Agency talent |
+| Viishu Bhandari | roster_location | Delhi |
+| Viishu Bhandari | roster_instagram_followers | UNKNOWN |
+| Viishu Bhandari | roster_ig_er_percent | UNKNOWN |
+| Viishu Bhandari | roster_avg_ig_views | UNKNOWN |
+| Viishu Bhandari | roster_email | UNKNOWN |
+| Viishu Bhandari | instagram_handle_status | UNKNOWN - no handle in roster |
+| Viishu Bhandari | audit_status | STUB - not audited |
+| Viishu Bhandari | live_instagram_followers | UNKNOWN |
+| Viishu Bhandari | live_verification_status | UNKNOWN |
+| Viishu Bhandari | last30_posts_audited | 0 - NOT AUDITED |
+| Viishu Bhandari | brand_deal_status | NOT AUDITED |
+| Viishu Bhandari | content_category | UNKNOWN |
+| Viishu Bhandari | roster_youtube_url | https://youtube.com/@viishubhandari/ |
+| Viishu Bhandari | roster_youtube_handle | @viishubhandari |
+| Viishu Bhandari | roster_youtube_subscribers | 2940000 |
+| Viishu Bhandari | roster_yt_er_percent | UNKNOWN |
+| Viishu Bhandari | roster_avg_yt_views | UNKNOWN |
+| Viishu Bhandari | youtube_audit_status | INCOMPLETE |
+| Viishu Bhandari | exclusive_overlap_status | UNKNOWN - no handle to check |
+| Viishu Bhandari | booking_readiness | NOT READY - resolve handle first |
+| Viishu Bhandari | roster_joined | 13/10/2026 |
+| Viishu Bhandari | duplicate_name_in_stub_set | No |
+| Viishu Bhandari | name_also_in_handled_set | No |
+| Viishu Bhandari | stub_file | NX-S-246 |
+
+## 14. JSON
+
+```json
+{
+ "creator_number": "NX-S-246",
+ "roster_row": 921,
+ "name": "Viishu Bhandari",
+ "team": "UNKNOWN",
+ "roster_type": "Agency talent",
+ "instagram_handle": "UNKNOWN",
+ "instagram_url": "UNKNOWN",
+ "youtube_url": "https://www.youtube.com/@viishubhandari",
+ "youtube_status": "AUDITED",
+ "city": "Delhi",
+ "state_or_region": "UNKNOWN",
+ "categories": [
+  "Comedy"
+ ],
+ "tags": [
+  "UNKNOWN"
+ ],
+ "category_confidence": "Unverified",
+ "instagram_followers_roster": "UNKNOWN",
+ "instagram_followers_live": "UNKNOWN",
+ "instagram_followers_live_date": "UNKNOWN",
+ "youtube_subscribers_roster": "2940000",
+ "youtube_subscribers_live": "4440000",
+ "disclosed_brands": [],
+ "safety_keyword_flags": 0,
+ "also_in_exclusive_file": false,
+ "last_updated": "2026-12-10",
+ "managers": [],
+ "public_contact": [
+  "viishubhandari.biz@gmail.com"
+ ],
+ "instagram": {
+  "research_audit": null,
+  "caption_scan": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "total": 0
+  }
+ },
+ "youtube": {
+  "identity": "VERIFIED - NAME MATCH",
+  "channel_url": "https://www.youtube.com/@viishubhandari",
+  "channel_id": "UCammppge66hxWDgCMsGlCsg",
+  "subscribers_live": "4440000",
+  "total_views": "8526221563",
+  "total_videos": "595",
+  "audited": 30,
+  "A": 2,
+  "B": 0,
+  "C": 28,
+  "historical_paid_matches": 6,
+  "brands_disclosed_last30": [],
+  "safety_keyword_matches": 0,
+  "checked": "2026-12-10",
+  "spoken_segments_checked": false
+ },
+ "likely_brands": [],
+ "brand_safety": "no keyword match; not a clearance",
+ "unknown_fields": [
+  "team",
+  "instagram_handle",
+  "instagram_followers_live_exact",
+  "instagram_followers_roster",
+  "instagram_engagement_rate_roster_pct",
+  "instagram_bio",
+  "state_or_region",
+  "tags",
+  "manager_public",
+  "date_of_birth_or_age",
+  "gender_or_pronouns",
+  "relationship_or_family",
+  "audience_demographics"
+ ]
+}
+```
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-S-246",
+  "creator_name": "Viishu Bhandari",
+  "instagram_handle": "UNKNOWN",
+  "profile_url": "UNKNOWN",
+  "location_city": "Delhi",
+  "location_confidence": "Likely",
+  "roster_instagram_followers_exact": "UNKNOWN",
+  "live_instagram_followers_rounded": "UNKNOWN",
+  "roster_ig_er_percent": "UNKNOWN",
+  "roster_avg_ig_views": "UNKNOWN",
+  "public_contact_bio_only": "Unknown",
+  "content_category": "UNKNOWN",
+  "brand_deal_status": "NOT AUDITED",
+  "last30_counts": "NOT AUDITED - no handle",
+  "youtube_handle": "@viishubhandari",
+  "youtube_url_roster": "https://youtube.com/@viishubhandari/",
+  "youtube_audit": "INCOMPLETE",
+  "youtube_last_30_A/B/C": "NOT AUDITED",
+  "roster_youtube_subscribers": "2940000",
+  "exclusive_duplicate": "Unknown - no handle to check",
+  "roster_type": "Agency talent",
+  "stub": true,
+  "stub_reason": "No Instagram handle in roster",
+  "roster_idx": 921,
+  "duplicate_name_in_stub_set": [],
+  "name_also_in_handled_set": false
+}
+```
+
+## 15. UNKNOWN Log
+
+| field | status | searched / why |
+|---|---|---|
+| team | UNKNOWN | roster 2026-11-16 (local file) |
+| instagram_handle | UNKNOWN | roster 2026-11-16 (local file) |
+| instagram_followers_live_exact | UNKNOWN | - |
+| instagram_followers_roster | UNKNOWN | roster 2026-11-16 (local file) |
+| instagram_engagement_rate_roster_pct | UNKNOWN | roster 2026-11-16 (local file) |
+| instagram_bio | UNKNOWN | - |
+| state_or_region | UNKNOWN | roster 2026-11-16 (local file) |
+| tags | UNKNOWN | - |
+| manager_public | UNKNOWN | - |
+| date_of_birth_or_age | UNKNOWN | recorded only if publicly stated by the creator |
+| gender_or_pronouns | UNKNOWN | recorded only if publicly stated by the creator |
+| relationship_or_family | UNKNOWN | recorded only if publicly stated by the creator |
+| audience_demographics | UNKNOWN | not published; needs creator platform insights |
+
+## 16. Chatbot Q&A
+
+**Q: Who is this creator?**
+A: Viishu Bhandari is listed on the Opraah Agency talent roster. Content categories (Unverified): Comedy. No Instagram handle in the roster.
+
+**Q: Which team handles the creator?**
+A: UNKNOWN (roster).
+
+**Q: Has the creator worked with any brand?**
+A: No named brand with paid proof in the content checked.
+
+**Q: Where is the creator based?**
+A: City: Delhi. Source is the roster (Likely).
+
+**Q: How to contact?**
+A: Public contact: viishubhandari.biz@gmail.com (YouTube channel description).
+
+**Q: How many followers?**
+A: Instagram roster figure UNKNOWN (16 Nov). YouTube 4440000 subscribers on 2026-12-10 (rounded by YouTube).
+
+**Q: What content does the creator make?**
+A: Comedy
+
+**Q: Who has the creator collaborated with?**
+A: No collaboration found in collected posts.
+
+**Q: Is the creator brand safe?**
+A: No keyword match in text; videos not watched, so not cleared.
+
+**Q: When did the creator last post?**
+A: Instagram: UNKNOWN (collected posts). YouTube: 2026-11-30.
+
+**Q: What is the audience demographic?**
+A: UNKNOWN - not published.
+
+## 17. Audit and Counts
+
+| audit | A | B | C | total | check |
+|---|---|---|---|---|---|
+| YouTube last 30 | 2 | 0 | 28 | 30 | match |
+
+- Posts where the caption scan and earlier audit disagree: 0
+
+## 18. Details Found Only in Earlier Drafts (lower priority, not re-verified)
+
+None.
+
+## 19. Sources
+
+Local files (not public URLs): exclusive and non-exclusive rosters dated 2026-11-16; Instagram scraper database; YouTube Data API responses fetched 2026-12-10.
+
+- https://www.youtube.com/@viishubhandari
+- https://www.youtube.com/watch?v=s7yrNVwXpeY
+- https://youtube.com/@viishubhandari/
+- https://www.youtube.com/watch?v=fazj6wNhZGY
+- https://www.youtube.com/watch?v=mDhHtcEeIpQ
+- https://www.youtube.com/watch?v=Dc3IENrq6-o
+- https://www.youtube.com/watch?v=6Nueh30XxBY
+- https://www.youtube.com/watch?v=g-nMra5ZpaY
+- https://www.youtube.com/watch?v=GimOGCUz_sQ
+- https://www.youtube.com/watch?v=O1O6Bwz7JZA
+- https://www.youtube.com/watch?v=51VwSHht7yM
+- https://www.youtube.com/watch?v=dXKDfVQYuxI
+- https://www.youtube.com/watch?v=ses4qU5AgVk
+- https://www.youtube.com/watch?v=lBOjPOuUig0
+- https://www.youtube.com/watch?v=JMRxiHhWK7U
+- https://www.youtube.com/watch?v=u7_HdeLpAFg
+- https://www.youtube.com/watch?v=AgKb4DNSgkM
+- https://www.youtube.com/watch?v=SQ5ebVR7fHQ
+- https://www.youtube.com/watch?v=Fj-tnY94JWo
+- https://www.youtube.com/watch?v=Sa7GezapjV4
+- https://www.youtube.com/watch?v=m1IiP9FcIco
+- https://www.youtube.com/watch?v=D_DKI90lgDQ
+- https://www.youtube.com/watch?v=xjGK8xz8Dr4
+- https://www.youtube.com/watch?v=f7afSrsDiPg
+- https://www.youtube.com/watch?v=614Q_X1HLZQ
+- https://www.youtube.com/watch?v=_teoekRdXus
+- https://www.youtube.com/watch?v=hPViPArBBmc
+- https://www.youtube.com/watch?v=876j94h78is
+- https://www.youtube.com/watch?v=U44UG2JS41s
+- https://www.youtube.com/watch?v=vUoCNG6k9xA
+- https://www.youtube.com/watch?v=FIV6udAAjnk
+- https://www.youtube.com/watch?v=N1KrF9ppsuY
+- https://www.youtube.com/watch?v=_9MfkCcDnv4
+- https://www.youtube.com/watch?v=8_xeyoGEGMU
+- https://www.youtube.com/watch?v=MoPQOOdQ6Yw
+- https://www.youtube.com/watch?v=EfkoLP7z9ho
+- https://www.youtube.com/watch?v=8b6FVLEvWOA
+- https://www.youtube.com/watch?v=7nicOV3Gb4c
+- https://www.youtube.com/watch?v=K29X9cCExmc
+
+### Research notes (earlier dossier, 30 Nov - 1 Dec 2026)
+
+#### Sources
+
+- Non-Exclusive roster CSV (2026-11-16), roster row 921 - the only source for this stub. No live profile, post, or page was used.
+- Roster-listed YouTube URL (not live-verified): https://youtube.com/@viishubhandari/
+
+
+## Appendix. Original source file nonexclusive-nx-s-246-viishu-bhandari.md (full text, unchanged)
+
+> Kept exactly as supplied so nothing is lost. Where it disagrees with the sections above, the sections above are newer (exact follower counts, official YouTube data, caption checks). Corrections: YouTube placeholders such as 'INCOMPLETE / UNKNOWN' are replaced by the official YouTube data above. Rounded follower counts are replaced by exact counts above.
+
+#### Metadata block as supplied
+
+```yaml
+creator_id: "NX-S-246"
+creator_name: Viishu Bhandari
+instagram_handle: UNKNOWN
+profile_url: UNKNOWN
+location_city: Delhi
+location_confidence: Likely
+roster_instagram_followers_exact: UNKNOWN
+live_instagram_followers_rounded: UNKNOWN
+roster_ig_er_percent: UNKNOWN
+roster_avg_ig_views: UNKNOWN
+public_contact_bio_only: Unknown
+content_category: UNKNOWN
+brand_deal_status: NOT AUDITED
+last30_counts: "NOT AUDITED - no handle"
+youtube_handle: "@viishubhandari"
+youtube_url_roster: "https://youtube.com/@viishubhandari/"
+youtube_audit: INCOMPLETE
+youtube_last_30_A/B/C: NOT AUDITED
+roster_youtube_subscribers: 2940000
+exclusive_duplicate: "Unknown - no handle to check"
+roster_type: Agency talent
+stub: true
+stub_reason: "No Instagram handle in roster"
+roster_idx: 921
+```
+
+
+#### Viishu Bhandari (NX-S-246) - STUB
+
+**Status: STUB - NOT AUDITED.** This file exists because the Non-Exclusive roster lists this creator with **no Instagram handle**. No live profile was fetched, no posts were audited, and no handle, follower count, bio, or brand deal has been invented. **Do not book off this file alone - resolve the Instagram handle first, then run the standard audit.**
+
+##### Fact Sheet
+
+- **Creator:** Viishu Bhandari
+- **Creator ID:** NX-S-246
+- **Instagram handle:** UNKNOWN (blank in roster)
+- **Profile URL:** UNKNOWN
+- **Roster Type:** Agency talent (Likely)
+- **Location (roster):** Delhi (confidence: Likely)
+- **Roster Instagram followers:** UNKNOWN (Likely, unverified - no handle to check against)
+- **Live Instagram followers:** UNKNOWN
+- **Roster IG ER:** UNKNOWN% (Likely, unverified)
+- **Roster avg IG views:** UNKNOWN (Likely, unverified)
+- **Public contact (roster email):** Unknown
+- **Roster Joined:** 13/10/2026
+- **Roster notes:** No other stub shares this name. This name does not appear in the handled set.
+
+##### Performance
+
+No live performance data exists for this creator in this file. Roster-only values (Likely, unverified):
+
+- **Roster followers:** UNKNOWN
+- **Roster IG ER:** UNKNOWN%
+- **Roster avg IG views:** UNKNOWN
+- **Live followers / avg likes / avg comments / engagement proxy:** UNKNOWN - cannot be computed without a handle and posts.
+- **Top 3 posts:** None audited.
+
+##### Location
+
+- **City:** Delhi (roster value, confidence Likely). No live bio to confirm it. Do not treat as Verified.
+
+##### Content Audit
+
+**NOT AUDITED.** No Instagram handle, so no posts were fetched and no Last-30 A/B/C classification exists.
+
+- **Last-30 counts:** NOT AUDITED - no handle
+- **A-posts:** None audited.
+- **B-posts:** None audited.
+- **Last-30 table:** No rows - no posts audited.
+
+##### Creator Collabs
+
+UNKNOWN - no posts audited.
+
+##### Brand History
+
+UNKNOWN - no posts audited. No brand deals claimed.
+
+##### YouTube
+
+Roster lists a YouTube channel: https://youtube.com/@viishubhandari/ (roster subscribers 2940000, roster YT ER UNKNOWN%, roster avg YT views UNKNOWN). Audit status: INCOMPLETE - channel not live-verified, no videos audited, no YT A/B/C claimed. The YouTube URL is roster data, not a verified live match.
+
+##### Triples
+
+| Subject | Predicate | Object |
+| --- | --- | --- |
+| Viishu Bhandari | roster_type | Agency talent |
+| Viishu Bhandari | roster_location | Delhi |
+| Viishu Bhandari | roster_instagram_followers | UNKNOWN |
+| Viishu Bhandari | roster_ig_er_percent | UNKNOWN |
+| Viishu Bhandari | roster_avg_ig_views | UNKNOWN |
+| Viishu Bhandari | roster_email | UNKNOWN |
+| Viishu Bhandari | instagram_handle_status | UNKNOWN - no handle in roster |
+| Viishu Bhandari | audit_status | STUB - not audited |
+| Viishu Bhandari | live_instagram_followers | UNKNOWN |
+| Viishu Bhandari | live_verification_status | UNKNOWN |
+| Viishu Bhandari | last30_posts_audited | 0 - NOT AUDITED |
+| Viishu Bhandari | brand_deal_status | NOT AUDITED |
+| Viishu Bhandari | content_category | UNKNOWN |
+| Viishu Bhandari | roster_youtube_url | https://youtube.com/@viishubhandari/ |
+| Viishu Bhandari | roster_youtube_handle | @viishubhandari |
+| Viishu Bhandari | roster_youtube_subscribers | 2940000 |
+| Viishu Bhandari | roster_yt_er_percent | UNKNOWN |
+| Viishu Bhandari | roster_avg_yt_views | UNKNOWN |
+| Viishu Bhandari | youtube_audit_status | INCOMPLETE |
+| Viishu Bhandari | exclusive_overlap_status | UNKNOWN - no handle to check |
+| Viishu Bhandari | booking_readiness | NOT READY - resolve handle first |
+| Viishu Bhandari | roster_joined | 13/10/2026 |
+| Viishu Bhandari | duplicate_name_in_stub_set | No |
+| Viishu Bhandari | name_also_in_handled_set | No |
+| Viishu Bhandari | stub_file | NX-S-246 |
+
+##### Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-S-246",
+  "creator_name": "Viishu Bhandari",
+  "instagram_handle": "UNKNOWN",
+  "profile_url": "UNKNOWN",
+  "location_city": "Delhi",
+  "location_confidence": "Likely",
+  "roster_instagram_followers_exact": "UNKNOWN",
+  "live_instagram_followers_rounded": "UNKNOWN",
+  "roster_ig_er_percent": "UNKNOWN",
+  "roster_avg_ig_views": "UNKNOWN",
+  "public_contact_bio_only": "Unknown",
+  "content_category": "UNKNOWN",
+  "brand_deal_status": "NOT AUDITED",
+  "last30_counts": "NOT AUDITED - no handle",
+  "youtube_handle": "@viishubhandari",
+  "youtube_url_roster": "https://youtube.com/@viishubhandari/",
+  "youtube_audit": "INCOMPLETE",
+  "youtube_last_30_A/B/C": "NOT AUDITED",
+  "roster_youtube_subscribers": "2940000",
+  "exclusive_duplicate": "Unknown - no handle to check",
+  "roster_type": "Agency talent",
+  "stub": true,
+  "stub_reason": "No Instagram handle in roster",
+  "roster_idx": 921,
+  "duplicate_name_in_stub_set": [],
+  "name_also_in_handled_set": false
+}
+```
+
+##### Brand Safety
+
+- **Cannot verify.** No handle and no posts audited, so nothing about this creator's content, disclosures, or safety can be confirmed from this file.
+- **Do not book** off this stub alone. Resolve the handle with the creator or agency, confirm identity (display name vs roster name), then run the standard audit before any booking.
+- Roster follower / ER / view figures are unverified claims until a live profile is checked.
+
+##### Sources
+
+- Non-Exclusive roster CSV (2026-11-16), roster row 921 - the only source for this stub. No live profile, post, or page was used.
+- Roster-listed YouTube URL (not live-verified): https://youtube.com/@viishubhandari/

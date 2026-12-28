@@ -1,0 +1,36 @@
+{
+ "id": "NX-170",
+ "name": "Sneha Sett",
+ "team": "UNKNOWN",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "stylist_savvy",
+  "followers": 108650,
+  "bio": "Beauty | Fashion | lifestyle \nLets Collab: settsneha01@gmail.com or dm ( PAID Collab )"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "vehicle": [
+   {
+    "date": "2026-06-30",
+    "text": "From praying for better days to driving our dream—proof that hard work, patience, and love can change everything.❤️✨🚗. First car ✅ @mahindra",
+    "url": "https://www.instagram.com/p/DaNIjTpD3GD/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2025-08-20",
+    "text": "My eyes speaks louder than my words 🖤 #nightglow #moodyvibes #boldandbeautifulitalia #citylightsmood #unfilteredconfidence #glowunapologetic",
+    "url": "https://www.instagram.com/p/DNkYBt8PXmA/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/stylist_savvy/",
+  "instagram_followers": 92000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

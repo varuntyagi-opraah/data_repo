@@ -1,0 +1,33 @@
+{
+ "id": "NX-014", "name": "DALJIT KAUR", "reported_minor": false,
+ "identity_note": "Roster handle kaurdalljiet (Instagram, 1.6M+). Press and Wikipedia refer to TV actress Dalljiet Kaur; the handle name matches and the Instagram posts about her son's birthday match press descriptions of her as a single mother. Wikipedia entry used with that handle context only; one Bollywood Hungama link for 'Daljeet Kaur' (a Punjabi film actress) was not used.",
+ "summary": "Dalljiet Kaur is an Indian TV actress born in 1982, who won Miss Pune in 2004 and debuted on TV the same year. She is known for Iss Pyaar Ko Kya Naam Doon? and Swaragini, won Nach Baliye 4 and appeared on Bigg Boss 13. In July 2025 she returned to TV in Dhaakad Beera after a three-year break. Her 2015 divorce and 2024 separation from a second husband were widely covered, with allegations from both sides. No brand deals were found in the sources opened.",
+ "achievements": [
+  {"date":"2004","detail":"Won the Miss Pune title and made her TV debut in Zee TV's Manshaa.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dalljiet_Kaur"},
+  {"date":"2009","detail":"Won Nach Baliye 4 (2008-2009 season) as a contestant with her then husband.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dalljiet_Kaur"},
+  {"date":"2019","detail":"Contestant on Bigg Boss 13, reported as finishing 21st.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dalljiet_Kaur"}
+ ],
+ "background": [
+  {"date":"1982","detail":"Born 1982 in Ludhiana, Punjab; later based in Pune and Mumbai (per Wikipedia and press).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dalljiet_Kaur"},
+  {"date":"-","detail":"Roles include Anjali in Iss Pyaar Ko Kya Naam Doon?, Janki in Swaragini, and web series BOSS: Baap of Special Services (2019) and Chitta Ve (2024); music videos 2019-2021, one of which (Befikar Raho, 2021) she produced.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dalljiet_Kaur"},
+  {"date":"2025-07","detail":"Cast as Bela in Colors TV's Dhaakad Beera, her first TV role after about three years.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dalljiet_Kaur"}
+ ],
+ "family": [
+  {"date":"2009-2015","detail":"Was married to actor Shalin Bhanot; they have a son (a minor, not named here). She has publicly criticised Bhanot over his involvement with their son.","confidence":"Unverified","checked":"search summary","url":"https://www.freepressjournal.in/entertainment/dalljiet-kaur-calls-out-shalin-bhanot-for-abandoning-son-jaydon-after-her-2nd-marriage-broke-he-just-vanished-exclusive"},
+  {"date":"2023-03","detail":"Married Kenya-based businessman Nikhil Patel in March 2023; separation confirmed in 2024.","confidence":"Likely","checked":"article read","url":"https://www.outlookindia.com/art-entertainment/television/dalljiet-kaurs-husband-nikhil-patel-confirms-separation-breaks-silence-on-extramarital-affair-allegations"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2015","detail":"Reported that she filed for divorce from Shalin Bhanot and alleged domestic violence; the claim is her allegation as reported by Wikipedia, outcome was divorce.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dalljiet_Kaur"},
+  {"date":"2024-05","detail":"She publicly alleged Nikhil Patel was having an affair. Patel called it harassment, said they separated after she returned to India from Kenya, and said the March 2023 ceremony was not legally binding. No legal outcome reported.","confidence":"Likely","checked":"article read","url":"https://www.outlookindia.com/art-entertainment/television/dalljiet-kaurs-husband-nikhil-patel-confirms-separation-breaks-silence-on-extramarital-affair-allegations"}
+ ],
+ "news": [
+  {"date":"2025-07","detail":"Returned to TV in Colors' Dhaakad Beera.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Dalljiet_Kaur"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram kaurdalljiet (roster-confirmed). Wikipedia also links a Facebook page (not opened).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kaurdalljiet/"}
+ ],
+ "not_found": ["No press-reported brand deals or endorsements found in sources opened.","Two Instagram posts of 2026-11-15 on the roster brief were not independently checked.","Biography/net-worth sites seen in search were not used."],
+ "searches_run": 2
+}

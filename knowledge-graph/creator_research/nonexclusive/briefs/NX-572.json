@@ -1,0 +1,49 @@
+{
+ "id": "NX-572",
+ "name": "Shreya",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "shreya_chakraborty11111",
+  "followers": 80490,
+  "bio": "💄 Beauty✨| Fashion✨| Skincare✨\n🏆 ISO Certified Makeup Artist \n🫰 Owner: @sc.studioacademy\n📩 For PR/Collabs\n📍 Kolkata, WB"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-22",
+    "text": "Comment for the saree link 🔗 #saree #weddingsaree Biye barir saaj , wedding saree , saree recommendation, saree",
+    "url": "https://www.instagram.com/p/DgC-uX4Sk9d/"
+   },
+   {
+    "date": "2026-11-04",
+    "text": "✨ Wedding Season Makeup 101: Beginner Edition! 💄💕 Who says you need a full face of makeup to look wedding-ready? 😍 This little beauty is all",
+    "url": "https://www.instagram.com/p/DfUr-oYyUET/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shreya_chakraborty11111?psln=MTB0Y3drbmcyZGVsbg==",
+  "instagram_followers": 83400,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-299",
+   "name": "Shreya",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-491",
+   "name": "SHREYAS",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

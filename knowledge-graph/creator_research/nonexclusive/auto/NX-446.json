@@ -1,0 +1,26 @@
+{
+ "id": "NX-446",
+ "name": "Manisha Swami",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2015-08-16",
+   "detail": "Headline (The Times of India): Movie launched on its lead actress’ Manisha Swami's birthday in Mumbai - The Times of India",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQc0pUajZvd1dIUmJLcmxOQ2tsYzQ3SUxxLWhoRy1GRUNMRF84OW1pOEJ5RTB6TFZDMDZxR1B1UWp2ZDBYX2xyT0FhTlBNblJmZ1ppUmFsS00wWkQ2RmQxd3ZZVHF5bFZURS1CSjQ5Qk10SUEtMzJYdmZfbDVxQ1ZfelBldklOLVV4WkNNS2FvX0x6VjNZWGs2amRaLXpTV1ZMT3lQcUNTR2Y5cHd3QkUxTUlHQzUwSmxfZWZpREt4Yk9tRUE4QUhrWUtlOHNEZDFSRDVtUjRpMUtNUGtxR1JGN1VEV1FUUmdBX0RjVzJB?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

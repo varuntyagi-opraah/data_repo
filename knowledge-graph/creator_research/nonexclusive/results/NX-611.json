@@ -1,0 +1,16 @@
+{
+ "id": "NX-611", "name": "Shivani Kapoor", "reported_minor": false,
+ "identity_note": "Anchored on Instagram handle shivani__kapoor (bio: 'Fashion & Beauty Creator', 'Youtube Fam (154K+)'). Web searches returned only other creators named Shivani or Kapoor, none tied to this handle.",
+ "summary": "Shivani Kapoor is a fashion and beauty creator on Instagram (shivani__kapoor, about 166K followers per the brief). Her Instagram bio says she also has a YouTube audience of 154K+, but no channel URL is on the roster or was found. Recent own posts show ethnic-wear styling for weddings. No press coverage, brand-deal reporting, awards or controversies were found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram bio states she has a YouTube following of 154K+ ('Youtube Fam (154K+)'); the channel URL itself was not identified.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shivani__kapoor/"}
+ ],
+ "not_found": [
+  "Searched the handle with 'fashion beauty creator YouTube' and the name with 'vlogger interview brand': no news, interviews, brand-deal press, awards or controversies found.",
+  "YouTube channel referenced in the bio could not be identified from search; not recorded.",
+  "Namesakes excluded: Shivani Gupta, Shivani Taneja, Shivani Khosla, Shivansh Kapoor, Shivani Jadhav and others.",
+  "The wedding-outfit post in the brief is a styling post and does not establish any family fact; not recorded."
+ ],
+ "searches_run": 2
+}

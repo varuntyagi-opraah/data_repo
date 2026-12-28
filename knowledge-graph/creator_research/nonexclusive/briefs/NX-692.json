@@ -1,0 +1,34 @@
+{
+ "id": "NX-692",
+ "name": "Bharat Bist",
+ "team": "UNKNOWN",
+ "city_on_roster": "Indore",
+ "instagram": {
+  "handle": "techiebist",
+  "followers": 32449,
+  "bio": "🎥  360K+ YouTube Fam\n🔝 Unboxing, Reviews & Comparisons \n🚫 My Top 5s Will Never Be Sponsored"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-25",
+    "text": "🚨 EXTREME BATTERY DRAIN TEST! 🔋🔥 5 PHONES. ONE BRUTAL TEST. WHO SURVIVES? Samsung Galaxy S25 vs Galaxy S25 FE vs iPhone 16 vs iPhone 17 vs G",
+    "url": "https://www.instagram.com/p/De6s-_Iu276/"
+   },
+   {
+    "date": "2026-10-04",
+    "text": "🚨 10 SMARTPHONES GIVEAWAY! 😱📱🔥 YES, YOU READ THAT RIGHT! 👀 I’m giving away 10 smartphones on my YouTube channel! 🎁🔥 And there’s ONE MORE CHA",
+    "url": "https://www.instagram.com/p/DeE81MWSyr2/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/techiebist/",
+  "instagram_followers": 23900,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

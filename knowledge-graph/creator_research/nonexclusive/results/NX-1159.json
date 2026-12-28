@@ -1,0 +1,38 @@
+{
+ "id": "NX-1159",
+ "name": "Aditya Jakhar",
+ "reported_minor": false,
+ "identity_note": "Instagram @adityajakharofficial_ (search snippet) matches roster bio; HashFame and Socialveins pages cite the same handle.",
+ "summary": "Delhi-based lifestyle, fashion and skincare creator Aditya Jakhar (@adityajakharofficial_, about 383K Instagram followers). Content covers skin, body and haircare, product reviews and GRWM routines in Hindi and English.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio lists lifestyle, fashion, skincare and travel content.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/adityajakharofficial_/"
+  },
+  {
+   "date": "-",
+   "detail": "HashFame lists him as a Delhi beauty/skincare creator producing reviews and GRWM content in Hindi and English, self managed.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://hashfame.com/@adityajakharofficial_"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "publicbiography.com profile not used (biography site with net worth content).",
+  "GitHub AI portfolio of an Aditya Jakhar is a namesake; left out.",
+  "@adityajakharofficial (4 followers) not linked.",
+  "No news or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

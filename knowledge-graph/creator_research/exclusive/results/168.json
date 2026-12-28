@@ -1,0 +1,19 @@
+{
+ "id": "168", "name": "BANDANA RAI", "reported_minor": false,
+ "identity_note": "Roster name differs from the Instagram bio (iamkopi, which reads Bibek Jung Kunwar) and the YouTube channel I AM KOPI. No source links the roster name to this channel, so the roster name is unconfirmed. Channel facts come from the channel's own description and a creator-analytics page that names the same channel and handle.",
+ "summary": "The I AM KOPI YouTube channel (@iamkopi, created 7 Mar 2021) has about 1.15M subscribers and reached 1M on 3 Mar 2025 per its own milestone list. Content appears to be gaming, including Minecraft Lifesteal SMP videos, with comedy-style posts on Instagram (iamkopi, about 39K followers). Analytics sites differ on location (India on Qoruz, Nepal on vidIQ). No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [
+  {"date":"2025-03-03","detail":"Channel description lists 1,000,000 subscribers reached on 3 March 2025; the Instagram bio thanks followers for 1 million subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@iamkopi"}
+ ],
+ "background": [
+  {"date":"2021-03-07","detail":"YouTube channel I AM KOPI created; the channel's own milestone list shows 100K subscribers by July 2021 and 500K by December 2022.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@iamkopi"},
+  {"date":"-","detail":"Analytics sites disagree on location: Qoruz lists India, vidIQ lists Nepal. Not resolved.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/iamkopi/youtube"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube @iamkopi, I AM KOPI, about 1.15M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@iamkopi"},
+  {"date":"-","detail":"Instagram iamkopi18, about 39K followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/iamkopi18/"}
+ ],
+ "not_found": ["No page found naming the creator Bandana Rai in connection with this channel.","No press, awards, brand deals or controversies found; Qoruz brand-collab section was locked.","Searched for Loyal SMP link: only a server listing, no tie to the creator.","No age information found; no sign of minor status."],
+ "searches_run": 2
+}

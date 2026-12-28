@@ -1,0 +1,17 @@
+{
+ "id": "NX-830", "name": "Arpit Vaid", "reported_minor": false,
+ "identity_note": "Instagram posts under the roster handle @saivaid are titled 'Arpit Vaid | Lifestyle Blogger'. The Limurse profile names Arpit Vaid (@saivaid). The ABP News author 'Arpit vaidya' is a namesake.",
+ "summary": "Arpit Vaid (@saivaid) is a Delhi-listed lifestyle, tech, fashion and travel creator with about 220K Instagram followers. His bio reads 'Unbox | Shoot | Share' and invites paid collaborations. His posts include gadget and car-accessory features, such as an IntelliPlay car touchscreen (March 2025) and a SHARGE ICEMAG power bank (September 2024).",
+ "achievements": [],
+ "background": [
+  {"date": "2025-03-20", "detail": "An Instagram reel by saivaid features the IntelliPlay car touchscreen unit ('Upgrade Your Ride with IntelliPlay').", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/saivaid/reel/DHbFalbSh-a/"},
+  {"date": "2024-09-14", "detail": "An Instagram reel by saivaid presents the SHARGE ICEMAG power bank as an alternative to Apple's discontinued MagSafe battery.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/saivaid/reel/C_5etv-Sxob/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Creator profile for Arpit Vaid (@saivaid) on the Limurse brand-collaboration platform.", "confidence": "Unverified", "checked": "search summary", "url": "https://limurse.ai/profile/saivaid"}
+ ],
+ "not_found": ["The IntelliPlay and SHARGE posts look like product features, but the digest does not say they were paid partnerships, so they are not listed as brand deals.", "ABP News author Arpit vaidya is a namesake.", "No news, awards or controversies found; the main Instagram profile URL is not in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

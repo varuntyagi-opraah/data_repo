@@ -1,0 +1,47 @@
+{
+ "id": "NX-473",
+ "name": "AANCHAL",
+ "reported_minor": false,
+ "identity_note": "Roster handle @yaaraanchal; biography sites name the handle and give the real name as Aanchal Tiwari. These are low-reliability sources.",
+ "summary": "Aanchal (@yaaraanchal) is a Mumbai-based comedy creator with about 556K Instagram followers, managed by @iplixmedia. Biography sites give her real name as Aanchal Tiwari and describe satirical, relatable comedy sketches, including collaborations with creator Purav Jha. No reputable press coverage naming the handle was found in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Biography site says her collaborations with creator Purav Jha played a big role in her growth.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.wikicelebs.com/aanchal-tiwari/"
+  }
+ ],
+ "background": [
+  {
+   "date": "2018",
+   "detail": "Biography site says the @yaaraanchal Instagram account was launched in September 2018 with skits, lip-sync and comedy reels, and gives her real name as Aanchal Tiwari.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://golubio.com/yaaraanchal-aanchal/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Biography site says she is also active on Threads under the same handle yaaraanchal.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://golubio.com/yaaraanchal-aanchal/"
+  }
+ ],
+ "not_found": [
+  "Aaj Tak topic page on actress Aanchal Tiwari (Panchayat, 'Raveena') does not name @yaaraanchal; link to this creator not confirmed, left out.",
+  "Aaj Tak page on Aanchal Khurana is a namesake; left out.",
+  "Age not reported; personal details from biography sites (hometown, relationship status, childhood) left out under minor rule.",
+  "No brand deals or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

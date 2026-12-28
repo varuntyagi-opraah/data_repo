@@ -1,0 +1,68 @@
+{
+  "id": "NX-012",
+  "name": "Gaurav Khanna",
+  "reported_minor": false,
+  "identity_note": "Roster @gauravkhannaofficial matches an embedded creator post in Exchange4media; Indian Express coverage identifies the Anupamaa actor and reality-show winner.",
+  "summary": "Gaurav Khanna is an Anupamaa actor who won Celebrity MasterChef and Bigg Boss 19 in 2025. A trade article reports My Fitness campaign work and embeds his roster account, although its prose misnames him as Gaurav Kapoor. Shagun Sharma's 2026 criticism and subsequent clarification are recorded neutrally. Separate roast backlash concerned remarks directed at him.",
+  "achievements": [
+    {
+      "date": "2025",
+      "detail": "Indian Express reports he won Celebrity MasterChef and Bigg Boss 19.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-19-winner-gaurav-khanna-lifts-trophy-takes-home-50-rs-lakh-10398357/lite/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "background": [
+    {
+      "date": "2025",
+      "detail": "Indian Express identifies Anupamaa as his major television breakthrough.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-19-winner-gaurav-khanna-lifts-trophy-takes-home-50-rs-lakh-10398357/lite/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "2025-12-22",
+      "detail": "Exchange4media reports a My Fitness campaign and embeds @gauravkhannaofficial; body text incorrectly says Gaurav Kapoor, so treat as a probable promotional association (B). Original post/disclosure unavailable; no paid claim.",
+      "confidence": "Likely",
+      "checked": "article read; naming inconsistency recorded",
+      "url": "https://www.exchange4media.com/marketing-news/from-bigg-boss-19-to-brand-campaigns-tanya-mittals-marketing-breakthrough-150427.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [
+    {
+      "date": "2026-08-25",
+      "detail": "Shagun Sharma criticised his behaviour on Khatron Ke Khiladi 15, then clarified she did not mean serious bullying or that she hated him. This is reported interpersonal criticism, not a legal finding.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://timesofindia.indiatimes.com/tv/news/hindi/shagun-sharma-clarifies-controversy-with-gaurav-khanna-on-khatron-ke-khiladi-15-i-dont-hate-him/amp_articleshow/133493977.cms",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2026-10-05",
+      "detail": "NDTV reports backlash against Harsh Gujral for a joke directed at Gaurav's personal life. Gaurav was the target of the remark, not the person accused of making it; no separate public response was reported at publication.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.ndtv.com/entertainment/harsh-gujral-faces-backlash-for-joking-about-gaurav-khanna-s-divorce-on-kkk-15-finale-way-out-of-line-and-extremely-cruel-12140358?pfrom=home-ndtv_entertaiment_entertaimentImg",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered campaigns, handle, reality-show achievements and controversies; no original brand disclosure captured.",
+    "My Fitness embedded original Instagram post was inaccessible; not retried. Trade article's naming error prevents treating the relationship as fully verified."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 5
+}

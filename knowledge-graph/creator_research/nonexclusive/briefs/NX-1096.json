@@ -1,0 +1,29 @@
+{
+ "id": "NX-1096",
+ "name": "Aryaman Madaan",
+ "team": "OpenAI",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "aryamanmadaan",
+  "followers": 42674,
+  "bio": "spontaneous\ntrying to live life to the fullest \ni don’t think before doing anything lol"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-12",
+    "text": "Passing the camera and exposing each other 😂 Create fun content with your siblings. Use #MyntraGiva and #MyntraRakhiEdit. Tag @Myntra and @g",
+    "url": "https://www.instagram.com/p/Db8S4vusSSn/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://instagram.com/aryamanmadaan",
+  "instagram_followers": 43026,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,58 @@
+{
+ "id": "NX-931",
+ "name": "Abouteverydamnthing",
+ "reported_minor": false,
+ "identity_note": "Handle about_every_damnthing matches the roster; Tumblr and Pinterest profiles link back to instagram.com/about_every_damnthing; Facebook page of the same name is a Mumbai food blogger page.",
+ "summary": "About_every_damnthing is a Mumbai food, travel and lifestyle Instagram page with about 281K followers, focused on Mumbai street food and hidden eateries. The roster bio lists a couple page, @urvashiandhardik. A Facebook page of the same name (Mumbai Food Blogger) has about 46K likes, and the creator has a travel store on GetSetYo.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Content centres on Mumbai street food, with posts tagged across Mumbai suburbs such as Santacruz East and Ghatkopar East.",
+   "confidence": "Likely",
+   "checked": "cross-post read",
+   "url": "https://www.tumblr.com/abouteverydamnthing"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Facebook page 'About_every_damnthing', Mumbai Food Blogger, about 46,283 likes.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/abouteverydamnthing/"
+  },
+  {
+   "date": "-",
+   "detail": "Tumblr blog @abouteverydamnthing cross-posts Instagram posts and says 'Follow me @about_every_damnthing'.",
+   "confidence": "Likely",
+   "checked": "page read",
+   "url": "https://www.tumblr.com/abouteverydamnthing"
+  },
+  {
+   "date": "-",
+   "detail": "Pinterest profile abouteverydamnthing links to instagram.com/about_every_damnthing.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://fi.pinterest.com/abouteverydamnthing/"
+  },
+  {
+   "date": "2026-06",
+   "detail": "GetSetYo creator travel store 'about_every_damnthing'.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.getsetyo.com/p/about_every_damnthing"
+  }
+ ],
+ "not_found": [
+  "Creator's personal name not stated in the digest.",
+  "No press coverage, awards, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

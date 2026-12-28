@@ -1,0 +1,44 @@
+{
+ "id": "NX-S-468",
+ "name": "CODE HELP",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@codehelp",
+  "title": "CodeHelp - by Babbar",
+  "subscribers": 874000,
+  "description": "Description\nHi Guys, \nThis Channel aims to provide with Curated Education to Students who want to grow, improve, learn and do something Big in their life. So, Learn the Curated Stuff and also show your friends and Juniors the Right Path. \nContribute in making a community that is Self-Sustainable.\nTo the Point, Short and Practical - These 3 terms defines our Content\n\nfor business collaborations: partnerwithbabbar@gmail.com\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2022-09-30",
+    "text": "Recursion Special: Predict Winner of Circular Game || Algorithms for Placement",
+    "url": "https://www.youtube.com/watch?v=gAZwWpv_GUM"
+   },
+   {
+    "date": "2022-01-21",
+    "text": "MacBook Giveaway Winner Announcement",
+    "url": "https://www.youtube.com/watch?v=EYv-y1Q3ozo"
+   },
+   {
+    "date": "2021-12-29",
+    "text": "MacBook Giveaway Winner Announcement || 100k Gift",
+    "url": "https://www.youtube.com/watch?v=OEJ6Jnw0aTQ"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@CodeHelp",
+  "youtube_subscribers": 866000
+ },
+ "possible_duplicate_roster_rows": []
+}

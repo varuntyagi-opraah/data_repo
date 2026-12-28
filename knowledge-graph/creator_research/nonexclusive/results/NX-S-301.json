@@ -1,0 +1,65 @@
+{
+ "id": "NX-S-301",
+ "name": "Toseef Khan",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @toseeftk (Delhi) shares its handle with Instagram @toseeftk; biography sites describe a Delhi comedy and story creator known for the toseeftk account; the Facebook page uses the same bio line.",
+ "summary": "Toseef Khan (toseeftk) is a Delhi-based comedy and story creator making short, relatable skits and motivational content. He has about 121K YouTube subscribers (roster), about 616K Instagram followers and about 639K Facebook followers. Biography sites say he started creating content in 2020 and became known on Snapchat.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "2020",
+   "detail": "A biography site says he is a Delhi-based comedy and story creator on Snapchat and Instagram who began creating content in 2020.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://hamariweb.com/profiles/toseef-khan_21462"
+  },
+  {
+   "date": "1999",
+   "detail": "Biography sites report his birth year as 1999.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/toseef-khan.html"
+  },
+  {
+   "date": "-",
+   "detail": "Famous Birthdays describes him as a Snapchat comedy creator known for his toseeftk account, sharing skits and motivational content.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/toseef-khan.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @toseeftk, about 121K subscribers per roster.",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@toseeftk"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @toseeftk, about 616K followers, bio 'Badey se sheher ka ek aam sa ladka' (candidate, not confirmed by the roster; same handle as the YouTube channel).",
+   "confidence": "Likely",
+   "checked": "own profile (candidate, not confirmed by the roster)",
+   "url": "https://www.instagram.com/toseeftk/"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page 'Toseef Khan', about 638,920 followers, 'Comedy | Story creator' with the same bio line.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/toseef.khan.445028/"
+  }
+ ],
+ "not_found": [
+  "No news coverage, awards or brand campaigns found; the News18 topic page shows unrelated stories.",
+  "Biography-site personal details beyond birth year (religion, body stats, full birth date) were deliberately not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

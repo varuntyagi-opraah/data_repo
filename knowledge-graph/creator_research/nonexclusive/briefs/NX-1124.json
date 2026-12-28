@@ -1,0 +1,66 @@
+{
+ "id": "NX-1124",
+ "name": "Bharat Singh",
+ "team": "Samsung",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "jodhpur_instan_bhandar",
+  "followers": 370978,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@jodhpurinstanbhandar",
+  "title": "Jodhpur Instan Bhandar",
+  "subscribers": 10800,
+  "description": ""
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2022-01-26",
+    "text": "हम मिठाई वाले सबका भला,#mithaiwala #foodblog #photography #winner #marwadi #jodhpurmishtanbhandar",
+    "url": "https://www.youtube.com/watch?v=qur4k8ql8jY"
+   }
+  ],
+  "family": [
+   {
+    "date": "2024-02-15",
+    "text": "सुनो बनी सा! #rajasthan #rajasthani #trending #shorts #wedding",
+    "url": "https://www.youtube.com/watch?v=EbMhigCe_pc"
+   },
+   {
+    "date": "2024-01-05",
+    "text": "थोडो सो सबर राख जो बनी सा | #wedding #lovestatus #trending #shorts",
+    "url": "https://www.youtube.com/watch?v=OsO8bfbFu_M"
+   },
+   {
+    "date": "2023-05-10",
+    "text": "Hathlewa me miliyo hath | rajasthan wedding, voice of bharat singh",
+    "url": "https://www.youtube.com/watch?v=qJzzH3phatE"
+   },
+   {
+    "date": "2023-02-23",
+    "text": "घर री लक्ष्मी है वा 🙏 #marwadiwedding #marawadi #instapost #insta",
+    "url": "https://www.youtube.com/watch?v=wkzzZ50iI3s"
+   },
+   {
+    "date": "2023-01-24",
+    "text": "स्नेह निमंत्रण #rajasthaniculture #rajasthaniwedding #rajasthanitradition #marwadistyle #marwadi",
+    "url": "https://www.youtube.com/watch?v=ukUo4zWS3_A"
+   },
+   {
+    "date": "2022-04-28",
+    "text": "कोयल बाई #rajasthani #jodhpur #banna #baisalovestatus #baisa #reelitfeelit #shadi #emotionao",
+    "url": "https://www.youtube.com/watch?v=CP0mHrEhIN0"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/jodhpur_instan_bhandar?igsh=NjF3YTNkc3F0dHB6&utm_source=qr",
+  "instagram_followers": 370978,
+  "youtube_url": "https://youtube.com/@jodhpurinstanbhandar?si=a5hI2ahuCW3gQy7C",
+  "youtube_subscribers": 10800
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,15 @@
+{
+ "id": "NX-1095", "name": "Adarsh Suyal", "reported_minor": false,
+ "identity_note": "Handle adarsh_suyal matched via the brief and creator-directory pages for the same handle. Namesakes excluded.",
+ "summary": "Adarsh Suyal is a Delhi-listed Instagram entertainment creator with about 1.7-1.8M followers. A directory bio site says he began short-video work on TikTok in 2019 and gives birth year 1998, which is unverified. His own post marks a first wedding anniversary on 2026-05-01. No press coverage, brand deals, awards or controversies were found in three searches; the roster lists team Samsung but no source confirms a Samsung link.",
+ "achievements": [],
+ "background": [
+  {"date":"1998","detail":"A bio site gives birth year 1998 and says he began professional short-video work on TikTok in 2019; follower count on that site conflicts with other sources.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/adarsh_suyal"},
+  {"date":"2026-07","detail":"Qoruz lists the account as Delhi-based, about 1.8M followers, 5.31% engagement, content mostly arts and entertainment.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/adarsh_suyal/instagram"}
+ ],
+ "family": [{"date":"2026-05-01","detail":"His own post wishes a first wedding anniversary, implying he married around May 2025; spouse not named in the post text seen and not recorded.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DXycN9ZDf9y/"}],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [{"date":"-","detail":"Instagram @adarsh_suyal; bio says managed by @neerlyperfect.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/adarsh_suyal/"}],
+ "not_found": ["No press, interviews, awards, controversies or brand deals found.","No source linking him to Samsung.","No YouTube channel or other official accounts found.","Wedding search returned only other creators."],
+ "searches_run": 3
+}

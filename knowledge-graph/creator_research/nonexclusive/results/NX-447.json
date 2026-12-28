@@ -1,0 +1,26 @@
+{
+  "id": "NX-447",
+  "name": "Koushal Monga",
+  "reported_minor": false,
+  "identity_note": "Exact roster handle @koushal_monga appears in the Instagram result. NX-S-329 and NX-S-153 share the name and may be duplicate rows; no cross-row merge was made.",
+  "summary": "Koushal Monga describes a vlog account in his Instagram bio. No independently supported brand campaign or news item appears in this digest.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "The creator links the vlog account @koushalmongavlogs from his main Instagram bio.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/koushal_monga/"
+    }
+  ],
+  "not_found": [],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

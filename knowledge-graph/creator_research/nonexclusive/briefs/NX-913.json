@@ -1,0 +1,21 @@
+{
+ "id": "NX-913",
+ "name": "Teamhiringdev",
+ "team": "UNKNOWN",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "hiring.dev",
+  "followers": 94152,
+  "bio": "SWE @google\n🙌 Helps in making your choice better\n🚀 Follow for Tech/AI/Finance news, Career Guidance, daily Dev job alerts\n📩 teamhiringdev@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/hiring.dev/",
+  "instagram_followers": 94414,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

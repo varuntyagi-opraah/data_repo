@@ -1,0 +1,12 @@
+{
+ "id": "045", "name": "Sagar Siddhant", "reported_minor": false,
+ "identity_note": "Handle twistedsagar (Instagram, about 1.04M followers) and YouTube channel Twisted Sagar (@twistedsagar01, about 151K subscribers). Searches returned only the namesake comedian Siddharth Sagar, who was excluded as unrelated.",
+ "summary": "Twisted Sagar is a comedy creator with about 1.04M Instagram followers and a YouTube channel of about 151K subscribers whose description reads 'Trying to spread smile.' Videos include a Zila Bakchodpur skit series (some with Delhi and Delhi Police themes) and short sketches on scams, accidents and weddings. These are scripted comedy and not reports of real incidents. No press coverage, awards, brand deals or controversies could be attributed to this creator.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram twistedsagar, about 1.04M followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/twistedsagar/"},
+  {"date":"-","detail":"YouTube Twisted Sagar (@twistedsagar01), about 151K subscribers; Zila Bakchodpur skit series.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@twistedsagar01"}
+ ],
+ "not_found": ["Searches on name, channel and series returned only the unrelated comedian Siddharth Sagar and other Delhi comedians.","The scam, accident and police titles in the brief are comedy skits, not real incidents; the wedding titles are skits too and are not recorded as family.","No age information found; no sign of minor status."],
+ "searches_run": 2
+}

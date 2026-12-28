@@ -1,0 +1,24 @@
+{
+ "id": "NX-S-472", "name": "THOERY OF PHYSICS", "reported_minor": false,
+ "identity_note": "Roster row (name misspelled) matches the YouTube channel @theory_of_physics, titled 'Theory Of Physics - Anubhav Shrivastava', about 10.5M subscribers. An Unacademy page names Anubhav Shrivastava as a NEET physics educator, but it does not link to the channel, so that link is not confirmed. Operated by an adult educator; no sign of a minor. No Instagram on the roster.",
+ "summary": "Theory of Physics is an Indian educational YouTube channel run by Anubhav Shrivastava, started in March 2020 with about 10.5M subscribers and about 4.1 billion views reported by vidIQ. It teaches physics for exams such as NEET. An Instagram account of similar name exists with about 364K followers, which does not match the channel's scale and is not recorded as his. No controversies were found.",
+ "achievements": [
+  {"date":"2020-03-21","detail":"Channel started; vidIQ reports 10.5M subscribers and about 4.08 billion views as of late November 2026.","confidence":"Unverified","checked":"search summary","url":"https://vidiq.com/youtube-stats/channel/@theory_of_physics/"}
+ ],
+ "background": [
+  {"date":"-","detail":"An Unacademy page lists Anubhav Shrivastava as instructor of a Complete Physics (XI+XII) NEET UG course; link to this channel not confirmed.","confidence":"Unverified","checked":"article read","url":"https://unacademy.com/course/phoenix-batch-orientation-for-neet-ug-2026-727/OLZRZOGP"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2024-07-03","detail":"The channel's own upload 'Can NEET Scam be fixed? In-Depth Discussion with Harkirat Singh' discussed the NEET and NTA exam controversy; this is commentary on a public issue, not an allegation against the creator.","confidence":"Likely","checked":"own post","url":"https://www.youtube.com/watch?v=SNAO9wYKxBI"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube @theory_of_physics, 'Theory Of Physics - Anubhav Shrivastava', description mentions a course app.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@theory_of_physics"},
+  {"date":"-","detail":"Possible Instagram 'Theory of Physics by Anubhav Shrivastava' with about 364K followers per HypeAuditor; only one signal, not confirmed and size differs, so not recorded as his account.","confidence":"Unverified","checked":"search summary","url":"https://hypeauditor.com/instagram/top_theoryofphysics/"}
+ ],
+ "not_found": ["No brand deals, awards, interviews, family or controversies found; the video page fetch showed no channel name, so the uploader of the NEET video is taken from the brief only; Qoruz page had no usable data."],
+ "searches_run": 2
+}

@@ -1,0 +1,21 @@
+{
+ "id": "NX-160",
+ "name": "Sangeeta Chaurasiya",
+ "reported_minor": false,
+ "identity_note": "Instagram search results for @mystorygram04 match the roster handle and bio. An aggregator page (socialveins) names the same handle with the spelling 'Sangeeta Chaurasia'.",
+ "summary": "Sangeeta posts lifestyle, fashion, travel and food content on Instagram as @mystorygram04 (about 64K followers, roughly 1,990 posts per the search snippet). Her bio invites paid collaboration requests by DM. An influencer aggregator also lists the handle in the lifestyle niche. The digest had no press coverage or interviews.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @mystorygram04 with about 64K followers and 1,992 posts, bio listing 'Lifestyle/Fashion/Travel/Food' and 'Dm For The Paid Collab'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mystorygram04/"},
+  {"date": "-", "detail": "Influencer aggregator lists 'Sangeeta Chaurasia (mystorygram04)' as a lifestyle-niche Instagram creator with 40.1K followers (older figure).", "confidence": "Unverified", "checked": "search summary", "url": "https://socialveins.com/influencer/instagram/mystorygram04"}
+ ],
+ "not_found": ["No news, interviews, awards, brand press or controversies found in the digest.", "Age not reported, so no personal details are recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

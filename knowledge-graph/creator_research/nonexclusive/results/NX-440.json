@@ -1,0 +1,29 @@
+{
+ "id": "NX-440",
+ "name": "Taiyab Alam",
+ "reported_minor": false,
+ "identity_note": "Instagram @taiyabalam0 (Taiyab Alam) matches the roster handle and bio. Possible duplicate roster row NX-S-371 ('Taiya Balam', same name); not merged.",
+ "summary": "Taiyab Alam posts on Instagram as @taiyabalam0 with about 879K followers and about 935 posts, and names a second account @taiyabalam_extras in his bio. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @taiyabalam0, about 879K followers and about 934 posts; bio names second account @taiyabalam_extras.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/taiyabalam0/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, brand deals, awards, background or controversies found in the digest.",
+  "Second account @taiyabalam_extras named in bio but no URL in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

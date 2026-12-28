@@ -1,0 +1,23 @@
+{
+ "id": "NX-779",
+ "name": "Deep Kaur",
+ "reported_minor": false,
+ "identity_note": "Roster Instagram heykaurdeep; the YouTube channel @deepkaur lists the same business contact as the Instagram bio (per a third-party tracker). Age not found, so the minor rule was applied: professional facts only, no family or location.",
+ "summary": "Deep Kaur is an Instagram creator (about 1.46M followers) who makes relatable comedy-drama skits, with a YouTube channel @deepkaur of roughly 800K subscribers per a tracker. A third-party tracker lists three detected sponsored videos (Himalaya Wellness, Binomo, Himalaya). No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-06-29","detail":"Tracker lists a sponsored video for Himalaya on the @deepkaur YouTube channel; a tracker inference, not confirmed by the brand.","confidence":"Unverified","checked":"article read","url":"https://sponsorradar.com/channels/deepkaur"},
+  {"date":"2025-07-19","detail":"Tracker lists a Himalaya Wellness sponsored video; may be the same sponsor as the Himalaya listing.","confidence":"Unverified","checked":"article read","url":"https://sponsorradar.com/channels/deepkaur"},
+  {"date":"2024-09-05","detail":"Tracker lists a Binomo sponsored video on the channel.","confidence":"Unverified","checked":"article read","url":"https://sponsorradar.com/channels/deepkaur"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @deepkaur, lifestyle and vlog skits, about 809K subscribers per tracker; linked by shared business contact with the Instagram bio, not confirmed by the roster.","confidence":"Unverified","checked":"article read","url":"https://sponsorradar.com/channels/deepkaur"}
+ ],
+ "not_found": ["Two searches returned mostly namesakes and unrelated creators; no press, awards, interviews, or controversies found for this creator.","Age and background not found."],
+ "searches_run": 2
+}

@@ -1,0 +1,36 @@
+{
+ "id": "NX-656",
+ "name": "Kronten",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "krontengaming",
+  "followers": 410634,
+  "bio": "Founder - @godlike.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2024-09-20",
+    "text": "Adventure awaits this Friday! From 7-9 PM, join me on my YouTube channel for an epic edition of #AlienwareGamingFridays, powered by @Alienwa",
+    "url": "https://www.instagram.com/p/DAIatdtMZJz/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-03-23",
+    "text": "A defining step for Indian esports 🇮🇳 GodLike Esports and Skyesports have signed an MoU with Maharashtra Cyber, Government of Maharashtra, t",
+    "url": "https://www.instagram.com/p/DWOG_ZIjFQx/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/krontengaming?igsh=MTNwdzFoYWh3aXhr",
+  "instagram_followers": 438000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

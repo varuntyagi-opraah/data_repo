@@ -1,0 +1,83 @@
+{
+ "id": "NX-S-282",
+ "name": "Rithika Tamilselvi",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @rithikatamilselviofficial (643K subscribers) carries the full name Rithika Tamilselvi; Wikipedia and Times of India refer to Tamil TV actress Rithika Tamilselvi by full name with a matching entertainment niche. The roster city (Mumbai) conflicts with Chennai given by an aggregator.",
+ "summary": "Rithika Tamilselvi is a Tamil television actress and anchor whose YouTube channel @rithikatamilselviofficial has about 643K subscribers. She began in the serial Raja Rani (2018), became known through the comedy cooking show Cooku With Comali (2021), and was first runner-up on Comedy Raja Kalakkal Rani. She also acted in Bhagyalakshmi and the 2024 film Sattam En Kaiyil. She married businessman Vinu in 2022.",
+ "achievements": [
+  {
+   "date": "2018",
+   "detail": "Debuted in the TV serial Raja Rani, playing Vinothini.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rithika_Tamil_Selvi"
+  },
+  {
+   "date": "2021",
+   "detail": "Took part as a contestant in Cooku With Comali, the show she is best known for.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rithika_Tamil_Selvi"
+  },
+  {
+   "date": "-",
+   "detail": "Reported as first runner-up on Comedy Raja Kalakkal Rani (marked citation needed on Wikipedia).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rithika_Tamil_Selvi"
+  },
+  {
+   "date": "2024",
+   "detail": "Played Nivetha in the film Sattam En Kaiyil.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rithika_Tamil_Selvi"
+  }
+ ],
+ "background": [],
+ "family": [
+  {
+   "date": "2022",
+   "detail": "Married businessman Vinu, per Wikipedia and its cited headlines.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rithika_Tamil_Selvi"
+  },
+  {
+   "date": "2023-12",
+   "detail": "Times of India names her husband as Vinu in a report on their Kashmir vacation.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/topic/rithika/news"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-12",
+   "detail": "Times of India reported her Kashmir vacation with her husband Vinu and named her roles in Bhagyalakshmi and Raja Rani.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/topic/rithika/news"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @rithikatamilselviofficial, about 643K subscribers (roster).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@rithikatamilselviofficial"
+  }
+ ],
+ "not_found": [
+  "Instagram @tamil_rithika (about 2M followers, Anchor | Actress) matches name and niche, but the digest has no link from the YouTube channel to it; not recorded as an account.",
+  "A daughter is mentioned on Wikipedia; she is private and not named.",
+  "Other Rithikas (Rithika Nayak, Rithika Mohan, the transwoman cricket umpire, Sri Rithika) are namesakes.",
+  "No brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

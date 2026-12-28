@@ -1,0 +1,46 @@
+{
+ "id": "NX-658",
+ "name": "Manya Gaming",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "manya_bgmii",
+  "followers": 168257,
+  "bio": "YT - Manya Gaming\nEsports athlete - @godlike.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-06-21",
+    "text": "C.H.A.M.P.I.O.N.S 💛 Some dreams are worth waiting for. 💛🏆 After all the highs, the lows, and the endless belief, GodLike have finally lifted",
+    "url": "https://www.instagram.com/p/DZ2lZAesJyQ/"
+   },
+   {
+    "date": "2025-08-21",
+    "text": "Life comes full circle 🔁 @manya_bgmii and the team fighting for the trophy once again, in GE colours! ❤️💙 #GEFighting #BGMS #BGMI #Winning",
+    "url": "https://www.instagram.com/p/DNnTroUodgA/"
+   },
+   {
+    "date": "2023-11-05",
+    "text": "Believers have been wanting a trophy for so long, it is here, for you !! #believeinblind #manya #trophy #lan #skyesports",
+    "url": "https://www.instagram.com/p/CzRf6CShkyS/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-11-26",
+    "text": "Desi boy 🖤 . . . #manya #wedding #traditional",
+    "url": "https://www.instagram.com/p/DgMqlVHysNg/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/manya_bgmii/",
+  "instagram_followers": 177000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

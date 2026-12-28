@@ -1,0 +1,26 @@
+{
+ "id": "NX-239",
+ "name": "Nikita",
+ "reported_minor": false,
+ "identity_note": "Instagram account @nikitaaborse, named Nikita, matches the roster handle, Pune location and bio. The Bangalore account @_nikitaborse_ is a different person.",
+ "summary": "Nikita (@nikitaaborse) is a Pune-based comedy creator whose bio reads 'Curls with a side of comedy'. The account had about 57K Instagram followers and 167 posts when the digest was collected, above the roster's 47K. Her bio invites collaborations. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio reads 'Curls with a side of comedy', invites collaborations and gives Pune as her location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nikitaaborse/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @nikitaaborse with about 57K followers and 167 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/nikitaaborse/"}
+ ],
+ "not_found": [
+  "Instagram @_nikitaborse_ (Bangalore, dance) is a different person and was not recorded.",
+  "No press, awards, brand campaigns or controversies were found.",
+  "The contact email in her bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

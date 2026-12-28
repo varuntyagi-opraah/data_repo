@@ -1,0 +1,13 @@
+{
+ "id": "NX-336", "name": "Kumud Kumar", "reported_minor": false,
+ "identity_note": "Instagram and Threads results for @kumudkumar__ (display name Kumud) match the roster handle and bio. News headlines (Capt. Kumud Kumar, Kumud Kumar Kataki, Dr Kumud Kumar Dhital) are namesakes.",
+ "summary": "Kumud (@kumudkumar__) is a Mumbai-listed Instagram creator with about 92K followers and a motivational bio ('Chalte raho ek din pohoch hi jaoge!!'). No press coverage clearly about this creator was found in the digest.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @kumudkumar__ (Kumud), about 92K followers and 98 posts at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kumudkumar__/"},
+  {"date": "-", "detail": "Threads account @kumudkumar__.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@kumudkumar__"}
+ ],
+ "not_found": ["Headlines on Vir Chakra awardee Capt. Kumud Kumar, union leader Kumud Kumar Kataki and surgeon Dr Kumud Kumar Dhital are namesakes; left out.", "@kumudkumar_k is a different account.", "No interviews, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

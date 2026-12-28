@@ -1,0 +1,39 @@
+{
+ "id": "NX-931",
+ "name": "Abouteverydamnthing",
+ "team": "Glam",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "about_every_damnthing",
+  "followers": 280927,
+  "bio": "Food 🍱| Travel ✈️| Lifestyle♥️🧿\nOriginal Content\nCouple Page - @urvashiandhardik"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-20",
+    "text": "Contact - 9892 441387 for inquiries - Mumbai’s Secret Hidden Factory Outlet😍 Location - The Wedding Company, Ambedkar Chowk, near Pimpleshwa",
+    "url": "https://www.instagram.com/p/Df9p8K-IaMq/"
+   },
+   {
+    "date": "2026-10-13",
+    "text": "Contact - 9987902421 or 9167706706 Website - www.parichaydesigner.com Location - Parichay Designer, Ramesh hotel, Kurar Village, Malad East,",
+    "url": "https://www.instagram.com/p/DebsSIMocjU/"
+   },
+   {
+    "date": "2026-09-02",
+    "text": "Contact - 9892 441387 for inquiries - Mumbai’s Secret Hidden Factory Outlet😍 Location - The Wedding Company, Ambedkar Chowk, near Pimpleshwa",
+    "url": "https://www.instagram.com/p/DcyTSWYo5yp/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/about_every_damnthing",
+  "instagram_followers": 281172,
+  "youtube_url": "https://youtube.com/@Urvashi_Hardik",
+  "youtube_subscribers": 6560
+ },
+ "possible_duplicate_roster_rows": []
+}

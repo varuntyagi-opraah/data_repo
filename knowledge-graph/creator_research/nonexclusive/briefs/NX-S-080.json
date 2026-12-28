@@ -1,0 +1,57 @@
+{
+ "id": "NX-S-080",
+ "name": "Shivani",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "",
+  "followers": 277000,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 277000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-040",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-1106",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-278",
+   "name": "Shivangi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-523",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-763",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

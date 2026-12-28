@@ -1,0 +1,22 @@
+{
+ "id": "NX-165",
+ "name": "Hetu",
+ "reported_minor": false,
+ "identity_note": "Instagram results for @hetvimakwanaa (display name 'Hetu ;)') match the roster bio.",
+ "summary": "Hetu posts as @hetvimakwanaa with about 62K Instagram followers and roughly 380 posts. Her bio says she is managed by @cretoro_. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio states she is managed by @cretoro_.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/hetvimakwanaa/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @hetvimakwanaa (Hetu ;)), about 62K followers and 381 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/hetvimakwanaa/"}
+ ],
+ "not_found": ["No city, niche details, news, brand campaigns, awards or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

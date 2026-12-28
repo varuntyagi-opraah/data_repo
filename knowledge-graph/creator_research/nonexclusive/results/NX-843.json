@@ -1,0 +1,18 @@
+{
+ "id": "NX-843", "name": "jithin james mundupalam", "reported_minor": false,
+ "identity_note": "Instagram handle @jithinjames1993 matches the roster; the Open Creator Graph aggregator page names the same handle.",
+ "summary": "JITHIN JAMES MUNDUPALAM posts on Instagram as @jithinjames1993 (about 105-106K followers). His bio says he analyses the ingredients of skincare, baby care, makeup and food products against global standards with AI. The roster also lists a YouTube channel @safelabelanalysis with about 1.6K subscribers. No press coverage, brand deals or controversies were found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio says he analyses ingredients of skincare, baby care, makeup and food products using global standards with AI to help people choose safer products.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/jithinjames1993/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @jithinjames1993, about 105-106K followers and 339 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/jithinjames1993/"},
+  {"date":"-","detail":"YouTube channel @safelabelanalysis listed on the roster with about 1,650 subscribers.","confidence":"Likely","checked":"roster","url":"https://www.youtube.com/@safelabelanalysis"},
+  {"date":"-","detail":"Aggregator says a Threads account @jithinjames1993 is linked from his Instagram profile.","confidence":"Unverified","checked":"biography site","url":"https://creatorgraph.sparkonomy.com/SPRK-00033716/"}
+ ],
+ "not_found": ["No news articles, awards, brand campaigns or controversies found in the digest.","Hometown beyond the roster's Kerala not found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

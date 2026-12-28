@@ -1,0 +1,12 @@
+{
+ "id": "118", "name": "Prateek Guglani", "reported_minor": false,
+ "identity_note": "Sources are the handles in the brief (Instagram theautomationguy.ai, YouTube @prateektheautomationguy-ai 'The Automation Guy'). No outside page referring to this creator was found; other Prateeks in search results are different people.",
+ "summary": "Prateek Guglani posts about AI and workflow automation on Instagram as theautomationguy.ai (about 181K followers per the brief). His bio offers AI agents for brands and paid 1:1 strategy calls. His YouTube channel The Automation Guy is small (239 subscribers per the brief). No press coverage, awards, brand deals or controversies were found. Nothing suggests he is under 18.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel The Automation Guy, described as AI automation content for creators and startups.","confidence":"Verified","checked":"own post (channel data in brief)","url":"https://www.youtube.com/@prateektheautomationguy-ai"},
+  {"date":"-","detail":"Instagram bio says he offers custom AI agents and 1:1 strategy calls to brands; business site uses the theautomationguy.online domain.","confidence":"Verified","checked":"own post (bio data in brief)","url":"https://www.instagram.com/theautomationguy.ai/"}
+ ],
+ "not_found": ["2 searches run (name plus channel name; handle plus interview, award, collaboration, brand). No results about this creator.","Brief 'family' item is a post about Claude skills for LinkedIn, not family. Brief 'incident' item (2025-10-28) is his own post warning about a phishing domain; he was not the target, so not recorded as an incident.","No biography, education or location details found."],
+ "searches_run": 2
+}

@@ -1,0 +1,22 @@
+{
+ "id": "NX-313",
+ "name": "Jass Khaira",
+ "reported_minor": false,
+ "identity_note": "Instagram result for @jasskhairaz (Jass Khaira) matches the roster bio. @jasskhaira_ is a different small account and is not attributed.",
+ "summary": "Jass Khaira posts as @jasskhairaz (about 61K Instagram followers, 350 posts) and lists Chandigarh in the bio. The bio invites DMs for collaborations. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists Chandigarh as the location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/jasskhairaz/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @jasskhairaz (Jass Khaira), about 61K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/jasskhairaz/"}
+ ],
+ "not_found": ["@jasskhaira_ (about 3K followers) is a different account; not attributed.", "No news, brand campaigns, awards or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

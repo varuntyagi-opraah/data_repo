@@ -1,0 +1,75 @@
+{
+ "identity_note": "Creator is based in Gwalior, India, despite the roster listing Delhi. The roster lists 0 IG followers, but sources indicate ~801K. The roster lists 1.2M YT subs, but a LinkedIn snippet mentions a 20L+ (2M+) community on YouTube.",
+ "summary": "Vikhyat Shivhare is a digital creator based in Gwalior, India, known for comedy sketches and entertainment content. He maintains a significant presence on Instagram with approximately 801K followers and a YouTube channel with over 1.2 million subscribers. He is associated with the Vikhyat Shivhare Foundation and has a secondary YouTube channel for vlogs.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has a YouTube community of over 20L (2 million) subscribers.",
+   "confidence": "Unverified",
+   "checked": "LinkedIn snippet",
+   "url": "https://in.linkedin.com/in/vikhyat-shivhare-1208641b6"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Gwalior, India.",
+   "confidence": "Likely",
+   "checked": "Socialveins profile",
+   "url": "https://socialveins.com/influencer/instagram/vikhyatshivhare"
+  },
+  {
+   "date": "-",
+   "detail": "Creates funny, relatable, and entertainment-based content including comedy sketches and vines.",
+   "confidence": "Likely",
+   "checked": "LinkedIn snippet",
+   "url": "https://in.linkedin.com/in/vikhyat-shivhare-1208641b6"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Hiring a Video Editor for Instagram Reels and YouTube videos.",
+   "confidence": "Likely",
+   "checked": "LinkedIn snippet",
+   "url": "https://in.linkedin.com/in/vikhyat-shivhare-1208641b6"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @vikhyatshivhare with 801K followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile",
+   "url": "https://www.instagram.com/vikhyatshivhare/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is https://www.youtube.com/@vikhyatshivhare with 1,200,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster data",
+   "url": "https://www.youtube.com/@vikhyatshivhare"
+  },
+  {
+   "date": "-",
+   "detail": "Official 2nd YouTube account is Vikhyat Shivhare Vlogs.",
+   "confidence": "Verified",
+   "checked": "YouTube link",
+   "url": "https://yt.openinapp.co/Vikhyatvlogs"
+  }
+ ],
+ "not_found": [
+  "Net worth",
+  "Birth date",
+  "Specific brand partnerships or ambassador roles",
+  "Family details"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-243",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

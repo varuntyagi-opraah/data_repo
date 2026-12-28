@@ -1,0 +1,25 @@
+{
+ "id": "NX-653", "name": "Simpp Gaming (Kaushal 'Simp' Jaiswal)", "reported_minor": false,
+ "identity_note": "EarlyGame's report on GodLike's October 2025 roster change tags his Instagram as @simpp_bgmi, the roster handle. That ties him to Kaushal 'Simp' Jaiswal, a BGMI esports player. His bio describes him as an esports athlete and a content creator and streamer for @godlike.in.",
+ "summary": "Simpp Gaming (@simpp_bgmi, about 173K followers) is Kaushal 'Simp' Jaiswal, an Indian BGMI esports player. He joined GodLike Esports' BGMI roster as a support player in April 2024. GodLike released him from the competitive roster on 13 October 2025, after the team's poor showing at BGMI Showdown 2025. His Instagram bio now describes him as a content creator and streamer with GodLike. Esports Earnings records first-place finishes in smaller 2024 BGMI tournaments, and he has also played for Revenant Esports.",
+ "achievements": [
+  {"date":"2024-01-17","detail":"Esports Earnings records a 1st-place finish at Upthrust Esports' The Multiverse Series 2024 (BGMI).","confidence":"Likely","checked":"article read","url":"https://www.esportsearnings.com/players/133941-simp-kaushal-jaiswal"},
+  {"date":"2024-05-01","detail":"Esports Earnings records a 1st-place finish at RA Esports Champions Gala Season 1 (BGMI).","confidence":"Likely","checked":"article read","url":"https://www.esportsearnings.com/players/133941-simp-kaushal-jaiswal"},
+  {"date":"2024","detail":"His GodLike Esports team finished 3rd at BMPS 2024 and 2nd at BGIS 2025 (team results, not individual).","confidence":"Likely","checked":"article read","url":"https://earlygame.in/news/indian-esports/godlike-esports-parts-way-with-captain-punk-and-simp"}
+ ],
+ "background": [
+  {"date":"2024-04","detail":"Joined GodLike Esports' BGMI roster as a support player in April 2024.","confidence":"Likely","checked":"article read","url":"https://earlygame.in/news/indian-esports/godlike-esports-parts-way-with-captain-punk-and-simp"},
+  {"date":"-","detail":"Esports Earnings lists past teams as GodLike Esports and Revenant Esports.","confidence":"Likely","checked":"article read","url":"https://www.esportsearnings.com/players/133941-simp-kaushal-jaiswal"},
+  {"date":"-","detail":"Instagram bio describes him as an esports athlete and a content creator and streamer for @godlike.in.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/simpp_bgmi"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2026-08-22","detail":"One of his Instagram videos shows a white powder. His own caption disclaimer says the substance is only sugar, not drugs, and that the clip is staged content. No press coverage or complaint was found.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DcWV5jVJxrz/"}
+ ],
+ "news": [
+  {"date":"2025-10-13","detail":"GodLike Esports released him and captain Punk from its BGMI roster after the team placed 13th at BGMI Showdown 2025; the report called him a free agent.","confidence":"Likely","checked":"article read","url":"https://earlygame.in/news/indian-esports/godlike-esports-parts-way-with-captain-punk-and-simp"}
+ ],
+ "accounts": [],
+ "not_found": ["1 search (Simpp BGMI GodLike). The Sportskeeda article returned 403 and was not retried elsewhere.","No brand-deal press, awards beyond tournament placings, YouTube channel URL, or other official accounts were confirmed. His bio mentions a YouTube link, but the URL was not seen.","Prize-money amounts were deliberately omitted (income).","No reports found on whether he was involved in GodLike's BMPS 2026 title win."],
+ "searches_run": 1
+}

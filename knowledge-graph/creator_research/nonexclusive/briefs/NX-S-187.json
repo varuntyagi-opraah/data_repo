@@ -1,0 +1,41 @@
+{
+ "id": "NX-S-187",
+ "name": "Technical Sahaj",
+ "team": "UNKNOWN",
+ "city_on_roster": "Ludhiana",
+ "instagram": {
+  "handle": "",
+  "followers": 8342,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@technicalsahaj",
+  "title": "Technical Sahaj",
+  "subscribers": 114000,
+  "description": "Hey,\nMy Name is Sehajdeep Singh\nI'm from Ludhiana, Punjab, India\n\n📧 Email - technicalsahaj50@gmail.com"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2019-02-20",
+    "text": "Top 5 Tips to Get Winner Winner Chicken Dinner in Pubg Mobile Zombie Mode 🧟",
+    "url": "https://www.youtube.com/watch?v=TFVDf-80aKc"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-10-13",
+    "text": "Open Box Delivery is a Scam❓🤔 Do this before sharing OTP",
+    "url": "https://www.youtube.com/watch?v=peqj3DqqJ3A"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 8342,
+  "youtube_url": "https://youtube.com/@technicalsahaj?si=z0AaL1Ckiyj1x6eu",
+  "youtube_subscribers": 114000
+ },
+ "possible_duplicate_roster_rows": []
+}

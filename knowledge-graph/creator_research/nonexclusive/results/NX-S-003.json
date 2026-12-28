@@ -1,0 +1,12 @@
+{"id":"NX-S-003","name":"Sarada Banerji","reported_minor":false,
+"identity_note":"The roster gives only the name, Mumbai and about 109K followers. Instagram @saradabanerji_ has the same name, lists Mumbai and has about 118K followers, so it is recorded as a candidate, not confirmed by the roster.",
+"summary":"Sarada Banerji appears to be the Mumbai-based creator @saradabanerji_ (about 118K Instagram followers), who describes herself as a dancer, athlete and fitness enthusiast with BSc, MSc and B.Ed degrees. She also has a Threads account and a Facebook artist page. No press coverage was found in the digest.",
+"achievements":[],
+"background":[{"date":"-","detail":"Her Instagram bio lists BSc, MSc and B.Ed degrees and describes her as a dancer, athlete and fitness enthusiast based in Mumbai.","confidence":"Likely","checked":"own post","url":"https://www.instagram.com/saradabanerji_/"},
+{"date":"-","detail":"A biography blog says she is also known as Rani Banerji.","confidence":"Unverified","checked":"biography site","url":"https://actressinfulancerhubs.blogspot.com/2026/07/sarada-banerji-wiki-age-biography.html"}],
+"family":[],"vehicles":[],"brand_press":[],"controversies":[],"news":[],
+"accounts":[{"date":"-","detail":"Instagram @saradabanerji_ with about 118K followers (candidate, not confirmed by the roster; name, city and follower size match).","confidence":"Likely","checked":"search summary","url":"https://www.instagram.com/saradabanerji_/"},
+{"date":"2026-09-09","detail":"Threads @saradabanerji_ with about 6K followers, linking instagram.com/sarada_bandyopadhyay.","confidence":"Unverified","checked":"search summary","url":"https://www.threads.com/@saradabanerji_"},
+{"date":"2026-04-19","detail":"Facebook page 'Sarada Banerji' (Artist) with about 8.7K followers.","confidence":"Unverified","checked":"search summary","url":"https://www.facebook.com/saradaa.bandyopadhyay/"}],
+"not_found":["Socialveins lists an outdated 36.6K follower count; not used.","No news, awards or brand press found."],
+"searches_run": 0, "method": "digest (script-collected search results and page extracts)"}

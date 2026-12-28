@@ -1,0 +1,71 @@
+{
+ "id": "NX-043",
+ "name": "Jai",
+ "team": "Entertainment",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "whatisjai",
+  "followers": 222446,
+  "bio": "Try everything\nLifestyle| Entertainment| Football| Food\n💌 whatisjai4@gmail.com\nLive 7PM Daily⬇️"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@whatisjai",
+  "title": "WhatisJai",
+  "subscribers": 2970,
+  "description": "don’t be embarrassed to embarrass yourself "
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-11",
+    "text": "BGMI KA BAAP 🇮🇳 PIRATE TOKEN WINNER POV 🇮🇳 LATE NIGHT VALO W BOYS 🇮🇳 HEHEHHAHHAHAHA",
+    "url": "https://www.youtube.com/watch?v=l5kxxE3ZIEw"
+   },
+   {
+    "date": "2026-10-24",
+    "text": "WINNER POV 👑 HUSH VALORANT TOURNAMENT 👑 EARLY ACCESS 👑 LETS GET IT",
+    "url": "https://www.youtube.com/watch?v=BH_f9vlAD0Y"
+   },
+   {
+    "date": "2026-10-07",
+    "text": "Imagine every time you start something new, you fail, Would u still push through? Everytime u touch the ball the world expects you to do som",
+    "url": "https://www.instagram.com/p/DeMWQbTNNfi/"
+   },
+   {
+    "date": "2026-10-03",
+    "text": "DAY 2 👑 VALORANT CUP w/ @harshkhelraay 👑 WINNER POV 👑 JOIN JOIN JOIN",
+    "url": "https://www.youtube.com/watch?v=8Wc_88K3uok"
+   },
+   {
+    "date": "2026-10-02",
+    "text": "WINNER POV 🏆 VALORANT CREATOR CUP 🏆 DAY 1 🏆 JOIN FOR BEST POV",
+    "url": "https://www.youtube.com/watch?v=K-ezJUGz6hc"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-09-19",
+    "text": "I Got Scammed During Ganpati in Mumbai",
+    "url": "https://www.youtube.com/watch?v=LMK2suUmYLQ"
+   },
+   {
+    "date": "2026-09-05",
+    "text": "I Got Scammed Again in Bangalore",
+    "url": "https://www.youtube.com/watch?v=ewPbsoJsFQk"
+   },
+   {
+    "date": "2026-09-01",
+    "text": "I Got Scammed in Bangalore 😢",
+    "url": "https://www.youtube.com/watch?v=-FLIjqyitxs"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/whatisjai?srtk=MXYzenRvb2Rxd3FtYQ==",
+  "instagram_followers": 227454,
+  "youtube_url": "https://www.youtube.com/@whatisjai",
+  "youtube_subscribers": 2780
+ },
+ "possible_duplicate_roster_rows": []
+}

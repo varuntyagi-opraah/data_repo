@@ -1,0 +1,58 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has over 300,000 subscribers on YouTube.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/richashahii/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Delhi and Mumbai.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/richashahii/"
+  },
+  {
+   "date": "-",
+   "detail": "Content focuses on fashion, filmmaking, self-portraits, and beauty.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/richashahii/"
+  },
+  {
+   "date": "-",
+   "detail": "Building a project or studio named @richa.aistudio.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/richashahii/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @richashahii with 376,000 followers.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/richashahii/"
+  }
+ ],
+ "not_found": [
+  "Times of India result refers to Richa Sharma (Sanjay Dutt's wife), a namesake, not the creator Richa Shahi.",
+  "Socialveins lists location as Dehradun, which conflicts with the creator's bio listing Delhi/Mumbai; Dehradun was excluded as likely outdated or incorrect aggregator data."
+ ],
+ "reported_minor": false,
+ "id": "NX-474",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

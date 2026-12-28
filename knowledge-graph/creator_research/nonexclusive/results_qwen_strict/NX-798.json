@@ -1,0 +1,51 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "He is a comedy film producer (हास्य चलचित्र उत्पादक).",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/divyanshutiwari.13/"
+  },
+  {
+   "date": "-",
+   "detail": "He is based in Lucknow and Deoria, Uttar Pradesh.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/divyanshutiwari.13/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "His Instagram handle is @divyanshutiwari.13 with 273,126 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/divyanshutiwari.13/"
+  },
+  {
+   "date": "-",
+   "detail": "He is managed by the agency @creatorsgram.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/divyanshutiwari.13/"
+  }
+ ],
+ "not_found": [
+  "GitHub profile DivyanshuTiwari-1 excluded as a namesake (tech niche vs comedy production).",
+  "Specific YouTube channel name and subscriber count not provided in digest.",
+  "Team name listed as UNKNOWN in roster."
+ ],
+ "reported_minor": false,
+ "id": "NX-798",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "NX-1119",
+ "name": "Prachi Chopra",
+ "reported_minor": false,
+ "identity_note": "Instagram profile @prachi_chopraa matches the roster handle and bio.",
+ "summary": "Prachi Chopra (@prachi_chopraa) is a Rajasthan-based food and travel creator with about 52K Instagram followers and over 1,300 posts. Her bio lists her as founder of @tipubhaiya_, @jaipurphotographer_, @jaipurweddingcontentcreator and @tweddingz, suggesting Jaipur photography and wedding-content businesses. Her bio also links the account @explorewithprashu. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her content as 'Where Food Meets Travel'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/prachi_chopraa/"},
+  {"date": "-", "detail": "Her Instagram bio lists her as founder of @tipubhaiya_, @jaipurphotographer_, @jaipurweddingcontentcreator and @tweddingz.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/prachi_chopraa/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @prachi_chopraa with about 52K followers and 1,308 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/prachi_chopraa/"},
+  {"date": "-", "detail": "Her bio links the account @explorewithprashu with a couple emoji.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/prachi_chopraa/"}
+ ],
+ "not_found": [
+  "No press, awards, brand campaigns or controversies found.",
+  "Pages for the businesses named in her bio are not in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,50 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rakshit_wahi_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Associated with the team OpenAI.",
+   "confidence": "Verified",
+   "checked": "roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rakshit_wahi_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "2026-07-02",
+   "detail": "Instagram handle @rakshit_wahi_official has 428,115 followers.",
+   "confidence": "Unverified",
+   "checked": "aggregator; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://pikory.com/u/rakshit_wahi_official/1771928285"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram handle @rakshit_wahi_official has approximately 420K-421K followers.",
+   "confidence": "Verified",
+   "checked": "creator_account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/rakshit_wahi_official/"
+  }
+ ],
+ "not_found": [
+  "The Times of India article from 2014 mentions a 12-year-old Rakshit Wahi from Thane, which conflicts with the roster's Mumbai location and current adult creator profile; treated as a potential namesake or unverified early history.",
+  "No specific brand partnerships, controversies, or detailed professional background found in the provided digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-1113",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

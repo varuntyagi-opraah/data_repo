@@ -1,0 +1,37 @@
+{
+ "id": "NX-731",
+ "name": "Vikas & Rishi",
+ "reported_minor": false,
+ "identity_note": "Instagram post result from @vr_vines_ matches the roster handle.",
+ "summary": "Vikas & Rishi run the Instagram comedy account @vr_vines_ (about 365K followers per the roster), posting relatable humour such as backbencher sketches. One post collected about 213K likes.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "A post 'Hasi rukne k baad ek dusre ko agar dekh liye' on @vr_vines_ received about 213K likes and 2,226 comments.",
+   "confidence": "Verified",
+   "checked": "own post (via search result)",
+   "url": "https://www.instagram.com/p/Ck8rbyOoC1f/"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @vr_vines_ (display name Vikas & Rishi Vines).",
+   "confidence": "Verified",
+   "checked": "own post (via search result)",
+   "url": "https://www.instagram.com/p/Ck8rbyOoC1f/"
+  }
+ ],
+ "not_found": [
+  "@vr_vines_1 is a self-described fan page; its tags and location not used.",
+  "No news, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

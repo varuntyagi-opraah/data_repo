@@ -1,0 +1,80 @@
+{
+ "identity_note": "The creator is Ankur Agarwal, a comedian and content creator from Kichha, Uttarakhand, known for the Instagram handle @ankur_agarwal_vines and YouTube channel 'Ankur Agarwal Vines'. The Jagran.com result refers to a different Ankur Agarwal who is a senior reporter in Dehradun and is excluded as a namesake. The LinkedIn profile confirms the creator's self-reported follower counts.",
+ "summary": "Ankur Agarwal is an Indian digital content creator and comedian from Kichha, Uttarakhand, who rose to prominence in 2022 with relatable short-form comedy videos. He is best known for his Instagram presence under the handle @ankur_agarwal_vines and his YouTube channel 'Ankur Agarwal Vines', where he also uploads lifestyle and travel vlogs with Aavesh Ali. Before his comedy career, he ran a dance academy in his hometown.",
+ "achievements": [
+  {
+   "date": "2022",
+   "detail": "Rose to prominence through short-form comedy content on Instagram.",
+   "confidence": "Likely",
+   "checked": "reputable outlet",
+   "url": "https://www.timotamo.com/celebrities/ankur-agarwal/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Born and raised in Kichha, Udham Singh Nagar, Uttarakhand, India.",
+   "confidence": "Likely",
+   "checked": "reputable outlet",
+   "url": "https://www.timotamo.com/celebrities/ankur-agarwal/"
+  },
+  {
+   "date": "-",
+   "detail": "Ran his own dance academy in Kichha, Uttarakhand before becoming a comedy creator.",
+   "confidence": "Likely",
+   "checked": "reputable outlet",
+   "url": "https://www.timotamo.com/celebrities/ankur-agarwal/"
+  },
+  {
+   "date": "-",
+   "detail": "He is an Indian digital content creator, comedian, and social media influencer.",
+   "confidence": "Verified",
+   "checked": "creator's own account",
+   "url": "https://in.linkedin.com/in/ankur-agarwal-451196357"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023",
+   "detail": "Shared in an interview that he was planning to change his content direction.",
+   "confidence": "Likely",
+   "checked": "reputable outlet",
+   "url": "https://starsunfolded.com/ankur-agarwal/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @ankur_agarwal_vines with 2 million followers.",
+   "confidence": "Verified",
+   "checked": "creator's own account",
+   "url": "https://www.instagram.com/ankur_agarwal_vines/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is titled 'Ankur Agarwal Vines' with 1.7 million subscribers.",
+   "confidence": "Verified",
+   "checked": "creator's own account",
+   "url": "https://in.linkedin.com/in/ankur-agarwal-451196357"
+  },
+  {
+   "date": "-",
+   "detail": "He has a community of over 800K on Facebook.",
+   "confidence": "Verified",
+   "checked": "creator's own account",
+   "url": "https://in.linkedin.com/in/ankur-agarwal-451196357"
+  }
+ ],
+ "not_found": [
+  "The Jagran.com profile for Ankur Agarwal refers to a senior reporter in Dehradun, not the social media creator.",
+  "No specific brand partnerships or ambassador roles were found in the provided digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-316",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

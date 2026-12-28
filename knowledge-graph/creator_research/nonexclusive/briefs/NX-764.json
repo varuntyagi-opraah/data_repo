@@ -1,0 +1,36 @@
+{
+ "id": "NX-764",
+ "name": "Simran",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "zeni.art_",
+  "followers": 215837,
+  "bio": "✂️Cutting, sticking & making mess look cute ˚˖𓍢ִ. \n🤝Collab : zeniartbysimran@gmail.com ✨️\n📍Bangalore"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/zeni.art_/",
+  "instagram_followers": 218000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-471",
+   "name": "SIMRAN",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-966",
+   "name": "Simran",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

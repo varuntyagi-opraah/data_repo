@@ -1,0 +1,18 @@
+{
+ "id": "159", "name": "Kartik Goyal", "reported_minor": false,
+ "identity_note": "Instagram kunzo.yt bio and YouTube channel @kunzo_xd both say Kunzo aka Kartik Goyal, Gwalior. YouTube description states he is 21, so adult.",
+ "summary": "Kartik Goyal (Kunzo) is a Gwalior-based gaming and storytelling creator with about 265K YouTube subscribers (@kunzo_xd) and about 56K Instagram followers. He received the YouTube Silver Play Button (100K subs) in January 2026 and was invited to YouTube's Creator Collective event in Pune in May 2026. He posted that his YouTube channel was hacked (August 2026). No press brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2026-01-28","detail":"Posted receiving the YouTube Silver Play Button for 100K subscribers, and named the Gold button as the next goal.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DUD5zBaEiWE/"},
+  {"date":"2026-05-09","detail":"Invited by YouTube to the Creator Collective event, posted from Pune.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DYHNXPnCBcy/"}],
+ "background": [{"date":"-","detail":"Channel description: gaming and cinematic storytelling, based in Gwalior, MP, age 21.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@kunzo_xd"}],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2026-08-30","detail":"Creator posted a story-time video titled about how his YouTube channel was hacked (creator as victim). Video page could not be fetched; details not read.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=a2W9G8dgyrI"}],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel kunzo, about 265K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@kunzo_xd"},
+  {"date":"-","detail":"Instagram kunzo.yt, about 56K followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kunzo.yt/"}],
+ "not_found": ["No press coverage, brand deals or awards beyond own posts","Search for hack/sponsor returned unrelated results","YouTube video page fetch errored"],
+ "searches_run": 2
+}

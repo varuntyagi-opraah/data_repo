@@ -1,0 +1,35 @@
+{
+  "id": "NX-662",
+  "name": "Sharkshe",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @sharkshe_ and names Sakshi Shetty. The IWMBuzz article uses her creator name Sharkshe and discusses gaming, matching the roster bio.",
+  "summary": "Sharkshe identifies as a gamer and content creator on her roster-matched Instagram account. IWMBuzz describes a shift from fashion and lifestyle content into gaming.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The account bio describes Sharkshe as a content creator and gamer.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/sharkshe_/"
+    },
+    {
+      "date": "2026-10-10",
+      "detail": "IWMBuzz describes Sharkshe’s move from fashion and lifestyle content into gaming.",
+      "confidence": "Likely",
+      "checked": "page extract",
+      "url": "https://www.iwmbuzz.com/gaming/from-lifestyle-content-to-gaming-stardom-how-sharkshe-is-building-her-own-space-in-esports/2026/10/10"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "The article mentions Red Bull support for a gaming room but does not establish a paid creator campaign."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "NX-103",
+ "name": "Paras Sharma",
+ "reported_minor": false,
+ "identity_note": "Instagram account @paraspanditofficial (display name 'PARAS SHARMA') matches the roster handle and bio. All the news headlines are about namesakes: a Meta executive, a cricketer, a CGPSC candidate, a TEDx speaker and a healthcare VP.",
+ "summary": "Paras Sharma (@paraspanditofficial) is an Amritsar-based Instagram influencer with about 59K followers. He promotes brands, shops and events, and invites paid promotions and collaborations. His bio links to a YouTube channel, but the digest does not name it.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as an Amritsar influencer who promotes brands, shops and events, and invites DMs for paid promotion and collaboration.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/paraspanditofficial/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @paraspanditofficial with about 59K followers and 794 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/paraspanditofficial/"}
+ ],
+ "not_found": [
+  "The bio mentions a YouTube channel link, but the channel name or URL was not in the digest.",
+  "The news headlines were left out as namesakes: Meta's Paras Sharma (Storyboard18, ET BrandEquity, Adgully, Exchange4Media), a Cricinfo profile, a CGPSC 2024 topper, a TEDx speaker, and a BioMatrix Healthcare VP.",
+  "No press, brand campaigns, awards or controversies were found for @paraspanditofficial."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

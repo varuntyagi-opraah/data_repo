@@ -1,0 +1,26 @@
+{
+ "id": "NX-097",
+ "name": "Madhura Joshi",
+ "reported_minor": false,
+ "identity_note": "A 2020 FilmiBeat article quotes Guru Divekar's caption 'Happily married to @itsmadhurajoshi', which matches the roster handle. The 19 October 2020 wedding date also matches her own 6th-anniversary post on 2026-10-19, which tags @gurudivekar7_official. Similarly named actresses (Madhura Velankar, Madhura Datar, Madhura Deshpande) were excluded.",
+ "summary": "Madhura Joshi (@itsmadhurajoshi, about 184k Instagram followers) is a Marathi television actress whose bio describes her as an actor and singer. Her bio also promotes the trailer of her first Bollywood film. She married Marathi TV actor Guru Divekar on 19 October 2020; the two had worked together on the Marathi show Saare Tujyachsathi, and they post couple content together. In 2020 she was reported to be joining the Sony Marathi show Shrimant Gharchi Sun. No controversies or press-reported brand deals were found.",
+ "achievements": [],
+ "background": [
+  {"date":"2020-10-20","detail":"Described as a Marathi TV actress who worked on the Marathi show Saare Tujyachsathi and was set to appear in the upcoming Sony Marathi show Shrimant Gharchi Sun.","confidence":"Likely","checked":"article read","url":"https://filmibeat.com/marathi-movies/news/marathi-tv-actress-madhura-joshi-gets-married-to-beau-guru-divekar-in-intimate-ceremony-305298.html"},
+  {"date":"-","detail":"Instagram bio describes her as 'Actor & Singer' and links to the trailer of her first Bollywood film; the film title was not identified.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/itsmadhurajoshi/"}
+ ],
+ "family": [
+  {"date":"2020-10-19","detail":"Married Marathi TV actor Guru Divekar in an intimate ceremony; the two had worked together on Saare Tujyachsathi.","confidence":"Likely","checked":"article read","url":"https://filmibeat.com/marathi-movies/news/marathi-tv-actress-madhura-joshi-gets-married-to-beau-guru-divekar-in-intimate-ceremony-305298.html"},
+  {"date":"2026-10-19","detail":"Own post marks their 6th wedding anniversary and tags her husband @gurudivekar7_official.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DerEg_4GlGr/"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @itsmadhurajoshi (roster account).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/itsmadhurajoshi/"}
+ ],
+ "not_found": [
+  "The title of the Bollywood film in her bio was not identified.",
+  "No awards, press-reported brand deals or controversies found.",
+  "A tring.co.in page ('madhura and guru') timed out and was not used; Manorama Online web stories about an 'actress Madhura Joshi' were not opened, so they are not attributed."
+ ],
+ "searches_run": 2
+}

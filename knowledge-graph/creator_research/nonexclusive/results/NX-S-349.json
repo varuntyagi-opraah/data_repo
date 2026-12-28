@@ -1,0 +1,27 @@
+{
+ "id": "NX-S-349", "name": "Aly Goni", "reported_minor": false,
+ "identity_note": "Roster lists only an Instagram follower count (6.2M), no handle. Identified as the Indian TV actor Aly Goni (Mumbai) from news coverage that refers to his Instagram posts; no official Instagram handle confirmed from two independent signals, so none recorded.",
+ "summary": "Aly Goni (born 1991, from Bhaderwah, Jammu and Kashmir) is an Indian TV and web actor based in Mumbai. He began on MTV Splitsvilla 5 in 2012, played Romi Bhalla in Yeh Hai Mohabbatein until 2019, and was a contestant on Khatron Ke Khiladi, Nach Baliye 9 and Bigg Boss 14. He is in a publicly reported relationship with actress Jasmin Bhasin. He was trolled in September 2025 over a Ganpati event clip and in earlier years over Instagram captions about Bhasin.",
+ "achievements": [
+  {"date":"2019","detail":"Placed 5th on Khatron Ke Khiladi 9 and 3rd runner-up on Nach Baliye 9 with Natasa Stankovic.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Aly_Goni"},
+  {"date":"2020-2021","detail":"Entered Bigg Boss 14 as a wild-card contestant and finished among the top finalists (page says 4th place and 3rd runner-up).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Aly_Goni"},
+  {"date":"2020","detail":"Ranked 3rd in Times of India Most Desirable Men on Indian Television (listing, not an award).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Aly_Goni"}
+ ],
+ "background": [
+  {"date":"1991","detail":"Born 1991 in Bhaderwah, Jammu and Kashmir; based in Mumbai. Began on Splitsvilla 5 (2012, 8th) and acting debut in Yeh Hai Mohabbatein (2013). Later web series Jeet Ki Zid (2021), Khadaan (2025); part of winning team on Laughter Chefs season 3.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Aly_Goni"}
+ ],
+ "family": [
+  {"date":"2021","detail":"Publicly reported relationship with actress Jasmin Bhasin; they met on Khatron Ke Khiladi 9 and began dating after Bigg Boss 14.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Aly_Goni"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2025-09-02","detail":"Viral clips showed him silent while others chanted at a Ganpati celebration with Jasmin Bhasin; social media users, including an X account sharing the clips, criticised him. He said the silence was not intentional and that he respects all faiths; he also reported receiving threats. No formal action reported; Nia Sharma defended him.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/not-allowed-in-my-religion-aly-goni-reacts-to-criticism-for-not-chanting-ganpati-bappa-morya-with-jasmine-bhasin"},
+  {"date":"-","detail":"Criticised online for an Instagram post captioned asking if Jasmin Bhasin is 'chapri'; the couple later said it was meant to be funny.","confidence":"Likely","checked":"headline only","url":"https://www.freepressjournal.in/entertainment/aly-goni-jasmin-bhasin-react-after-facing-backlash-for-calling-each-other-chhapri-it-was-supposed-to-be-funny"},
+  {"date":"2023-12","detail":"Posted on X criticising Bigg Boss 17 makers over their treatment of contestant Munawar Faruqui.","confidence":"Unverified","checked":"search summary","url":"https://www.newsbytesapp.com/news/entertainment/munawar-faruqui-ayesha-khan-controversy-everything-to-know/story"}
+ ],
+ "news": [],
+ "accounts": [],
+ "not_found": ["No brand deals found in the press from the searches run (one search did not target brands directly).","Official Instagram handle not confirmed; no other official accounts found.","No awards beyond TV reality placements."],
+ "searches_run": 1
+}

@@ -1,0 +1,12 @@
+{
+ "id": "144", "name": "Purnima Barel", "reported_minor": false,
+ "identity_note": "Only the creator's own YouTube channel PURNIMA (@purnimagamingg) was matched. Searches returned no pages about her; namesakes (e.g. an Odisha martial arts athlete) were excluded. Age not found; nothing suggests under 18.",
+ "summary": "Purnima Barel (channel name spelled Baral in her description) runs the PURNIMA gaming YouTube channel with about 740,000 subscribers; the roster lists Bhubaneswar. A business email is listed on the channel. In October 2026 she posted a vlog from Kolkata at the Moba Legends: 5v5 10th anniversary event. No press coverage, awards, brand deals or controversies were found in searches.",
+ "achievements": [], "background": [],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [],
+ "news": [{"date":"2026-10-17","detail":"Posted a Kolkata vlog from the Moba Legends: 5v5 10th anniversary event, suggesting an event appearance or partnership with that game (not confirmed by press).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=KPdv6w5f0LI"}],
+ "accounts": [{"date":"-","detail":"YouTube channel PURNIMA, about 740k subscribers, business email listed in description. No Instagram handle on the roster.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@purnimagamingg"}],
+ "not_found": ["Two searches (name, channel, Bhubaneswar, Mobile Legends, brand, award, interview) found nothing about her.","The brief's 'family' item is a Kolkata event vlog, not a family fact, so not logged as family.","Instagram, family, vehicles, education not found.","Used 2 of 5 searches and no fetches; further searches were unlikely to add anything."],
+ "searches_run": 2
+}

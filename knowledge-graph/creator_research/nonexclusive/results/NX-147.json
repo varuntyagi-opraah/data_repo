@@ -1,0 +1,16 @@
+{
+ "id": "NX-147", "name": "Shah", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @shah1dk02 (profile name Shahid) with the same bio, and a reel from the same handle.",
+ "summary": "Shahid (@shah1dk02) is a Mumbai-based fashion and dance creator with about 54K Instagram followers and a small number of posts (about 49). His bio invites PR and collaborations. Recent content includes outfit transition reels. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio lists Mumbai and Fashion and Dance as his content areas, and invites PR and collabs.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/shah1dk02/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @shah1dk02, about 54K followers and 49 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/shah1dk02/"}
+ ],
+ "not_found": ["No news, awards or brand campaigns in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

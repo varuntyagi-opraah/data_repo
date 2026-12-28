@@ -1,0 +1,22 @@
+{
+ "id": "NX-652", "name": "Gaming Guru", "reported_minor": false,
+ "identity_note": "Instagram handle roastingguru with bio naming @godlike.in as his content team. Sportskeeda describes the BGMI YouTuber Gaming Guru as also known as Roasting Guru and a GodLike Esports content creator since 2021, which fits the handle and bio.",
+ "summary": "Gaming Guru (Instagram @roastingguru) is a Mumbai-listed gaming creator and vlogger who makes Battlegrounds Mobile India (BGMI) content. Sportskeeda reports that he joined GodLike Esports as a content creator in 2021 and posts vlogs from the GodLike bootcamp, and that his Gaming Guru YouTube channel had over 1.15 million subscribers in October 2022. His Instagram bio names Samsung India as his mobile partner.",
+ "achievements": [
+  {"date":"2022-10-24","detail":"Sportskeeda reported that the Gaming Guru YouTube channel had over 1.15 million subscribers.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/bgmi/gaming-guru-s-bgmi-id-stats-youtube-earnings-2022"}
+ ],
+ "background": [
+  {"date":"2021","detail":"He joined GodLike Esports as a content creator in 2021 and regularly posts vlogs from the GodLike bootcamp.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/bgmi/gaming-guru-s-bgmi-id-stats-youtube-earnings-2022"},
+  {"date":"-","detail":"He reportedly began on YouTube as a roaster under the name Roasting Guru (a roasting channel of over 532K subscribers) before switching to BGMI content.","confidence":"Unverified","checked":"search summary","url":"https://sportskeeda.com/bgmi/gaming-guru-s-bgmi-id-f-d-ratio-youtube-income"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"His Instagram bio lists him as a mobile partner of Samsung India and a content creator for GodLike (@godlike.in).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/roastingguru/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Gaming Guru' (BGMI content). It is not on the roster, and the channel URL was not confirmed.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/bgmi/gaming-guru-s-bgmi-id-stats-youtube-earnings-2022"}
+ ],
+ "not_found": ["Real name and hometown were not given in the article read.", "No press-reported brand campaigns, awards or controversies naming Gaming Guru were found. The GodLike team controversies found do not involve him.", "The YouTube channel URL was not confirmed. The roster lists no YouTube channel.", "Income estimates on Sportskeeda were ignored."],
+ "searches_run": 2
+}

@@ -1,0 +1,82 @@
+{
+ "id": "NX-S-334",
+ "name": "Rishabh Sawhney",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name, Mumbai and about 121K followers. Results consistently describe one Mumbai-film-industry actor named Rishabh Sawhney (Fighter, The Empire); matched by distinctive full name and city only, so all rows are Likely at most. Birth dates conflict across biography sites and are not recorded.",
+ "summary": "Rishabh Sawhney is an Indian actor and former model in Hindi films and web series, best known as the antagonist Azhar Akhtar in the 2024 film Fighter. He debuted as Mehmood in the 2021 web series The Empire and also worked as a casting assistant. He was raised in Delhi and studied civil engineering in Vellore, per his official site. Elle India profiled him in January 2026.",
+ "achievements": [
+  {
+   "date": "2024",
+   "detail": "He played Azhar Akhtar, an antagonist, in the action film Fighter directed by Siddharth Anand.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rishabh_Sawhney"
+  },
+  {
+   "date": "2021",
+   "detail": "He made his screen debut as Mehmood, a brother of Babur, in the web series The Empire.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rishabh_Sawhney"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "He began his professional career as a fashion model and worked as a casting assistant on The Empire, Kaun Banegi Shikharwati and Bestseller.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rishabh_Sawhney"
+  },
+  {
+   "date": "-",
+   "detail": "His official site says he was born and raised in Delhi, schooled there, and studied B Tech in Civil engineering in Vellore.",
+   "confidence": "Likely",
+   "checked": "own site",
+   "url": "https://www.rishabhsawhney.com/"
+  },
+  {
+   "date": "2019",
+   "detail": "His official site says his passion for acting began in 2019 at Prithvi Theatre.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.rishabhsawhney.com/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-01-29",
+   "detail": "Elle India profiled him as a new-age leading man, describing Fighter as his big break.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://elle.in/stories/rishabh-sawhney-is-redefining-the-new-age-leading-man-11039025"
+  },
+  {
+   "date": "-",
+   "detail": "Wikipedia cites a Filmfare interview about working with Divya Dutta and Neeraj Kabi in 'Echoes of Valour'.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Rishabh_Sawhney"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official website rishabhsawhney.com.",
+   "confidence": "Likely",
+   "checked": "own site",
+   "url": "https://www.rishabhsawhney.com/"
+  }
+ ],
+ "not_found": [
+  "Two Instagram handles appear (@rishabhsawhneyyyy and @rishabhsawhney_); the roster gives no handle, so neither is recorded.",
+  "Biography sites give conflicting birth years (1995 and 1998); not recorded.",
+  "No brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

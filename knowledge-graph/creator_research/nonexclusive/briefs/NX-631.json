@@ -1,0 +1,36 @@
+{
+ "id": "NX-631",
+ "name": "Ishika Plays",
+ "team": "UNKNOWN",
+ "city_on_roster": "Lucknow",
+ "instagram": {
+  "handle": "ishikaplays",
+  "followers": 110466,
+  "bio": "Mumbai📍"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-07-29",
+    "text": "Cuties 💅🏻💗 . . . . . . . . . #fyp #wedding #trending #viral #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+    "url": "https://www.instagram.com/p/DbXw_ELmUbH/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-09-12",
+    "text": "Oneplus Campus Dominate 🎮 . . . . . . . . . . #onepluscampusdominate #oneplus #gamer #gaming #trending",
+    "url": "https://www.instagram.com/p/DdLjoEBi0vS/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ishikaplays/",
+  "instagram_followers": 113000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

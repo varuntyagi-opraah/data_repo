@@ -1,0 +1,18 @@
+{
+ "id": "NX-737", "name": "Rishi Tawania", "reported_minor": false,
+ "identity_note": "Instagram profile @rishi.tawania with name Rishi Tawania matches the roster handle.",
+ "summary": "Rishi Tawania posts on Instagram as @rishi.tawania (~88K followers) with the tagline \"Let's Normalise The Normals!!\". His bio mentions a YouTube audience of 56K+ and a second Instagram account @rishi_unfilteredd. An earlier version of the bio listed management by @creatorsg.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio says his YouTube audience is 56K+.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rishi.tawania/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "An earlier snapshot of his Instagram bio listed management as @creatorsg.", "confidence": "Verified", "checked": "own post", "url": "https://t.co/Ml54q1ZoKQ"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "His Instagram bio names a second account @rishi_unfilteredd.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/rishi.tawania/"}
+ ],
+ "not_found": ["A similar-name account @rishi_tawania appeared but is not confirmed as his and was left out.", "No news, interviews, awards, brand press or controversies in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

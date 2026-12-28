@@ -1,0 +1,59 @@
+{
+ "identity_note": "Creator is Paayal Jain, co-host of the 'Humm Tumm' YouTube channel with Bhavesh Manglanii. Note: The provided digest contains conflicting information regarding her partner (Bhavesh Manglanii vs. sister Tena Jain) and subscriber counts (4.2M vs 19M). The YouTube channel URL in the roster matches the channel described in the digest. A strong duplicate match exists for NX-513.",
+ "summary": "Paayal Jain is an Indian content creator and actor known for co-hosting the popular 'Humm Tumm' YouTube channel. She is a TEDx speaker and has a significant social media presence, with approximately 778K Instagram followers and over 4 million YouTube subscribers.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Paayal Jain is a TEDx Speaker.",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/thepaayaljain/"
+  },
+  {
+   "date": "-",
+   "detail": "One of her videos surpassed 15 million views within a single year.",
+   "confidence": "Likely",
+   "checked": "Reputable outlet (AFMAG); machine-extracted (local Qwen), guarded",
+   "url": "https://afmag.net/people/189760/paayal-jain"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "She is an Indian content creator and actor who co-hosts the 'Humm Tumm' YouTube channel.",
+   "confidence": "Unverified",
+   "checked": "Reputable outlet (Famous Birthdays); machine-extracted (local Qwen), guarded",
+   "url": "https://www.famousbirthdays.com/people/paayal-jain.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @thepaayaljain with 778K followers.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/thepaayaljain/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is 'The Paayal Jain' (https://www.youtube.com/@thepaayaljain).",
+   "confidence": "Likely",
+   "checked": "YouTube channel; machine-extracted (local Qwen), guarded",
+   "url": "https://www.youtube.com/channel/UC0QKe0NgW-b0oZvnB5vqiJw"
+  }
+ ],
+ "not_found": [
+  "NX-513 'Paayal' is flagged as a strong duplicate with the same YouTube channel; this entry may be a duplicate record.",
+  "Roster lists 0 Instagram followers, but the verified Instagram profile shows 778K followers.",
+  "Roster lists 4.28M YouTube subscribers, but the Instagram bio claims 19 Million subs; Famous Birthdays cites 4.2 million. The discrepancy is unresolved in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-S-311",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

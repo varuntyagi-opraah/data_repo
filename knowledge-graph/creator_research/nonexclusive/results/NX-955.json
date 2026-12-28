@@ -1,0 +1,44 @@
+{
+ "id": "NX-955",
+ "name": "Kushee",
+ "reported_minor": false,
+ "identity_note": "Instagram @iamkusheeraviofficial (Kushee Ravi) matches the roster handle; Times of India and an Instagram mirror refer to her as actress Kushee Ravi.",
+ "summary": "Kushee Ravi (@iamkusheeraviofficial) is a Bangalore-based actress and Instagram creator with about 265K followers. Times of India reported in 2023 that she was teaming up with Likith Shetty and Thejaswini Sharma for the romcom 'Full Meals'.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-02-02",
+   "detail": "Times of India reported Kushee Ravi, Likith Shetty and Thejaswini Sharma teaming up for the romcom 'Full Meals', directed by newcomer Vinayaka.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/topic/kushee-ravi/news"
+  },
+  {
+   "date": "-",
+   "detail": "An Instagram mirror shows a post saying a jewellery showroom's second branch in Shivamogga was inaugurated in the presence of actress Kushee Ravi.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.picnob.com/profile/iamkusheeraviofficial/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @iamkusheeraviofficial, about 265K followers; bio 'Soul over ego'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/iamkusheeraviofficial/"
+  }
+ ],
+ "not_found": [
+  "@kushe_ravi appears to be a fan account referencing her; not recorded.",
+  "No brand ambassador deals, awards or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

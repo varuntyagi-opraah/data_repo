@@ -1,0 +1,27 @@
+{
+ "id": "NX-1114",
+ "name": "Akshat",
+ "reported_minor": false,
+ "identity_note": "Instagram account @code.akshat.in, display name Akshat Singh, matches the roster handle, Gorakhpur location and bio. The WION story about Akshat Srivastava (Varanasi, Apple Swift Student Challenge) and a TV actor role named Akshat are namesakes and were not used.",
+ "summary": "Akshat Singh (@code.akshat.in) is a 21-year-old full-stack developer and tech creator from Gorakhpur, Uttar Pradesh, with about 49K Instagram followers. His bio lists interests in coding, AI/ML and Web3 and promotes an AI agency. The digest has no press coverage of him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as a 21-year-old full-stack developer from Gorakhpur, UP, interested in coding, AI/ML and Web3.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/code.akshat.in/"},
+  {"date": "-", "detail": "His Instagram bio promotes an AI agency and lists an akshatcodes.com contact domain.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/code.akshat.in/reels/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @code.akshat.in (Akshat Singh) with about 49K followers and 111 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/code.akshat.in/"}
+ ],
+ "not_found": [
+  "WION's story on Akshat Srivastava, a Varanasi student coder who met Tim Cook at WWDC 2024, is a namesake and was not used.",
+  "The roster YouTube channel @code.akshat did not appear in the digest results.",
+  "No press, awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

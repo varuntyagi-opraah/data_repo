@@ -1,0 +1,54 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Former Anchor at Zee News.",
+   "confidence": "Verified",
+   "checked": "Instagram Bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mehhakgupta/"
+  },
+  {
+   "date": "-",
+   "detail": "Former Anchor at DD Urdu.",
+   "confidence": "Verified",
+   "checked": "Instagram Bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mehhakgupta/"
+  },
+  {
+   "date": "-",
+   "detail": "Works as an Actor.",
+   "confidence": "Verified",
+   "checked": "Instagram Bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mehhakgupta/"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @mehhakgupta with 274,820 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/mehhakgupta/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Team affiliation",
+  "Specific brand partnerships or sponsored campaigns",
+  "Controversies",
+  "Family details",
+  "Vehicle details"
+ ],
+ "reported_minor": false,
+ "id": "NX-323",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

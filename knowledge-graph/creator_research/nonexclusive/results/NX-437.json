@@ -1,0 +1,35 @@
+{
+ "id": "NX-437",
+ "name": "Mann Jain",
+ "reported_minor": false,
+ "identity_note": "Instagram profile and Facebook page use the roster handle mann_jain3024.",
+ "summary": "Mann Jain (@mann_jain3024, about 642K followers) posts unfiltered, comedy-style content from Gujarat. The bio names a second account, @mannjain2.0, and a Facebook page under the same handle has about 36K likes. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @mann_jain3024: about 642K followers, 1,098 posts; bio names a second account @mannjain2.0.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/mann_jain3024/"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page 'mann_jain3024' with about 36,293 likes and the tagline 'Aao yaaro khulke haste hai'.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.facebook.com/p/mann_jain3024-100068610076601/"
+  }
+ ],
+ "not_found": [
+  "No news, brand deals, awards or interviews found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

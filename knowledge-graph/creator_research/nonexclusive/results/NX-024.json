@@ -1,0 +1,27 @@
+{
+ "id": "NX-024", "name": "CHARU ASOPA", "reported_minor": false,
+ "identity_note": "Anchored on Instagram handle asopacharu; bio says Indian television actress, YouTuber, owner of @charuscloset. News on the Charu Asopa and Rajeev Sen marriage and divorce refers to the TV actress of that name and is consistent with the bio; no handle is quoted in the articles read.",
+ "summary": "Charu Asopa is an Indian television actress and YouTuber with about 1.4 million Instagram followers. Her bio says she owns the brand @charuscloset and is brand ambassador for @navdhaara and @_way2derma__. Her marriage to actor Rajeev Sen (2019) and the later split drew wide entertainment press coverage, and the couple were reported as divorced in 2023. No press-reported brand campaigns or awards were found in this round.",
+ "achievements": [], 
+ "background": [
+  {"date":"-","detail":"Bio describes her as an Indian television actress and YouTuber.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/asopacharu/"}
+ ],
+ "family": [
+  {"date":"2019","detail":"Married actor Rajeev Sen in June 2019; they have a young daughter. Reported divorced in 2023 after several reported reconciliation attempts.","confidence":"Likely","checked":"article read","url":"https://www.outlookindia.com/art-entertainment/sushmita-sen-s-brother-rajeev-sen-charu-asopa-are-officially-divorced-news-293220"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Bio lists brand ambassador roles for @navdhaara and @_way2derma__ and ownership of @charuscloset; no press coverage of these found.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/asopacharu/"}
+ ],
+ "controversies": [
+  {"date":"2022-06","detail":"During the 2022 split, Charu Asopa said she sent a legal notice for divorce on 7 June 2022 and alleged Rajeev Sen had been spreading lies about her. In 2023 she told Times of India (as reported by Outlook) that he hit her, was temperamental, and that she believed he cheated. These are her allegations; Outlook reports Rajeev Sen confirmed 'We are divorced', wrote that they would always be parents to their daughter, and said she did not want alimony. The couple reconciled briefly in 2022 before the final split; outcome reported as divorced.","confidence":"Likely","checked":"article read","url":"https://www.outlookindia.com/art-entertainment/sushmita-sen-s-brother-rajeev-sen-charu-asopa-are-officially-divorced-news-293220"}
+ ],
+ "news": [
+  {"date":"2023-06-09","detail":"ThePrint/ANI piece says divorce was not formally confirmed at the time of writing; later Outlook update reports divorce confirmed.","confidence":"Likely","checked":"article read","url":"https://theprint.in/feature/are-rajeev-sen-and-charu-asopa-officially-divorced/1619925/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Business account @charuscloset named in bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/asopacharu/"}
+ ],
+ "not_found": ["First search (brand ambassador, awards, controversy) returned only generic brand-endorsement articles.","No awards, YouTube channel URL, TV show credits or brand campaigns confirmed from pages read; reported dates differ between sources on details such as the daughter's birth date, so not recorded."],
+ "searches_run": 2
+}

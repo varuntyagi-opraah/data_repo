@@ -1,0 +1,81 @@
+{
+ "id": "NX-937",
+ "name": "Smit Thakkar",
+ "reported_minor": false,
+ "identity_note": "Instagram @iam_smitthakkar matches the roster handle and Vadodara city; HashFame and Socialveins list the same handle; the website smitthakkar.co.in uses his full name in the finance niche.",
+ "summary": "Smit Thakkar (@iam_smitthakkar) is a Vadodara-based stock market and personal finance creator with about 697K Instagram followers, creating in Gujarati, Hindi and English. His bio says he is AMFI registered and lists a backup account @financebysmit. His website advertises a free Gujarati stock market masterclass held on Zoom in October 2026. A newer account @iam_smitthakkar2.0 describes @iam_smitthakkar as a disabled account.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists stock market, finance and business content, Vadodara, and says he is AMFI registered (mutual fund distributor registration).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/iam_smitthakkar/"
+  },
+  {
+   "date": "2026-10-10",
+   "detail": "His website advertises a free live Gujarati-language stock market masterclass on Zoom.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://smitthakkar.co.in/"
+  },
+  {
+   "date": "-",
+   "detail": "Creator directory lists him under Finance & Investments (stocks, personal finance), content in Hindi and English, with 152 brands connected in the past six months.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://hashfame.com/@iam_smitthakkar"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Bio of @iam_smitthakkar2.0 describes @iam_smitthakkar (700K followers) as a disabled account.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/iam_smitthakkar2.0/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @iam_smitthakkar (Smit Thakkar | Finance), about 696K followers and 891 posts; listed as verified by Socialveins.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/iam_smitthakkar/"
+  },
+  {
+   "date": "-",
+   "detail": "Backup Instagram account @financebysmit, listed in his main bio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/iam_smitthakkar/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @iam_smitthakkar2.0, about 3.4K followers, bio references the main account; candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/iam_smitthakkar2.0/"
+  },
+  {
+   "date": "-",
+   "detail": "Website smitthakkar.co.in offering stock market classes.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://smitthakkar.co.in/"
+  }
+ ],
+ "not_found": [
+  "No news coverage, awards, controversies or press-reported brand deals found in the digest.",
+  "The claim that the main account was disabled comes only from the bio of @iam_smitthakkar2.0; not confirmed elsewhere.",
+  "ARN number and business email not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

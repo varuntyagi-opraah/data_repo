@@ -1,0 +1,16 @@
+{
+ "id": "NX-369", "name": "Deep Bamne", "reported_minor": false,
+ "identity_note": "Instagram profile @deep_bamne with the name Deep Bamne matches the roster handle.",
+ "summary": "Deep Bamne posts comedy videos on Instagram as @deep_bamne (~87-88K followers, 1,400+ posts) and points followers to his YouTube channel. An earlier bio listed a Snapchat account and a verified account on the Tiki app. The digest held no press coverage.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes his content as comedy videos.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/deep_bamne/reels/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "An earlier Instagram bio listed Snapchat deepbamne1432 and a verified Tiki app account 'deepbamne'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/deep_bamne/"}
+ ],
+ "not_found": ["No news, interviews, awards, brand press or controversies in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

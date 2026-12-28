@@ -1,0 +1,16 @@
+{
+ "id": "181",
+ "name": "Divyajyoti Singh Garbyal",
+ "reported_minor": false,
+ "identity_note": "Based on the brief only: Instagram fitdrgarbyal and YouTube @fitdrgarbyal. Web searches found no page clearly about this creator. Bio and channel description say age 24, so not a minor.",
+ "summary": "Doctor and fitness creator based in Noida with about 128k Instagram followers and a YouTube channel of about 34k subscribers. His channel says he did MBBS at Government Medical College, Haldwani, and makes evidence-based muscle building, fat loss and nutrition content. His Instagram bio claims a silver at 'PI States' and offers 1:1 coaching; management is listed as Opraah. No press coverage, brand deals or controversies were found.",
+ "achievements": [{"date":"-","detail":"Instagram bio lists 'PI States' silver medal (likely a powerlifting state event); not confirmed elsewhere.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/fitdrgarbyal/"}],
+ "background": [{"date":"-","detail":"YouTube channel description: 24-year-old doctor living in Noida, MBBS from Government Medical College, Haldwani; roster lists Haldwani/Delhi.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@fitdrgarbyal"}],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram fitdrgarbyal (about 128k followers).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/fitdrgarbyal/"},
+  {"date":"-","detail":"YouTube channel 'Dr. Divyajyoti Singh Garbyal' (about 34.4k subscribers); description also mentions 100K+ on Facebook.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@fitdrgarbyal"}
+ ],
+ "not_found": ["2 searches (name+handle, name+powerlifting/Haldwani) returned only unrelated doctors","YouTube about page fetch failed with a parse error; not retried by another method","Facebook page not located","No press, brand deals, awards or controversies found","An Instagram post about a Rung wedding in Uttarakhand was not attributed to a family relationship"],
+ "searches_run": 2
+}

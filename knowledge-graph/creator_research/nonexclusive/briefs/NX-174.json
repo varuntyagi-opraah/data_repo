@@ -1,0 +1,29 @@
+{
+ "id": "NX-174",
+ "name": "Kajal Sharma",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "kajal.ks",
+  "followers": 127574,
+  "bio": "Luxury Fashion | Travel | Lifestyle ✨\nCurated content for premium brands\n📍 Mumbai | Open to collaborations\n📩 Business → kajalks485@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-22",
+    "text": "A beautiful home is a reflection of your personal style. ✨ From statement sofas and elegant recliners to designer chairs, luxurious beds, di",
+    "url": "https://www.instagram.com/p/DgE2m5lS7gk/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/kajal.ks/",
+  "instagram_followers": 128000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

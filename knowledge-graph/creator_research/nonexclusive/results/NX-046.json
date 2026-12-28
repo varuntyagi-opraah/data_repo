@@ -1,0 +1,37 @@
+{
+ "id": "NX-046",
+ "name": "Hardik Bist",
+ "reported_minor": false,
+ "identity_note": "Instagram search result for @hardikbisht077 (display name Hardik Bisht) matches the roster handle and bio.",
+ "summary": "Hardik Bisht runs the Instagram account @hardikbisht077 with about 806K followers and 258 posts. His bio uses the tag #hardfam and lists a secondary account, @hardikspam077. The digest holds no press coverage, so little beyond the profile is known.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @hardikbisht077 (display name Hardik Bisht), about 806K followers and 258 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/hardikbisht077/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram bio lists a second account, @hardikspam077.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/hardikbisht077/"
+  }
+ ],
+ "not_found": [
+  "Digest held only Instagram profile results; no news, interviews, awards, brand deals or controversies.",
+  "A small account @_hardikbisht077 (54 followers) is a similar-name account and was not recorded.",
+  "No age information found; only professional details recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

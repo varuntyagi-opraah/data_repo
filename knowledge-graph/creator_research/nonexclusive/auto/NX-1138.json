@@ -1,0 +1,26 @@
+{
+ "id": "NX-1138",
+ "name": "Atharva Patil",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2024-01-16",
+   "detail": "Headline (Newsband): Young Swimmer Atharva Patil Clinches Double Gold at School National Competition - Newsband",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNXRtb2FPUXlJM3J5SnRjYjkyTmRiSjhwMXVEYnNTQmNETXFDUm1TYTJ3b3ZPb2dGaXQ3X3hFNWp6SHQwZzhwWV9KTFY2NDFOb2JNNzlPcGxUUS13b1BfZWFPTXRHdjNhM2hxVFlJZWY5cTNFUmF0YUd1ejFtZElPQ3FnOWRBM2pkY2Znb3lqR1BubEpsRnc4TXhhWXc2Um5VVjdKX0RFTFQ5MENOWXFfcDZQR2dyY1RocXc?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

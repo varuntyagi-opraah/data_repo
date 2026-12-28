@@ -1,0 +1,45 @@
+{
+ "id": "piyush-joshi",
+ "name": "Piyush Joshi",
+ "reported_minor": true,
+ "instagram": [
+  {
+   "handle": "piyushjoshi_gaming",
+   "followers": 820475,
+   "bio": "Official Account of Piyush Joshi\nYouTube - 7 million 🔥\nManaged by-@opraah.in"
+  }
+ ],
+ "youtube": [
+  {
+   "handle": "@piyushjocgaming",
+   "title": "Piyush Joshi Gaming",
+   "subscribers": "7630000"
+  }
+ ],
+ "already_known": {
+  "achievements": [
+   [
+    "2022",
+    "Reported record as the fastest channel to 1 million subscribers; not confirmed by any official source",
+    "Unverified",
+    "biography site, search summary only",
+    "https://www.sportskeeda.com/esports/piyush-joshi-gaming-net-worth-minecraft-world-record"
+   ]
+  ],
+  "background": [
+   [
+    "2022-01",
+    "Gaming channel created January 2022",
+    "Verified",
+    "official YouTube data",
+    "https://www.youtube.com/@piyushjocgaming"
+   ]
+  ],
+  "family": null,
+  "vehicles": null,
+  "controversies": null
+ },
+ "row_format_of_already_known": "date, detail, confidence, how checked, url",
+ "news_already_known": [],
+ "mined_from_own_posts": {}
+}

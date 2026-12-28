@@ -1,0 +1,44 @@
+{
+ "id": "NX-474",
+ "name": "RICHA",
+ "reported_minor": false,
+ "identity_note": "Instagram @richashahii shows name RICHA SHAHI with the roster bio; Socialveins cites the same handle.",
+ "summary": "Delhi/Mumbai creator Richa Shahi (@richashahii, about 376K Instagram followers) covering fashion, filmmaking, self portraits and beauty. Bio claims 300K+ on YouTube and says she is building @richa.aistudio.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes fashion, filmmaking, self portraits and beauty content, based in Delhi and Mumbai, with 300K+ on YouTube.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/richashahii/"
+  },
+  {
+   "date": "-",
+   "detail": "Socialveins lists a stored profile location of Dehradun.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://socialveins.com/influencer/instagram/richashahii"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio says she is building @richa.aistudio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/richashahii/"
+  }
+ ],
+ "not_found": [
+  "Times of India Richa Sharma results are a namesake; left out.",
+  "No news, brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

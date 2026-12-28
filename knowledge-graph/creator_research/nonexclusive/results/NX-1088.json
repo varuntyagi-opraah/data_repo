@@ -1,0 +1,52 @@
+{
+ "id": "NX-1088",
+ "name": "Nikhil Basur",
+ "reported_minor": false,
+ "identity_note": "Instagram @vikin.ing (display name 'Vika & Nik') matches the roster handle; @vikin.ing_backup states 'Main: @vikin.ing'.",
+ "summary": "Nikhil Basur runs the Bangalore couple account @vikin.ing ('Vika & Nik') with about 254K Instagram followers and a YouTube channel of about 54K subscribers. The bio invites paid promotions and links to their story. A backup account has about 49K followers. No press coverage or controversies were found.",
+ "achievements": [],
+ "background": [],
+ "family": [
+  {
+   "date": "-",
+   "detail": "The account is run as a couple page named 'Vika & Nik'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/vikin.ing/"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @vikin.ing (Vika & Nik), about 254K followers and 45 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/vikin.ing/"
+  },
+  {
+   "date": "-",
+   "detail": "Backup Instagram @vikin.ing_backup, about 49K followers, bio 'Main: @vikin.ing'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/vikin.ing_backup/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @vikin_ing listed on the roster with about 54K subscribers.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@vikin_ing"
+  }
+ ],
+ "not_found": [
+  "No press, awards, brand deals or controversies found in the digest.",
+  "Partner's full name not in the digest.",
+  "Email not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

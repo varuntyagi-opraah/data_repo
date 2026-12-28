@@ -1,0 +1,26 @@
+{
+ "id": "NX-399", "name": "Kunal Yadav", "reported_minor": false,
+ "identity_note": "Anchored on the roster Instagram @kunal_ki_vines_2.0. Facts come only from the account's own bio and posts captured in the brief. Web searches found no external page about this handle.",
+ "summary": "Kunal Yadav runs @kunal_ki_vines_2.0 (about 128-162K followers), a comedy and acting reels account. His bio describes him as an actor and content creator from Lucknow/Barabanki, Uttar Pradesh, and says paid promotions are available. His own posts include a Himalaya Purifying Neem Face Wash promotion (October 2026) and a celebration of buying his first car (October 2026). No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"His Instagram bio describes him as an actor and content creator, gives his location as Lucknow, Barabanki and names a 500K follower target.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kunal_ki_vines_2.0/"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date":"2026-10-14","detail":"Posted that he had bought his first car after years of hard work and thanked followers; make and model not stated in the captured caption.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DeejkKPv1Zn/"}
+ ],
+ "brand_press": [
+  {"date":"2026-10-15","detail":"His own post promotes Himalaya Purifying Neem Face Wash in a wedding/date-themed reel. This is a sponsored post, not press coverage.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Deg7r3pPC7H/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @kunal_ki_vines_2.0 (roster account), about 162K followers. The '2.0' suffix may indicate an earlier account, which was not found.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kunal_ki_vines_2.0/"}
+ ],
+ "not_found": [
+  "Searches for 'kunal_ki_vines' and 'Kunal Yadav vines comedy Lucknow' returned no pages about this creator. Results were Barabanki district pages and other comedians.",
+  "No original 'kunal_ki_vines' account, YouTube channel, press-reported brand deals, awards or controversies found.",
+  "A 'kunal_comedyn_143' stats page appeared in results but has no link to this creator, so it is excluded."
+ ],
+ "searches_run": 2
+}

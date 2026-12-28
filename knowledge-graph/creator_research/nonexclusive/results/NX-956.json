@@ -1,0 +1,43 @@
+{
+ "id": "NX-956",
+ "name": "Madhushree Byrappa",
+ "reported_minor": false,
+ "identity_note": "Instagram handle @madhubyrappa_official matches the roster; profile name Madhushree Byrappa; personal account @itsmadhubyrappa names it as the main account.",
+ "summary": "Madhushree Byrappa (@madhubyrappa_official) is a Bangalore-listed actor and fashion/lifestyle creator with about 284K Instagram followers. Her bio references the serial 'Yajamana' and 'Nimma Jhansi', and describes her as a dancer (Terpsichorean). She runs a smaller personal account, @itsmadhubyrappa.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio references 'YAJAMANA Serial' and 'Nimma JHANSI', indicating TV serial work.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/madhubyrappa_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Bio describes her as a 'Terpsichorean' (dancer) and lists fashion and lifestyle content.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/madhubyrappa_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Personal Instagram account @itsmadhubyrappa (about 5.9K followers) names @madhubyrappa_official as the main account.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/itsmadhubyrappa/"
+  }
+ ],
+ "not_found": [
+  "No press coverage, awards, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

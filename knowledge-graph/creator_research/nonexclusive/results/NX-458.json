@@ -1,0 +1,18 @@
+{
+ "id": "NX-458", "name": "Vidhi", "reported_minor": false,
+ "identity_note": "Instagram @vidhivocalist (display name Vidhi Sharma) matches the roster handle and bio. @vidhi_vocalist (16 followers) is a different account and was excluded.",
+ "summary": "Vidhi Sharma (@vidhivocalist) is a singer, songwriter and performer with about 37K Instagram followers and about 2,900 posts. Her bio says she is managed by @colatchofficial and carries the label 'Voice of Grammy', which the digest does not explain or confirm. No press coverage was found.",
+ "achievements": [
+  {"date": "-", "detail": "Her Instagram bio carries a trophy emoji with the phrase 'Voice of Grammy'; no source in the digest explains or confirms it.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vidhivocalist/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her bio describes her as a singer, songwriter, storyteller and performer, managed by @colatchofficial.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vidhivocalist/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @vidhivocalist (Vidhi Sharma) with about 37K followers and 2,904 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vidhivocalist/"}
+ ],
+ "not_found": ["No press confirming the 'Voice of Grammy' bio claim.", "No brand campaigns or controversies found.", "Phone number and management email in bio not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

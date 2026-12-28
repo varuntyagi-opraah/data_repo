@@ -1,0 +1,12 @@
+{
+ "id": "NX-562", "name": "shivu pancholi", "reported_minor": false,
+ "identity_note": "The digest searches returned no results for @shivu_pancholi. The only source URL is the roster's YouTube channel.",
+ "summary": "The roster lists shivu pancholi with Instagram @shivu_pancholi (about 219K followers, Ahmedabad/Mehsana) and YouTube @shivanipancholi (about 1,790 subscribers). The roster bio mentions Colors Gujarati and the show title 'Manmelo' in Gujarati script. No source in the digest confirms this, so it is not recorded as a fact.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel @shivanipancholi listed on the roster with about 1,790 subscribers.", "confidence": "Likely", "checked": "roster listing", "url": "https://www.youtube.com/@shivanipancholi"}
+ ],
+ "not_found": ["Both digest queries returned 0 results.", "The roster bio mentions Colors Gujarati, a role name and 'Manmelo', a second account @shivu_pancholii and management via @jenish_7711; none has a source URL in the digest, so none is recorded as a fact."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

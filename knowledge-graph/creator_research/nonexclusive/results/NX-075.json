@@ -1,0 +1,20 @@
+{
+ "id": "NX-075",
+ "name": "Suhana Khan",
+ "reported_minor": false,
+ "identity_note": "Handle __suhuuu__ (bio hashtag #suhufam, Snapchat suhanakhan44) matches a Qoruz profile titled SUHANA KHAN. This is NOT the Bollywood actor Suhana Khan (daughter of Shah Rukh Khan); all press about that person was excluded. Age is not stated anywhere found, so possible minor status could not be ruled out; personal details were therefore omitted.",
+ "summary": "Suhana Khan (@__suhuuu__) is an Instagram creator with about 6.4 million followers per a third-party analytics page, mostly entertainment content. Her bio uses the tag #suhufam, lists a Snapchat account and points to a YouTube channel that could not be identified. No press coverage, awards or brand deals specific to this account were found. Name confusion with the Bollywood actor of the same name is a risk when searching.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram __suhuuu__, about 6.4M followers (analytics page estimate).","confidence":"Likely","checked":"article read","url":"https://qoruz.com/__suhuuu__/instagram"},
+  {"date":"-","detail":"Snapchat suhanakhan44, as listed in her Instagram bio.","confidence":"Unverified","checked":"search summary","url":"https://snapchat.com/add/suhanakhan44"}
+ ],
+ "not_found": ["Age not found; possible minor not excluded, so location and personal details omitted per rule.","YouTube channel named in bio but no URL found.","No press, brand deals, awards or controversies found for this handle; results were dominated by the unrelated Bollywood actor of the same name.","Brand collaborations section on the analytics page is paywalled."],
+ "searches_run": 2
+}

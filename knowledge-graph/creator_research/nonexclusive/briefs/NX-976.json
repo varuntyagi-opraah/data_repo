@@ -1,0 +1,79 @@
+{
+ "id": "NX-976",
+ "name": "HARSHIT",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "harshit_dxt",
+  "followers": 163641,
+  "bio": "⚽ Every Match Has A Story.\n🎙️ Telling Football Like Never Before.\n🌍 Home For True Football Fans.\n🤝 @official.unseenhours"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-30",
+    "text": "Jis raat poori duniya Messi ki destiny ka intezaar kar rahi thi, Mbappé ne usi destiny ko challenge kar diya tha! 18 December 2022 — Lusail ",
+    "url": "https://www.instagram.com/p/DgZMnGdKOed/"
+   },
+   {
+    "date": "2026-11-29",
+    "text": "Messi aur Ronaldo ka era shuru hone se pehle, European football par ek Brazilian ka raaj tha — Ricardo Kaká! 2007 Champions League semifinal",
+    "url": "https://www.instagram.com/p/DgWlISzSrJl/"
+   },
+   {
+    "date": "2026-11-06",
+    "text": "20 saal tak hum ladte rahe… MESSI ya RONALDO? 🐐 Lekin aaj jab dono international football ko alvida keh chuke hain, tab samajh aa raha hai k",
+    "url": "https://www.instagram.com/p/DfZOPAJqq6P/"
+   },
+   {
+    "date": "2026-10-28",
+    "text": "2008 Cristiano Ronaldo was a different BEAST! 🐐🔥 At just 23, he conquered England, ruled Europe, scored 42 goals, won the Champions League, ",
+    "url": "https://www.instagram.com/p/DfETN-BKWGb/"
+   },
+   {
+    "date": "2026-10-26",
+    "text": "Lamine Yamal won the Kopa Trophy… but he believes Pau Cubarsí deserved it more! 🏆❤️ Just 19 years old. World Cup Champion. 8 matches, 7 clea",
+    "url": "https://www.instagram.com/p/De_NkleKatD/"
+   },
+   {
+    "date": "2026-10-26",
+    "text": "Harry Kane Ballon d’Or jeet chuke hain… Aur believe me, NOBODY DESERVES IT MORE THAN HIM! Kyunki Harry Kane ke liye 2025-26 ka season kisi d",
+    "url": "https://www.instagram.com/p/De-1gjdKxWu/"
+   },
+   {
+    "date": "2026-09-27",
+    "text": "Portugal won 2-1 against Norway, but the biggest talking point was Cristiano Ronaldo spending the entire match on the bench. 🇵🇹 João Félix o",
+    "url": "https://www.instagram.com/p/Dd0ZvbpqMaj/"
+   },
+   {
+    "date": "2026-09-27",
+    "text": "Nations League ka first round already full drama de chuka hai. 👀🔥 Spain ne Wembley mein England ko 3-2 se hara diya, Mbappe France ke liye w",
+    "url": "https://www.instagram.com/p/DdymGS5KefC/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/harshit_dxt/",
+  "instagram_followers": 164301,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-1197",
+   "name": "Harshit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-610",
+   "name": "Harshit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

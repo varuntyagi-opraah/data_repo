@@ -1,0 +1,75 @@
+{
+ "identity_note": "Creator is based in Gwalior, India, despite the roster listing Delhi. The roster lists 0 IG followers, but sources indicate ~801K. The roster lists 1.2M YT subs, but sources indicate 20L+ (2M+) community.",
+ "summary": "Vikhyat Shivhare is a digital creator based in Gwalior, India, known for comedy sketches and entertainment content. He maintains a significant presence on Instagram with over 800,000 followers and a YouTube community exceeding 2 million members. He is associated with the Vikhyat Shivhare Foundation and has a secondary YouTube channel for vlogs.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has a YouTube community of over 20L (2 million) members.",
+   "confidence": "Likely",
+   "checked": "LinkedIn profile snippet; machine-extracted (local Qwen), guarded",
+   "url": "https://in.linkedin.com/in/vikhyat-shivhare-1208641b6"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Gwalior, India.",
+   "confidence": "Likely",
+   "checked": "Instagram bio and SocialVeins profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/vikhyatshivhare/"
+  },
+  {
+   "date": "-",
+   "detail": "Creates funny, relatable, and entertainment-based content including comedy sketches and vines.",
+   "confidence": "Likely",
+   "checked": "LinkedIn profile snippet; machine-extracted (local Qwen), guarded",
+   "url": "https://in.linkedin.com/in/vikhyat-shivhare-1208641b6"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Hiring a Video Editor for Instagram Reels and YouTube videos.",
+   "confidence": "Likely",
+   "checked": "LinkedIn profile snippet; machine-extracted (local Qwen), guarded",
+   "url": "https://in.linkedin.com/in/vikhyat-shivhare-1208641b6"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @vikhyatshivhare with 801K followers.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), guarded",
+   "url": "https://www.instagram.com/vikhyatshivhare/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is @vikhyatshivhare.",
+   "confidence": "Verified",
+   "checked": "Roster and LinkedIn; machine-extracted (local Qwen), guarded",
+   "url": "https://www.youtube.com/@vikhyatshivhare"
+  },
+  {
+   "date": "-",
+   "detail": "Has an official 2nd YouTube account for vlogs.",
+   "confidence": "Likely",
+   "checked": "Search result title; machine-extracted (local Qwen), guarded",
+   "url": "https://yt.openinapp.co/Vikhyatvlogs"
+  }
+ ],
+ "not_found": [
+  "Net worth",
+  "Full birth date",
+  "Specific brand partnerships or ambassador roles",
+  "Family details"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-243",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "NX-1169", "name": "Vanshika", "reported_minor": false,
+ "identity_note": "Instagram profile @vanshikaforpresident matches the roster handle. News topic pages for 'Vanshika' refer to namesakes.",
+ "summary": "Vanshika posts lifestyle, outfit and photo content on Instagram as @vanshikaforpresident (~86K followers). Her bio refers to DPS '23 and Venky DU (Sri Venkateswara College, Delhi University). The digest held no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio reads \"Dps '23 | venky DU\", pointing to Venkateswara College at Delhi University.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vanshikaforpresident/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [], "accounts": [],
+ "not_found": ["Economic Times, ABP and NDTV 'Vanshika' pages concern namesakes (Vanshika Mittal of Ludhiana, nutritionist Vanshika Khurana, author Vanshika Singh) and were left out."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

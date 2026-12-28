@@ -1,0 +1,27 @@
+{
+ "id": "NX-S-136",
+ "name": "Desi Recap",
+ "reported_minor": false,
+ "identity_note": "The roster row has no Instagram handle. The Instagram account @desi_recap carries the exact page name Desi Recap and about 78K followers, close to the roster's 73,000; it is recorded as a candidate only.",
+ "summary": "Desi Recap appears to be a meme and movie recap page on Instagram (@desi_recap, about 78K followers). Its bio says it recaps memes, movies and more, runs a podcast account @wtfwaslastweek, and names @nikhilbavejaa and @nadeeshbhambi as creators. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "The Instagram bio of @desi_recap says the page recaps memes and movies and was created by @nikhilbavejaa and @nadeeshbhambi.", "confidence": "Likely", "checked": "own post", "url": "https://www.instagram.com/desi_recap/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @desi_recap with about 78K followers and 500 posts (candidate, not confirmed by the roster).", "confidence": "Likely", "checked": "own post", "url": "https://www.instagram.com/desi_recap/"},
+  {"date": "-", "detail": "The @desi_recap bio lists a podcast account, @wtfwaslastweek (candidate, not confirmed by the roster).", "confidence": "Unverified", "checked": "own post", "url": "https://www.instagram.com/desi_recap/"}
+ ],
+ "not_found": [
+  "No press, awards, brand campaigns or controversies were found.",
+  "A September 2026 reel about creator payment delays mentions OPay and tags #opraah; it was not recorded as a brand deal because the text does not say partnership.",
+  "The roster has no handle, so the Instagram match rests on the exact page name and similar follower count."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

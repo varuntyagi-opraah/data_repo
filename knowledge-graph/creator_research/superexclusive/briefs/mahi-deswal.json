@@ -1,0 +1,50 @@
+{
+ "id": "mahi-deswal",
+ "name": "Mahi Deswal",
+ "reported_minor": false,
+ "instagram": [
+  {
+   "handle": "mahideswall",
+   "followers": 120528,
+   "bio": "23 | Tumhari internet wali badi bhen🎀\n💌 - mahi.workkk@gmail.com\nMgmt - @opraahfx"
+  }
+ ],
+ "youtube": [
+  {
+   "handle": "@mahi.deswal",
+   "title": "Mahi Deswal",
+   "subscribers": "353"
+  }
+ ],
+ "already_known": {
+  "achievements": [],
+  "background": [
+   [
+    "2026-12-01",
+    "States age 23 in her Instagram bio",
+    "Verified",
+    "creator's bio",
+    "https://www.instagram.com/mahideswall/"
+   ]
+  ],
+  "family": [],
+  "vehicles": [],
+  "controversies": []
+ },
+ "row_format_of_already_known": "date, detail, confidence, how checked, url",
+ "news_already_known": [],
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-30",
+    "text": "The secret to a flawless winter makeup base? Good skin prep! ✨ Mix a pea-sized amount of @thepinkfoundry Essentia Barrier Repair & Restore M",
+    "url": "https://www.instagram.com/p/DgXeim0BSBM/"
+   },
+   {
+    "date": "2025-12-26",
+    "text": "Wedding Guest Makeup #shorts",
+    "url": "https://www.youtube.com/watch?v=ykLJc4NDb9w"
+   }
+  ]
+ }
+}

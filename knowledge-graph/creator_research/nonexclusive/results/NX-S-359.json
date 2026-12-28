@@ -1,0 +1,35 @@
+{
+ "id": "NX-S-359", "name": "UK07", "reported_minor": false,
+ "identity_note": "Roster holds only a 7.9M Instagram follower count under the name 'UK07'. Press on 'UK07 Rider' (Anurag Dobhal, Instagram listed as @uk07rider) fits the name; follower sizes reported (about 6.9M Instagram per one outlet) are of similar scale but not identical, so the match is probable, not confirmed by the roster. Adult (born 1997 as reported).",
+ "summary": "UK07 Rider is the online name of Anurag Dobhal, an Uttarakhand-linked motorbike and travel YouTuber with about 7.8M YouTube subscribers per press, and a former Bigg Boss 17 contestant. In March 2026 he posted a long video alleging harassment by family members and announcing he was quitting YouTube, then crashed his car at high speed during an Instagram livestream on the Delhi-Meerut Expressway. His brother Kalam Ink denied the allegations. Safety-related content (high-speed driving on live video) is a relevant risk for brand pitches.",
+ "achievements": [
+  {"date":"-","detail":"IBTimes headline says his superbike and travel content earned him a YouTube Golden Play Button (headline only).","confidence":"Unverified","checked":"headline only","url":"https://www.ibtimes.co.in/anurag-dobhals-passion-superbikes-exploring-places-earned-him-golden-play-button-youtube-845314"}
+ ],
+ "background": [
+  {"date":"1997","detail":"Reported born 1997 in Dehradun, Uttarakhand (biography site; another listing differs on birthplace).","confidence":"Unverified","checked":"search summary","url":"https://www.thecityceleb.com/biography/personality/content-creator/anurag-dobhal-biography-age-height-net-worth-wife-ethnicity-religion-children-youtube/"},
+  {"date":"2018","detail":"Channel The UK07 Rider reported started around 2018 (sources conflict); content is bikes and travel.","confidence":"Unverified","checked":"search summary","url":"https://missmalini.com/anurag-dobhal-a-travel-creator-whos-crossing-borders-creating-content-via-his-bike"}
+ ],
+ "family": [
+  {"date":"-","detail":"Reported to be married to Ritika Chauhan; the marriage drew media attention.","confidence":"Unverified","checked":"search summary","url":"https://filmibeat.com/television/news/2026/anurag-dobhal-last-message-video-uk07-rider-bb17-fame-accuses-family-wife-of-torture-who-is-ritika-505299.html"},
+  {"date":"2026-03-11","detail":"His brother is the creator Kalam Ink, who publicly denied his harassment allegations.","confidence":"Likely","checked":"article read","url":"https://www.outlookindia.com/art-entertainment/television/anurag-dobhal-controversy-kalam-ink-responds"}
+ ],
+ "vehicles": [
+  {"date":"-","detail":"Known for superbike riding and car content; crashed a car in March 2026 (see controversies).","confidence":"Likely","checked":"article read","url":"https://www.outlookindia.com/art-entertainment/anurag-dobhal-car-crash-uk07-rider-injured-during-instagram-live"}
+ ],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2026-03-08","detail":"Outlook reported he crashed his car into a divider while on Instagram Live on the Delhi-Meerut Expressway, allegedly at over 150 km/h; he was taken to a hospital. No arrests or charges were reported; authorities were said to be reviewing the footage.","confidence":"Likely","checked":"article read","url":"https://www.outlookindia.com/art-entertainment/anurag-dobhal-car-crash-uk07-rider-injured-during-instagram-live"},
+  {"date":"2026-03-11","detail":"Before the crash he alleged mental harassment by his parents and brother and said it was his last video. His brother Kalam Ink denied this and asked authorities to investigate, citing earlier legal complaints and property disputes; no police case or FIR was reported in the article.","confidence":"Likely","checked":"article read","url":"https://www.outlookindia.com/art-entertainment/television/anurag-dobhal-controversy-kalam-ink-responds"},
+  {"date":"2026-03","detail":"Reality TV figure Sidharth Bhardwaj publicly criticised the livestream stunt (headline only).","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/amp/entertainment/dont-kill-yourself-or-someone-on-the-street-sidharth-bhardwaj-calls-out-uk07-rider-anurag-dobhal-after-suicide-attempt-fpj-exclusive"}
+ ],
+ "news": [
+  {"date":"2026-03","detail":"Announced he was quitting YouTube in a 'last vlog'; ARY News and others reported the video was later removed.","confidence":"Unverified","checked":"search summary","url":"https://arynews.tv/uk07-rider-quits-youtube-after-family-dispute"},
+  {"date":"2024","detail":"Contestant on Bigg Boss 17 (IMDb listing seen in search; season dates not opened).","confidence":"Unverified","checked":"search summary","url":"https://m.imdb.com/name/nm15672081"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram candidate @uk07rider, candidate, not confirmed by the roster. Press names this handle and gives about 6.9M followers (roster 7.9M); only a single-source handle.","confidence":"Unverified","checked":"search summary","url":"https://www.thecityceleb.com/biography/personality/content-creator/anurag-dobhal-biography-age-height-net-worth-wife-ethnicity-religion-children-youtube/"},
+  {"date":"-","detail":"YouTube channel The UK07 Rider, about 7.8M subscribers per press (channel not opened).","confidence":"Unverified","checked":"search summary","url":"https://www.outlookindia.com/art-entertainment/anurag-dobhal-car-crash-uk07-rider-injured-during-instagram-live"}
+ ],
+ "not_found": ["No brand deals or campaigns found in press; no brand ambassador reports.","Wikipedia page fetch returned 404.","Health details and net worth figures deliberately not recorded; birthday not recorded."],
+ "searches_run": 2
+}

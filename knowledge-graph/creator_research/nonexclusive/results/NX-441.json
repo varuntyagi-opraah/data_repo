@@ -1,0 +1,52 @@
+{
+ "id": "NX-441",
+ "name": "Prem Shilu",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads @premshilu_ match the roster handle and bio (spelled 'Prem Shilu' on the accounts; roster spells 'Prem Shillu').",
+ "summary": "Prem Shilu (@premshilu_) is a Gujarat-based comedian and digital creator with about 910K Instagram followers and about 150K Threads followers. His bio references MTV Roadies 'Karm Ya Kand'. No press coverage, brand deals or controversies appeared in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His Instagram and Threads bios tag @mtvroadies 'KARM YA KAND', indicating an appearance on MTV Roadies Karm Ya Kaand.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/premshilu_/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His bio describes him as a digital creator, YouTuber and versatile comedian.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.threads.com/@premshilu_"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @premshilu_, about 909K-910K followers and about 1,085 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/premshilu_/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads @premshilu_, about 150.3K followers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.threads.com/@premshilu_"
+  }
+ ],
+ "not_found": [
+  "No press articles about his Roadies appearance or other news found in the digest.",
+  "No brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

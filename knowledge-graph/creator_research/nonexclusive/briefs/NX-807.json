@@ -1,0 +1,37 @@
+{
+ "id": "NX-807",
+ "name": "Rekha Varani",
+ "team": "UNKNOWN",
+ "city_on_roster": "Rajasthan/West Africa",
+ "instagram": {
+  "handle": "rekhavarani",
+  "followers": 110160,
+  "bio": "🎭 Daily dose of Desi Household Drama & Comedy\n🏡 घर घर की कहानी in मेरी ज़ुबानी\n📨👇\nRekhavarani.collab@gmail.com\nManaged by - @opraah.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-08-27",
+    "text": "Jaldi karo fir mujhe b to jana hai😂 #reelsinstagram #reelkarofeelkaro #trending #réel #comedy (Saas bahu content, Rakhi, relatable hindi vid",
+    "url": "https://www.instagram.com/p/DcjNkuHIn77/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/rekhavarani/",
+  "instagram_followers": 110000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-013",
+   "name": "Rekha Varani",
+   "set": "Exclusive",
+   "strength": "strong",
+   "why": "same Instagram handle"
+  }
+ ]
+}

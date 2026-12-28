@@ -1,0 +1,34 @@
+{
+ "id": "NX-002",
+ "name": "Ayaan Lal",
+ "team": "Procurement",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "ayaanlall",
+  "followers": 432235,
+  "bio": "flowing 🌊"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@ayaanlall",
+  "title": "Ayaan Lall",
+  "subscribers": 13400,
+  "description": "Welcome to the journey 🎵"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2025-08-13",
+    "text": "and the award goes to 🫵🏻👀🤪 #dating #relationships #relatable",
+    "url": "https://www.instagram.com/p/DNS0aB-sGsC/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/ayaanlall",
+  "instagram_followers": 433804,
+  "youtube_url": "https://www.youtube.com/@AyaanLall",
+  "youtube_subscribers": 13400
+ },
+ "possible_duplicate_roster_rows": []
+}

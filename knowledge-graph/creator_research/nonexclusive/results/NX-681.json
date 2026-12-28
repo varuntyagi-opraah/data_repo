@@ -1,0 +1,46 @@
+{
+ "id": "NX-681",
+ "name": "Preet Randhawa",
+ "reported_minor": false,
+ "identity_note": "Roster handle @browngirl77_; the panasiabiz and starsunfolded pages refer to Preet Randhawa known as 'Brown Girl', matching the handle.",
+ "summary": "Preet Randhawa (@browngirl77_), known online as 'Brown Girl', is a Mohali/Chandigarh-based creator with about 565K Instagram followers. Her bio claims 500K on YouTube and 2 million on Snapchat. A biography site says she began on TikTok, where a video about her complexion went viral. In October 2023 she was the subject of unverified viral video claims that supporters called fake.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Instagram bio claims 500K on YouTube and 2 million on Snapchat.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/browngirl77_/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Biography site says she started posting on TikTok after finishing school and a video about her complexion went viral.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://starsunfolded.com/preet-randhawa/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {
+   "date": "2023-10",
+   "detail": "A site reported that a rumoured MMS video claimed to show a woman resembling her; the claim was unverified, supporters said the video was fake and unrelated to her, and she had not responded (she was the target of the claims).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://panasiabiz.com/76320/preet-randhawa-unverified-viral-video-claims/"
+  }
+ ],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "YouTube and Snapchat account URLs not found in digest.",
+  "Biography-site personal details (family, relationships) left out.",
+  "No brand deals or awards found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "NX-751",
+ "name": "Mayank",
+ "team": "UNKNOWN",
+ "city_on_roster": "Gurgaon,Haryana",
+ "instagram": {
+  "handle": "thatsarcastictrash",
+  "followers": 416125,
+  "bio": "Glam Comedy💄💋\nData Analyst by day🔢\n📩thatsarcastic97@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-28",
+    "text": "My usual self☺️☺️ . . This wedding season, buy your makeup from @flipkartbeauty and get upto 60% off! . . #ad #flipkartbeauty #bridalmakeup ",
+    "url": "https://www.instagram.com/p/DgUAyOizZLm/"
+   },
+   {
+    "date": "2025-12-07",
+    "text": "If youre seeing this reel that means youve not followed me yet🥹🥹🥹🥹🥹💅💅 . . #reelkarofeelkaro #motherinlaw #funnyreels #wedding #inlaws",
+    "url": "https://www.instagram.com/p/DR_SACijxxL/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/thatsarcastictrash/",
+  "instagram_followers": 372000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "EX-215",
+   "name": "Mayank",
+   "set": "Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

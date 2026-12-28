@@ -1,0 +1,28 @@
+{
+ "id": "NX-1109",
+ "name": "Unnati Tripathi",
+ "reported_minor": false,
+ "identity_note": "Instagram account @aiwithunnati matches the roster handle and bio. GitHub repositories under Unnati-23 are signed 'By Unnati Tripathi (@aiwithunnati)'. News about U-19 squash champion Unnati Tripathi of Uttar Pradesh/Dehradun refers to a different person and was left out.",
+ "summary": "Unnati Tripathi (@aiwithunnati) is a Bangalore-listed tech and AI creator with about 97K-98K Instagram followers. Her bio says she is co-founder of Maester Labs and helps followers learn what is new in tech and AI. She publishes free AI guides on GitHub, including a Claude roadmap and guides on MCP and retrieval.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio says she helps people learn what is new in tech and AI and that she is co-founder of Maester Labs.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/aiwithunnati/"},
+  {"date": "2026-11", "detail": "Her GitHub repositories, signed with her Instagram handle, host free guides such as a two-day Claude roadmap, a Code Mode for MCP guide and a GitHub cheat sheet for vibe coders.", "confidence": "Likely", "checked": "own post", "url": "https://github.com/Unnati-23?tab=repositories"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @aiwithunnati with about 97K-98K followers and 98-99 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/aiwithunnati/"},
+  {"date": "-", "detail": "GitHub account Unnati-23 (UNNATI TRIPATHI), whose repositories credit Unnati Tripathi (@aiwithunnati).", "confidence": "Likely", "checked": "own post", "url": "https://github.com/Unnati-23?tab=repositories"}
+ ],
+ "not_found": [
+  "U-19 national squash champion Unnati Tripathi (Uttar Pradesh / Dehradun) is a namesake; her titles were left out.",
+  "No press coverage of Maester Labs or of her was found; no brand campaigns or controversies.",
+  "Contact emails in her bio were not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

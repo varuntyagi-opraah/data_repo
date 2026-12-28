@@ -1,0 +1,39 @@
+{
+ "id": "NX-1088",
+ "name": "Nikhil Basur",
+ "team": "OpenAI",
+ "city_on_roster": "BANGALORE",
+ "instagram": {
+  "handle": "vikin.ing",
+  "followers": 254180,
+  "bio": "👩🏽‍❤️‍💋‍👨🏾\n#vikining\nPaid promotions: vikin.inghere@gmail.com\n👇🏻Click on the link below to know our story."
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@vikin_ing",
+  "title": "Vika & Nik",
+  "subscribers": 53700,
+  "description": "Just a couple sharing and spreading 💕 \n👩🏼‍❤️‍💋‍👨🏾"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-14",
+    "text": "The story we never shared!!! We were staying at Shalom Lee Homestay, tucked away in a remote valley in Pedong — one of those places where th",
+    "url": "https://www.instagram.com/p/DcBpIhymG8f/"
+   },
+   {
+    "date": "2025-06-05",
+    "text": "RCB won but at what cost? #vikining #funny #cute #comedy #bangalore #belarus #rcb #india #rcbians",
+    "url": "https://www.youtube.com/watch?v=FYFf609SAaQ"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/vikin.ing",
+  "instagram_followers": 254605,
+  "youtube_url": "https://youtube.com/@vikin_ing",
+  "youtube_subscribers": 52700
+ },
+ "possible_duplicate_roster_rows": []
+}

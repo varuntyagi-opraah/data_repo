@@ -1,0 +1,46 @@
+{
+ "id": "NX-834",
+ "name": "Sankho Kun",
+ "team": "OpenAI",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "sankhokun",
+  "followers": 81691,
+  "bio": "🎈Telling life as a story \n🧧Part-Time YouTuber (200k)\n🧑‍🎓IITH’23"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@sankhokun",
+  "title": "Sankho kun",
+  "subscribers": 241000,
+  "description": "Telling stories and teaching how to build a career out of it."
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-14",
+    "text": "“Hey dad, you won’t believe this one” Getting featured on Time Square was not on my 2026 bucket list but @topmate.io made it happen as one o",
+    "url": "https://www.instagram.com/p/DcCANlZkjVO/"
+   },
+   {
+    "date": "2026-01-30",
+    "text": "Give me 4 minutes, I won't let you waste 2026",
+    "url": "https://www.youtube.com/watch?v=RNtsrOq-JWY"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-06-22",
+    "text": "Comment “100K” to avoid accidentally building a personal brand.",
+    "url": "https://www.instagram.com/p/DZ4p2ZtlKn-/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://instagram.com/sankhokun/",
+  "instagram_followers": 81837,
+  "youtube_url": "https://youtube.com/@Sankhokun",
+  "youtube_subscribers": 240000
+ },
+ "possible_duplicate_roster_rows": []
+}

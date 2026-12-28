@@ -1,0 +1,61 @@
+{
+ "id": "NX-005",
+ "name": "SHEETAL JOSHI",
+ "reported_minor": false,
+ "identity_note": "Handle @sheetal_joshi_official matches the roster; the Instagram profile snippet and Socialveins page name the handle. The Navbharat Times web story names a Sheetal Joshi (sister of actress Shivangi Joshi) active on Instagram and YouTube but does not name the handle, so that link is kept Unverified.",
+ "summary": "Sheetal Joshi (@sheetal_joshi_official) is a YouTuber and vlogger with about 186K Instagram followers and a roster YouTube channel of about 296K subscribers. Her Instagram bio places her between Dehradun and Delhi and invites paid collaborations. A Navbharat Times web story describes a Sheetal Joshi, sister of TV actress Shivangi Joshi, as active on Instagram and YouTube; the handle is not named there. No press coverage of brand deals or controversies was found in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio describes her as a YouTuber and vlogger, located Dehradun and Delhi.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/sheetal_joshi_official/"
+  }
+ ],
+ "family": [
+  {
+   "date": "2022-07-03",
+   "detail": "Navbharat Times web story describes a Sheetal Joshi, sister of actress Shivangi Joshi, who is active on Instagram and YouTube; the story does not name this handle.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://navbharattimes.indiatimes.com/web-stories/entertainment/shivangi-joshi-sister-sheetal-joshi-biography-age-family-instagram-youtube-channel/photoshow/92636240.cms"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @sheetal_joshi_official, about 186K followers and 457 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/sheetal_joshi_official/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @sheetaljoshiofficial listed on the roster with about 296K subscribers.",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@sheetaljoshiofficial"
+  },
+  {
+   "date": "-",
+   "detail": "Threads profile @sheetal_joshi_official.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@sheetal_joshi_official"
+  }
+ ],
+ "not_found": [
+  "No awards, brand campaigns or controversies found in the digest.",
+  "Navbharat Times story does not name the handle; sister link not confirmed.",
+  "Tamil anchor Sheetal Joshi (nettv4u) and @sheetaljoshi.official (704 followers) treated as namesakes/other accounts and excluded.",
+  "Birth details in the Navbharat Times story not recorded (full dates not kept)."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

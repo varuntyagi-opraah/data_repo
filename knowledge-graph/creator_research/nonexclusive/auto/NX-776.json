@@ -1,0 +1,26 @@
+{
+ "id": "NX-776",
+ "name": "Raman Yadav",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2020-07-31",
+   "detail": "Headline (YouTube): Tera Pyaar Ve | Official Song | Manny Verma | Altaaf & Manny | Shyamita | Atiya | Raman Yadav - YouTube",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBoQ3dpQ1lMSjR4ZkV2bXJMOERsMjc3WWwtdGx4ZzVkNGlnY1A0aXRwRy1RVzNlblpOOU5vbTU3MW40dw?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

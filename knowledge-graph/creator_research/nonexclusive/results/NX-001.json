@@ -1,0 +1,24 @@
+{
+ "id": "NX-001", "name": "Gurpreet Singh Tikku", "reported_minor": false,
+ "identity_note": "Handle @mistertikku and YouTube channel Mister Tikku match the roster; the Open magazine column and TED talk use the name Gurpreet Singh Tikku with the @MisterTikku handle. A Daily Pioneer article about a different food blogger (Pawan Soni) was excluded.",
+ "summary": "Gurpreet Singh Tikku is a Delhi food creator (Mister Tikku) with about 1.04M YouTube subscribers and about 315K Instagram followers. Open magazine says he has shot content for McDonald's, Barbeque Nation, Pizza Express and KFC, and a trade report lists him as a Barbeque Nation campaign mascot. He gave a TEDx talk in 2019 and appears as a speaker at Restaurant India congress events. His bio claims Food Influencer of the Year titles from Times, NDTV and Zee. No controversies were found.",
+ "achievements": [
+  {"date":"2023-12-21","detail":"His Instagram bio and posts claim food influencer awards from Times, NDTV and Zee Media (Rangla Punjab Food Influencer Award by Zee Media posted on his channel); not independently confirmed by press.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/C1JIZy9rz0V/"},
+  {"date":"2019-02","detail":"Gave a TEDx talk 'Journey of a Food Blogger' at TEDxTheNorthCapUniversity.","confidence":"Likely","checked":"article read","url":"https://www.ted.com/talks/gurpreet_singh_tikku_journey_of_a_food_blogger"}
+ ],
+ "background": [{"date":"-","detail":"Described by columnist Suvir Saran as a Sardarji from West Delhi who takes brand collaborations selectively; the column is a personal tribute.","confidence":"Likely","checked":"article read","url":"https://openthemagazine.com/columns/eating-with-honour"}],
+ "family": [{"date":"-","detail":"Married to Gurleen, who has appeared on his channel (a video on their love story, and a 20th anniversary video in 2024); he describes himself as a husband and father.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=axc3aX6TUC4"}],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Open magazine column says he has shot content for McDonald's, Barbeque Nation, Pizza Express and KFC.","confidence":"Likely","checked":"article read","url":"https://openthemagazine.com/columns/eating-with-honour"},
+  {"date":"-","detail":"Search summary reports Barbeque Nation used him as a campaign mascot playing a character called Makkhan Singh; page not opened.","confidence":"Unverified","checked":"search summary","url":"https://marketingmind.in/?p=13050"},
+  {"date":"2026-03-30","detail":"Own YouTube episode 'Kahani Ek Din Ki Episode 4 | Lexus | Times Awards', a Lexus-linked series.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=ERD8rlTsxrE"}
+ ],
+ "controversies": [],
+ "news": [{"date":"2024/2025","detail":"Listed as a speaker at Restaurant India congress events.","confidence":"Unverified","checked":"search summary","url":"https://www.restaurantindia.in/congress/2025/tikku.php"}],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Mister Tikku, about 1.04M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mistertikku"}
+ ],
+ "not_found": ["No controversies, legal issues or safety incidents found.","Barbeque Nation campaign page and speaker pages not opened (fetch budget).","No independent press confirmation of the Times/NDTV/Zee awards; Samsung team tag on roster not explained."],
+ "searches_run": 1
+}

@@ -1,0 +1,37 @@
+{
+ "id": "NX-1180",
+ "name": "wittySpace",
+ "reported_minor": false,
+ "identity_note": "Instagram @witty.space matches the roster handle and bio. The news headline leads ('witty space odyssey' film reviews) are unrelated phrases and were excluded.",
+ "summary": "wittySpace (@witty.space) is a Noida-based comedy/meme creator with about 777K Instagram followers. The bio tags @saurabh.permar and a second account @wittyspace2. A biography site exists but gives no checkable facts. No press coverage, brand deals or controversies appeared in the digest.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @witty.space, about 777K followers and 741-742 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/witty.space/"
+  },
+  {
+   "date": "-",
+   "detail": "Bio tags a second account @wittyspace2 and an account @saurabh.permar.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/witty.space/"
+  }
+ ],
+ "not_found": [
+  "News headline leads (Mickey 17 and Mars Needs Moms reviews) are unrelated; excluded.",
+  "Biographymint page gives only generic text; nothing recorded.",
+  "Real name not confirmed; bio tags @saurabh.permar but does not say it is the creator."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

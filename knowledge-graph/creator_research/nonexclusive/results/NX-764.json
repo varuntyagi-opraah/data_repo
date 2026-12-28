@@ -1,0 +1,16 @@
+{
+ "id": "NX-764", "name": "Simran", "reported_minor": false,
+ "identity_note": "Instagram posts under the roster handle zeni.art_ are titled 'Zeni Art by Simran'. Possible duplicates NX-471 and NX-966 share only the single name Simran and were not merged.",
+ "summary": "Simran runs the paper-craft and art account @zeni.art_ ('Zeni Art by Simran'), with about 216K followers on the roster. Her roster bio describes cutting and sticking craft content and lists Bangalore, while the roster city is Delhi. Her posts invite followers to try the crafts and share their own art.",
+ "achievements": [],
+ "background": [
+  {"date": "2022-08-31", "detail": "An Instagram reel by zeni.art_ invites followers to try the craft and share their art with her.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/reel/Ch7AVs2h8wH/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "2022-02-26", "detail": "Instagram account zeni.art_, branded 'Zeni Art by Simran'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/CacQlLCBsjV/"}
+ ],
+ "not_found": ["No surname, news, brand press, awards or controversies found in the digest.", "The roster bio says Bangalore while the roster city is Delhi; this is not resolved."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

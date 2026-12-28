@@ -1,0 +1,43 @@
+{
+ "id": "NX-1105",
+ "name": "Riddhi Mondal",
+ "reported_minor": false,
+ "identity_note": "Instagram @riddhi___mondal matches the roster handle and bio.",
+ "summary": "Riddhi Mondal is a Kolkata-based creator on Instagram (@riddhi___mondal, about 216K followers) and YouTube (about 824K subscribers per roster). Her bio describes her as a voice artist making beauty, lifestyle, fashion and relatable content. No press coverage, brand deals or controversies appeared in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Her Instagram bio describes her as a voice artist covering beauty, lifestyle, fashion and relatable content.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/riddhi___mondal/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @riddhi___mondal, about 216K followers and 1,902-1,910 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/riddhi___mondal/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @riddhimondal listed on the roster (about 824K subscribers).",
+   "confidence": "Verified",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@riddhimondal"
+  }
+ ],
+ "not_found": [
+  "No press articles, awards, brand deals or controversies in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,18 @@
+{"id":"NX-S-397","name":"SHIRLEY SETIA","reported_minor":false,
+"identity_note":"Roster has only a name and 7.4M Instagram followers, no handle. Matched to the New Zealand-born singer/actress Shirley Setia because Entrepreneur India (Jan 2023) reports over 7.5M Instagram followers for her, a similar size. No Instagram handle confirmed. Born 1995 per Wikipedia categories, so an adult.",
+"summary":"Shirley Setia is a singer and actress born in Daman, India and raised in Auckland, New Zealand, who became known for YouTube cover songs. She has released singles and film songs and acted in Maska (Netflix, 2020), Nikamma (2022) and the Telugu film Krishna Vrinda Vihari (2022). Press profiles cite over 7.5M Instagram followers. No brand deals or controversies were found in the limited research.",
+"achievements":[
+{"date":"2023","detail":"IMDb lists a win at the IWM Digital Awards (Youth Sensation of the Year) and nominations including a SIIMA Best Debutant Actress nomination.","confidence":"Unverified","checked":"search summary","url":"https://m.imdb.com/es/name/nm9249042/awards"},
+{"date":"2016","detail":"Reported by a Wikipedia-derived page as winning a 92.7 BIG FM digital sensation award and an Outlook Social Media Musician of the Year award.","confidence":"Unverified","checked":"search summary","url":"https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.dweb.link/wiki/Shirley_Setia.html"},
+{"date":"2016","detail":"Gave first concerts in Mumbai and Hyderabad and performed at YouTube FanFest Mumbai in 2016 and 2017; Forbes called her a 'Next Big Singing Sensation'.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shirley_Setia"}],
+"background":[
+{"date":"-","detail":"Born in Daman, India, raised in Auckland, New Zealand; studied at the University of Auckland; started with a radio show and local competitions, then won a T-Series contest after a bedroom cover video.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shirley_Setia"},
+{"date":"2023-01-13","detail":"Entrepreneur India says she first aimed to act, a viral YouTube video led to content creation, and Shreya Ghoshal advised her to focus on social media.","confidence":"Likely","checked":"article read","url":"https://india.entrepreneur.com/social-media/shirley-setia-the-melody-maker/442873"}],
+"family":[],"vehicles":[],"brand_press":[],"controversies":[],
+"news":[
+{"date":"2020","detail":"Acted in Maska (Netflix), then Nikamma and Krishna Vrinda Vihari (2022), and TV series Sena - The Guardians of the Nation (2025).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shirley_Setia"},
+{"date":"2017","detail":"YourStory piece says she deals with online criticism by ignoring it.","confidence":"Unverified","checked":"headline only","url":"https://cwv.yourstory.com/2017/12/youtube-star-shirley-setia-deals-criticism-ignoring"}],
+"accounts":[
+{"date":"-","detail":"YouTube channel 'Shirley Setia', about 3.79M subscribers as of April 2026 per Wikipedia. Instagram handle not confirmed.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Shirley_Setia"}],
+"not_found":["Instagram handle: no two independent signals seen","No brand deals found in press","No controversies found","No wedding/relationship reporting found"],
+"searches_run":2}

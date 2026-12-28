@@ -1,0 +1,18 @@
+{
+ "id": "NX-633", "name": "Swaraj", "reported_minor": false,
+ "identity_note": "Instagram @kiolmaoooo (profile name Swaraj Singh) matches the roster. Other 'Swaraj' results are news outlets and a political party, unrelated.",
+ "summary": "Swaraj Singh posts on Instagram as @kiolmaoooo (about 106K followers, 207 posts). His bio describes him as an esports athlete with @team.apexgaming and references PMGC25. Age is not stated, so only professional details are recorded. No press coverage, brand deals or controversies were found in the digest.",
+ "achievements": [
+  {"date":"2025","detail":"Instagram bio references PMGC25 alongside a Thailand flag.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kiolmaoooo/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Instagram bio describes him as an esports athlete with @team.apexgaming.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kiolmaoooo/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @kiolmaoooo, about 106K followers and 207 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kiolmaoooo/"}
+ ],
+ "not_found": ["Swaraj India, Swaraj Post, News18 and Economic Times results are unrelated namesakes; excluded.","Instagram @_swaraj_._ (2,232 followers, Bangalore) not linked; excluded.","No tournament results, brand campaigns or controversies found in the digest; age unknown."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

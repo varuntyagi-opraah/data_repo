@@ -1,0 +1,27 @@
+{
+ "id": "NX-S-159",
+ "name": "Tech merchant",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @techmerchant07 ('Techmerchant007'), whose description links instagram.com/techmerchant007. An Elev8or creator profile for handle techmerchant007 names the creator Satyam Mishra, matching possible duplicate roster row EX-098 'Satyam Mishra' (same YouTube channel, strong). Elev8or lists New Delhi while the roster says Indore; location left unresolved.",
+ "summary": "Tech merchant runs the Hindi tech YouTube channel 'Techmerchant007' (about 185K subscribers) and the Instagram @techmerchant007 (about 725-746K followers), focused on smartphone reviews, comparisons, gadgets and AI. An influencer-marketplace profile names the creator Satyam Mishra. The channel posts consumer tech shorts, including deal/scam warnings about smartphone sales. No press coverage, brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Elev8or creator profile for @techmerchant007 names the creator Satyam Mishra and lists categories as tech gadgets, smartphone reviews and comparisons, and tech and AI.", "confidence": "Unverified", "checked": "biography site", "url": "https://www.elev8or.io/c/techmerchant007"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel 'Techmerchant007' (@techmerchant07), roster channel; description says 'Techmerchant Is Tech OG, Help you to Know best tech for You'.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@techmerchant07"},
+  {"date": "-", "detail": "Instagram @techmerchant007, candidate, not confirmed by the roster: linked from the roster YouTube channel description, and Elev8or lists the same handle with about 746K followers, close to the roster's 725K.", "confidence": "Likely", "checked": "own post", "url": "https://www.instagram.com/techmerchant007/"}
+ ],
+ "not_found": [
+  "Searched channel/handle with Satyam Mishra and Indore, and handle + brand/launch/collaboration: no press coverage, interviews, brand deals, awards or controversies found.",
+  "Elev8or lists location as New Delhi; roster lists Indore. Not resolved, so no hometown recorded.",
+  "Video titles about an 'iPhone scam' and wedding payments are consumer-tech shorts, not personal incidents.",
+  "Other Satyam Mishra results (hackster.io, BW Businessworld correspondent) appear to be namesakes."
+ ],
+ "searches_run": 2
+}

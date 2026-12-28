@@ -1,0 +1,44 @@
+{
+ "id": "NX-1118",
+ "name": "Ankit",
+ "team": "OpenAI",
+ "city_on_roster": "Bengaluru",
+ "instagram": {
+  "handle": "dev.nd.drive",
+  "followers": 152317,
+  "bio": "🇮🇳 engineer\nsharing career, life, AI, tech 👾\n📩 devnddrive@gmail.com\nafter hours: @thisis.ankit"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-04-25",
+    "text": "Everybody talks about AI winners. nobody talks about the casualties ⚠️some billion-dollar companies are already feeling it. which company do",
+    "url": "https://www.instagram.com/p/DXlXXWkgTVH/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-09-29",
+    "text": "ep-3 : layoff🫪 , aaj se fir start apply apply apply 😭 [ software developer, career, tech jobs, chatgpt, claude, system design ]",
+    "url": "https://www.instagram.com/p/Dd38irShka9/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/dev.nd.drive/",
+  "instagram_followers": 154083,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-086",
+   "name": "Ankit",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

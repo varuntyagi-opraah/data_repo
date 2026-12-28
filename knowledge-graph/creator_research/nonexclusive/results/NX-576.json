@@ -1,0 +1,46 @@
+{
+ "id": "NX-576",
+ "name": "Ishika",
+ "reported_minor": false,
+ "identity_note": "Instagram @ishika.kanade (Ishika Kanade) matches the roster handle; a WhoTag analysis page names the same handle. @ishikakanade (145 followers) is a different account.",
+ "summary": "Ishika Kanade (@ishika.kanade) is a Mumbai-based luxury, beauty, lifestyle, fashion and travel creator with about 266K Instagram followers. Her bio lists Loventure Season 1 on JioHotstar and a duo account @the.style.coutureee. An analytics site notes she features both luxury and accessible fashion brands. No controversies were found.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Bio lists an appearance on Loventure Season 1 on JioHotstar.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/ishika.kanade/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Analytics site describes her as a Mumbai-based creator focused on luxury lifestyle, beauty, fashion and travel.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://whotag.ai/content/ai/ishika.kanade-_-20251017.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @ishika.kanade, about 266K followers and 556 posts; bio links duo account @the.style.coutureee.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/ishika.kanade/"
+  }
+ ],
+ "not_found": [
+  "Brand mentions (Zara, Tory Burch) from an analytics site are not described as partnerships; not recorded as brand deals.",
+  "No press coverage of Loventure appearance in the digest.",
+  "Email not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

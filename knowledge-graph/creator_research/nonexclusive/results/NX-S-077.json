@@ -1,0 +1,30 @@
+{
+ "id": "NX-S-077", "name": "Ankita Lokhande", "reported_minor": false,
+ "identity_note": "Roster has only a 5.5M Instagram follower count and no handle (name spelled 'Lokhnde' on roster). Identified as Indian TV and film actress Ankita Lokhande. Wikipedia cites Instagram lokhandeankita; one signal only, so recorded as unconfirmed candidate.",
+ "summary": "Ankita Lokhande (born 1984, Indore) is an Indian TV and film actress who became known as Archana in Pavitra Rishta (2009-2014) and debuted in films with Manikarnika: The Queen of Jhansi (2019). She won reality show Smart Jodi with husband Vicky Jain in 2022 and was a contestant on Bigg Boss 17 (2023-24). She has won Gold Awards, an ITA Award and Indian Telly Awards. In September 2026 she was trolled over viral Ganpati celebration clips; she had not responded at the time of the report.",
+ "achievements": [
+  {"date":"2009-2014","detail":"Lead role of Archana in the TV serial Pavitra Rishta, her debut.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"},
+  {"date":"2019","detail":"Film debut as Jhalkaribai in Manikarnika: The Queen of Jhansi; later Baaghi 3 (2020), Swatantrya Veer Savarkar (2024).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"},
+  {"date":"2022","detail":"Won reality show Smart Jodi with Vicky Jain.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"},
+  {"date":"2023-2024","detail":"Contestant on Bigg Boss 17 (page inconsistent: 3rd runner-up vs 4th place).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"},
+  {"date":"-","detail":"Listed awards: 3 Gold Awards, 1 ITA Award, 2 Indian Telly Awards.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"}
+ ],
+ "background": [
+  {"date":"1984","detail":"Born 1984 in Indore, Madhya Pradesh, to a Marathi family; moved to Mumbai in 2005 to act; was a badminton champion early on.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"}
+ ],
+ "family": [
+  {"date":"2021-12-14","detail":"Married businessman Vicky Jain in Mumbai; they appeared together on Smart Jodi and Bigg Boss 17.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"},
+  {"date":"2010-2016","detail":"Previously in a publicly reported relationship with actor Sushant Singh Rajput, ended 2016.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2026-09-16","detail":"Viral Ganpati celebration clips drew criticism from unnamed social media users over her expressions and gestures; the article says this is viewers' interpretation. She had not responded; no formal action.","confidence":"Likely","checked":"article read","url":"https://www.newsx.com/entertainment/ankita-lokhande-faces-trolls-over-viral-ganpati-videos-overacting-and-aarti-ko-mazak-bana-diya-comments-flood-social-media-272725/"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram lokhandeankita, candidate, not confirmed by the roster; cited on Wikipedia only (one signal).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Ankita_Lokhande"}
+ ],
+ "not_found": ["No press-reported brand deals found in the searches run.","A 'Manikarnika row' appears as a headline reference on Wikipedia but was not explained, so not recorded.","No other official accounts found."],
+ "searches_run": 1
+}

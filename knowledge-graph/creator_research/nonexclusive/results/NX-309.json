@@ -1,0 +1,18 @@
+{
+ "id": "NX-309",
+ "name": "Abhijeet Bhatt",
+ "reported_minor": false,
+ "identity_note": "The Instagram profile @bhatt_whyy matches the roster handle and bio. The News18 / Muck Rack journalist Abhijeet Bhatt and the account @bhatt_abhijeet are not linked to this creator and were left out.",
+ "summary": "Abhijeet Bhatt posts as 'Bhatt Whyy' (@bhatt_whyy) on Instagram, with about 53K followers and over 2,000 posts. His bio jokes 'Dentists ka sujhaaya no. 1 account' and invites collaborations by DM. The roster places him in Delhi/NCR. The digest has no press coverage of him.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account 'Bhatt Whyy' (@bhatt_whyy) with about 53K followers and 2,043 posts; bio invites collabs by DM.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bhatt_whyy/"}
+ ],
+ "not_found": [
+  "News18 byline and Muck Rack pages belong to a namesake entertainment journalist; left out.",
+  "Instagram account @bhatt_abhijeet (327 followers) is not linked to the creator; left out.",
+  "No awards, brand campaigns, interviews or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

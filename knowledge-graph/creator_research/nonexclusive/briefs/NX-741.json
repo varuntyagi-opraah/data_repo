@@ -1,0 +1,29 @@
+{
+ "id": "NX-741",
+ "name": "Anish Dadhich",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "anishdadhichh",
+  "followers": 48219,
+  "bio": "📍Delhi \nEngineer | Entrepreneur | Creator \nCooking @dadhichtrips 🚌✈️\n📮 anishdadhichwork@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/anishdadhichh/",
+  "instagram_followers": 49200,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-129",
+   "name": "Anish Dhadhich",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

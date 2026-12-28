@@ -1,0 +1,38 @@
+{
+ "id": "NX-S-358",
+ "name": "Kasim Patel",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name and about 1.1M followers. Famous Birthdays ties the name to the Instagram account _kasim_patel_ (comedy, over 1M followers), which matches the roster audience size; this is a single biography-site source, so the account is recorded as an Unverified candidate. A Facebook page and the 'Kasim Patel Comedy' YouTube channel are not confirmed. The DNA India topic page has no relevant content.",
+ "summary": "Kasim Patel is on the roster with about 1.1M followers and no handle. A biography site describes a Kasim Patel as an Instagram comedy creator (_kasim_patel_) with over 1 million followers, which may be the same person. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Famous Birthdays describes Kasim Patel as an online content creator known for comedy skits on his _kasim_patel_ Instagram account, with over 1 million followers.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/kasim-patel.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram _kasim_patel_ - candidate, not confirmed by the roster; named by a biography site with a follower count similar to the roster.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.famousbirthdays.com/people/kasim-patel.html"
+  }
+ ],
+ "not_found": [
+  "Facebook page 'Kasim Patel' (about 242K followers) and YouTube 'Kasim Patel Comedy' (@kasimpatelcomedy) not confirmed as his; not recorded.",
+  "DNA India topic page contained no articles about him.",
+  "No press, brand partnerships or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "NX-197",
+ "name": "Garima Mago",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi/NCR",
+ "instagram": {
+  "handle": "garimamago",
+  "followers": 10661,
+  "bio": "Actor, Model, UGC Creator, Dancer, Singer.\nDM for professional work links.\nI host at @siplingsundays\nI audition here @gmfromgm"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-09-15",
+    "text": "🧿🙏 #actor #ugccreator #lehenga #ethnicwear #shaadifits",
+    "url": "https://www.instagram.com/p/DdULAvwmSyO/"
+   },
+   {
+    "date": "2026-09-13",
+    "text": "What’s overdressed #ethnicwear #traditionalfit #shaadi #ugccreator #saree",
+    "url": "https://www.instagram.com/p/DdQWd18Nupg/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-28",
+    "text": "Fir khush hojati hu #bhai #sibling #brother #sister #bhen",
+    "url": "https://www.instagram.com/p/DgSFW5FtncI/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/garimamago/",
+  "instagram_followers": 10000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

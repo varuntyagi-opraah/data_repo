@@ -1,0 +1,52 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Neha Verma works as an actor and theatre artist.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vermanehaiam/"
+  },
+  {
+   "date": "-",
+   "detail": "Neha Verma is based in Chandigarh.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vermanehaiam/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Neha Verma's primary Instagram handle is @vermanehaiam with 416,201 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vermanehaiam/"
+  },
+  {
+   "date": "-",
+   "detail": "Neha Verma's secondary Instagram handle is @neha_verma00.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vermanehaiam/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific news articles or press releases",
+  "Brand partnerships or sponsored campaigns",
+  "Controversies or legal issues"
+ ],
+ "reported_minor": false,
+ "id": "NX-428",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-883",
+ "name": "Tushika",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bengaluru",
+ "instagram": {
+  "handle": "tushikatalks",
+  "followers": 16959,
+  "bio": "If I were you, I would stalk me too🫂\n🔥 | Lifestyle | Travel | Food | Fitness\n📩 | collab@tushikatalks.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-10-03",
+    "text": "Idk what is wrong with me😭 #grwm #storytime #policestation #relatable #instagram",
+    "url": "https://www.instagram.com/p/DeCMIEzCfUz/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/tushikatalks/",
+  "instagram_followers": 16994,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

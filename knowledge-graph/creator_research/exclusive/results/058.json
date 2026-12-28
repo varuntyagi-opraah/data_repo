@@ -1,0 +1,14 @@
+{
+ "id": "058", "name": "Muskan Mittal", "reported_minor": false,
+ "identity_note": "Brief gives Instagram @muskanmittal._ (bio: Delhi, 24, managed by Opraah) and YouTube @muskanmittalactor linking back to that Instagram. No external page found that refers to her.",
+ "summary": "Delhi-based comedy and relatable-skit creator and actor, Instagram @muskanmittal._ (about 112,000 followers), with a small YouTube channel (about 987 subscribers per the brief). Her bio says she is 24 and founder of @pucchipyaar. No press coverage, awards, brand deals or controversies were found. Not a minor per her own bio.",
+ "achievements": [], "background": [
+  {"date":"-","detail":"Bio states she is 24, based in Delhi, creates relatable stories, and is founder of the account @pucchipyaar (nature of business not stated).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/muskanmittal._/"}
+ ], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Muskan Mittal' (@muskanmittalactor), about 987 subscribers per brief, linked to her Instagram","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@muskanmittalactor"},
+  {"date":"-","detail":"Instagram @pucchipyaar listed in her bio as a business she founded","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/muskanmittal._/"}
+ ],
+ "not_found": ["3 searches (name+actor, handle, show/brand titles) found no press, awards, brand deals or controversies; results were other people with similar names and were excluded.","YouTube channel fetch failed with a parse error; not retried.","Her skit posts about weddings and mothers are scripted comedy; not recorded as family facts."],
+ "searches_run": 3
+}

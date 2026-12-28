@@ -1,0 +1,44 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The creator's Instagram bio lists interests in Self Improvement, Fashion, Glow up, and Hairstyle.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/hiltopmeadia/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "The main Instagram handle is @hiltopmeadia with 200K followers and 108 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/hiltopmeadia/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator lists a personal Instagram account as @anssssillll in the bio.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/hiltopmeadia/"
+  }
+ ],
+ "not_found": [
+  "Full name 'Ansil Khan' is not explicitly confirmed in the provided search result snippets, only the handle @hiltopmeadia.",
+  "City is listed as Kerala in the roster but not confirmed in the search result text.",
+  "YouTube channel details are missing from the search results."
+ ],
+ "reported_minor": false,
+ "id": "NX-1005",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

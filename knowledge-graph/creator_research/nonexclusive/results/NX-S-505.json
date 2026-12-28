@@ -1,0 +1,75 @@
+{
+ "id": "NX-S-505",
+ "name": "Manasi Parekh",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name and about 1.1M followers. Manasi Parekh is a distinctive name; Wikipedia and news pages describe one actress, singer, producer and content creator. A creator-data site lists her Instagram as @manasi_parekh, but no Instagram URL or second signal appeared, so it is not recorded as an account.",
+ "summary": "Manasi Parekh is a Mumbai-born actress, singer, producer and content creator, known on TV as Gulaal in Zindagi Ka Har Rang...Gulaal and Maya in Sumit Sambhal Lega. She won the National Film Award for Best Actress at the 70th National Film Awards (2024) for Kutch Express, which her banner co-produced. Her Gujarati films include Golkeri (2020) and Jhamkudi (2024). In August 2026 she returned safely to Mumbai after being caught in floods in Tibet and Nepal.",
+ "achievements": [
+  {
+   "date": "2024",
+   "detail": "Won the National Film Award for Best Actress (70th National Film Awards) for playing Monghi in Kutch Express; Wikipedia says she was the first Gujarati actress to receive it.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manasi_Parekh"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Wikipedia says she was born and brought up in Mumbai and is known for TV roles as Gulaal and as Maya in Sumit Sambhal Lega.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manasi_Parekh"
+  },
+  {
+   "date": "2019",
+   "detail": "Debuted as a producer with the Gujarati web series Do Not Disturb, and in Gujarati cinema with Golkeri (2020).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Manasi_Parekh"
+  },
+  {
+   "date": "1986",
+   "detail": "Grokipedia reports birth year 1986.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://grokipedia.com/page/Manasi_Parekh"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "A Gujarati film archive says Kutch Express was produced by Parthiv Gohil and Manasi Parekh through their banner Soul Sutra LLP.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://whatthegujarati.com/people/manasi-parekh/"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-08",
+   "detail": "Hindustan Times reported she described escaping the Nepal floods while travelling in Tibet; she was affected by the disaster, not responsible for it.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.hindustantimes.com/entertainment/tv/manasi-parekh-details-escaping-nepal-floods-was-on-way-to-ravaged-gyirong-port-sadhguru-tibet-mansarovar-101787910339762.html"
+  },
+  {
+   "date": "2026-08-31",
+   "detail": "India Today reported she returned safely to Mumbai after a journey through flood-affected areas of Tibet and Nepal.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.indiatoday.in/movies/celebrities/story/manasi-parekh-returns-mumbai-after-landslides-during-kailash-mansarovar-trip-2983353-2026-08-31"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Instagram @manasi_parekh named only by an aggregator (creatorgraph); not recorded as an account.",
+  "Hashtags #chumbak and #netflix on her posts are not evidence of brand deals; not recorded.",
+  "Full birth date not recorded; religious context of the trip not recorded (rule). No controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

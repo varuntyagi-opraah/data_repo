@@ -1,0 +1,46 @@
+{
+ "id": "NX-521",
+ "name": "Mohit",
+ "team": "CAP",
+ "city_on_roster": "Uttar Pradesh",
+ "instagram": {
+  "handle": "historicboymohit",
+  "followers": 399117,
+  "bio": "| Showing you the Bharat our ancestors built |\n1M+ Followers Across Platforms\nBrand Inquiries: business@historicboymohit.com\n 📍 Kashi Vashi 🕉️"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@historicboymohit",
+  "title": "Historic Boy Mohit",
+  "subscribers": 583000,
+  "description": "Showing you the Bharat our ancestors built 🕉️\n1M+ Followers Across Platforms\n🪧Brand Inquiries: contact.historicboymohit@gmail.com\nHistory ▪️Culture ▪️ Knowledge\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-09-20",
+    "text": "जब उबलते कड़ाहे में सादा पानी डाला... और वो 'शुद्ध देसी घी' बन गया! 🤯🚩 साल 1953, नैनीताल का हनुमान गढ़ी मंदिर। भारी बारिश के बीच हज़ारों लोगों ",
+    "url": "https://www.instagram.com/p/Ddg6YWtP-w6/"
+   },
+   {
+    "date": "2026-09-18",
+    "text": "कब्रिस्तान से इंजीनियरिंग का सबसे बड़ा चमत्कार! 🤯🚩 साल 1950... नैनीताल की मनोरा पहाड़ी। जहाँ लोग दिन के उजाले में भी जाने से डरते थे, वहाँ नीम",
+    "url": "https://www.instagram.com/p/DdbxUJHP4yb/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-05-06",
+    "text": "Can EVM Really Be Hacked? Full Reality 3D Animation Explained!",
+    "url": "https://www.youtube.com/watch?v=AWDq3o3QG8I"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/historicboymohit",
+  "instagram_followers": 399535,
+  "youtube_url": "https://www.youtube.com/@historicboymohit",
+  "youtube_subscribers": 571000
+ },
+ "possible_duplicate_roster_rows": []
+}

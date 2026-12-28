@@ -1,0 +1,23 @@
+{
+ "id": "NX-S-275",
+ "name": "Jayantika jain",
+ "reported_minor": false,
+ "identity_note": "No Instagram on roster; anchored on roster YouTube channel @its_jayantika (title 'Jayantika Jain', Chandigarh on roster). Roster lists 72,400 subscribers; channel data in the brief shows ~203,000. Web search for the name returned only unrelated namesakes (e.g. Jayantika Rao T.V., Anantika/Avantika Jain), all excluded. Age not stated anywhere found, so only professional channel facts are recorded.",
+ "summary": "Jayantika Jain runs the YouTube channel @its_jayantika (~203k subscribers per channel data; roster lists 72.4k), posting Hindi comedy Shorts on relatable family, sibling, wedding and couple themes. Channel tagline: 'Aae ho to muskura k jana'. The channel description points to Instagram 'its_jayantika'. No press coverage, awards, brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2026","detail":"YouTube channel @its_jayantika has about 203,000 subscribers (channel data in brief; roster figure 72,400 is older/lower).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@its_jayantika"}
+ ],
+ "background": [
+  {"date":"2024-2026","detail":"Posts Hindi comedy YouTube Shorts on relatable themes (siblings, weddings, Karwa Chauth, couple comedy), e.g. 'Shadi se pehle karwachauth ka vrat rakh liya' (Oct 2025).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=oWCCVx0kYSA"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @its_jayantika - candidate, not confirmed by the roster: the YouTube channel's own description says 'Follow me on Insta- its_jayantika', and the handle matches the channel handle @its_jayantika.","confidence":"Likely","checked":"own post","url":"https://www.youtube.com/@its_jayantika"}
+ ],
+ "not_found": ["Name/handle search returned only unrelated namesakes; no press, interviews, awards, brand deals or controversies.", "YouTube About page fetch returned no detail beyond the channel title.", "Instagram follower count not checked (no fetch of Instagram).", "Age not found; personal/family details deliberately not recorded. 'Scam ho gaya' (2024) and sibling/wedding Shorts are comedy skits, not real incidents."],
+ "searches_run": 1
+}

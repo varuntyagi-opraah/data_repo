@@ -1,0 +1,21 @@
+{
+ "id": "NX-638", "name": "Saumraj", "reported_minor": false,
+ "identity_note": "Instagram result for @saumraj117 (display name Saumya Raj, bio 'Esports Athlete') matches the roster. Sportskeeda and Liquipedia refer to BGMI/PUBG Mobile player Saumya 'Saumraj' Raj, matching the handle name and esports niche.",
+ "summary": "Saumya 'Saumraj' Raj (@saumraj117) is a Delhi-based BGMI/PUBG Mobile esports athlete with about 89K Instagram followers. Sportskeeda interviewed him in January 2025 as he reached the SPS BGMI Season 6 finals with Team Versatile, noting he was the previous year's champion with Team Entity. Liquipedia lists him with K9 Esports and a birth year of 2002.",
+ "achievements": [
+  {"date": "2025-01-16", "detail": "Sportskeeda described Saumraj as the previous year's SPS BGMI champion with Team Entity, and reported him reaching the SPS BGMI Season 6 finals with Team Versatile.", "confidence": "Likely", "checked": "article read", "url": "https://www.sportskeeda.com/bgmi/news-game-mindset-team-versatile-s-saumraj-sps-bgmi-season-6-finals-past-experiences-future-aspirations-exclusive"}
+ ],
+ "background": [
+  {"date": "2002", "detail": "Liquipedia lists Saumya 'Saumraj' Raj as an Indian PUBG Mobile player born in 2002, currently playing for K9 Esports.", "confidence": "Unverified", "checked": "biography site", "url": "https://liquipedia.net/pubgmobile/Saumraj"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date": "2025-01-16", "detail": "In a Sportskeeda interview, Saumraj said the game is 'all about mindset' and that his team's aim is to represent India on the global stage.", "confidence": "Likely", "checked": "article read", "url": "https://www.sportskeeda.com/bgmi/news-game-mindset-team-versatile-s-saumraj-sps-bgmi-season-6-finals-past-experiences-future-aspirations-exclusive"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @saumraj117 (Saumya Raj), bio 'Esports Athlete', about 89K followers at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/saumraj117/"}
+ ],
+ "not_found": ["Full date of birth on Liquipedia omitted per rules (year only).", "No brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

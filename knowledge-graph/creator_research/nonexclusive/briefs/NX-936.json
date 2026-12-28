@@ -1,0 +1,29 @@
+{
+ "id": "NX-936",
+ "name": "Shreya Jaiswal",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "the_unconventional_ca",
+  "followers": 351497,
+  "bio": "Finance • Business • Podcast\nLiving my Queen life 👑\nFounder @fawkessolutions\nExclusive podcast 👇🏼"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-11-06",
+    "text": "A bank shutting down overnight sounds like something that happens elsewhere. Until you realise what it could mean for your own savings. The ",
+    "url": "https://www.instagram.com/p/DfZmzqCuelD/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/the_unconventional_ca/",
+  "instagram_followers": 327000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

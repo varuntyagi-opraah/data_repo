@@ -1,0 +1,64 @@
+{
+ "id": "NX-393",
+ "name": "Akshay Jaware",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads results for @akshay_jaware_official match the roster bio.",
+ "summary": "Akshay Jaware (@akshay_jaware_official) is a Mumbai-based Instagram creator with about 124K followers and over 1,600 posts. He runs separate gaming (@live_with_akshayy) and gym (@_akshay_jaware) accounts.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio lists Mumbai and separate gaming and gym accounts.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/akshay_jaware_official/"
+  },
+  {
+   "date": "-",
+   "detail": "A later version of his bio lists a business contact on the famebliss.com domain.",
+   "confidence": "Unverified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/akshay_jaware_official/reels/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @akshay_jaware_official, about 124K followers, 1,650 posts.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/akshay_jaware_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Gaming Instagram account @live_with_akshayy, linked from his bio.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/akshay_jaware_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Gym Instagram account @_akshay_jaware, linked from his bio.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.instagram.com/akshay_jaware_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @akshay_jaware_official.",
+   "confidence": "Verified",
+   "checked": "own profile",
+   "url": "https://www.threads.com/@akshay_jaware_official"
+  }
+ ],
+ "not_found": [
+  "No news, awards or brand campaigns found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

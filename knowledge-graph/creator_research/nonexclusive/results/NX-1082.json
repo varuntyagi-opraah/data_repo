@@ -1,0 +1,20 @@
+{
+ "id": "NX-1082", "name": "Bhavna Khanna", "reported_minor": false,
+ "identity_note": "Instagram result for @bhavna_raghav_jindal1 (display name BHAVNA KHANNA) matches the roster handle and bio, which links a cabin crew account @airhostess_didii. India Today names an air hostess Bhavna Khanna whose Instagram dance video went viral; the air hostess niche matches, but the article extract does not name the handle.",
+ "summary": "Bhavna Khanna (@bhavna_raghav_jindal1) is a New Delhi-based couple content creator with about 94-95K Instagram followers. Her bio links a cabin crew account (@airhostess_didii) and a second account (@bhavnabeingbhavna). In October 2021 India Today reported a viral video of an air hostess identified as Bhavna Khanna dancing to 'Manike Mage Hithe' on an empty flight.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her as a couple content creator and links a separate cabin crew account, @airhostess_didii.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bhavna_raghav_jindal1/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date": "2021-10-17", "detail": "India Today reported that a video of an air hostess identified as Bhavna Khanna dancing to 'Manike Mage Hithe' in the aisle of an empty flight, shared on Instagram on September 19, went viral.", "confidence": "Likely", "checked": "article read", "url": "https://www.indiatoday.in/trending-news/story/air-hostess-copies-viral-indigo-girl-s-manike-mage-hithe-dance-on-empty-flight-watch-1865741-2021-10-17"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @bhavna_raghav_jindal1 (BHAVNA KHANNA), about 94-95K followers at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bhavna_raghav_jindal1/"},
+  {"date": "-", "detail": "Her Instagram bio links two further accounts: @airhostess_didii (cabin crew account) and @bhavnabeingbhavna ('Tej bahu talks').", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bhavna_raghav_jindal1/"}
+ ],
+ "not_found": ["Follower-count aggregators (imginn, instastatistics) not used for facts.", "No awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

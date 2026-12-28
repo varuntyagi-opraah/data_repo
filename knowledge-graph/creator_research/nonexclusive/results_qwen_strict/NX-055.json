@@ -1,0 +1,29 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @simisharma.5 is listed in the roster with 356,000 followers.",
+   "confidence": "Unverified",
+   "checked": "Roster/Digest; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/simisharma.5"
+  }
+ ],
+ "not_found": [
+  "No confirmed link between the para shooter Simran Sharma and the Instagram handle @simisharma.5.",
+  "No professional background or niche for the social media creator @simisharma.5 found in the digest.",
+  "No verified news or achievements for the social media creator @simisharma.5 found in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-055",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

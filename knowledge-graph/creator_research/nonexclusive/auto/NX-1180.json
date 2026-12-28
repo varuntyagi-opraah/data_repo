@@ -1,0 +1,33 @@
+{
+ "id": "NX-1180",
+ "name": "Witty Space",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2025-03-07",
+   "detail": "Headline (Digital Trends): Mickey 17 review: A wild, witty space odyssey - Digital Trends",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lUlp1Nm85anRXSkhmbHFaejhISW9rVEtRSjQ1elRhMkVaQWZBNHdrN3NPRlo4MTZuMGxTdTVLa3RPS1AzWVljd3FzQlUxb19MZ1VPanUzTXFjYzdyYlg5R3pYN3U?oc=5"
+  },
+  {
+   "date": "2011-03-09",
+   "detail": "Headline (The Denver Post): Movie Review: “Mars Needs Moms” a witty space rescue - The Denver Post",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGlLcWUxSUhucS1RSWxGWUFMRm9MYmQwS0pJWTNEWmZFN2hYMTl2amwyUXNCSm9wcUJTUTI0ZHRtTURlYzA5Zl8tRmdZaFUweU9TcHE5eXA5WmczVE1OcTQ2eERYT3JWV1pMczhhdDhVRVliUjJkZExuQ2Z4VGNQXzNiS3Y4QjhxZmhPLVZHLWYzUQ?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

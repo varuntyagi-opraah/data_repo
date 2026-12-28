@@ -1,0 +1,34 @@
+{
+ "id": "NX-S-466",
+ "name": "IRON BALLS",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@ironballs221b",
+  "title": "Iron Balls",
+  "subscribers": 128000,
+  "description": "You will always learn something new on this channel. We make videos not to only discuss the problems but solutions as well, so join Iron Clan and be the part of real positive change in the society.\n\nFor Business Queries - contact.ironballs@gmail.com\n"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-02-19",
+    "text": "I EXPOSED the SCAM App that's been Fooling Everyone!",
+    "url": "https://www.youtube.com/watch?v=WTA0U_i1V0w"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@ironballs221b/videos",
+  "youtube_subscribers": 128000
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,42 @@
+{
+ "id": "NX-1111",
+ "name": "Kartik",
+ "team": "Entertainment",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "kartik.vashisht",
+  "followers": 442484,
+  "bio": "श्रीराम🌸\nSkincare, Haircare & Lifestyle ✨\nElevating your everyday style 🤍\n📩 kvashisht27@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-20",
+    "text": "When you’re tired of trying different products and those pimple marks still won’t leave you alone! 😩 Himalaya Purifying Neem Face Wash, now ",
+    "url": "https://www.instagram.com/p/Det-0YmOLJq/"
+   },
+   {
+    "date": "2026-10-05",
+    "text": "Stop aggressively scrubbing dark underarms and inner thighs—that’s hyperpigmentation, not surface dirt! Regular soap won’t help, but this vi",
+    "url": "https://www.instagram.com/p/DeGp_vyNo-L/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://instagram.com/kartik.vashisht?",
+  "instagram_followers": 442511,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-473",
+   "name": "KARTIK",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

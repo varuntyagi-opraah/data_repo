@@ -1,0 +1,52 @@
+{
+ "id": "NX-S-024",
+ "name": "alkananda_bodapaty",
+ "reported_minor": false,
+ "identity_note": "Roster has no handle but the roster name is the handle itself; Instagram @alkananda_bodapaty shows 126K followers, matching the roster's 126,000.",
+ "summary": "Alkananda Bodapaty (@alkananda_bodapaty) is a fashion, travel and lifestyle Instagram creator with about 126K followers and over 1,500 posts, based in Vizag and Hyderabad per her bio. An influencer-analytics site describes her mix of Western and traditional Indian wear. She was featured in a '60 Secs with RED' Instagram segment.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Her Instagram bio reads 'Fashion, Travel & Lifestyle' with locations Vizag and Hyderabad.",
+   "confidence": "Likely",
+   "checked": "own profile (candidate, not confirmed by the roster)",
+   "url": "https://www.instagram.com/alkananda_bodapaty/"
+  },
+  {
+   "date": "2025-10-16",
+   "detail": "WhoTag.ai describes her as a fashion, travel and lifestyle influencer blending contemporary Western fashion with traditional Indian wear.",
+   "confidence": "Unverified",
+   "checked": "aggregator site",
+   "url": "https://whotag.ai/content/ai/alkananda_bodapaty-_-20251016.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "She was featured in an Instagram segment titled '60 Secs with RED ft. @alkananda_bodapaty' about her style, travel and love for Coldplay.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/popular/alkananda-bodapaty/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @alkananda_bodapaty, about 126K followers, 1,573 posts (candidate, not confirmed by the roster; name and follower count match).",
+   "confidence": "Likely",
+   "checked": "own profile (candidate, not confirmed by the roster)",
+   "url": "https://www.instagram.com/alkananda_bodapaty/"
+  }
+ ],
+ "not_found": [
+  "No news coverage, awards or confirmed brand campaigns found.",
+  "The organisation behind '60 Secs with RED' is not identified in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "NX-722", "name": "Deepika Das", "reported_minor": false,
+ "identity_note": "Anchored on Instagram handle deepika__das from the brief. Two searches found no press coverage naming this creator; a Qoruz analytics page for 'Deepika Das' has a URL using a different handle (iamdeepikadas), so it is not treated as confirmed to be the same account.",
+ "summary": "Deepika Das is an Instagram creator based in Bangalore per the roster, with about 1.4-1.45 million followers. Her bio describes her as a traveller and explorer and tags a business account, @pavillionlounge_official. Searches found no press-reported brand deals, awards, controversies or interviews attributable to her.",
+ "achievements": [], "background": [
+  {"date":"-","detail":"Roster lists city as Bangalore, Karnataka; bio says 'Goal Digger, Traveller, explorer'.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/deepika__das/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Bio tags @pavillionlounge_official; nature of the link (ownership or partnership) not confirmed.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/iamdeepikadas/instagram"}
+ ],
+ "not_found": ["No press, awards, brand deals, controversies or interviews found for this handle in 2 searches; results were other people with similar names.","Qoruz page handle differs (iamdeepikadas), so not used for facts."],
+ "searches_run": 2
+}

@@ -1,0 +1,16 @@
+{
+ "id": "NX-714", "name": "Twisha Patel", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @twishaaapatel matches the roster bio (managed by @socialinfinite). The Threads profile uses the same handle. Age is not stated in any source that clearly refers to this creator, so only professional details are recorded.",
+ "summary": "Twisha Patel (@twishaaapatel) is an Instagram creator with about 231K followers and 309 posts; the roster lists Ahmedabad, Gujarat. Her bio says she is managed by @socialinfinite. She also has a Threads profile under the same handle. No press coverage that clearly refers to her was found in the digest.",
+ "achievements": [], "background": [
+  {"date": "-", "detail": "Instagram bio states she is managed by @socialinfinite.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/twishaaapatel/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @twishaaapatel with about 231K followers, 904 following and 309 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/twishaaapatel/"},
+  {"date": "2026-08-05", "detail": "Threads profile @twishaaapatel under the same handle.", "confidence": "Likely", "checked": "search summary", "url": "https://www.threads.com/@twishaaapatel"}
+ ],
+ "not_found": ["A nettv4u page describes a Hindi dancer named Twisha Patel with a 2013 birth date; nothing links it to @twishaaapatel, so it was not attributed. Age remains unknown.", "Threads @twishapatel14 and Instagram @twishaapatel__ are similar-name accounts and were not attributed.", "No news, awards, brand press or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

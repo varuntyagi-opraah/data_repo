@@ -1,0 +1,61 @@
+{
+  "id": "NX-605",
+  "name": "Shreya Kalra",
+  "reported_minor": false,
+  "identity_note": "Indian Express explicitly embeds @shreyakalraa in the 2021 traffic-dance report; Times of India identifies the same creator as the 2026 Lock Upp winner.",
+  "summary": "Shreya Kalra won Lock Upp: Sach Ya Sazaa Season 2 in 2026 and previously appeared on Roadies. In 2021, police booked her for public nuisance after a traffic-signal dance; she said she intended to promote traffic awareness. No current disposition of that historical case was established. Brand leads found in search remain unverified without original disclosures.",
+  "achievements": [
+    {
+      "date": "2026-08-22",
+      "detail": "Times of India interview identifies her as winner of Lock Upp: Sach Ya Sazaa Season 2 and a former Roadies contestant.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/exclusive-lock-upp-2-winner-shreya-kalra-is-done-with-reality-tv-has-her-eyes-set-on-bollywood/amp_articleshow/133418735.cms",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "-",
+      "detail": "A YouTube Shorts search result displays #Ad and tags @Shreyakalraa for #TenuSangRakhna; original page inaccessible, so the sponsor relationship and disclosure remain unverified.",
+      "confidence": "Unverified",
+      "checked": "search summary; original unavailable",
+      "url": "https://www.youtube.com/watch?v=Cb1O3VFVqXc",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [
+    {
+      "date": "2021-09-16",
+      "detail": "PTI report quotes police saying she was booked for public nuisance over a zebra-crossing dance in Indore; she said the intent was traffic awareness. Booking is not a conviction; current disposition not established.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.newindianexpress.com/india/2021/Sep/16/madhya-pradesh-woman-whose-dance-at-zebra-crossing-in-indore-went-viral-booked-for-public-nuisance-2359601.html",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2021-09-18",
+      "detail": "Indian Express embeds @shreyakalraa and reports her clarification that filming occurred at a red light and she did not intend to break traffic rules.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/viral-video-of-indore-model-dancing-on-road-case-registered-7512126/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered campaigns, achievements, identity, historical incident, response and outcome.",
+    "Nivea, VWash and vivo leads appeared in mirrors; no original post inspected, so not added as confirmed paid work.",
+    "Opened Tinder examples page did not show Shreya's row despite search snippet; association not asserted.",
+    "Historical traffic case disposition and any separate apology remain unverified; her reported clarification is recorded."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 4
+}

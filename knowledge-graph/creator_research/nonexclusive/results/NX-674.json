@@ -1,0 +1,28 @@
+{
+  "id": "NX-674",
+  "name": "Tanya Roy",
+  "reported_minor": false,
+  "identity_note": "The Instagram result matches roster handle @yor_tani but displays the name Nibedita Roy, whereas the roster names Tanya Roy. The discrepancy needs human review.",
+  "summary": "The roster-matched account describes fashion, beauty and lifestyle content, but its displayed name differs from the roster name.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio describes the account as fashion, beauty and lifestyle content.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/yor_tani/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "The full-name conflict was not resolved; biography-site details and @tanyaroyy were excluded."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

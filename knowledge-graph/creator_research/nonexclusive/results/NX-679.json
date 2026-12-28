@@ -1,0 +1,25 @@
+{
+ "id": "NX-679", "name": "Rini das", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @therinidas (bio from brief: 'Stories With a Sting'). One influencer-listing search result titled 'Rini Das Purkayastha' uses the same handle URL; the page did not load, so the full name is unconfirmed.",
+ "summary": "Rini Das (@therinidas) is a Mumbai-listed Instagram creator with about 208K followers who posts Hindi-language short stories/skits under the tagline 'Stories With a Sting'. Her posts include social commentary on marriage norms (e.g. a Karwa Chauth reel, Oct 2026). No press coverage, brand deals reported in the press, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio describes the content as 'Stories With a Sting' and lists a collaboration contact.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/therinidas/"},
+  {"date":"-","detail":"An influencer-listing site's search result lists the @therinidas account under the name 'Rini Das Purkayastha' as a comedy/fashion/lifestyle creator; page could not be opened.","confidence":"Unverified","checked":"search summary","url":"https://socialveins.com/influencer/instagram/therinidas"}
+ ],
+ "family": [],
+ "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date":"2026-10-27","detail":"Posted a reel questioning whether post-marriage adjustments and Karwa Chauth fall only on wives.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfAVLzjuiPp/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @therinidas, about 208K followers per brief (roster 201K).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/therinidas/"}
+ ],
+ "not_found": [
+  "Search '\"therinidas\" Rini Das' returned only namesakes (academics, actress Rini Raj) - not attributed.",
+  "socialveins.com profile for @therinidas timed out; not retried another way.",
+  "Marital status not recorded: the Oct 2026 reel is commentary and does not clearly state her own marriage.",
+  "No YouTube/Facebook accounts, press brand deals, awards or controversies found."
+ ],
+ "searches_run": 2
+}

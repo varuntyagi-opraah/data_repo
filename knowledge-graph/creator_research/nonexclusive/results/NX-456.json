@@ -1,0 +1,26 @@
+{
+ "id": "NX-456",
+ "name": "Seema Sonu KR",
+ "reported_minor": false,
+ "identity_note": "Instagram account @seema_sonu_kr (display name Seema K R) matches the roster handle and bio.",
+ "summary": "Seema K R (@seema_sonu_kr) is a Bangalore-listed food creator with about 101K Instagram followers. Her bio points followers to a food account, @tastewithsonu, with the line 'We Cook, Taste & tell the truth'. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes cooking and tasting food content and points to the account @tastewithsonu.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/seema_sonu_kr/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @seema_sonu_kr with about 101K-102K followers and 432 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/seema_sonu_kr/"},
+  {"date": "-", "detail": "Her bio names a second, food-focused Instagram account, @tastewithsonu.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/seema_sonu_kr/"}
+ ],
+ "not_found": [
+  "No press, awards, brand campaigns or controversies were found.",
+  "The work email in her bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "NX-510", "name": "Santosh", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @astro_universe_7 (display name Santosh Joshi) matches the roster bio. Possible duplicate NX-282 shares only the single name Santosh and was not merged.",
+ "summary": "Santosh Joshi (@astro_universe_7) is an astrology account with about 215K Instagram followers and 366 posts; the roster lists Ahmedabad. The bio describes him as a 'love problem expert specialist' and 'kundali expert' and offers paid promotion. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio describes him as a love-problem and kundali (horoscope) expert and offers paid promotion.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/astro_universe_7/reels/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @astro_universe_7 under the name Santosh Joshi, about 215K followers and 366 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/astro_universe_7/reels/"}
+ ],
+ "not_found": ["Pikory and Pictame mirror pages show only older follower counts and were not used.", "A phone number in the bio was deliberately not recorded.", "No news, awards, brand press or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

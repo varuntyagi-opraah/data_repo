@@ -1,0 +1,60 @@
+{
+  "id": "NX-965",
+  "name": "Varun Aradhya / Varun Aradya",
+  "reported_minor": false,
+  "identity_note": "Free Press Journal embeds @varun._.aradya and identifies the Kannada actor; roster links @varunaradya31. Spelling variants refer to this same account.",
+  "summary": "Varun Aradya is a Kannada actor and vlogger using @varun._.aradya. September 2024 press reported a complaint and FIR involving alleged blackmail and threats, but subsequent Kannada reports carried his denial and the complainant's clarification that reports were false and concerned removing old Reels. No official current case disposition was established. Review the full conflicting account before pitching.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "2024-09-12",
+      "detail": "Asianet identifies him as a Brindavana television actor and describes his YouTube clarification.",
+      "confidence": "Likely",
+      "checked": "Kannada article read",
+      "url": "https://kannada.asianetnews.com/amp/tv-talk/i-have-deleted-all-the-video-support-me-to-grow-breaks-down-actor-varun-aradya-vcs-sjp1m5",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [
+    {
+      "date": "2024-09-11",
+      "detail": "Free Press Journal reported that former partner Varsha Kaveri alleged blackmail and threats and that police registered an FIR; these are reported allegations, not a finding of guilt. Later clarifications dispute this reporting.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.freepressjournal.in/entertainment/kannada-actor-varun-aradya-accused-of-blackmailing-ex-girlfriend-varsha-kaveri-using-private-photos-videos-fir-lodged",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2024-09-12",
+      "detail": "Asianet quotes Varun denying blackmail and arrest claims, saying the police visit concerned deleting old photos/videos and that material was removed in police presence. This is his account, not independently confirmed closure.",
+      "confidence": "Likely",
+      "checked": "Kannada article read; translated summary",
+      "url": "https://kannada.asianetnews.com/amp/tv-talk/i-have-deleted-all-the-video-support-me-to-grow-breaks-down-actor-varun-aradya-vcs-sjp1m5",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2024-09-12",
+      "detail": "Vijayavani reports Varsha's Instagram clarification calling circulating reports false and saying the issue concerned removing Reels from social profiles. No official judicial disposition was found; do not present the original accusations as established facts.",
+      "confidence": "Likely",
+      "checked": "Kannada article read; translated summary",
+      "url": "https://www.vijayavani.net/cinevani/varsha-kaveri-shares-instagram-story-about-varun-aradya-blackmail-allegation-news",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered identity, campaigns, awards, complaint response and 2025–2026 outcome; no official case-status record, adjudicated finding or confirmed closure found.",
+    "An agency LinkedIn summary mentioned KENT RO Systems, but the source page failed to open and original sponsor disclosure was not located; no verified paid claim made.",
+    "IMDb-style identity page and agency LinkedIn page were inaccessible and not retried.",
+    "No private media or detailed intimate material sought or recorded."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 4
+}

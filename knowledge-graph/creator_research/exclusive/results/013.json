@@ -1,0 +1,52 @@
+{
+ "id": "013",
+ "name": "Rekha Varani",
+ "reported_minor": false,
+ "identity_note": "Identified only from the Instagram handle rekhavarani and the YouTube channel @rekhavarani listed on the brief; web searches returned no press about this creator, so no outside facts were attributed.",
+ "summary": "Comedy creator posting desi household drama and saas-bahu style skits in Hindi on Instagram (about 110K followers) and a small YouTube channel (about 1,900 subscribers). Roster city is Jaipur. Bio says she is managed by opraah.in. No press coverage, brand deals, awards or controversies were found in public searches.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "2026-08-27",
+   "detail": "Posts relatable Hindi comedy reels on household and family situations such as Rakhi",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/p/DcjNkuHIn77/"
+  }
+ ],
+ "family": [
+  {
+   "date": "2024-11-25",
+   "detail": "Channel posts comedy shorts about family weddings (these are skits, not confirmed real family events)",
+   "confidence": "Unverified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=RXSeLC1WOU0"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @rekhavarani, bio: desi household drama and comedy, managed by @opraahin",
+   "confidence": "Verified",
+   "checked": "own bio",
+   "url": "https://www.instagram.com/rekhavarani/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel Rekha Varani (@rekhavarani), Shorts-style comedy",
+   "confidence": "Verified",
+   "checked": "own channel",
+   "url": "https://www.youtube.com/@rekhavarani"
+  }
+ ],
+ "not_found": [
+  "Searched name and handle with comedy/creator/Jaipur terms: nothing about her. Results were other people (Rekha Shankar, Rekha Comedy channel) and were not attributed.",
+  "No indication of minor status found in bio, channel text or searches; age not established.",
+  "Jaipur taken from roster only."
+ ],
+ "searches_run": 2
+}

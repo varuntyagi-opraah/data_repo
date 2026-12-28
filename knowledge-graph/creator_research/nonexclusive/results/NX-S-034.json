@@ -1,0 +1,61 @@
+{
+ "id": "NX-S-034",
+ "name": "shreemayireddyy",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name shreemayireddyy and 479K followers; the Instagram account @shreemayireddyy (Shreemayi Reddy, 488K) matches exactly, and analytics pages and a podcast title name the same handle.",
+ "summary": "Shreemayi Reddy (@shreemayireddyy) is a beauty, fashion, luxury and lifestyle creator with about 488K Instagram followers. Her bio states she was #67 on the Forbes India Top 100 Digital Stars list and is co-founder of @glampinnvalley. A 2025 podcast episode describes her move from engineering student to creator and entrepreneur and mentions Karnataka's content scene. No controversies were found.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Her Instagram bio states she ranked #67 in Forbes India Top 100 Digital Stars.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/shreemayireddyy/"
+  }
+ ],
+ "background": [
+  {
+   "date": "2025-08-07",
+   "detail": "A podcast episode naming @shreemayireddyy describes her journey from engineering student to creator and entrepreneur, and her view on limited opportunities in Karnataka's content industry.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.youtube.com/watch?v=58PuPGKR4Mw"
+  },
+  {
+   "date": "-",
+   "detail": "Analytics site lists her as a Beauty & Skincare creator from India.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://checkbb.com/en/instagram/shreemayireddyy"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Bio lists her as co-founder of @glampinnvalley.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/shreemayireddyy/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @shreemayireddyy, about 488K followers and 2,221 posts.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/shreemayireddyy/"
+  }
+ ],
+ "not_found": [
+  "Forbes India listing is from her own bio; the Forbes page itself is not in the digest.",
+  "No controversies or press-reported brand campaigns found.",
+  "Email and rate estimates not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

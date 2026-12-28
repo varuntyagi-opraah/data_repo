@@ -1,0 +1,26 @@
+{
+ "id": "NX-550",
+ "name": "Swati Acharya",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-05-19",
+   "detail": "Headline (Freie Universität Berlin): Prof. Dr Swati Acharya receives the Federal Cross of Merit • Verbindungsbüro Neu Delhi - Freie Universität Berlin",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TZUM1SUVYYjctbWlra3VGRW1GcVh6dXpWd3VLZWc5SC03MHJLMUk1UlV0QnYzY3ZjWkhWcjY5dlU4a2JBVTY2UEdWcFRaYUJFaVN6alIzV0NqUXpvZG1pTnBBVkp2c1I0bEhPYnlyWWRLdVZqR1hELTJBWQ?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

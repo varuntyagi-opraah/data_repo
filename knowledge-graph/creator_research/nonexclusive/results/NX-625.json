@@ -1,0 +1,29 @@
+{
+ "id": "NX-625",
+ "name": "Ayush",
+ "reported_minor": false,
+ "identity_note": "Instagram account @louisssx25, display name AYUSH JANGIR, matches the roster handle and bio. Other results about 'Ayush' (the AYUSH medicine ministry, an Ayush24 news site) are unrelated. Age is not stated, so only professional facts are recorded.",
+ "summary": "Ayush Jangir (@louisssx25) is a Mumbai-based esports athlete with about 49K Instagram followers who plays for @team.apexgaming. His bio lists first-place finishes at FFMIC Spring 2026 and FFMIC Fall 2026. The digest has no press coverage of him.",
+ "achievements": [
+  {"date": "2026", "detail": "His Instagram bio lists a first-place trophy at FFMIC Spring 2026.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/louisssx25/"},
+  {"date": "2026", "detail": "His Instagram bio lists a first-place trophy at FFMIC Fall 2026.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/louisssx25/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as an esports athlete for @team.apexgaming.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/louisssx25/reels/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @louisssx25 (AYUSH JANGIR) with about 49K followers and 32 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/louisssx25/"}
+ ],
+ "not_found": [
+  "Results for 'Ayush' were dominated by the AYUSH medicine system and an unrelated news site.",
+  "No press coverage of his tournament results, brand campaigns or controversies was found.",
+  "Age not stated; personal details were not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

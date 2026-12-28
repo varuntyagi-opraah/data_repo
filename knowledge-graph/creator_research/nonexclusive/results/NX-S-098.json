@@ -1,0 +1,61 @@
+{
+ "id": "NX-S-098",
+ "name": "Raj Shoker",
+ "reported_minor": false,
+ "identity_note": "Roster gives only the name Raj Shoker and 308K followers, no handle. Instagram @rajdipshoker (Raj Shoker, 301K) has the exact name and a similar follower count; bio sites describe the actress Raj Shoker who runs that page. Match is name plus follower size, so the account is a candidate only.",
+ "summary": "Raj Shoker appears to be the British actress and presenter of Indian origin working mainly in Punjabi cinema (candidate Instagram @rajdipshoker, about 301K followers). Bio sites say she debuted in films with Jind Mahi (2022), appeared in Satinder Sartaaj's music video Udaarian, presented on BritAsia TV from 2019 and worked as a radio presenter at Radio Panj. All biographical details come from wiki/biography sites and conflict on her origin.",
+ "achievements": [
+  {
+   "date": "2022",
+   "detail": "Started her film career with the Punjabi film Jind Mahi (2022).",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://en.everybodywiki.com/Raj_Shoker"
+  },
+  {
+   "date": "-",
+   "detail": "Featured as female lead in Satinder Sartaaj's music video Udaarian.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://en.everybodywiki.com/Raj_Shoker"
+  }
+ ],
+ "background": [
+  {
+   "date": "2019",
+   "detail": "Started as a TV presenter at BritAsia TV in 2019, after working as a radio presenter for Radio Panj from age 17.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://en.everybodywiki.com/Raj_Shoker"
+  },
+  {
+   "date": "1994",
+   "detail": "Biography site reports birth year 1994.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://www.newsinbollywood.com/wiki/raj-shoker/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @rajdipshoker (Raj Shoker, about 301K followers, bio 'acting my way through life'); candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/rajdipshoker/"
+  }
+ ],
+ "not_found": [
+  "Instagram handle not on roster; @rajdipshoker is a candidate only.",
+  "Bio sites conflict on origin (EverybodyWiki: born in Montfermeil, France, moved to Coventry; newsinbollywood: moved from Punjab to UK); not recorded as fact.",
+  "Management phone and email not recorded.",
+  "No brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

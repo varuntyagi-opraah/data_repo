@@ -1,0 +1,59 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The creator is an esports athlete associated with the team @godlike.in.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/admino_gaming/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator is based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/admino_gaming/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-12-07",
+   "detail": "The creator published a VOD titled 'ADMINO IS LIVE !' on the Kick streaming platform.",
+   "confidence": "Likely",
+   "checked": "Kick platform; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://kick.com/adminogaming/videos/01a25031-7bf0-7825-9554-20227b6bdeb5"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "The creator's primary Instagram handle is @admino_gaming with 359,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/admino_gaming/"
+  },
+  {
+   "date": "-",
+   "detail": "The creator streams on the Kick platform under the channel name AdminoGaming.",
+   "confidence": "Likely",
+   "checked": "Kick platform; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://kick.com/adminogaming/videos/01a25031-7bf0-7825-9554-20227b6bdeb5"
+  }
+ ],
+ "not_found": [
+  "Full name confirmation beyond the Instagram display name 'Tanishk Singh' is limited to the profile header; no external reputable outlet articles were found in the digest to cross-verify the name independently.",
+  "Specific game titles played or tournament results were not mentioned in the provided digest.",
+  "Net worth, income, or specific brand partnerships were not mentioned."
+ ],
+ "reported_minor": false,
+ "id": "NX-654",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

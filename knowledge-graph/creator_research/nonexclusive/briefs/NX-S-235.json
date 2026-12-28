@@ -1,0 +1,66 @@
+{
+ "id": "NX-S-235",
+ "name": "Prafull",
+ "team": "UNKNOWN",
+ "city_on_roster": "Noida",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@mai_prafull",
+  "title": "Mai prafull hun",
+  "subscribers": 508000,
+  "description": "Subscribe kar lo bhut relatable hun 🤗\nPAGAL Ananya 🤪"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-27",
+    "text": "Mehendi waali didi toh Daanveer hai 🥲🥹#mehendiartist #wedding # #comedy",
+    "url": "https://www.youtube.com/watch?v=lzUxTPnKzE8"
+   },
+   {
+    "date": "2026-02-18",
+    "text": "Ek khoon maaf ho to mai Damad ji ka hi kar dun 😆 #maiprafullhun #damadji #shortsbeta #Wedding",
+    "url": "https://www.youtube.com/watch?v=X9j4JEQwqRU"
+   },
+   {
+    "date": "2025-02-19",
+    "text": "Jab shaadi ke card print hokar ghar aa jaate h 😆#youtubeshorts #relatablelife #shots",
+    "url": "https://www.youtube.com/watch?v=j_xEXhjqed0"
+   },
+   {
+    "date": "2024-12-27",
+    "text": "Shaadi ke sapne 🫠#relatablelife #youtubeshorts #shots #funny",
+    "url": "https://www.youtube.com/watch?v=pcmkDlWCyRs"
+   },
+   {
+    "date": "2024-08-22",
+    "text": "when your sister getting married 😭#sister #siblings #siblinggoals #relatabe #love",
+    "url": "https://www.youtube.com/watch?v=6ccw31bTQLI"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-09-30",
+    "text": "Back exam m fir se back lag gyi 😭 #comedy #comedyshorts #shots",
+    "url": "https://www.youtube.com/watch?v=xskCZSYOcJw"
+   },
+   {
+    "date": "2023-05-22",
+    "text": "mission failed agli baar fir se try krta hu #comedy #contant #shots",
+    "url": "https://www.youtube.com/watch?v=-6Wbnz3n0gM"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@mai_prafull",
+  "youtube_subscribers": 68500
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "NX-834",
+  "name": "Sankho Kun",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @sankhokun, and the brief lists the same YouTube handle.",
+  "summary": "Sankho Kun describes his work as visual storytelling and says he completed IITH in 2023. No matching press or named campaign was found.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The Instagram bio says IITH’23, indicating a 2023 connection to IIT Hyderabad.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/sankhokun/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "The Buy Me a Coffee page uses the same handle but was not needed to support additional claims."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

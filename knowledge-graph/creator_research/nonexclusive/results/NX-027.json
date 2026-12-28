@@ -1,0 +1,31 @@
+{
+ "id": "NX-027",
+ "name": "RASHMI DESAI",
+ "reported_minor": false,
+ "identity_note": "Roster name is Rashmi Desai but the handle imrashamidesai and the bio (brand @raaga_desai) match TV actress Rashami Desai, whose Raaga fashion label is described in a news article. She has been a TV actress since the late 2000s, so an adult.",
+ "summary": "Rashami Desai is an Indian television actress with a long TV career (including Uttaran) and Bigg Boss participation per search summaries. She founded the fashion label Raaga, which a April 2026 article calls her entrepreneurial venture. In February 2024 she publicly criticised an ad featuring Ranveer Singh that she said mocked TV soaps. No press-reported brand endorsement deals were found.",
+ "achievements": [
+  {"date":"2010","detail":"Reported as winning Indian Telly Award for Best Actress in a Negative Role for Uttaran.","confidence":"Unverified","checked":"search summary","url":"https://m.imdb.com/it/name/nm2829969/awards"},
+  {"date":"2018","detail":"Reported as winning Best Debut Actress at Gujarati Transmedia Awards 2018.","confidence":"Unverified","checked":"search summary","url":"https://m.imdb.com/it/name/nm2829969/awards"}
+ ],
+ "background": [
+  {"date":"2026-04-11","detail":"Raaga is described as her fashion label and the base of her entrepreneurial journey; origin story involves giving a saree to an admirer on a film set.","confidence":"Likely","checked":"article read","url":"https://www.telugutimes.net/en/cinemas/cinema-news/rashami-desai-turns-a-new-leaf-with-raaga-343114.html?amp=1"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-01-01","detail":"Own Instagram post launching or promoting Raaga Desai (saris and jewellery); this is her own brand.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DS99C8_ErsX/"}
+ ],
+ "controversies": [
+  {"date":"2024-02-17","detail":"Desai criticised an ad with Ranveer Singh (creator Bhavna Chauhan involved) on Instagram as humiliating to the TV industry; Chauhan told India Today no mockery was intended and the script was altered by marketers.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/bhavna-chauhan-reacts-to-rashami-desai-slamming-her-ad-with-ranveer-singh-johnny-sins-mazak-nahi-udaya"},
+  {"date":"2020","detail":"Headline reports she said she refused to take a trophy in the DPIFF awards row and defended Mahira Sharma.","confidence":"Unverified","checked":"headline only","url":"https://filmibeat.com/television/news/2020/dpiff-awards-row-rashami-desai-reveals-she-refused-to-take-the-trophy-defends-mahira-sharma-295633.html"}
+ ],
+ "news": [
+  {"date":"-","detail":"Headline reports she was trolled over her lehenga at Arti Singh's sangeet.","confidence":"Unverified","checked":"headline only","url":"https://www.freepressjournal.in/amp/entertainment/cant-even-hook-it-rashami-desai-trolled-as-she-struggles-to-walk-in-dramatic-lehenga-at-arti-singhs-sangeet"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram bio lists brand account @raaga_desai and YouTube channel rashamidesaiofficial.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/imrashamidesai/"}
+ ],
+ "not_found": ["No brand ambassador deals found (search returned Rashmika Mandanna, a different person)","Wikiwand page returned 403, not retried","Birth year, hometown, Bigg Boss details not confirmed from an opened page"],
+ "searches_run": 2
+}

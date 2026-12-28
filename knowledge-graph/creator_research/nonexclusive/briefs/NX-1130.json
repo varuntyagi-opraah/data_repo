@@ -1,0 +1,26 @@
+{
+ "id": "NX-1130",
+ "name": "Arnab",
+ "team": "OpenAI",
+ "city_on_roster": "Kolkata",
+ "instagram": {
+  "handle": "digitalarnab",
+  "followers": 240303,
+  "bio": "💡 I help creators & brands grow using content + AI\n🔥 Creative AI Education\n✉️ collab@digitalarnabofficial.com\n🤝 Managed by @creatorsdream.in"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@digitalarnab",
+  "title": "Digital Arnab",
+  "subscribers": 3730,
+  "description": "Do you want to learn Graphic Design & Digital Marketing in Hindi? \nMy name is Arnab and I am here to teach you every detail you want to learn for FREE. Started with Canva. I also have plans for other software in the future. I have experience of 5 years in graphic design & digital marketing, and now I'm teaching it to everyone who can't afford expensive institutions.\n"
+ },
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/digitalarnab/",
+  "instagram_followers": 240440,
+  "youtube_url": "https://www.youtube.com/@digitalarnab",
+  "youtube_subscribers": 3720
+ },
+ "possible_duplicate_roster_rows": []
+}

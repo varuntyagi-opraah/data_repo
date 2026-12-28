@@ -1,0 +1,45 @@
+{
+ "id": "NX-062",
+ "name": "Kashish Thakur",
+ "reported_minor": false,
+ "identity_note": "Instagram @kashishthakur_official matches the roster handle and bio; the profile display name reads 'KASHISH MUKESH PUNDIR'.",
+ "summary": "Kashish Thakur is on Instagram as @kashishthakur_official (about 498K followers, 830 posts). The bio describes him as an actor, dancer and athlete and claims an MTV Roadies win, with management by @pranimedia and a Mumbai location. No press coverage was found in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "His Instagram bio states 'Mtv Roadies Winner'; no press source in the digest confirms which season.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kashishthakur_official/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists him as Actor/Dancer/Athlete based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kashishthakur_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @kashishthakur_official, about 498K followers, 830 posts; display name 'KASHISH MUKESH PUNDIR'; managed by @pranimedia per bio.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kashishthakur_official/"
+  }
+ ],
+ "not_found": [
+  "@___kashishthakur__ is a different account (namesake) and was excluded.",
+  "No press article confirming the Roadies win, brand deals, family or controversies was found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "NX-S-418", "name": "SUNDEEP KISHAN", "reported_minor": false,
+ "identity_note": "Roster row has only a name and 4.6M Instagram followers, no handle or YouTube. Assumed to be the Telugu/Tamil film actor Sundeep Kishan (the only prominent public figure of that name); follower count not matched to an account, so identity is not confirmed.",
+ "summary": "Sundeep Kishan (born 1987, Chennai) is an Indian film actor working in Telugu and Tamil cinema, who debuted in Prasthanam (2010) and also appeared in the Hindi series The Family Man. Recent films include Captain Miller and Raayan (2024). He owns a restaurant chain, Vivaha Bhojanambu, which drew a Telangana food safety department complaint in July 2024 that he publicly disputed. No press-reported brand deals were found in the limited search.",
+ "achievements": [{"date":"2014","detail":"Nominated for Filmfare Award South, Best Supporting Actor (Telugu) for Gundello Godari; no win listed.","confidence":"Unverified","checked":"biography site","url":"https://en.wikipedia.org/wiki/Sundeep_Kishan"}],
+ "background": [{"date":"1987","detail":"Born in Madras (Chennai) to a Telugu family; worked as assistant director to Gautham Vasudev Menon before acting debut in Prasthanam (2010).","confidence":"Unverified","checked":"biography site","url":"https://en.wikipedia.org/wiki/Sundeep_Kishan"}],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [{"date":"2024-07","detail":"Telangana's Commissioner of Food Safety posted on X findings from a 8 July inspection of his Secunderabad restaurant Vivaha Bhojanambu (expired rice, synthetic colour in coconut, stagnant drain water, missing certificates). He called the reports exaggerated, said most photos were not from his restaurant and the expired rice was not used for cooking. The department asked for fixes; no final outcome reported.","confidence":"Likely","checked":"article read","url":"https://www.pinkvilla.com/entertainment/south/sundeep-kishan-reacts-to-accusations-by-food-safety-department-says-exaggerated-instant-headlines-culture-1327239"}],
+ "news": [{"date":"2025","detail":"Film Mazaka reported as a box office failure; Raayan (2024) described as his highest-grossing film.","confidence":"Unverified","checked":"biography site","url":"https://en.wikipedia.org/wiki/Sundeep_Kishan"}],
+ "accounts": [],
+ "not_found": ["Official Instagram handle not searched for/confirmed (no two-signal match found)","No brand deals found in press","Businesses beyond restaurant: salon Express Unisex in Vijayawada per Wikipedia only"],
+ "searches_run": 1
+}

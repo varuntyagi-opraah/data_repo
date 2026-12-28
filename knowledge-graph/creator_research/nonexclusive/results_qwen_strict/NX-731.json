@@ -1,0 +1,45 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Prayagraj, UP.",
+   "confidence": "Likely",
+   "checked": "Roster metadata; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/p/Ck8rbyOoC1f/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Official Instagram handle is @vr_vines_.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/p/Ck8rbyOoC1f/"
+  },
+  {
+   "date": "-",
+   "detail": "A separate fan page exists at @vr_vines_1.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vr_vines_1/reels/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Exact current follower count (roster says 365k, snippet shows 213k likes on one post)",
+  "Team members",
+  "Specific brand partnerships"
+ ],
+ "reported_minor": false,
+ "id": "NX-731",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

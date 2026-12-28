@@ -1,0 +1,467 @@
+{
+ "id": "slayy-point",
+ "name": "Slayy Point",
+ "reported_minor": false,
+ "identity_note": "Rows are tied to this duo by their own YouTube channels (@slayypointofficial, @slayypop, @slayyshorts), videos naming the @SlayyPointOfficial handle, or pages naming Slayy Point together with Abhyudaya Mohan and/or Gautami Kawale. The American singer Slayyyter and the rapper slayr appear in searches and are unrelated.",
+ "summary": "Slayy Point is the Mumbai comedy and commentary duo Abhyudaya Mohan and Gautami Kawale, school friends who started in 2016 as the cricket channel Silly Point. On 2026-12-01 their channels showed 10.7M (Slayy Point), 3.31M (SlayyPop) and 2.51M (SlayyShorts) subscribers. They hosted Netflix India's YouTube meme show Now Memeing (2020), spoke at VidCon 2022, won a Creators United 2023 award and were listed 49th in The Hollywood Reporter India's Creator A-List 2025. Brand-safety items to note are a December 2024 dispute with Elvish Yadav over a roast joke involving his mother (the segment was removed) and a Delhi High Court suit reported in January 2026 in which the duo are complainants against deepfake content.",
+ "achievements": [
+  {
+   "date": "2017-10-30",
+   "detail": "Posted a parody unboxing video for their YouTube Silver Play Button.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=TMrmOkMuv5I"
+  },
+  {
+   "date": "2019-06-22",
+   "detail": "Gold Play Button unboxing video, re-uploaded from Instagram on the SlayyPop channel (YouTube shows 2019-06-21 US Pacific time).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=O3jqMhCghHE"
+  },
+  {
+   "date": "2020",
+   "detail": "Their video on Indian comment sections started the viral 'Binod' meme.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.socialketchup.in/slayy-point-internet-binod-ified/"
+  },
+  {
+   "date": "2021",
+   "detail": "Co-hosted a seven-hour Covid-relief charity livestream with Mythpat that raised over Rs 50 lakh for the Hemkunt Foundation, per The Hollywood Reporter India.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators"
+  },
+  {
+   "date": "2021-04-25",
+   "detail": "Mythpat's #MaskOnIndia charity stream, titled with a Rs 50,00,000 figure, was organised by Opraahfx and Villager Esports; its description does not name Slayy Point.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.youtube.com/watch?v=XOlx-KxitSk"
+  },
+  {
+   "date": "2023-01-28",
+   "detail": "Won 'Versatile Entertainment Creator of the Year' at Creators United 2023 (organiser's video; date is the upload date).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.youtube.com/watch?v=6CNNUu7sjak"
+  },
+  {
+   "date": "2025",
+   "detail": "Received YouTube's Diamond Creator Award, as stated in a Social Ketchup profile of Gautami Kawale.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.socialketchup.in/sk-magazine/gautami-kawale-on-growing-with-the-internet-12763698"
+  },
+  {
+   "date": "2025-10-06",
+   "detail": "Ranked 49th in The Hollywood Reporter India's Creator A-List 2025 (date is the page's 'updated on' date).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.hollywoodreporterindia.com/lists/the-creator-a-list-2025-the-50-most-influential-creators"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "Main channel showed 10.7M subscribers, 203 videos and about 3.36 billion views; joined 7 March 2016.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@slayypointofficial/about"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "SlayyPop showed 3.31M subscribers and about 877 million views; joined 7 May 2017.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@slayypop/about"
+  },
+  {
+   "date": "2026-12-01",
+   "detail": "SlayyShorts showed 2.51M subscribers and about 2.26 billion views; joined 12 May 2021.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@slayyshorts/about"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "The channel describes the pair as two school friends, Abhyudaya and Gautami, making videos on millennial topics and travel vlogs, with gaming and other content on SlayyPop.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@slayypointofficial"
+  },
+  {
+   "date": "2016",
+   "detail": "Per a 2026 interview write-up, they started in Class 12 as Silly Point, a cricket fan community with six friends; after about two years of slow growth the others left and the two moved to observational comedy. They are from Mumbai.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://sigmastory.in/slayy-point-creators-discuss-navigating-cyberbullying-and-fake-hope/"
+  },
+  {
+   "date": "2020-01-01",
+   "detail": "Early content was cricket commentary, predictions, vox pops and movie analysis before social comedy; they said they had recently completed graduation.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.socialsamosa.com/2020/01/slayy-point-abhyudaya-mohan-gautami-kawale-interview/"
+  },
+  {
+   "date": "2024-04-21",
+   "detail": "A Social Nation page says they began with reaction videos on Facebook before moving to YouTube in 2016.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.socialnationnow.com/web-stories/meet-slayy-point-at-social-nation-festival-2024"
+  },
+  {
+   "date": "2020",
+   "detail": "Abhyudaya Mohan started the gaming-focused SlayyPop content during the Covid lockdown after years of gaming (the SlayyPop channel itself dates from 2017).",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.sportskeeda.com/esports/it-clear-understanding-share-helped-us-create-two-successful-youtube-channels-gautami-kawale-abhyudaya-mohan-slay-point-slayypop"
+  },
+  {
+   "date": "2024-07-01",
+   "detail": "In an Exhibit interview they said they prefer commentary and roast videos to vlogs and started out with a group of five or six friends.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.exhibit.tech/interviews/creators/slayy-point-interview-for-exhibit/"
+  }
+ ],
+ "family": [],
+ "vehicles": [
+  {
+   "date": "2021-10-22",
+   "detail": "'Richest YouTuber buys a new car' is a parody: the description mentions a Rolls Royce and states the video is a joke.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=aNoCj-Jf-3M"
+  },
+  {
+   "date": "2022-11-21",
+   "detail": "A Q&A video description says they showed their new house with a lounge.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=rvt--gd1AbM"
+  },
+  {
+   "date": "2023-01-07",
+   "detail": "Short titled 'Our NEW CAR revealed ?' linking to the November 2022 Q&A; the description names no model and ownership was not confirmed.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=qpItzFUtq38"
+  },
+  {
+   "date": "2023-11-16",
+   "detail": "'We Bought Our First Supercar' (SlayyPop) is comedic and tagged for Sony/PlayStation; the description jokes that they bought a Bugatti and drove a Maruti Swift.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=vqZi4IP494c"
+  }
+ ],
+ "brand_press": [
+  {
+   "date": "2020-01-01",
+   "detail": "Interview named past brand partners including Hike Messenger, GoNoise, Tinder, Excel Entertainment and B612.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.socialsamosa.com/2020/01/slayy-point-abhyudaya-mohan-gautami-kawale-interview/"
+  },
+  {
+   "date": "2020-09-08",
+   "detail": "Hosted Now Memeing, a meme review show on Netflix India's YouTube channel; first episode seen dated 8 September 2020.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=Hxdg23eI59g"
+  },
+  {
+   "date": "2020-12-22",
+   "detail": "Last Now Memeing episode, featuring Triggered Insaan and Mythpat.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=eYh_8qOTHgw"
+  },
+  {
+   "date": "2022-07-13",
+   "detail": "Thanked YouTube for the VidCon trip and Emirates airline in their US vlog.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=otp-uOl3xIk"
+  },
+  {
+   "date": "2022-12-03",
+   "detail": "Netflix India promo for the film Goodbye: the duo with actor Rashmika Mandanna.",
+   "confidence": "Verified",
+   "checked": "official platform video",
+   "url": "https://www.youtube.com/watch?v=7A2bTjF_Pp4"
+  },
+  {
+   "date": "2023-01-17",
+   "detail": "Netflix India promo for the series Class: the duo and Saiman Says react to the trailer.",
+   "confidence": "Verified",
+   "checked": "official platform video",
+   "url": "https://www.youtube.com/watch?v=PNScZcNPI1g"
+  },
+  {
+   "date": "2023-11-16",
+   "detail": "SlayyPop video carrying Sony BRAVIA X90L and PlayStation 5 tags.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=vqZi4IP494c"
+  },
+  {
+   "date": "2025-09-17",
+   "detail": "Main-channel Q&A with a Samsung Galaxy Z Fold7 campaign link.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=nF3N1j57jLQ"
+  },
+  {
+   "date": "2025-12-16",
+   "detail": "Wedding comedy video with a link promoting Odoo invoicing.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=tBPPEmexsBs"
+  },
+  {
+   "date": "-",
+   "detail": "An IFP festival creator page lists past brand work with Netflix, 5 Star, WOW Skin Science and Scaler (undated; the page carries mixed event dates).",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://ifp.world/creator/slayy-point"
+  },
+  {
+   "date": "2026-03-28",
+   "detail": "Instagram caption promoting TATA IPL on JioHotstar and Star Sports (text taken from the brief; paid status not stated; post not re-opened).",
+   "confidence": "Likely",
+   "checked": "own post",
+   "url": "https://www.instagram.com/p/DWa_0WZkWNf/"
+  },
+  {
+   "date": "2026-04-02",
+   "detail": "Disclosed ad (#Ad) for Adobe Express Premium offered to Airtel users, styled as 'Gautami's Wedding Album'.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/watch?v=Vh0zM2F1soY"
+  },
+  {
+   "date": "2026-09-16",
+   "detail": "Appeared in a Netflix India try-not-to-laugh video promoting comedy titles.",
+   "confidence": "Verified",
+   "checked": "official platform video",
+   "url": "https://www.youtube.com/watch?v=QJQI0_-BYh4"
+  },
+  {
+   "date": "-",
+   "detail": "SponsorRadar's automated tracking lists Odoo, Samsung, Realme, Himalaya, DKMS India, Popclub, POP UPI and Flipkart as sponsors; it says detections are not confirmed by the channel or brands.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://sponsorradar.com/channels/slayypointofficial"
+  }
+ ],
+ "controversies": [
+  {
+   "date": "2024-12-13",
+   "detail": "A roast video segment involving Elvish Yadav's mother drew his objection on X; he said he had no issue with being roasted, threatened legal action, and in a further post told fans there were no restrictions on responding. The duo posted 'Okay we have removed that part :)'.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://news24online.com/entertainment/elvish-yadav-seeks-revenge-urges-fans-to-attack-without-restrictions-after-mother-gets-targeted-in-a-roast-by-fellow-creators/407913/"
+  },
+  {
+   "date": "2024-12-14",
+   "detail": "Free Press Journal reported the segment was removed and mentions no apology; it also reported a later, friendlier post from Yadav.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.freepressjournal.in/entertainment/its-not-funny-elvish-yadav-slams-youtubers-for-involving-his-mother-in-roast-video-threatens-legal-action"
+  },
+  {
+   "date": "2024-12",
+   "detail": "Duo as targets: online abuse followed, including morphed photos of Gautami Kawale. The same article says they apologised, which other reports opened do not show.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://www.thereelstars.com/entertainment/slayy-point-slaying-the-multilingual-content-game/"
+  },
+  {
+   "date": "2026-01-12",
+   "detail": "Duo as complainants and victims: Gautami Kawale and Abhyudaya Mohan sued unknown persons and platforms including Meta, Reddit, X and Google in the Delhi High Court (CS(OS)-33/2026) over alleged AI-generated pornographic deepfakes found in October 2025, seeking takedown, injunctions, uploader details and damages; no order was reported in the article.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.livelawbiz.com/ipr/delhi-high-court-ipr-personality-rights-slayy-point-youtube-channel-creators-sue-against-ai-generated-deepfake-content-518584"
+  }
+ ],
+ "news": [
+  {
+   "date": "2019",
+   "detail": "Videos from the YouTube FanFest Mumbai 2019 red carpet describe Slayy Point as hosts; a Reel Stars article says the same.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.thereelstars.com/entertainment/slayy-point-slaying-the-multilingual-content-game/"
+  },
+  {
+   "date": "2020",
+   "detail": "Performed at YouTube FanFest India 2020 (title on the YouTube FanFest channel).",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.youtube.com/watch?v=P-rpJexZWlM"
+  },
+  {
+   "date": "2020-03-06",
+   "detail": "Radio City interview in which they roast each other and discuss how they met, trolls and FanFest.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.youtube.com/watch?v=QvgC2SpAFBw"
+  },
+  {
+   "date": "2022-07-13",
+   "detail": "Spoke on a YouTube panel about environmental protection at VidCon 2022; the article calls them the only Indian creator speakers.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.passionateinmarketing.com/slayy-point-becomes-the-only-indian-content-creator-at-vidcon/"
+  },
+  {
+   "date": "2023-04-15",
+   "detail": "Guests on The Thugesh Show, season 1 episode 4, with GamerFleet.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.youtube.com/watch?v=IIzDY_TRxR4"
+  },
+  {
+   "date": "2023-09-29",
+   "detail": "India Forums 'Guilty Shots' interview.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.youtube.com/watch?v=W0Uld6sZNcE"
+  },
+  {
+   "date": "2024-04-21",
+   "detail": "Billed for the Social Nation festival in Mumbai, 21-22 April 2024.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.socialnationnow.com/web-stories/meet-slayy-point-at-social-nation-festival-2024"
+  },
+  {
+   "date": "2024-04-23",
+   "detail": "Gautami Kawale interview for International Creators Day: YouTube FanFest 2023, brand work and plans to build a business.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.storyboard18.com/special-coverage/international-creators-day-slayypoints-gautami-kawale-on-how-passion-and-patience-will-help-aspiring-creators-29721.htm"
+  },
+  {
+   "date": "2024-11-22",
+   "detail": "The Motor Mouth podcast episode, billed as their first podcast.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.youtube.com/watch?v=6eccag9h7uo"
+  },
+  {
+   "date": "2025-11-20",
+   "detail": "Gautami Kawale appeared with Farah Khan on Soha Ali Khan's podcast All About Her, on the YouTube economy.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.youtube.com/watch?v=CwCqVSJzVcQ"
+  },
+  {
+   "date": "2025-12-23",
+   "detail": "Guests on Ranveer Allahbadia's The Ranveer Show.",
+   "confidence": "Likely",
+   "checked": "headline only",
+   "url": "https://www.youtube.com/watch?v=MW6eB22RIBY"
+  },
+  {
+   "date": "2026-04-25",
+   "detail": "Guests on Rhea Chakraborty's Chapter 2 (season 3, episode 4) on public visibility and working together.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.youtube.com/watch?v=iPJlv2g_KiE"
+  },
+  {
+   "date": "2026-04-28",
+   "detail": "Interview write-up: years of scrutiny and cyberbullying led them to filter their content; they also cautioned about short-video 'fake hope'.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://sigmastory.in/slayy-point-creators-discuss-navigating-cyberbullying-and-fake-hope/"
+  },
+  {
+   "date": "2026-06-10",
+   "detail": "Filmibeat named the channel in talent agency Opraah's creator roster.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://filmibeat.com/television/news/2026/sourav-joshi-slay-point-gamerfleet-more-opraahs-creator-roster-has-over-130-million-youtube-su-514893.html"
+  },
+  {
+   "date": "2026-10-29",
+   "detail": "Social Ketchup profile of Gautami Kawale, drawing on its August 2026 magazine interview about the changing internet.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.socialketchup.in/sk-magazine/gautami-kawale-on-growing-with-the-internet-12763698"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube main channel @slayypointofficial.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@slayypointofficial"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube second channel @slayypop (gaming and mixed content).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@slayypop"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube @slayyshorts, the official Shorts channel.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@slayyshorts"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @slayypoint (linked from the YouTube channel); bio says Managed by Opraah.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/slayypoint/"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page SlayyPoint (linked from the YouTube channel).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.facebook.com/SlayyPoint"
+  },
+  {
+   "date": "-",
+   "detail": "X account @slayypoint (linked from the YouTube channel).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://twitter.com/slayypoint"
+  },
+  {
+   "date": "-",
+   "detail": "Member Instagram @gautamikawale (linked in video descriptions).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/gautamikawale/"
+  },
+  {
+   "date": "-",
+   "detail": "Member Instagram @abhyudaya_mohan (linked in video descriptions).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/abhyudaya_mohan/"
+  }
+ ],
+ "not_found": [
+  "Delhi High Court deepfake suit: no later order, interim relief or outcome found; the follow-up search was blocked by the exhausted search budget.",
+  "Elvish Yadav dispute: no legal action or resolution found. Both LatestLY articles could not be opened (502 error and a site-hiatus page). Whether the duo apologised is conflicting (SigmaStory and Reel Stars say yes; Free Press Journal and News24 report only removal).",
+  "Family and relationships: nothing recorded. A Ranveer Show clip titled 'Are Abhyudaya & Gautami Dating?' (youtube.com/watch?v=Ip_3HWopKM4) exists but its answer was not checked. 'Wedding' video titles are comedy or ad content, not evidence of a marriage. A content-farm claim that they are siblings conflicts with the channel's 'school friends' description.",
+  "Instagram post of 2026-10-26 ('Guess who won the car?') was not opened and its meaning is unknown. No confirmed vehicle ownership or model found.",
+  "No Forbes India or '30 Under 30' listing found. No other 2025-2026 competitive award found.",
+  "Pages not retrievable: IndiaForums, NewsBytes, IMDb, EverybodyWiki (403), YouTube Fandom wiki (402) and fundingnewsasia (DNS failure). A StarsUnfolded biography was opened, but its individual education details are left to the member researchers.",
+  "A fan-channel video refers to a 'controversy' with Triggered Insaan (2020/2025); no news report was opened, so it is not recorded.",
+  "Web search budget (shared 200-call limit) ran out late in the research; planned follow-ups on 2026 brand deals, member interviews and the court case were not run. Some YouTube pages returned HTTP 429, including the 2019-era Rajkummar Rao and Mouni Roy video."
+ ],
+ "searches_run": 32
+}

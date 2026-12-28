@@ -1,0 +1,36 @@
+{
+ "id": "NX-245",
+ "name": "Junkies",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "official_thejunkies",
+  "followers": 32530,
+  "bio": "👻 Pranks/Challenges\n🎯 Games/Vlogs\n🕺 Entertainment\n📨 Business: team@flipacoin.media"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-10",
+    "text": "\"Share your gang\"🥹😂 #shaadiseason #divorce #fun",
+    "url": "https://www.instagram.com/p/Dfj5t2_s5uG/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-28",
+    "text": "🚨🚨Ye Scam se bachke🚨😥 #haramidost #desireels #comedyreels😜😜 #masti #viralreel",
+    "url": "https://www.instagram.com/p/DgSONMxIsEe/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/official_thejunkies/",
+  "instagram_followers": 22000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

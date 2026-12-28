@@ -1,0 +1,46 @@
+{
+ "id": "NX-1109",
+ "name": "Unnati Tripathi",
+ "team": "OpenAI",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "aiwithunnati",
+  "followers": 96046,
+  "bio": "I help you learn what’s new and what’s next in tech/AI.\nCo-founder, Maester Labs\n📩 Collab: unnati.collab@gmail.com\n💼 Business: unnati@maesterlabs.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-18",
+    "text": "Everyone wants “Claude Certified Architect” on their CV… but your personal Gmail won’t even let you register 👀 Anthropic’s 4 Claude certific",
+    "url": "https://www.instagram.com/p/Df4rukjR9Oh/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-13",
+    "text": "🚨 Timing raises a lot of questions…watch what’s happening quietly. . . . . [ Jensen Huang, NVIDIA CEO resignation, NVIDIA controversy, Alice",
+    "url": "https://www.instagram.com/p/Dfrvj4CRTF4/"
+   },
+   {
+    "date": "2026-11-02",
+    "text": "Probably the most controversial thing I’ve said about AI all year 👀 This is how you can get real work done with AI instead of building 15 ha",
+    "url": "https://www.instagram.com/p/DfPNccEx09y/"
+   },
+   {
+    "date": "2026-10-25",
+    "text": "Everyone’s panicking about this week’s hack, and I think the reaction has been blown out of proportion. The internet itself wasn’t hacked. B",
+    "url": "https://www.instagram.com/p/De6wugSR5Wg/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/aiwithunnati?igsh=MXFqYzY2aWNvcjZhYw==",
+  "instagram_followers": 95133,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "NX-843",
+ "name": "jithin james mundupalam",
+ "team": "Glam",
+ "city_on_roster": "Kerala",
+ "instagram": {
+  "handle": "jithinjames1993",
+  "followers": 105636,
+  "bio": "Analysing Ingredients of\nSkincare • Baby Care • Makeup • Food\nGlobal Standards with AI\nHelping You Choose Safer Products"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@safelabelanalysis",
+  "title": "Jithin - SafeLabel Analysis",
+  "subscribers": 1650,
+  "description": "Welcome to SafeLabel AI, where we analyse the ingredients of everyday products using artificial intelligence and global safety databases.\n\nFrom skincare, baby care, cosmetics, supplements, and food products, we break down complex ingredient lists into simple insights so you can make healthier and smarter buying decisions.\n\nEvery analysis is based on:\n• Global ingredient safety standards\n• Regulatory databases (EU, US, Australia, Japan)\n• Scientific literature and toxicology data\n\nOur goal is simple:\nHelp you understand what you’re actually buying.\n\nBecause sometimes the real story of a product"
+ },
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-06-04",
+    "text": "CeraVe Benzene Controversy EXPLAINED 🚨 The Truth Nobody Is Telling You",
+    "url": "https://www.youtube.com/watch?v=hgq-6vUZSjI"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/jithinjames1993?stkn=MWVkNDNtenBrb3dlOQ==",
+  "instagram_followers": 60159,
+  "youtube_url": "https://youtube.com/@safelabelanalysis?si=FuGHoICqTu2jVUjf",
+  "youtube_subscribers": 1640
+ },
+ "possible_duplicate_roster_rows": []
+}

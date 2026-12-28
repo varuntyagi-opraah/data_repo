@@ -1,0 +1,23 @@
+{
+ "id": "NX-301",
+ "name": "Somil Aswal",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads pages for @kumbhi_pakam carry the name SOMIL ASWAL and match the roster handle and bio.",
+ "summary": "Somil Aswal (@kumbhi_pakam) is a Delhi-based Instagram creator with about 52K followers and 335 posts. His reels include comedy with civic-sense themes, tagged #comedy, #menwillbemen and #civicsense. He also has a small Threads presence (about 427 followers). No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio gives Delhi as his location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kumbhi_pakam/"},
+  {"date": "2026-08-21", "detail": "A reel titled 'Always Teach Them' is tagged #comedy, #menwillbemen and #civicsense, indicating civic-sense comedy content.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/reel/DcTbSeqontA/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @kumbhi_pakam with about 52K followers and 335 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/kumbhi_pakam/"},
+  {"date": "-", "detail": "Threads account @kumbhi_pakam with about 427 followers; bio line describes himself as from an artist community.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@kumbhi_pakam"}
+ ],
+ "not_found": [
+  "No press, awards, brand campaigns or controversies found.",
+  "The email in his bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "NX-993",
+ "name": "Akash Dinesh Prabhu",
+ "reported_minor": false,
+ "identity_note": "Roster handle @akash_dinesh_prabhu matches the Instagram profile; the Chittara One artist page names the same handle. The Zasper Studio page matches name and Bengaluru fitness niche but is an unclaimed aggregator profile. @akash_d_prabhu (instastatistics) is a different handle and was not used.",
+ "summary": "Akash Dinesh Prabhu (@akash_dinesh_prabhu) is a Bengaluru, Karnataka based actor and fitness creator with about 425K Instagram followers and a YouTube channel with about 248K subscribers per roster. His bio promotes an upcoming film, 'MR E', and its trailer. Talent and aggregator listings describe him as an actor, model and bodybuilding/fitness creator producing content in English and Kannada on workouts, fashion, lifestyle and dance. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes him as an actor with an upcoming movie 'MR E' whose trailer is linked from his profile.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/akash_dinesh_prabhu/"
+  },
+  {
+   "date": "-",
+   "detail": "Talent agency listing describes him as a Bengaluru-based actor, model, fitness enthusiast and Kannada/English creator covering workouts, bodybuilding, fashion, lifestyle and dance.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://rc.chittaraone.com/artists/akash-dinesh-prabhu"
+  },
+  {
+   "date": "-",
+   "detail": "Unclaimed aggregator profile describes him as a Bengaluru-based bodybuilding and strength-training influencer (also an actor) sharing workouts and nutrition advice.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://zasperstudio.in/brandclub/influencer/akash-dinesh-prabhu"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel @akashdprabhu (about 248,000 subscribers per roster).",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@akashdprabhu"
+  }
+ ],
+ "not_found": [
+  "No news coverage of the film 'MR E' or other press found in the digest.",
+  "No press-reported brand partnerships or controversies found.",
+  "@akash_d_prabhu stats page not confirmed as the same account."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

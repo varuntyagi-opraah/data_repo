@@ -1,0 +1,55 @@
+{
+ "id": "NX-S-305",
+ "name": "K Sreevani",
+ "reported_minor": false,
+ "identity_note": "Roster has only the name and Hyderabad. A biography site describes a Telugu TV actress K Sreevani brought up in Hyderabad; tied on name and city only, so rows are Unverified or headline-level.",
+ "summary": "K Sreevani appears to be the Telugu TV actress and anchor known as Sreevani, brought up in Hyderabad. A biography site lists the lead role of Sandhya in the serial Mynaa (2014-2015). TV9 Telugu reported in October 2024 that she was injured in a road accident and later shared a health update. The link to the roster row rests on name and city only.",
+ "achievements": [
+  {
+   "date": "2014-2015",
+   "detail": "Biography site says she played the lead role Sandhya in the Telugu serial Mynaa (Nov 2014 to Jun 2015).",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/telugu/movie-actress/k-sreevani"
+  }
+ ],
+ "background": [
+  {
+   "date": "1989",
+   "detail": "Biography site describes K Sreevani, known as anchor Sreevani, as a Telugu TV serial actress, born 1989 and brought up in Hyderabad.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/telugu/movie-actress/k-sreevani"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Biography site says she married Vikramadhithya Reddy, a choreographer and actor.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/telugu/movie-actress/k-sreevani"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2024-10-28",
+   "detail": "TV9 Telugu reports TV actress Sreevani was injured in a car accident while travelling to Chirala beach with family and later shared an update (she was the victim).",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://tv9telugu.com/entertainment/television/television-actress-srivani-shares-her-health-update-after-injured-in-road-accident-watch-video-1384965.html"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Instagram @kambhammettu_sreevani (K Sreevani, actress and YouTuber, about 300K followers) is a candidate but not recorded: fewer than two independent signals tie it to the roster.",
+  "Indian Kanoon court case 'K Sreevani vs Union Of India' (2026) may be a namesake and was not recorded.",
+  "Private family details on the biography site (parents, siblings) were not recorded.",
+  "Roster follower count is 0, so follower size could not be used to check identity."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

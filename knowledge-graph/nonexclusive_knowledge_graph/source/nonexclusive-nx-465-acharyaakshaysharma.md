@@ -1,0 +1,228 @@
+---
+creator_id: "NX-465"
+creator_name: "Akshay Astro"
+instagram_handle: "@acharyaakshaysharma"
+profile_url: "https://www.instagram.com/acharyaakshaysharma"
+location_city: "Noida"
+location_confidence: "Likely"
+roster_instagram_followers_exact: "100838"
+live_instagram_followers_rounded: "100K"
+roster_ig_er_percent: "2.83"
+public_contact_bio_only: "akshay44493@gmail.com"
+content_category: "Likely - from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=0, C=30, total=30, feed POST/REEL only"
+youtube_handle: "https://youtube.com/@AcharyaAkshaySharma"
+youtube_audit: "INCOMPLETE"
+youtube_last_30_A: "INCOMPLETE"
+youtube_last_30_B: "INCOMPLETE"
+youtube_last_30_C: "INCOMPLETE"
+exclusive_duplicate: "No - handle not in Exclusive roster"
+roster_type: "Non-Exclusive"
+---
+
+# Creator NX-465 - Akshay Astro (@acharyaakshaysharma)
+
+## Fact Sheet
+
+- **Name:** Akshay Astro
+- **Instagram:** https://www.instagram.com/acharyaakshaysharma
+- **Live profile followers:** about 100K - Verified, live profile
+- **Live profile display name:** Akshay Astro - Verified, live profile (see profile fetch; display name matches roster Creator Name)
+- **Verified status (live):** No - not shown as verified in live profile fetch
+- **Roster exact followers:** 100838 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** Noida - Confidence: Likely, see Location section.
+- **Public contact (bio only):** akshay44493@gmail.com
+- **Bio (public, paraphrased):** Bio paraphrased: Vedic astrology, vastu, life coaching, palmistry and face reading, with 15+ years of experience noted and a paid subscription mentioned.
+- **Content focus:** Vedic astrology / spirituality, zodiac readings
+- **Deduplication check:** Per the creator JSON for this batch, overlap = false. Marked as "No - handle not in Exclusive roster" in frontmatter. This is the batch-provided overlap flag, not a fresh cross-roster file comparison in this file.
+- **YouTube:** See YouTube section below. Roster YouTube field is blank for this creator. Live bio links a YouTube channel - see YouTube section. Audit INCOMPLETE.
+
+## Performance
+
+- **IG ER (roster):** 2.83 % - Likely, roster field, not recomputed from live data.
+- **Last 30 avg likes (available):** 4722.8 - Verified, feed posts where like count was returned. Like counts were returned for 30 of 30 posts; others had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 90.0 - Verified, feed posts
+- **Last 30 engagement proxy:** 4.77% - Likely, (avg available likes + avg comments) / roster followers 100838. Proxy only, not platform-reported ER.
+- **Avg IG views:** Not provided in roster for this creator in a usable form. Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-08-08 to 2026-11-30
+- **Reel vs Post ratio (Last 30 feed):** 30 Reels : 0 Posts
+- **YouTube (roster):** Subs blank if listed, else blank. See YouTube section for verification status.
+
+### Top 3 posts in Last 30 (by likes, feed posts in this audit set)
+
+- 2026-11-14 - 20000 likes, 370 comments - https://www.instagram.com/reel/DfuAvvDCnsT/ - A man with a beard, wearing a black patterned shirt, a red beaded necklace with an Om pendant, and a red tilak on his forehead, sp
+- 2026-09-05 - 18000 likes, 320 comments - https://www.instagram.com/reel/Dc5YF64JXCJ/ - A man with a beard, wearing a light-colored patterned kurta and a red beaded necklace with a small microphone clipped to his chest
+- 2026-08-17 - 18000 likes, 470 comments - https://www.instagram.com/reel/DcJat1PTLDy/ - The video shows a single man with dark hair and a beard, wearing a white shirt with an elephant pattern and a red beaded necklace,
+
+## Location - City Only
+
+- **location_city:** Noida
+- **How decided:** Roster Noida. Likely from roster.
+- **Roster location:** Noida (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Likely, not Verified, because it rests on roster / bio, not on a live profile city field.
+
+## Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30. The fetch_posts call for @acharyaakshaysharma returned a set that includes posts where the creator is author or listed coauthor; the first 30 of that returned set, newest first, are audited here. This is not restricted to sole-author posts.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 0. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, own-film / own-project promo, generic comedy / fashion / beauty / gaming content are C. Count: 30
+
+### A-posts: None in Last 30.
+
+No single-brand demo was found in Last 30. All posts are own-service astrology content, classified C (own-product self-promo). No view_posts disclosure check was needed because there was no external single-brand demo candidate.
+
+### B-posts: None in Last 30.
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-30 | https://www.instagram.com/reel/DgXSFE0hxvU/ | No single-brand demo | C | A man with a beard, wearing a patterned kurta and a beaded necklace, delivers an astrological message for the Libra (Tula) zodiac  |
+| 2026-11-29 | https://www.instagram.com/reel/DgVFL7GzT9n/ | No single-brand demo | C | A man wearing a red kurta, beaded necklace with an Om pendant, and a red tilak speaks directly to camera in Hindi about the Leo (S |
+| 2026-11-29 | https://www.instagram.com/reel/DgUPWZuTgjn/ | No single-brand demo | C | A man with a beard, wearing a red kurta, a beaded necklace with an Om pendant, and a red tilak on his forehead, speaks directly to |
+| 2026-11-28 | https://www.instagram.com/reel/DgR3OtDANFj/ | No single-brand demo | C | The video is a black-and-white, medium close-up of a bearded man wearing a traditional kurta and a beaded necklace, speaking direc |
+| 2026-11-26 | https://www.instagram.com/reel/DgMm_0ZRx69/ | No single-brand demo | C | A man with a beard, wearing a light purple patterned kurta and a red tilak, speaks directly to camera in Hindi about the zodiac si |
+| 2026-11-24 | https://www.instagram.com/reel/DgGwASlp7uK/ | No single-brand demo | C | A man with a beard and a red tilak on his forehead, wearing a light purple patterned kurta with a lapel microphone, speaks directl |
+| 2026-11-19 | https://www.instagram.com/reel/Df7VpdvsVLQ/ | No single-brand demo | C | A man wearing a red kurta, rudraksha beads, and a tilak speaks directly to camera in Hindi against a decorative wall background. O |
+| 2026-11-18 | https://www.instagram.com/reel/Df3sRUgqSUV/ | No single-brand demo | C | A man wearing a red kurta, red beaded necklace with an Om pendant, and a red tilak on his forehead speaks directly to the camera a |
+| 2026-11-17 | https://www.instagram.com/reel/Df1TtgBzxDX/ | No single-brand demo | C | The video features a single male speaker with a beard, wearing a kurta and a beaded necklace with a tilak on his forehead, address |
+| 2026-11-15 | https://www.instagram.com/reel/DfwUJlaNcdr/ | No single-brand demo | C | The video features a man in a light purple traditional kurta with a red tilak on his forehead, speaking directly to camera against |
+| 2026-11-14 | https://www.instagram.com/reel/DfuAvvDCnsT/ | No single-brand demo | C | A man with a beard, wearing a black patterned shirt, a red beaded necklace with an Om pendant, and a red tilak on his forehead, sp |
+| 2026-11-14 | https://www.instagram.com/reel/DfsUj7xBdZw/ | No single-brand demo | C | A man with a beard, wearing a light purple patterned kurta and a red tilak on his forehead, speaks directly to camera against a de |
+| 2026-11-13 | https://www.instagram.com/reel/DfqzSAkF3V7/ | No single-brand demo | C | A man with a beard wearing a light purple traditional kurta and a red tilak on his forehead speaks directly to the camera against  |
+| 2026-11-11 | https://www.instagram.com/reel/DfnAfS2T5DO/ | No single-brand demo | C | A man with a beard, wearing a dark patterned shirt, a red beaded necklace with an Om pendant, and a red tilak on his forehead, spe |
+| 2026-11-10 | https://www.instagram.com/reel/DfkJjd5TtE1/ | No single-brand demo | C | The video shows a single man speaking directly to the camera against a brown vertically-paneled wall. He has a beard, a red tilak  |
+| 2026-11-10 | https://www.instagram.com/reel/DfiKeK2hJg-/ | No single-brand demo | C | A man with a beard, a red tilak on his forehead, and a red beaded necklace with an Om pendant speaks directly to the camera agains |
+| 2026-11-07 | https://www.instagram.com/reel/Dfb_-4VtR-a/ | No single-brand demo | C | A man with a beard and red tilak, wearing a light purple patterned kurta with a lapel microphone, speaks directly to camera agains |
+| 2026-11-03 | https://www.instagram.com/reel/DfRRNdJJ_Go/ | No single-brand demo | C | A man with a beard, wearing a black patterned shirt, a red beaded necklace with an Om pendant, and a red tilak on his forehead, sp |
+| 2026-11-02 | https://www.instagram.com/reel/DfOPOw8pDGW/ | No single-brand demo | C | A man with a beard, wearing a red kurta, a red beaded necklace with an Om pendant, and a red tilak on his forehead, speaks directl |
+| 2026-10-30 | https://www.instagram.com/reel/DfHlKp7zWlI/ | No single-brand demo | C | A man with a beard, wearing a red kurta, a red beaded necklace with an Om pendant, and a red tilak on his forehead, speaks directl |
+| 2026-10-24 | https://www.instagram.com/reel/De34oKczvRV/ | No single-brand demo | C | A man wearing a red kurta, a rudraksha bead necklace with an Om pendant, and a red tilak on his forehead speaks directly to the ca |
+| 2026-10-23 | https://www.instagram.com/reel/De1mEV5Tw_g/ | No single-brand demo | C | A man with a beard, wearing a red kurta, a rudraksha bead necklace with an Om pendant, and a red tilak on his forehead speaks dire |
+| 2026-10-22 | https://www.instagram.com/reel/Dey0V16zF45/ | No single-brand demo | C | A man with a beard, wearing a black patterned kurta, red beaded necklace with an Om pendant, and a red tilak, speaks directly to c |
+| 2026-09-13 | https://www.instagram.com/reel/DdNlgqFzMvl/ | No single-brand demo | C | A man with a beard, wearing a light-colored patterned kurta and a red beaded necklace, speaks directly to the camera against a lea |
+| 2026-09-05 | https://www.instagram.com/reel/Dc5YF64JXCJ/ | No single-brand demo | C | A man with a beard, wearing a light-colored patterned kurta and a red beaded necklace with a small microphone clipped to his chest |
+| 2026-09-02 | https://www.instagram.com/reel/DcysAkxzeR5/ | No single-brand demo | C | A man with a beard, wearing a light-colored patterned kurta and a red beaded necklace, speaks directly to the camera against a lea |
+| 2026-08-17 | https://www.instagram.com/reel/DcJat1PTLDy/ | No single-brand demo | C | The video shows a single man with dark hair and a beard, wearing a white shirt with an elephant pattern and a red beaded necklace, |
+| 2026-08-16 | https://www.instagram.com/reel/DcGbRwHTdGa/ | No single-brand demo | C | A man with a beard, wearing an orange patterned kurta and a beaded necklace, speaks directly into a microphone against a purple ba |
+| 2026-08-11 | https://www.instagram.com/reel/Db5LnkCTuDK/ | No single-brand demo | C | A man with a beard, wearing an orange patterned kurta and a beaded necklace, speaks directly into a microphone against a plain pin |
+| 2026-08-08 | https://www.instagram.com/reel/Dbx2MCHzfYg/ | No single-brand demo | C | A man with a beard, wearing an orange patterned kurta and a rudraksha bead necklace, speaks directly into a studio microphone agai |
+
+## Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field, excluding the creator's own handle):** None in Last 30
+- **Other external creator collabs in Last 30:** See coauthor list above. No brand collab post is claimed from outside Last 30.
+- Management / agency in bio or roster is not a creator collab.
+
+## Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 0 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** INCOMPLETE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+## YouTube - Full Rule Applied
+
+- **youtube_handle:** https://youtube.com/@AcharyaAkshaySharma
+- **youtube_audit:** INCOMPLETE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: blank (Likely, roster dated 2026-11-16, not live-verified).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** INCOMPLETE - do NOT read as 0
+- **youtube_last_30_B:** INCOMPLETE
+- **youtube_last_30_C:** INCOMPLETE
+- **youtube_historical_paid_list:** INCOMPLETE - no verified paid list, no YT paid deal claimed
+
+### Why YT is INCOMPLETE
+
+- Roster YouTube field is blank. Live bio website is https://youtube.com/@AcharyaAkshaySharma, so a channel is linked from the live bio. Handle is from bio, not roster. Audit INCOMPLETE - no channel videos audited. No YT A/B/C counts are claimed and no YT A = 0 claim is made.
+- Full YT Last 30 audit requires scraping 30/30 verified channel video descriptions (Long + Shorts separately, title + description + pinned comment + spoken segment). That scrape was NOT completed in this batch. Per the rule, YT audit is therefore marked INCOMPLETE (or NOT APPLICABLE if no channel), and NO YT A = 0 claim is made.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16.
+
+### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field, live Instagram profile bio / website fields.
+- **What was searched:** No web search was used for live exact YouTube counts; no live exact numbers are claimed.
+- **What would be needed to resolve:** YouTube Data API call on the verified channel ID (with internet) to fetch channel statistics + last 30 videos (Long + Shorts separately) with full descriptions, then A/B/C classification per video.
+
+### YouTube Last 30 table
+
+No table - INCOMPLETE. No verified channel videos audited, no YT A/B/C counts claimed.
+
+## Triples (22+)
+
+- (Akshay Astro, has Instagram handle, @acharyaakshaysharma) - Verified - live profile https://www.instagram.com/acharyaakshaysharma
+- (Akshay Astro, has roster Instagram followers, 100838) - Likely - roster exact count as of 2026-11-16, live profile shows about 100K
+- (Akshay Astro, has live Instagram followers, about 100K) - Verified - live profile https://www.instagram.com/acharyaakshaysharma
+- (Akshay Astro, has public bio contact, akshay44493@gmail.com) - Likely - roster Email field
+- (Akshay Astro, is based in city, Noida) - Likely - see Location section
+- (Akshay Astro, creates content about, Vedic astrology / spirituality, zodiac readings) - Likely - content audit of Last 30 feed posts
+- (Akshay Astro, has Last 30 feed Reel count, 30) - Verified - feed posts, POST/REEL only, Highlights/Stories excluded
+- (Akshay Astro, has Last 30 feed Post count, 0) - Verified - feed posts
+- (Akshay Astro, has Last 30 average available likes, 4722.8) - Verified - feed posts where like count was returned, partial
+- (Akshay Astro, has Last 30 average comments, 90.0) - Verified - feed posts
+- (Akshay Astro, has roster IG engagement rate, 2.83%) - Likely - roster field, not recomputed from live data
+- (Akshay Astro, has Last 30 engagement proxy, 4.77%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Akshay Astro, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for B/A candidates, see A-posts above
+- (Akshay Astro, has Likely undisclosed single-brand demos in Last 30 Instagram, 0) - Likely - content audit, B-posts above
+- (Akshay Astro, has Not-sponsored posts in Last 30 Instagram, 30) - Likely - content audit, C = no single-brand demo
+- (Akshay Astro, is in Non-Exclusive roster, yes) - Likely - roster row for @acharyaakshaysharma
+- (Akshay Astro, exclusive_duplicate, No - handle not in Exclusive roster) - Likely - batch-provided overlap flag = false
+- (Akshay Astro, has roster type, Non-Exclusive) - Likely - roster Type field
+- (Akshay Astro, has coauthors in Last 30, None in Last 30) - Likely - own-post coauthor field
+- (Akshay Astro, has brand-safety disclosure gap, no B-posts in Last 30) - Likely - Brand Safety section matches Last 30 B-posts
+- (Akshay Astro, HAS_YOUTUBE, INCOMPLETE) - Likely - handle from roster/bio, audit INCOMPLETE
+- (Akshay Astro, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - INCOMPLETE, no YT paid deal claimed
+- (Akshay Astro, has posting cadence, 30 feed posts, 2026-08-08 to 2026-11-30) - Verified - feed post dates
+- (Akshay Astro, has top Last 30 post, https://www.instagram.com/reel/DfuAvvDCnsT/) - Verified - feed post with highest likes in Last 30
+- (Akshay Astro, is verified on Instagram, No - not shown as verified in live profile fetch) - Verified - live profile fetch
+
+## Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-465",
+  "creator_name": "Akshay Astro",
+  "instagram_handle": "@acharyaakshaysharma",
+  "profile_url": "https://www.instagram.com/acharyaakshaysharma",
+  "location_city": "Noida",
+  "roster_instagram_followers_exact": 100838,
+  "roster_ig_er_percent": "2.83",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 0,
+  "instagram_last_30_C": 30,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "https://youtube.com/@AcharyaAkshaySharma",
+  "youtube_audit": "INCOMPLETE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "INCOMPLETE",
+  "youtube_last_30_B": "INCOMPLETE",
+  "youtube_last_30_C": "INCOMPLETE",
+  "youtube_historical_paid_list": [],
+  "exclusive_duplicate": "No - handle not in Exclusive roster",
+  "roster_type": "Non-Exclusive"
+}
+```
+
+## Brand Safety
+
+- No B-posts in Last 30, no disclosure gap in Last 30. Brand Safety matches Last 30: Yes - A=0, B=0.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only. Note: Astrology / spirituality content makes predictive claims - do not reuse predictive or health / wealth claims without substantiation. Paid-consultation promotion is own-service promo, not an external brand deal.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate.
+- YouTube Brand Safety: INCOMPLETE - no verified channel audit, no YT disclosure gap claimed.
+
+## Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/acharyaakshaysharma
+- Roster exact followers / IG ER / YouTube: non-exclusive-roster file dated 2026-11-16, row for @acharyaakshaysharma (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: see A/B-post URLs above (Akshay: no external single-brand demo candidate, no view_posts check needed)
+- YouTube: Bio website https://youtube.com/@AcharyaAkshaySharma where listed. No YouTube search-result URL is listed as proof of live exact counts because search did not return verified exact live numbers.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.

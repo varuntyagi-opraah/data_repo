@@ -1,0 +1,30 @@
+{
+ "id": "NX-S-067", "name": "Nia Sharma", "reported_minor": false,
+ "identity_note": "Roster has only an 8.2M Instagram follower count, no handle. Name matches the well-known Indian TV actress Nia Sharma; no Instagram handle was verified, so identity rests on name and follower scale (large following consistent with a TV celebrity). Not an adult-status concern: born 1990.",
+ "summary": "Nia Sharma (born 1990, Delhi) is an Indian television actress with a TV career since 2010, known for Jamai Raja, Ishq Mein Marjawan and Naagin 4. She won Khatron Ke Khiladi: Made in India in 2020 and was a finalist in Khatron Ke Khiladi 8 (2017). She appeared in Jhalak Dikhhla Jaa 10 (2022) and Splitsvilla 16 (2026). Press reported backlash in October 2024 over a sponsored reel for a vaginal tightening supplement, and in January 2025 she publicly criticised a talent agency.",
+ "achievements": [
+  {"date":"2020","detail":"Won Khatron Ke Khiladi: Made in India.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nia_Sharma"},
+  {"date":"2017","detail":"Finalist on Khatron Ke Khiladi 8.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nia_Sharma"},
+  {"date":"2012","detail":"Won ITA Best Actress Drama Popular; also ITA Gr8 Face Female in 2015.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nia_Sharma"},
+  {"date":"2022","detail":"Placed 8th on Jhalak Dikhhla Jaa 10.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nia_Sharma"}
+ ],
+ "background": [
+  {"date":"1990","detail":"Born Neha Sharma in Delhi; TV debut 2010 in Kaali - Ek Agnipariksha, breakthrough in Ek Hazaaron Mein Meri Behna Hai (2011-13).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nia_Sharma"},
+  {"date":"2014-2020","detail":"Lead roles in Jamai Raja, Ishq Mein Marjawan, Naagin 4; digital work in Twisted (2017) and Jamai 2.0 (ZEE5).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nia_Sharma"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"2024-10-21","detail":"Posted a sponsored Instagram reel for a women's supplement marketed as vaginal tightening; see controversies.","confidence":"Likely","checked":"article read","url":"https://www.bollywoodshaadis.com/articles/nia-sharma-endorsement-for-tightening-supplements-causes-major-backlash-fans-are-unfollowing-57193"}
+ ],
+ "controversies": [
+  {"date":"2024-10-22","detail":"Bollywood Shaadis reported fans and followers criticised her sponsored reel for a women's 'tightening' supplement and some said they would unfollow; the article reports no response or outcome.","confidence":"Likely","checked":"article read","url":"https://www.bollywoodshaadis.com/articles/nia-sharma-endorsement-for-tightening-supplements-causes-major-backlash-fans-are-unfollowing-57193"},
+  {"date":"2025-01-04","detail":"Free Press Journal reported she criticised talent management firm Panache Entertainment in an Instagram story as unethical and unprofessional; cause not stated, no reported response from the firm.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/amp/entertainment/tum-chya-ho-stay-out-of-my-lane-nia-sharma-calls-out-talent-agency-for-unethical-behaviour-unprofessionalism"},
+  {"date":"-","detail":"Pinkvilla video: she clarified a viral lip injection statement, saying she meant lip gloss and apologised if she misled people (headline/search summary only).","confidence":"Unverified","checked":"headline only","url":"https://www.pinkvilla.com/tv/news/exclusive-video-nia-sharma-clears-air-on-her-viral-lip-injection-statement-says-im-sorry-to-misguide-people-if-1353298"}
+ ],
+ "news": [
+  {"date":"2026","detail":"Appeared on MTV Splitsvilla 16 as a 'Mischief Maker'; also Suhagan Chudail (2024) and Laughter Chefs (2024-25).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Nia_Sharma"}
+ ],
+ "accounts": [],
+ "not_found": ["Instagram handle not confirmed (no page opened linking it); not recorded.","Brand ambassador deals beyond the supplement reel not found.","Relationships and family not recorded; none found in sources opened."],
+ "searches_run": 2
+}

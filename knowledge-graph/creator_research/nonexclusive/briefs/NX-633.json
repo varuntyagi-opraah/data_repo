@@ -1,0 +1,21 @@
+{
+ "id": "NX-633",
+ "name": "Swaraj",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "kiolmaoooo",
+  "followers": 105650,
+  "bio": "Esports Athlete - @team.apexgaming \nStraight Ballin 🗣️\nPMGC25 🇹🇭"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/kiolmaoooo?igsh=MWNxeTkzNHdxcGRoNA==",
+  "instagram_followers": 65900,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

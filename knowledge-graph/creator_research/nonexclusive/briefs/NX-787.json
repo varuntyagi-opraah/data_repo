@@ -1,0 +1,29 @@
+{
+ "id": "NX-787",
+ "name": "Shreyansh",
+ "team": "UNKNOWN",
+ "city_on_roster": "Uttar Pradesh",
+ "instagram": {
+  "handle": "sirf_shreyanshhh",
+  "followers": 279000,
+  "bio": ""
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/sirf_shreyanshhh",
+  "instagram_followers": 279000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-482",
+   "name": "SREYANSH",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

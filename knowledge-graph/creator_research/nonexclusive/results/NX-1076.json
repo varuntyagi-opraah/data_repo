@@ -1,0 +1,28 @@
+{
+  "id": "NX-1076",
+  "name": "Diljeetvarshney2000",
+  "reported_minor": false,
+  "identity_note": "Instagram result matches roster handle @diljeet__varshney, but its display name is Surendra Varshney, not the roster label Diljeetvarshney2000. Identity needs human review.",
+  "summary": "The matched account describes its content as real-life comedy. Its displayed name conflicts with the roster label, so personal claims should wait for identity review.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "The matched Instagram bio describes the account as real-life comedy.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/diljeet__varshney/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "The roster name and Instagram display name differ; no independent resolution was in the digest."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

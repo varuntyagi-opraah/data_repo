@@ -1,0 +1,16 @@
+{
+ "id": "NX-971", "name": "MARSHA", "reported_minor": false,
+ "identity_note": "Instagram result for @marshaunseen (display name 'Marsha Haseen') matches the roster handle and bio. Other 'Marsha' results (a Philadelphia bar, an adult performer) are unrelated namesakes.",
+ "summary": "Marsha Haseen (@marshaunseen) is a football-focused Instagram creator ('Football and Yapping') with about 89K followers. Her bio links @official.unseenhours. No press coverage clearly about her was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes her content as 'Football and Yapping' and links @official.unseenhours.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/marshaunseen/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @marshaunseen, display name Marsha Haseen, about 89K followers at time of search.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/marshaunseen/"}
+ ],
+ "not_found": ["Results about Marsha's bar in Philadelphia and adult performer Marsha May are namesakes and were left out.", "No interviews, awards, brand campaigns or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

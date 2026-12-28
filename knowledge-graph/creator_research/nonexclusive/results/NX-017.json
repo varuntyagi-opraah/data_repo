@@ -1,0 +1,33 @@
+{
+ "id": "NX-017", "name": "Gurmeet Choudhary", "reported_minor": false,
+ "identity_note": "Instagram guruchoudhary, bio 'Actor', 4.6M followers; Wikipedia lists the same handle for actor Gurmeet Choudhary (Ramayan, Khamoshiyan), husband of Debina Bonnerjee.",
+ "summary": "Gurmeet Choudhary (born 1984, Bhagalpur, Bihar) is an Indian TV and film actor who became known as Lord Ram in Ramayan (2008-09). He won Jhalak Dikhhla Jaa season 5 and has appeared in films such as Khamoshiyan, Paltan and Tum Mere Ho (2026) and web series Commander Karan Saxena. He is married to actress Debina Bonnerjee, and the couple appear together on reality shows and social media. His foundation ran Covid care work and he received a Maharashtra Governor award in 2021. No controversies or press-reported brand deals were found.",
+ "achievements": [
+  {"date":"2012","detail":"Winner of Jhalak Dikhhla Jaa season 5; runner-up in Nach Baliye 6 and Khatron Ke Khiladi 5, per Wikipedia.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Gurmeet_Choudhary"},
+  {"date":"2025","detail":"First runner-up with Debina Bonnerjee in Pati Patni Aur Panga.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Gurmeet_Choudhary"},
+  {"date":"2021","detail":"Received an award from Maharashtra Governor for Covid relief work (Debina received a social media influencer award at the same event).","confidence":"Likely","checked":"headline only","url":"https://www.devdiscourse.com/article/entertainment/1722553-gurmeet-debina-express-happines-on-receiving-award-by-governor-of-maharashtra-bhagat-singh-koshyari"},
+  {"date":"2025","detail":"Reported to have received the Bihar Gaurav Award (July 2025).","confidence":"Unverified","checked":"search summary","url":"https://www.lokmattimes.com/entertainment/felt-truly-special-accepting-this-recognition-gurmeet-choudhary-on-getting-bihar-gaurav-award"}
+ ],
+ "background": [
+  {"date":"1984","detail":"Born 1984 in Jairampur, Bhagalpur, Bihar; rose to fame as Lord Ram in Ramayan (2008-09), then Geet - Hui Sabse Parayi and Punar Vivaah.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Gurmeet_Choudhary"},
+  {"date":"2015","detail":"Film debut Khamoshiyan (2015); later Wajah Tum Ho, Paltan, The Wife, Tum Mere Ho (2026); web series Commander Karan Saxena and Yeh Kaali Kaali Ankhein (2024).","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Gurmeet_Choudhary"},
+  {"date":"-","detail":"The Gurmeet Choudhary Foundation opened a post-Covid care centre in his hometown.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Gurmeet_Choudhary"}
+ ],
+ "family": [
+  {"date":"2011","detail":"Married actress Debina Bonnerjee in 2011; they have two young daughters (not named here) and share family content publicly.","confidence":"Unverified","checked":"article read","url":"https://en.wikipedia.org/wiki/Gurmeet_Choudhary"},
+  {"date":"2026-11-11","detail":"Own Instagram birthday post for Debina (@divishaadiva is a family account; not a public-figure relative).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfoiOiGxnay/"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date":"2024","detail":"Online users claimed Debina favoured one daughter; Gurmeet publicly rejected the claim (trolling, not a legal matter), per Bollywood Shaadis (headline only).","confidence":"Unverified","checked":"headline only","url":"https://www.bollywoodshaadis.com/articles/gurmeet-choudhary-reacts-to-people-calling-debina-bonnerjee-partial-towards-divisha-53785"}
+ ],
+ "news": [
+  {"date":"2026-11-06","detail":"Own Instagram post about the song 'Tum Mere Ho' from his 2026 film of the same name.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfZnpD1CzbZ/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @guruchoudhary, about 4.6M followers.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/guruchoudhary/"}
+ ],
+ "not_found": ["No press-reported brand deals or ambassadorships found; Wikipedia lists none.","No real controversies found; only social media trolling of his wife.","Lokmat Times page refused (403), not retried.","No vehicles or other official accounts found."],
+ "searches_run": 1
+}

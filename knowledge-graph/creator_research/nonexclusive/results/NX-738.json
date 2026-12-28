@@ -1,0 +1,20 @@
+{
+ "id": "NX-738", "name": "Adarsh Gupta", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram handle adarshguptaofficial (Ranchi, Jharkhand) and its bio/posts in the brief. Web searches found no page about this account; a Qoruz profile for a different handle (adarshh.gupta, Mumbai, education content, ~2M followers) is a namesake and was not used.",
+ "summary": "Adarsh Gupta runs the Instagram account adarshguptaofficial (about 159K followers per the brief), based in Ranchi, Jharkhand. His content is mother-son ('maa beta') family comedy, and his bio tags his mother's account @tittu_ki_mummy, who appears in the sketches. In a November 2026 post he clarified that wedding-style content was only a shoot and that he is not married. No press coverage, press-reported brand deals, awards or controversies were found.",
+ "achievements": [], "background": [],
+ "family": [
+  {"date": "-", "detail": "Instagram bio tags his mother's creator account @tittu_ki_mummy; the pair make 'maa beta' comedy sketches.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/adarshguptaofficial/"},
+  {"date": "2026-11-13", "detail": "Post caption states he has not married and that wedding-style content was only a shoot.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/Dfrbab1z-EK/"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram adarshguptaofficial, mother-son family comedy from Jharkhand.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/adarshguptaofficial/"}
+ ],
+ "not_found": [
+  "Searches on the handle, 'tittu ki mummy' and Adarsh Gupta Jharkhand comedy returned no press or interviews about this creator.",
+  "Namesake: qoruz.com profile for @adarshh.gupta (Mumbai, education) is a different person; not used.",
+  "No YouTube, Facebook or X account confirmed; no awards, brand-deal press or controversies found."
+ ],
+ "searches_run": 2
+}

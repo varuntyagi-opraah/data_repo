@@ -1,0 +1,29 @@
+{
+ "id": "NX-302",
+ "name": "Sachin Singh",
+ "reported_minor": false,
+ "identity_note": "Instagram account @spysachin._, named Sachin Singh, matches the roster handle and bio. News results (a TMC councillor, an NDTV editor, an Agniveer, a chef, journalists and a footballer named Sachin Singh) are namesakes and were not used.",
+ "summary": "Sachin Singh (@spysachin._) is a Noida-based creator with about 47K Instagram followers who posts funny, relatable reels. His bio directs collaboration enquiries to a second account, @ewwsachin__. One of his reels from September 2026 shows about 1M likes and 19K comments. The digest has no press coverage of him.",
+ "achievements": [
+  {"date": "2026-09-21", "detail": "A reel on his account dated 21 Sep 2026 shows about 1M likes and 19K comments.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/spysachin._/"}
+ ],
+ "background": [
+  {"date": "2026-11-11", "detail": "He posts reels tagged #funny and #relatable.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/spysachin._/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @spysachin._ with about 47K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/spysachin._/reels/"},
+  {"date": "-", "detail": "His bio directs collaboration DMs to a second Instagram account, @ewwsachin__.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/spysachin._/"}
+ ],
+ "not_found": [
+  "News headlines about a TMC councillor, an NDTV executive editor, an Agniveer, a chef and a footballer named Sachin Singh are namesakes and were not used.",
+  "No press, awards, brand campaigns or controversies were found.",
+  "The contact email in his bio was not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

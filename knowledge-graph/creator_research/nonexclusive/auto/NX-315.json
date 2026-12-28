@@ -1,0 +1,26 @@
+{
+ "id": "NX-315",
+ "name": "Amar Babar",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2020-09-20",
+   "detail": "Headline (Bangladesh Post): Premiere of ‘Amar Babar Naam’ about Bangabandhu held - Bangladesh Post",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGE5cF9yWHlvOWIzenk0TmNRZGRzdmQyVDdYN3pmWXhKX0JpM2NISlM0cnBaSmgwSm40NUVWTjhOUkRaWHZWckMtUWJlZlNxRk1EdTNWZk9KaU1Qd3FjMjFXWWQtQy12VWtTSklrcG43RDg3NTRrZUk1SUU1NGZES1UzR0VHXzI1UmFOWGhqaFN4RkE?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

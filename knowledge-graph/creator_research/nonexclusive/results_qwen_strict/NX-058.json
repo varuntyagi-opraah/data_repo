@@ -1,0 +1,67 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Finalist for @playground_global.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vaibhavdixit_india/"
+  },
+  {
+   "date": "-",
+   "detail": "Featured on Netflix's MTV Roadies.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vaibhavdixit_india/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vaibhavdixit_india/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @vaibhavdixit_india with 340K followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vaibhavdixit_india/"
+  },
+  {
+   "date": "-",
+   "detail": "Managed by @its.preettyy.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/vaibhavdixit_india/"
+  },
+  {
+   "date": "-",
+   "detail": "Active on Threads as @vaibhavdixit_india.",
+   "confidence": "Likely",
+   "checked": "Threads profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@vaibhavdixit_india"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Full name verification beyond handle",
+  "Specific brand partnerships or ambassador roles",
+  "Age or birth date"
+ ],
+ "reported_minor": false,
+ "id": "NX-058",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "NX-S-157",
+ "name": "VGYAN TECH",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @vgyan4k; the channel description points to instagram.com/vgyan.tech and that Instagram bio cites 480K+ YouTube subscribers with 145K followers, close to the roster's 143K.",
+ "summary": "VGYAN TECH is an Indian tech YouTube channel (@VGYAN4K, about 483K subscribers) covering gadget reviews, comparisons and buying advice. Its Instagram @vgyan.tech has about 145K followers. A stats site ranks it in Science & Technology with about 192.9M views. No press coverage was found in the digest.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "AskNaveen lists the channel with 483.0K subscribers and 192.9M views in Science & Technology.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://asknaveen.com/channel/@vgyan4k"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel VGYAN TECH (@VGYAN4K); description says post-production is by Team 121 Creators.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@VGYAN4K"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @vgyan.tech (about 145K followers), linked from the YouTube description; candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "own post",
+   "url": "https://www.instagram.com/vgyan.tech/"
+  }
+ ],
+ "not_found": [
+  "No news, awards, brand deals or controversies found in the digest.",
+  "Creator's personal name not found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

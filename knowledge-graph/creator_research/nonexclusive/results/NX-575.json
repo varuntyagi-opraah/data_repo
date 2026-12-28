@@ -1,0 +1,24 @@
+{
+ "id": "NX-575",
+ "name": "Khushi",
+ "reported_minor": false,
+ "identity_note": "Instagram result for @khushi_popley matches the roster bio. Times of India and NDTV 'Khushi' topic pages are about namesakes. Possible duplicate NX-227 shares only the single name Khushi and was not merged.",
+ "summary": "Khushi posts as @khushi_popley (about 61K Instagram followers, 231 posts) and lists Mumbai in her bio. A small fan account (@khushi._popley) exists. No press coverage was found.",
+ "achievements": [
+  {"date": "-", "detail": "A fan account @khushi._popley (about 1.3K followers) is dedicated to her.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/khushi._popley/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Instagram bio lists Mumbai as her location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/khushi_popley/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @khushi_popley, about 61K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/khushi_popley/"}
+ ],
+ "not_found": ["Times of India and NDTV 'Khushi' topic pages (including a Bigg Boss 20 item about Mahhi Vij's daughter) are namesakes.", "No news, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

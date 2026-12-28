@@ -1,0 +1,44 @@
+{
+ "id": "NX-056",
+ "name": "Bharat Madaan",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads results for @bharatmadaan7 match the roster handle and bio.",
+ "summary": "Bharat Madaan (@bharatmadaan7) is a Mumbai-based Instagram creator with about 329K followers, represented by @pranimedia.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Mumbai and says he is represented by @pranimedia.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/bharatmadaan7/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @bharatmadaan7, about 329K followers and 1,037 posts.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/bharatmadaan7/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @bharatmadaan7.",
+   "confidence": "Verified",
+   "checked": "search result",
+   "url": "https://www.threads.com/@bharatmadaan7"
+  }
+ ],
+ "not_found": [
+  "@bharatmadaan (717 followers) not confirmed as his; left out.",
+  "No news, brand campaigns or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

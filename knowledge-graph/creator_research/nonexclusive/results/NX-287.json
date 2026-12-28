@@ -1,0 +1,12 @@
+{
+ "id": "NX-287", "name": "Vanshika Rathore", "reported_minor": false,
+ "identity_note": "Instagram @vanshiikarathore matches the roster handle and bio. An India Today 2022 video about a 22-year-old scrap artist named Vanshika Rathore from Jabalpur does not mention the handle or comedy content and was excluded as a possible namesake; @vanshikarathore is a different account.",
+ "summary": "Vanshika Rathore (@vanshiikarathore) is a funny/relatable content creator with about 39K Instagram followers; the roster lists Indore. Her bio points to a second account, @chatpativanshiika. The digest has no press coverage that clearly refers to her.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @vanshiikarathore with about 39K followers and 454 posts, describing funny/relatable content; bio links a second account @chatpativanshiika.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vanshiikarathore/"}
+ ],
+ "not_found": ["India Today story on a Jabalpur scrap artist of the same name not attributed (no handle or niche match).", "No awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "NX-1054", "name": "SANSKAR SHARMA", "reported_minor": false,
+ "identity_note": "Anchored on the roster Instagram @indiantrainman and YouTube channel Indian Train Man (@indiantrainman), which share the same handle and business contact. No press source found naming Sanskar Sharma as the channel owner.",
+ "summary": "Sanskar Sharma runs the Indian Train Man YouTube channel (about 177K subscribers) and the Instagram account @indiantrainman (about 5K followers), listed on the roster in Indore. The channel explains Indian railways, infrastructure and business topics. Its uploads go back to at least 2019, including a long-running 'Rail Talks' news series. No press coverage, brand deals or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"2019","detail":"The channel ran a numbered 'Rail Talks' railway news series in 2019 (episode #234 by December 2019).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=uibeDuERzOc"},
+  {"date":"2023-08-20","detail":"The channel covers infrastructure topics beyond railways, for example a video on the CAG report about the Dwarka Expressway.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Z27xKAj-rKc"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'Indian Train Man' (@indiantrainman), about 177K subscribers per the roster and platform data.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@indiantrainman"},
+  {"date":"-","detail":"Instagram @indiantrainman, bio 'Infrastructure | Business | Railways', about 5.1K followers, links to the YouTube channel.","confidence":"Verified","checked":"own post","url":"https://instagram.com/indiantrainman"}
+ ],
+ "not_found": ["Two searches ('Indian Train Man' Sanskar Sharma; with Indore/infrastructure) found no press, interviews, awards or brand deals naming him.", "A 'YouTuber assaulted by pantry staff' story in search results concerns a different YouTuber (Vishal Sharma), not this creator.", "Fetching the YouTube about page returned no usable content."],
+ "searches_run": 2
+}

@@ -1,0 +1,24 @@
+{
+ "id": "NX-1030", "name": "Piyush Rawat", "reported_minor": false,
+ "identity_note": "Roster accounts are Instagram @piyushxsthetic and YouTube @rawat_jionly ('only Piyush'). Both give Grath Entertainment as his management. Facts come only from his own channel posts listed in the brief. Web search found no pages about him.",
+ "summary": "Piyush Rawat is a New Delhi-listed fitness, fashion and skincare creator, managed by Grath Entertainment. His YouTube channel 'only Piyush' (@rawat_jionly) has about 134K subscribers, and his Instagram (@piyushxsthetic) has about 15K followers. His Instagram bio tags the clothing brand Snitch. No press coverage was found.",
+ "achievements": [
+  {"date":"-","detail":"The YouTube channel 'only Piyush' has about 134K subscribers (platform data in the brief), above the 100K Silver Play Button threshold.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@rawat_jionly"},
+  {"date":"2026-05-15","detail":"He posted a video titled 'FREE THINGS FOR A SILVER PLAY BUTTON'. Whether he received the award was not confirmed from the title alone.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=CQvUTLWS88A"}
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [
+  {"date":"2025-10-24","detail":"Posted a Short saying he bought a new bike ('New bike le li'). The model was not identified.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=rVo7VZhClaM"}
+ ],
+ "brand_press": [
+  {"date":"-","detail":"His Instagram bio tags @snitch.co.in (Snitch clothing brand) and says he is managed by @grathentertainment.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/piyushxsthetic/"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel 'only Piyush' (@rawat_jionly), roster account.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@rawat_jionly"},
+  {"date":"-","detail":"Instagram @piyushxsthetic, roster account.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/piyushxsthetic/"}
+ ],
+ "not_found": ["A search for the name with both handles found no news, interviews, brand campaigns or controversies. Similar-name channels (PiyushX, piyush ka facts, Piyush Joshi Gaming) are namesakes and were excluded.", "Whether he received a Silver Play Button was not confirmed. The bike model was not identified."],
+ "searches_run": 1
+}

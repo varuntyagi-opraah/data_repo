@@ -1,0 +1,75 @@
+{
+ "id": "NX-S-100",
+ "name": "Akriti Negi",
+ "reported_minor": false,
+ "identity_note": "Roster has only a name and 689K followers. Instagram @akritinegi_official (about 1M followers, bio naming Splitsvilla X5 and Roadies 19) matches the name and follower scale, and several biography sites describe the same reality-TV influencer; treated as a candidate, not confirmed by the roster.",
+ "summary": "Akriti Negi is a reality TV personality and social media influencer. The Instagram account @akritinegi_official describes her as the MTV Splitsvilla X5 winner and an MTV Roadies 19 Karm Ya Kaand contestant, and gives Mumbai as her location. Biography sites say she was born in 2002 in Lucknow. No press-reported brand deals or controversies were found.",
+ "achievements": [
+  {
+   "date": "2024",
+   "detail": "Instagram @akritinegi_official bio states she is the MTV Splitsvilla X5 winner.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/akritinegi_official/"
+  },
+  {
+   "date": "2023",
+   "detail": "Instagram bio tags MTV Roadies 19 Karm Ya Kaand; a biography site says this was her TV debut in 2023.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/akritinegi_official/"
+  }
+ ],
+ "background": [
+  {
+   "date": "2002",
+   "detail": "Biography sites report birth year 2002 in Lucknow, Uttar Pradesh.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://knowlepedia.org/wiki/Akriti_Negi"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram bio lists Mumbai as her location.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/akritinegi_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "A wiki-style site says she is a contestant on the latest season of Rise and Fall alongside Pawan Singh.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://knowlepedia.org/wiki/Akriti_Negi"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @akritinegi_official, about 1M followers and 679 posts; candidate, not confirmed by the roster (name and follower scale match).",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/akritinegi_official/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel 'Akriti Negi'; candidate, not confirmed by the roster.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.youtube.com/channel/UCnelzjYkrAf8pHaVIEROJZg"
+  }
+ ],
+ "not_found": [
+  "Roster gives no handle; identity rests on name and follower scale.",
+  "Biography sites give conflicting birth dates (July 20 vs August 2, 2002); only year recorded.",
+  "No press-reported brand deals or controversies found; ceocolumn mentions both only generically."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

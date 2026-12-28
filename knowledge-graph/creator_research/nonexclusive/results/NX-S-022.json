@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-022",
+ "name": "noobin_johny",
+ "reported_minor": false,
+ "identity_note": "The roster gives only the name 'noobin_johny' and about 156K Instagram followers, with no URL. 'Noobin Johny' is an unusual name. The only public figure found with it is the Malayalam TV actor known for the Asianet serial Kudumbavilakku, which fits an account of this size. The link between that actor and the roster row rests on the name alone and was not confirmed through a roster URL, so treat it as likely, not certain.",
+ "summary": "Noobin Johny is a Malayalam television actor and model, best known for playing Prateesh in the Asianet serial Kudumbavilakku. Asianet News reports that he came to TV from modelling and is known for his focus on fitness. In 2022 he married Josephine, a doctor who has acted in Malayalam films including Thoppil Joppan. No press brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "2022", "detail": "Asianet News reports that he moved from modelling into television and became widely known for playing Prateesh in the serial Kudumbavilakku.", "confidence": "Likely", "checked": "article read", "url": "https://www.asianetnews.com/entertainment-news/kudumbavilakku-fame-noobin-johny-gets-married-rh8cc9"},
+  {"date": "2022", "detail": "Asianet News gives his hometown as Rajakkad in Idukki district, Kerala, and says he is known for fitness.", "confidence": "Likely", "checked": "article read", "url": "https://www.asianetnews.com/entertainment-news/kudumbavilakku-fame-noobin-johny-gets-married-rh8cc9"}
+ ],
+ "family": [
+  {"date": "2022-08", "detail": "Asianet News reported his marriage to Josephine, a doctor who has acted in Malayalam films including Thoppil Joppan, after a long relationship.", "confidence": "Likely", "checked": "article read", "url": "https://www.asianetnews.com/entertainment-news/kudumbavilakku-fame-noobin-johny-gets-married-rh8cc9"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "The roster has no Instagram or YouTube URL, so the link to the actor Noobin Johny rests on the name match only.",
+  "The exact-handle search returned only unrelated usernames.",
+  "No press brand deals, awards, controversies or other official accounts were found within the search budget. An Instagram account was not confirmed by two independent signals, so none is recorded."
+ ],
+ "searches_run": 2
+}

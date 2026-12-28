@@ -1,0 +1,29 @@
+{
+ "id": "NX-653",
+ "name": "Simpp Gaming",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "simpp_bgmi",
+  "followers": 173137,
+  "bio": "Esports Athlete - \nCC & Streamer - @godlike.in \n📩 - simppgaming21@gmail.com\n YouTube Channel Link👇"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-08-22",
+    "text": "⚠️ CAUTION: The substance shown in this video is only sugar and does not contain any drugs or harmful substances. This content has been crea",
+    "url": "https://www.instagram.com/p/DcWV5jVJxrz/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/simpp_bgmi?igsh=ZzRpYW8zend3dGh5",
+  "instagram_followers": 198000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

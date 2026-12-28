@@ -7,6 +7,8 @@
 | [Wrapped app profile metrics](wrapped/2026/app-profile-metrics.csv) | 265 profile records with the app's assigned song and artist, followers, views, and available engagement counts |
 | [Post-level evidence](wrapped/2026/evidence/README.md) | 36,314 unique Instagram reels and 16,681 unique YouTube uploads, including observation dates and available reel song credits |
 | [Creator and brand knowledge graph](knowledge-graph/README.md) | Creator profiles, brand sectors, and dated creator–brand relationships with public evidence links |
+| [Original creator research](knowledge-graph/README.md#source-files) | Source Markdown, final dossiers, graph tables and research history from the local knowledge graph |
+| [CS-TM WhatsApp dataset](whatsapp/cs-tm/) | Merged transcript, passages, attachments index, source-line map, manifest and searchable SQLite database |
 
 ## Which song and view fields to use
 
@@ -20,7 +22,7 @@ The supplemental workbook preserves Instagram identity holds and partial-coverag
 
 Keep corrected files at the same path and record the source and observation date in the commit. Create a year folder for a new Wrapped edition. Keep supplemental cohorts under their year. Update graph joins and evidence links together.
 
-The workbook builder uses Python 3 and openpyxl. It takes the local Opraah workspace and Downloads directory as arguments. It reads the internal source workbooks, soundtrack metadata, confirmed YouTube collection, and the local Wrapped app checkout. It writes the published workbooks and app CSV in this repository. The original workbooks, signed media links, agreements, contact details and WhatsApp transcript stay in the internal archive.
+The workbook builder uses Python 3 and openpyxl. It takes the local Opraah workspace and Downloads directory as arguments. It reads the internal source workbooks, soundtrack metadata, confirmed YouTube collection, and the local Wrapped app checkout. It writes the published workbooks and app CSV in this repository. These workbook exports omit signed media links, agreements and private contact fields. The separate CS-TM directory contains the original merged chat files.
 
 ```sh
 python3 tools/build_wrapped.py /path/to/Opraah /path/to/Downloads

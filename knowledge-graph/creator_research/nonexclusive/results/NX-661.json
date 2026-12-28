@@ -1,0 +1,20 @@
+{
+  "id": "NX-661",
+  "name": "Dobby Is Live",
+  "reported_minor": false,
+  "identity_note": "The roster handle @deepanshi_rawat5 appears in third-party fan-page and repost results, but no official creator profile was returned.",
+  "summary": "No attributable new creator fact was found in the digest.",
+  "achievements": [],
+  "background": [],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "A result for @deepanshirawat05 explicitly identifies itself as a fan page, so it was excluded."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

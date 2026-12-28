@@ -1,0 +1,56 @@
+{
+ "id": "NX-1141",
+ "name": "Gayatri Aggarwal",
+ "team": "OpenAI",
+ "city_on_roster": "Bengaluru",
+ "instagram": {
+  "handle": "gayatri.tech",
+  "followers": 246990,
+  "bio": "Showing the world what AI can really do \nCEO, Altrd - making companies AI-ready\nCheck your company's AI Readiness 👇🏻"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@gayatri.agrawal",
+  "title": "Gayatri Agrawal",
+  "subscribers": 6180,
+  "description": "Making AI easy to understand and use. Founder of ALTRD.\n\nHi, I’m Gayatri. I run ALTRD, where we help businesses put AI to work. Here, I bring you what I’m learning along the way.\n\nI break down new developments, try tools on real tasks, and talk to the people building the technology changing our lives. You’ll also get a look behind the scenes of building an AI company.\n\nMy goal is simple: help you understand what’s changing, why it matters, and what you can do with it.\n\nWhether you’re curious about AI, building something of your own, or figuring out where to begin, you’re welcome here.\n\n"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-08",
+    "text": "Beautiful messages from some of our favourite people🥹❤️ This time last year, we were full force mein preparing for what would turn out to be",
+    "url": "https://www.instagram.com/p/DffEJduChje/"
+   },
+   {
+    "date": "2025-12-01",
+    "text": "How I Used AI to Create My Dream Wedding After-Party Dress.",
+    "url": "https://www.youtube.com/watch?v=8vOqT34z9RA"
+   },
+   {
+    "date": "2024-07-10",
+    "text": "Celebrating Healthians 10th Anniversary with a CGI Spectacle by Altrd",
+    "url": "https://www.youtube.com/watch?v=VIkeHJoK7RA"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-11-14",
+    "text": "Protect yourself from SCAMMERS with ChatGPT",
+    "url": "https://www.youtube.com/watch?v=bP_aJPtlRe4"
+   },
+   {
+    "date": "2026-10-13",
+    "text": "An AI filed a fake murder tip with the Philadelphia police. Microsoft’s CEO wants an emergency brake on every AI model. So I had Claude make",
+    "url": "https://www.instagram.com/p/Deb81KpNGyn/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/gayatri.tech",
+  "instagram_followers": 247598,
+  "youtube_url": "https://www.youtube.com/@gayatri.agrawal",
+  "youtube_subscribers": 6050
+ },
+ "possible_duplicate_roster_rows": []
+}

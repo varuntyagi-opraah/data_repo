@@ -1,0 +1,12 @@
+{
+ "id": "NX-261", "name": "Akshaya Dhondhi", "reported_minor": false,
+ "identity_note": "Instagram @akshaya_dhondi (display name 'Ruhi!') matches the roster handle and bio.",
+ "summary": "Akshaya Dhondhi (@akshaya_dhondi, display name Ruhi!) has about 38K Instagram followers; her bio gives Hyderabad and invites paid collaborations and promotions. The bio points to a YouTube channel, but its URL is not in the digest. No press coverage was found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @akshaya_dhondi (display name Ruhi!) with about 38K followers and 175 posts; bio mentions a YouTube channel.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/akshaya_dhondi/"}
+ ],
+ "not_found": ["YouTube channel URL not in digest.", "No press, awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

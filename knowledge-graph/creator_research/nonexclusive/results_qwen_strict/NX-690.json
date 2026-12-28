@@ -1,0 +1,59 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Acted in the television series Diya Aur Bati Hum, Shakti, and Dil Se Dil Tak.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/poojaa_singh_/"
+  },
+  {
+   "date": "-",
+   "detail": "Acted in the movie GUDHAL.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/poojaa_singh_/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/poojaa_singh_/"
+  },
+  {
+   "date": "-",
+   "detail": "Took dancing classes as a child at Rabindranath Tagore School.",
+   "confidence": "Unverified",
+   "checked": "Aggregator site (Famous Birthdays); machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.famousbirthdays.com/people/pooja-singh.html"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @poojaa_singh_ has 413,580 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/poojaa_singh_/"
+  }
+ ],
+ "not_found": [
+  "Professional background as a TV actress is not confirmed in the provided page extracts; the only extract refers to a namesake who is a fashion editor at Mint.",
+  "YouTube channel details are missing from the digest.",
+  "Birth date is listed in an aggregator but not confirmed in a primary source extract."
+ ],
+ "reported_minor": false,
+ "id": "NX-690",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

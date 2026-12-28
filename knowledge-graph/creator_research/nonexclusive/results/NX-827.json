@@ -1,0 +1,37 @@
+{
+ "id": "NX-827",
+ "name": "Silpa",
+ "reported_minor": false,
+ "identity_note": "Instagram @silpa.ns (search snippet) matches the roster bio.",
+ "summary": "Kochi-based travel, fashion and lifestyle creator Silpa (@silpa.ns, about 222K Instagram followers; YouTube @silpans). Bio says she works as a data engineer. Runs a travel page and a personal account.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio says she is a data engineer based in Kochi.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/silpa.ns/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio links travel page @travel_tales_by_silpa and personal account @silpa.ns.2.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/silpa.ns/"
+  }
+ ],
+ "not_found": [
+  "No news, brand campaigns or controversies found.",
+  "@silpa_ns_ (98 followers) not linked; left out."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

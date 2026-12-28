@@ -1,0 +1,34 @@
+{
+ "id": "NX-S-486",
+ "name": "MANOJ CHAUHAN",
+ "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @BestApproach ('Best Approach - Manoj Chauhan Sir'). The Unacademy educator profile @MCSir (Manoj Chauhan, IIT JEE mathematics) matches the career history in the channel description, which names Unacademy from 2018 to 2025. No duplicate roster rows.",
+ "summary": "Manoj Chauhan ('MC Sir') is an IIT JEE mathematics educator who runs the YouTube channel Best Approach (about 155K subscribers). His channel describes him as a B.Tech graduate of IIT Delhi with 18+ years of teaching, including Bansal Classes Kota, Etoos, Vibrant Academy and Unacademy (2018-25), and at Careerwill since 2025. His Unacademy profile shows 147M watch minutes and now says he is no longer associated with Unacademy. The channel says he mentored students who reached AIR 1 (three times), 12, 18 and 24. That claim comes from his own channel and was not independently confirmed. No press brand deals or controversies were found.",
+ "achievements": [
+  {"date": "-", "detail": "His YouTube channel description says he mentored students who reached AIR 1 (three times), AIR 12, 18 and 24 in IIT JEE; this is his own claim.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@bestapproach"},
+  {"date": "-", "detail": "His Unacademy educator profile shows 147M watch minutes.", "confidence": "Verified", "checked": "article read", "url": "https://unacademy.com/@MCSir/batches"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His channel describes him as a B.Tech graduate from IIT Delhi with 18+ years of teaching experience.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@bestapproach"},
+  {"date": "2008-2025", "detail": "His channel lists senior mathematics faculty roles at Bansal Classes Kota (2008-11), Etoos (2011-13), Vibrant Academy (2013-18) and Unacademy (2018-25), and Careerwill from 2025.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@bestapproach"},
+  {"date": "2022", "detail": "Unacademy listed his IIT JEE mathematics classes as taught in Hindi with notes in English.", "confidence": "Likely", "checked": "article read", "url": "https://unacademy.com/a/top-classes-of-2022-by-manoj-chauhan.html"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date": "2025", "detail": "His Unacademy profile states that the educator is no longer associated with Unacademy, though his courses remain accessible; his channel says he moved to Careerwill in 2025.", "confidence": "Verified", "checked": "article read", "url": "https://unacademy.com/@MCSir/batches"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel Best Approach - Manoj Chauhan Sir (@BestApproach), about 155K subscribers.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@bestapproach"},
+  {"date": "-", "detail": "Unacademy educator profile @MCSir (no longer active on the platform).", "confidence": "Likely", "checked": "article read", "url": "https://unacademy.com/@MCSir/batches"}
+ ],
+ "not_found": [
+  "The 'award' and 'incident' videos in the brief are student quiz winners, motivational videos and maths-question titles. None is an award won or an incident involving the creator.",
+  "No press coverage of his move to Careerwill was found; it rests on his channel description.",
+  "No independent confirmation of the AIR mentoring claims. One biography-type site repeats them, and it was not used.",
+  "No Instagram account was confirmed by two independent signals, so none is recorded. No press brand deals or controversies found."
+ ],
+ "searches_run": 2
+}

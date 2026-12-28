@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-507", "name": "Rajpal Yadav", "reported_minor": false,
+ "identity_note": "Roster row has only a 6.5M Instagram follower count and no handle or URL. Press articles refer to the Bollywood actor-comedian Rajpal Yadav (born 1971, National School of Drama alumnus); the roster follower size is consistent with that actor but no official Instagram handle was confirmed, so the link between the roster row and the actor is probable, not verified. No duplicate roster rows.",
+ "summary": "Rajpal Yadav is a Hindi film actor and comedian (born 1971) known for comic roles, with a breakthrough in Jungle (2000). In 2026 he featured in a Yes Madam ad campaign and was widely covered over a long-running cheque-bounce case, for which he surrendered at Tihar Jail in February 2026 to serve a six-month sentence. Other coverage includes an October 2024 Diwali remarks backlash and apology and an April 2026 awards-show joke row. Instagram handle not confirmed.",
+ "achievements": [],
+ "background": [
+  {"date":"1971","detail":"Reported birth year 1971, born in or near Shahjahanpur, Uttar Pradesh (sources differ on exact place); alumnus of the National School of Drama; breakthrough role in Ram Gopal Varma's Jungle (2000).","confidence":"Unverified","checked":"search summary","url":"https://en.wikipedia.org/wiki/Rajpal_Yadav"},
+  {"date":"2010","detail":"Directed his debut film Ata Pata Laapata, funded by a loan of about Rs 5 crore from Murali Projects; the film failed at the box office, which led to the later cheque-bounce cases.","confidence":"Likely","checked":"article read","url":"https://gulfnews.com/entertainment/why-is-rajpal-yadav-in-tihar-jail-the-rs-90-million-cheque-bounce-case-explained-1.500439100"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-03-13","detail":"Yes Madam (home salon and spa platform) ran an ad film with Rajpal Yadav and influencer Tanya Mittal, its first collaboration with him, reviving his Chota Don character from Partner (2007); produced by Footloose Films. The brand CEO had earlier said it would work with him on an ad film.","confidence":"Likely","checked":"article read","url":"https://indiantelevision.com/?p=218182"},
+  {"date":"2024-11-03","detail":"After the Diwali remarks, critics said he had appeared in meat or biryani ads; the article names no brands.","confidence":"Unverified","checked":"article read","url":"https://www.republicworld.com/entertainment/bollywood/rajpal-yadav-diwali-and-meat-controversy-explained-why-is-bhool-bhulaiyaa-3-star-getting-trolled"}
+ ],
+ "controversies": [
+  {"date":"2018-04","detail":"A magistrate's court convicted Yadav and his wife in cheque-bounce cases (Negotiable Instruments Act s.138) over a loan for his 2010 film and sentenced him to six months; a sessions court upheld it in 2019. The Delhi High Court suspended the conviction in June 2024 on condition of settlement efforts, then on 2 Feb 2026 ordered him to surrender after repeated non-compliance. He surrendered at Tihar Jail on 5 Feb 2026. Dues were reported at nearly Rs 9 crore; reports differ on figures. Wikipedia mentions interim bail later in 2026, which was not confirmed from an article.","confidence":"Likely","checked":"article read","url":"https://gulfnews.com/entertainment/why-is-rajpal-yadav-in-tihar-jail-the-rs-90-million-cheque-bounce-case-explained-1.500439100"},
+  {"date":"2024-10-27","detail":"A clip of him urging people not to burst Diwali firecrackers drew hypocrisy criticism over his food choices and endorsements; a later video showed him taking a journalist's phone, and the journalist said he also tried to throw it. He posted an apology video for anyone hurt by his remarks.","confidence":"Likely","checked":"article read","url":"https://www.republicworld.com/entertainment/bollywood/rajpal-yadav-diwali-and-meat-controversy-explained-why-is-bhool-bhulaiyaa-3-star-getting-trolled"},
+  {"date":"2026-04-05","detail":"At a Mumbai awards show, journalist Saurabh Dwivedi referred to Yadav's cheque-bounce case in a joke, drawing laughter and then online criticism of Dwivedi. Yadav posted an Instagram video saying it was part of a skit and asked people not to target Dwivedi; Salman Khan publicly backed Yadav.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/entertainment/aapke-liye-samman-journalist-saurabh-dwivedi-reacts-after-being-slammed-for-taking-a-dig-at-rajpal-yadav-over-cheque-bounce-case"}
+ ],
+ "news": [
+  {"date":"2026-02","detail":"After the surrender, several film figures (Sonu Sood, Salman Khan, Ajay Devgn and others) were reported to have offered professional or financial support.","confidence":"Likely","checked":"article read","url":"https://indiantelevision.com/?p=218182"},
+  {"date":"2025-02-13","detail":"Commented publicly on the India's Got Latent controversy, saying 'Family is the last thing that I would ever disrespect' and cautioning against treating art as a toy.","confidence":"Unverified","checked":"search summary","url":"https://theprint.in/feature/do-not-make-art-such-a-toy-rajpal-yadav-reacts-to-indias-got-latent-controversy/2491510"}
+ ],
+ "accounts": [],
+ "not_found": ["No official Instagram handle or other official accounts confirmed; roster gives only a follower count.","No awards found (one search; Padma or other awards not confirmed).","Interim bail or release after the 2026 surrender appears only in a Wikipedia summary; not verified.","Family not recorded."],
+ "searches_run": 3
+}

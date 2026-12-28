@@ -1,0 +1,30 @@
+{
+ "id": "NX-572",
+ "name": "Shreya Chakraborty",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads accounts @shreya_chakraborty11111 match the roster handle and bio (beauty, makeup artist, Kolkata). The roster lists the name as Shreya. Possible duplicate rows NX-299 and NX-491 were not merged.",
+ "summary": "Shreya Chakraborty (@shreya_chakraborty11111) is a Kolkata-based beauty, fashion and skincare creator with about 81K Instagram followers. Her bio says she is an ISO certified makeup artist and owner of @sc.studioacademy. Her Threads bio mentions 600K+ followers on Moj. The digest has no press coverage of her.",
+ "achievements": [
+  {"date": "2026", "detail": "Her Threads bio states she has a 600K+ following on Moj.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@shreya_chakraborty11111"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes beauty, fashion and skincare content, calls her an ISO certified makeup artist and gives Kolkata as her location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shreya_chakraborty11111/"},
+  {"date": "-", "detail": "Her Instagram bio lists her as owner of @sc.studioacademy.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shreya_chakraborty11111/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @shreya_chakraborty11111 with about 81K followers and 2,207 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shreya_chakraborty11111/"},
+  {"date": "-", "detail": "Threads account @shreya_chakraborty11111 with the same bio.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@shreya_chakraborty11111"},
+  {"date": "-", "detail": "A small Instagram account @shreya_chakrab11111 describes itself as a makeup artist account and points to @shreya_chakraborty11111 as the professional ID.", "confidence": "Likely", "checked": "search summary", "url": "https://www.instagram.com/shreya_chakrab11111/"}
+ ],
+ "not_found": [
+  "A Times Now topic page for Shreya Chakraborty gives no details linking it to this creator; left out as a possible namesake.",
+  "No press, brand campaigns, awards or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

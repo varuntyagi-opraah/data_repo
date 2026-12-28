@@ -1,0 +1,34 @@
+{
+ "id": "NX-723",
+ "name": "Geetha Madhuri",
+ "reported_minor": false,
+ "identity_note": "Wikipedia article for the Telugu playback singer Geetha Madhuri links the Instagram handle @singergeethamadhuri, which matches the brief handle and bio (official page, Facebook and YouTube links).",
+ "summary": "Geetha Madhuri is a Telugu playback singer (born 1989, Hyderabad-raised) active since 2005, credited with 2,300 to 2,500 songs in Telugu, Hindi, Tamil, Kannada and Malayalam. She has won multiple Nandi, Filmfare South, SIIMA and other awards, and was runner-up on Bigg Boss Telugu season 2 (2018). She is married to actor Nandu. Press from the 2018 show reports online trolling and a jail punishment for rule-breaking. No brand deals were found.",
+ "achievements": [
+  {"date": "2008", "detail": "Won Nandi Award and CineMAA Award for Best Female Playback Singer (per Wikipedia table; Nandi again in 2012).", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"},
+  {"date": "2010", "detail": "Won Filmfare Award for Best Female Playback Singer (Telugu); won again in 2015.", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"},
+  {"date": "2012", "detail": "Won SIIMA Best Female Playback Singer (Telugu); won again in 2022.", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"},
+  {"date": "2017", "detail": "Won IIFA Utsavam, Zee Apsara and TFN awards (Zee Apsara again 2018).", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"},
+  {"date": "2018", "detail": "Runner-up on Bigg Boss Telugu season 2, hosted by Nani; winner Kaushal Manda.", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"}
+ ],
+ "background": [
+  {"date": "1989", "detail": "Born in Palakollu, Andhra Pradesh; family moved to Hyderabad when she was young; B.Com from Aurora College; trained in classical and light music.", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"},
+  {"date": "2005", "detail": "Began as playback singer; debut in the film Premalekha Rasa; also voice artist and composer.", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"}
+ ],
+ "family": [
+  {"date": "2014", "detail": "Married actor Nandu (a public figure); they appeared together on Bigg Boss Telugu 2. Children are not named.", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"}
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date": "2018", "detail": "During Bigg Boss Telugu 2, viewers trolled her online after she nominated a housemate; her husband Nandu posted a video condemning abusive language aimed at her. Reports also say she was sent to the house jail for discussing eliminations despite warnings.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.ibtimes.co.in/actor-nandu-defends-geetha-madhuri-slams-abusive-trolls-779762"},
+  {"date": "2018", "detail": "Fans alleged host Nani favoured her and another contestant; Nani responded in a note to fans.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.thenewsminute.com/flix/bigg-boss-telugu-2-host-nani-responds-favouritism-allegations-writes-note-fans-87830"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @singergeethamadhuri (roster). Wikipedia also links X @geethasinger.", "confidence": "Likely", "checked": "article read", "url": "https://en.wikipedia.org/wiki/Geetha_Madhuri"},
+  {"date": "-", "detail": "Instagram bio links Facebook GeethaMadhuriOfficial and YouTube channel GeethaMadhuriOfficial.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/singergeethamadhuri/"}
+ ],
+ "not_found": ["No brand ambassador deals found in press.", "Search results on brand ambassador concerned Tamannaah Bhatia, not this creator.", "A blog about a viral interview with no content was ignored.", "Instagram 2026 award and wedding reception posts in the brief not independently checked."],
+ "searches_run": 2
+}

@@ -1,0 +1,57 @@
+{
+ "id": "NX-523",
+ "name": "Shivani",
+ "team": "Glam",
+ "city_on_roster": "Chandigarh",
+ "instagram": {
+  "handle": "div_ineastro_official",
+  "followers": 180690,
+  "bio": "Astrologist &psychic professional Tarrot Reader Healing 💜❤️ love &Relationship mentor..share Support follow ❤️ 💙special study in psychology"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/div_ineastro_official?cplk=OHJ2NHJ0a3NhYXg2",
+  "instagram_followers": 175698,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-040",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  },
+  {
+   "label": "NX-1106",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-278",
+   "name": "Shivangi",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-763",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  },
+  {
+   "label": "NX-S-080",
+   "name": "Shivani",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

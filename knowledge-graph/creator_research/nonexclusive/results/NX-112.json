@@ -1,0 +1,53 @@
+{
+ "id": "NX-112",
+ "name": "Rohit Mavle",
+ "reported_minor": false,
+ "identity_note": "Roster handle @foodie_actor_engineer is named directly on the Times of India Times Food Creator Award page ('Rohit Mavle, aka foodie_actor_engineer').",
+ "summary": "Rohit Mavle (@foodie_actor_engineer) is a Mumbai and Pune based travel, food and lifestyle creator with about 1M Instagram followers. Times of India describes him as a computer engineer turned actor who appeared in Marathi plays Aaranyak, Daryabhawani and Kala Ghoda. His content covers street food tours, luxury staycations and travel; his bio says he has visited 15 of 195 countries.",
+ "achievements": [
+  {
+   "date": "2025-04-28",
+   "detail": "Profiled on the Times of India Times Food Creator Award page, which credits him with 1.2M+ followers across YouTube and Instagram.",
+   "confidence": "Verified",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/times-food-creator-award/rohit-mavle/articleshow/120688931.cms"
+  }
+ ],
+ "background": [
+  {
+   "date": "2025-04-28",
+   "detail": "Computer engineer turned actor who starred in Marathi plays Aaranyak, Daryabhawani and Kala Ghoda.",
+   "confidence": "Verified",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/times-food-creator-award/rohit-mavle/articleshow/120688931.cms"
+  },
+  {
+   "date": "-",
+   "detail": "Bio lists Mumbai and Pune and says he has visited 15 of 195 countries.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/foodie_actor_engineer/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Threads account @foodie_actor_engineer under the name ROHIT MAVLE.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@foodie_actor_engineer"
+  }
+ ],
+ "not_found": [
+  "YouTube channel is mentioned by Times of India but no URL was in the digest.",
+  "Income estimates (HypeAuditor) not recorded per rules.",
+  "No press-reported brand partnerships, family details or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

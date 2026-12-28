@@ -1,0 +1,18 @@
+{
+ "id": "120", "name": "Srishti Mishra", "reported_minor": false,
+ "identity_note": "Only the brief's own channel/handle data could be tied to this creator; no third-party page about Srishti Playz was found. A Minecraft stats page for 'SrishtiPlayzXD' exists but does not state who the player is, so it is not attributed.",
+ "summary": "Srishti Mishra is a Varanasi-listed gaming streamer and creator (YouTube @srishtiplayz, about 189K subscribers; Instagram @srishtiplayz). Her channel posts Minecraft (including the mcFleet server), GTA and live-stream content, plus Shorts. No press coverage, brand deals, awards or controversies were found in searches. Her own channel posts indicate a previous channel named 'Queeen Elsa' was hacked in November 2024.",
+ "achievements": [], "background": [
+  {"date":"-","detail":"Instagram bio says Banarasi, managed by @opraahfx, gaming account @srishtihideout.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/srishtiplayz/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [
+  {"date":"2024-11-27","detail":"Creator posted that a YouTube channel called 'Queeen Elsa' was hacked and asked for help; a follow-up update was posted 2024-11-28. She was the victim. Titles only; page not opened (YouTube refused fetch).","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=ExOddKX-B08"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube 'Srishti Playz' @srishtiplayz, about 189K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@srishtiplayz"},
+  {"date":"-","detail":"Instagram gaming account @srishtihideout listed in bio of @srishtiplayz.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/srishtiplayz/"}
+ ],
+ "not_found": ["Three searches found no press, awards, brand deals or controversies","YouTube pages refused fetch (header error); not retried","Wedding-themed Shorts in brief appear to be skits; marriage not confirmed, nothing recorded","No evidence of minor status"],
+ "searches_run": 3
+}

@@ -1,0 +1,88 @@
+{
+ "id": "NX-001",
+ "name": "Gurpreet Singh Tikku",
+ "team": "Samsung",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "mistertikku",
+  "followers": 314739,
+  "bio": "𝐒𝐢𝐫𝐟 𝐁𝐚𝐭𝐚𝐲𝐞𝐧𝐠𝐞 𝐍𝐚𝐡𝐢, Khilayenge\nFollow for  Food, ❤️-Warming Stories & Smiles 😊 \n🏆 Food Influencer of the Year by Times, NDTV & Zee"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@mistertikku",
+  "title": "Mister Tikku",
+  "subscribers": 1040000,
+  "description": "Always Hungry for Food, Love & Stories \n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-03-30",
+    "text": "Kahani Ek Din ki Episode 4 l Lexus l Times Awards",
+    "url": "https://www.youtube.com/watch?v=ERD8rlTsxrE"
+   },
+   {
+    "date": "2024-10-22",
+    "text": "Mister Tikku Award for Excellence",
+    "url": "https://www.youtube.com/watch?v=UA8rEsf6AbI"
+   },
+   {
+    "date": "2024-09-03",
+    "text": "You Won't Believe These 5 Unique Desserts in Delhi!",
+    "url": "https://www.youtube.com/watch?v=N3Z2hhShuY4"
+   },
+   {
+    "date": "2024-02-28",
+    "text": "Rangla Punjab Food Influencer Award by Zee Media",
+    "url": "https://www.youtube.com/watch?v=AuVYc9p0VGE"
+   },
+   {
+    "date": "2023-12-21",
+    "text": "Kal Jab mujhse poocha gaya ki Award milkar kaisa lag rha hai to maine bola ki bilkul waisa ki jaise Rajma ko Chawal se milkar lagta hai Bhat",
+    "url": "https://www.instagram.com/p/C1JIZy9rz0V/"
+   },
+   {
+    "date": "2020-03-24",
+    "text": "This is How I Won Gurleen's Heart | My Love Story | Mister Tikku",
+    "url": "https://www.youtube.com/watch?v=CsJqrZDuzmQ"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-10-28",
+    "text": "Watch till the End 😄 25 Years, Jee Yes, been 25 years that I have been keeping Karva chauth ka fast. Pehla was much before my shaadi Sun’ne ",
+    "url": "https://www.instagram.com/p/DfCXtPwpN8R/"
+   },
+   {
+    "date": "2026-10-21",
+    "text": "12 maheene milega Ghewar!! Yeh 70 saal se zyaada se bhi zyaada puraani shop hai, toh kuch toh baat hogi! Aur sabse khaas baat hai ki yahaan ",
+    "url": "https://www.instagram.com/p/DewWW7qBEEY/"
+   },
+   {
+    "date": "2026-02-22",
+    "text": "Tikku jee, Shadi ko Kitne Saal ho gaye?",
+    "url": "https://www.youtube.com/watch?v=1MXLmXHwv0c"
+   },
+   {
+    "date": "2024-10-04",
+    "text": "Tikku's BIG 20th Anniversary Celebration!",
+    "url": "https://www.youtube.com/watch?v=axc3aX6TUC4"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2022-01-05",
+    "text": "Punjab Police aur RJ Heer ke saath Brijwasi ki Bun Tikki aur Giani ki Chai",
+    "url": "https://www.youtube.com/watch?v=ltRfYIWaaBo"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://instagram.com/MisterTikku",
+  "instagram_followers": 314841,
+  "youtube_url": "https://youtube.com/c/mistertikku",
+  "youtube_subscribers": 1020000
+ },
+ "possible_duplicate_roster_rows": []
+}

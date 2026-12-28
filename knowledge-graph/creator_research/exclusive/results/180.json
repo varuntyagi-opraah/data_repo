@@ -1,0 +1,13 @@
+{
+ "id": "180", "name": "Hardik Nilesh Bapna", "reported_minor": false,
+ "identity_note": "Only the brief's own account data (Instagram filmyhardik, YouTube @filmyyhardik) could be tied to this creator. No external page was found that clearly refers to him. Age is unknown; the YouTube description says 'A child with big dreams', so he may be young, and family and personal details were deliberately left out.",
+ "summary": "Comedy and skit creator from Surat with about 59.5K Instagram followers (bio claims 300 million plus views) and a YouTube channel, Filmy Hardik, with about 29.8K subscribers. Represented by Opraah per his bio. Searches found no press coverage, brand deals, awards or controversies for him. A second account, @hardikputtar, is linked from his bio but nothing was found on it.",
+ "achievements": [{"date":"-","detail":"Instagram bio claims 300 million plus views.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/filmyhardik/"}],
+ "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Filmy Hardik (@filmyyhardik), linked from his Instagram bio, about 29.8K subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@filmyyhardik"},
+  {"date":"-","detail":"Second Instagram account @hardikputtar is named in his bio as 'Mera puttar'.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/hardikputtar/"}
+ ],
+ "not_found": ["Searched name, handle, channel name: no press, brand, award or controversy results; results were other people named Hardik (Arora, Mehta, Soni, Modi), excluded as namesakes.","YouTube about page fetch failed (parse error); not retried.","Search for @hardikputtar returned nothing relevant."],
+ "searches_run": 3
+}

@@ -1,0 +1,20 @@
+{
+ "id": "NX-S-271",
+ "name": "Sumit",
+ "reported_minor": false,
+ "identity_note": "Roster has only the first name 'Sumit' and Delhi; the digest returned no results mentioning the creator.",
+ "summary": "No source in the digest could be tied to this roster entry.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "No clear match: digest returned no results mentioning the creator; the name is too common to search on its own."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,12 @@
+{"id":"142","name":"Yash","reported_minor":false,
+"identity_note":"Facts come from the creator's own Instagram bio, YouTube channel and posts (via the brief). A search hit for 8bitBeg4Mercy (real name Mrinmoy) is a different streamer and was excluded.",
+"summary":"Yash (@mercy.igl, about 34k Instagram followers) calls himself 'The Toxic IGL' and runs the YouTube channel MERCYigl (about 6.7k subscribers) with Hindi PUBG/BGMI zone-rotation and prediction content, plus esports commentary streams and Valorant. His own Instagram post advertises a POCO X8 Pro Max (March 2026), which suggests a paid or promotional tie with Poco, but no press report was found. No awards, controversies or news coverage were found.",
+"achievements":[],
+"background":[{"date":"-","detail":"Channel description says it offers Erangel and Miramar zone rotation and Shanok/Vikendi zone prediction content in Hindi; he also streams esports commentary and Valorant.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mercyigl"}],
+"family":[],"vehicles":[],
+"brand_press":[{"date":"2026-03-17","detail":"Instagram post promoting the POCO X8 Pro Max (starting at 39999) with Poco hashtags; whether paid is not stated.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DV_UAeOAesZ/"}],
+"controversies":[],
+"news":[{"date":"2025-12-14","detail":"Hosted a Hindi commentary and watch party stream for PMGC (PUBG Mobile Global Championship).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=O3vdlgSsggQ"},{"date":"2026-03-28","detail":"Live stream with BGIS 2026 finals prediction.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=DCRvtCdqA1o"}],
+"accounts":[{"date":"-","detail":"Instagram @mercy.igl, about 34k followers; brand email in bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/mercy.igl/"},{"date":"-","detail":"YouTube channel @mercyigl, about 6,680 subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mercyigl"}],
+"not_found":["3 searches: no press, awards, brand deals or controversies found; results were about a different streamer (8bitBeg4Mercy)","YouTube about page fetch failed (parse error); not retried by another route","Brief's 'award' items are streams and a promo post, not awards; the 'incident' item is an in-game video title, not a real incident","No age found; no indication of minor status"],
+"searches_run":3}

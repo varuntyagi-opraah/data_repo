@@ -1,0 +1,61 @@
+{
+  "id": "NX-758",
+  "name": "The Asstag",
+  "reported_minor": false,
+  "identity_note": "Knocksense explicitly identifies @theasstag and names Kushal Dubey and the team; the self-published studio website matches that name and creative portfolio. Website ownership not independently authenticated.",
+  "summary": "The Asstag is a comedy and social-satire group associated with Kushal Dubey and collaborators. Its studio website presents Mission Muh Dikhayi and a multi-video Samsung Galaxy S26 Ultra campaign. The campaign is a self-published promotional claim, with payment terms unverified. Website-linked YouTube channels are recorded as leads rather than newly API-validated accounts.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "2026",
+      "detail": "Knocksense links @theasstag with Kushal Dubey, Suryansh Thakur, Dhananjay Sharma and Sudhanshu Sharma and describes satirical comedy.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.knocksense.com/lucknow/7-entertainment-creators-from-lucknow-youll-keep-seeing-on-your-instagram-feed?amp=1",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "2026-12-02",
+      "detail": "Studio partnership page states it made a multi-video Samsung Galaxy S26 Ultra campaign; self-published association only (B), no original disclosure or paid terms captured.",
+      "confidence": "Likely",
+      "checked": "self-published studio website read",
+      "url": "https://theasstag.in/partnerships.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [],
+  "news": [
+    {
+      "date": "2026-12-02",
+      "detail": "Self-published studio site presents Mission Muh Dikhayi as its first feature film; release date not verified.",
+      "confidence": "Likely",
+      "checked": "self-published studio website read",
+      "url": "https://theasstag.in/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "accounts": [
+    {
+      "date": "2026-12-02",
+      "detail": "Studio partnership page links YouTube @TheAsstag and @Theasstaglite; opened channels returned boilerplate, so links remain website-attributed leads pending direct roster-account confirmation.",
+      "confidence": "Likely",
+      "checked": "website outbound links inspected; channel content unavailable",
+      "url": "https://theasstag.in/partnerships.html",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "not_found": [
+    "Five searches covered name/handle identity, campaigns, awards and controversy; no substantiated controversy found; not safety clearance.",
+    "Subscriber/view claims and Silver Play Button claim on the site not independently checked; no current metrics imported.",
+    "Samsung payment/disclosure and reciprocal Instagram-to-website ownership confirmation not established."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 4
+}

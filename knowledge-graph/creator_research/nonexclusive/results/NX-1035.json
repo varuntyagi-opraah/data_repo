@@ -1,0 +1,17 @@
+{
+ "id": "NX-1035", "name": "Pallavi Badgujar", "reported_minor": false,
+ "identity_note": "Instagram account @piya_pallavi matches the roster handle, name and bio. The roster also lists YouTube @piya_pallavi (12K subscribers), which did not appear in the digest results.",
+ "summary": "Pallavi Badgujar (@piya_pallavi) is a Pune-based beauty, makeup, fashion, skin and hair creator with about 32-33K Instagram followers and about 480 posts. Her bio says she is managed by @the.social.adda and links a second account. The roster lists a YouTube channel of the same name with about 12K subscribers. The digest has no press coverage of her.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio lists beauty, makeup, fashion, skin and hair content, invites PR and collaboration DMs, and says she is managed by @the.social.adda.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/piya_pallavi/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @piya_pallavi with about 33K followers and about 482 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/piya_pallavi/"},
+  {"date": "-", "detail": "Her Instagram bio links a second account, @lifeofpiyamommy.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/piya_pallavi/"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found.", "The roster YouTube channel @piya_pallavi did not appear in the digest and was not checked.", "The management email in her bio was not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "NX-S-194",
+ "name": "Saumya",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "",
+  "followers": 69900,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@thegrapevineindia",
+  "title": "The Grapevine",
+  "subscribers": 270000,
+  "description": "✅ Subscribe to make smart decisions\n✅ Your go-to source for the best home appliances\n\nHi 👋 This is SAUMYA!\n\n(Best way for viewers to reach me is via the comments section of the video. Kindly excuse if you do not hear back from me on any personal requests via email. The published email id is only for brand and sponsorship requests)\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-08-08",
+    "text": "Best Robot Vacuum Cleaner 2026 | ILIFE vs Eureka Forbes vs NARWAL vs Dreame vs ECOVACS",
+    "url": "https://www.youtube.com/watch?v=dTabWclqX5I"
+   },
+   {
+    "date": "2026-06-27",
+    "text": "Best vacuum cleaner 2026 | Cordless vs Corded vacuums | Eureka Forbes vs NUUK vs Agaro vs Dyson",
+    "url": "https://www.youtube.com/watch?v=gWbeAqDhkuc"
+   },
+   {
+    "date": "2026-01-03",
+    "text": "Best Robot Vacuum Cleaner 2026 | Dreame vs Ecovacs vs Narwal vs Eureka Forbes vs ILIFE",
+    "url": "https://www.youtube.com/watch?v=IdzMd_hqBkQ"
+   },
+   {
+    "date": "2021-11-27",
+    "text": "Are steam mops useful? Best Steam mops in India - Black & Decker, Deerma, Eureka Forbes Steam Mops",
+    "url": "https://www.youtube.com/watch?v=LhmYLrKdxyQ"
+   }
+  ],
+  "family": [
+   {
+    "date": "2021-09-04",
+    "text": "Everything you need for setting up a new home | Best home appliances | Kitchen & cleaning appliance",
+    "url": "https://www.youtube.com/watch?v=uoxVxmtsQSc"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 69900,
+  "youtube_url": "https://youtube.com/@thegrapevineindia?si=RpkgEsIfUTiOuAj2",
+  "youtube_subscribers": 240000
+ },
+ "possible_duplicate_roster_rows": []
+}

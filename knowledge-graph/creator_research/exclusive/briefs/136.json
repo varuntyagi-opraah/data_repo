@@ -1,0 +1,18 @@
+{
+ "id": "136",
+ "name": "Virtual Code",
+ "team": "CAP",
+ "city_on_roster": "Jhansi",
+ "instagram": {
+  "handle": "virtualcode_",
+  "followers": 2923,
+  "bio": "Your Project Based Coding Hub 💻\nYouTube 47k+ Subscribers\nBusiness Enquiry- virtualcode.work@gmail.com\nYouTube channel link-"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@virtual_code",
+  "title": "VIRTUAL CODE",
+  "subscribers": 47500,
+  "description": "Welcome to VIRTUAL CODE 🚀\n\nHey everyone! Welcome to VIRTUAL CODE — a place where we turn code into real-world projects!\n\nWe are Ankush and Ayush, two brothers passionate about coding, web development, and Artificial Intelligence. Our mission is to help you go beyond tutorials, build practical projects, and become a developer who can create real-world applications.\n\n💻 What You'll Learn on VIRTUAL CODE\n\n🔹 Web Development — HTML, CSS, JavaScript, React.js, Node.js, and MongoDB.\n\n🤖 Agentic AI with JavaScript — Learn AI from scratch, understand LLMs, build AI agents, and create intelligent applicat"
+ },
+ "mined_from_own_posts": {}
+}

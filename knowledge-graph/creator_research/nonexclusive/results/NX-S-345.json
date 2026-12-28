@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-345",
+ "name": "Bani J",
+ "reported_minor": false,
+ "identity_note": "Roster has no Instagram handle (Mumbai, 1.5M followers). Press name Bani J (Gurbani Judge, VJ Bani) matches the name; an aggregator lists @banij at about 1.5M followers, a similar size. Roster city Mumbai not confirmed by sources. Match is reasonable but not confirmed by the roster.",
+ "summary": "Bani J (Gurbani Judge) is an Indian fitness model, actress and former MTV India VJ. She took part in MTV Roadies 4 and Fear Factor: Khatron Ke Khiladi 4, and was runner-up on Bigg Boss 10 (2016-17). On Bigg Boss she had widely reported clashes with Lopamudra Raut and Om Swami. Her Instagram is reported by an aggregator as @banij with about 1.5M followers, with wellness and fitness content. No named brand deals were found.",
+ "achievements": [
+  {"date": "2017", "detail": "Runner-up of Bigg Boss 10 (season ran Oct 2016 to Jan 2017); winner was Manveer Gurjar.", "confidence": "Unverified", "checked": "search summary", "url": "https://en.wikipedia.com/wiki/Manu_Punjabi"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Described as Indian fitness model, actress and former MTV India presenter, born Gurbani Judge; known for Roadies 4, Khatron Ke Khiladi 4 and Bigg Boss 10. Wikipedia lists Chandigarh as birthplace.", "confidence": "Unverified", "checked": "search summary", "url": "https://en.wikipedia.com/wiki/Bani_J"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {"date": "2016-11", "detail": "During Bigg Boss 10 a PTI report says she walked out of an in-house press conference after model Lopamudra Raut repeatedly interrupted and taunted her; a separate report says a task fight led to Bani trying to strangle Lopamudra's neck. Both were on-show events.", "confidence": "Likely", "checked": "article read", "url": "https://gulfnews.com/entertainment/bollywood/bani-j-storms-out-of-bigg-boss-press-conference-1.1942133"},
+  {"date": "2016", "detail": "Reported clash with Om Swami on Bigg Boss 10 after he allegedly made personal attacks; host Salman Khan reacted on the show.", "confidence": "Unverified", "checked": "headline only", "url": "https://www.indiatvnews.com/entertainment/bollywood-bigg-boss-10-salman-khan-loses-cool-om-swami-360319"}
+ ],
+ "news": [
+  {"date": "-", "detail": "Roadies Rebirth article reports dating rumours with Baseer Ali from Diwali photos; a rumour only.", "confidence": "Unverified", "checked": "headline only", "url": "https://t2online.in/screen/streaming/roadies-rebirth-gang-leaders-baseer-ali-and-bani-j-spark-dating-rumours-with-romantic-diwali-pictures/2009171"}
+ ],
+ "accounts": [
+  {"date": "-", "detail": "Candidate Instagram @banij, about 1.5M followers per an aggregator; candidate, not confirmed by the roster.", "confidence": "Unverified", "checked": "search summary", "url": "https://instastatistics.com/hi-in/banij"}
+ ],
+ "not_found": ["No named brand deals found (an aggregator says 2 brands, unnamed).", "Wikiwand page returned 403 and was not fetched another way.", "No awards found beyond Bigg Boss result.", "No official site or channel linking to Instagram confirmed."],
+ "searches_run": 2
+}

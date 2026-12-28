@@ -1,0 +1,29 @@
+{
+ "id": "NX-1180",
+ "name": "Witty Space",
+ "team": "Opraah",
+ "city_on_roster": "Noida",
+ "instagram": {
+  "handle": "witty.space",
+  "followers": 777917,
+  "bio": "Shuturmurg udda denge\n@saurabh.permar @wittyspace2 \nbizz- wittys.connect@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-07-14",
+    "text": "I accidentally reached the most mysterious platoo baba mandir in Kargil . . . #explore #adventure #travel",
+    "url": "https://www.instagram.com/p/Dax1DcZJht_/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/witty.space",
+  "instagram_followers": 778484,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

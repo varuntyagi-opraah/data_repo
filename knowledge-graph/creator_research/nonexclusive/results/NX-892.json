@@ -1,0 +1,36 @@
+{
+  "id": "NX-892",
+  "name": "Manichandana Jadi",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @mythili_chhavi and names Manichandana Jadi. Threads uses the same handle and full name.",
+  "summary": "Manichandana Jadi describes herself as a gamer and software engineer. A Threads profile uses the same name and handle as her roster-matched Instagram.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "Her Instagram bio describes her as a gamer and software engineer.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/mythili_chhavi/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [
+    {
+      "date": "-",
+      "detail": "A Threads account uses the same @mythili_chhavi handle and full name as the roster-matched Instagram.",
+      "confidence": "Likely",
+      "checked": "search summary",
+      "url": "https://www.threads.com/@mythili_chhavi"
+    }
+  ],
+  "not_found": [
+    "Third-party claims about rates, audience and brand connections were not treated as verified."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

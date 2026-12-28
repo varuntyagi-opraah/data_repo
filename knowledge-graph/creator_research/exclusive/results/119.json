@@ -1,0 +1,34 @@
+{
+ "id": "119", "name": "Alfesh Shaikh", "reported_minor": false,
+ "identity_note": "Free Press Journal names Alfesh Shaikh with Nazmin Sulde as Navi Mumbai creators; the roster creator's own video content features Nazmeen and the Mercedes, and the brief lists a Mercedes vlog (2024-05). Name, city and car match; the article gives no handle.",
+ "summary": "Alfesh Shaikh (Instagram alfeshh, about 963K followers; YouTube @alfeshh, about 1.18M subscribers) is a Mumbai-area dare and comedy creator who frequently appears with Nazmeen Sulde. In July 2025 police in Navi Mumbai booked him and Nazmeen over a dance filmed on the bonnet of a moving Mercedes; both apologised and the case was reported as open. He received YouTube Silver Play Buttons in October 2023 according to his own Shorts. No press-reported brand deals were found; his own Instagram posts show a Flipkart Lifestyle promotion in July 2026.",
+ "achievements": [
+  {"date":"2023-10-26","detail":"Posted about receiving silver play button(s) from YouTube, saying two arrived within a month.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=HWcht6PgobY"}
+ ],
+ "background": [
+  {"date":"-","detail":"Aggregator profile says he was born in Mumbai and lists approximate age 24 with no confirmed birth date; low reliability.","confidence":"Unverified","checked":"biography site","url":"https://hamariweb.com/profiles/alfesh-shaikh_20359"},
+  {"date":"2025-07-25","detail":"Free Press Journal describes him and Nazmin Sulde as Navi Mumbai residents.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/amp/mumbai/do-we-deserve-jail-navi-mumbai-duo-apologises-after-viral-aura-dance-on-mercedes-goes-viral"}
+ ],
+ "family": [
+  {"date":"2025","detail":"Appears with Nazmeen Sulde (public creator) in videos; his own Shorts from 2024-2025 are titled around marriage and moving in together (2025-06), while a biography site says they are only in a relationship. Status conflicting.","confidence":"Unverified","checked":"own post","url":"https://www.youtube.com/watch?v=ZILSa212AXE"}
+ ],
+ "vehicles": [
+  {"date":"2024-05-18","detail":"Own vlog titled 'Our Brand new Mercedes | Villa Tour Lonavala Vlog'.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=cjgSEqtvaAY"},
+  {"date":"2025-07-25","detail":"A Mercedes-Benz was used in the bonnet-dance video and was taken to the police station.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/amp/mumbai/do-we-deserve-jail-navi-mumbai-duo-apologises-after-viral-aura-dance-on-mercedes-goes-viral"}
+ ],
+ "brand_press": [
+  {"date":"2026-07-02","detail":"Own Instagram dare post promotes Flipkart Lifestyle GOAT Sale Lego offer (self-posted, not press).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DaUiEQMucoc/"}
+ ],
+ "controversies": [
+  {"date":"2025-07-23","detail":"Nazmin Sulde filmed a dance on the bonnet of a moving Mercedes in Kharghar with Alfesh driving; after online outrage and users tagging Mumbai Police, officers took both to the station for about five hours. FPJ reports they were booked under IPC and Motor Vehicles Act sections for reckless driving, released with a notice and told not to leave the city; Alfesh posted an Instagram video accepting the mistake while asking if the punishment was too severe. Case reported as open (July 2025); no later outcome found.","confidence":"Likely","checked":"article read","url":"https://www.freepressjournal.in/amp/mumbai/do-we-deserve-jail-navi-mumbai-duo-apologises-after-viral-aura-dance-on-mercedes-goes-viral"},
+  {"date":"2025-07-24","detail":"Republic reports the same incident from Nazmeen Sulde's side (FIR with eight sections per her account, no arrest reported); it does not name Alfesh.","confidence":"Likely","checked":"article read","url":"https://www.republicworld.com/viral/influencer-dances-on-moving-cars-bonnet-in-viral-video-ends-up-at-police-station"}
+ ],
+ "news": [
+  {"date":"2024-09-28","detail":"Own video titled 'My Channel is Hacked?'; content not reviewed.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=L7vnozxXtmY"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram bio lists a second account (quickies) and YouTube @alfeshh (Alfesh).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@alfeshh"}
+ ],
+ "not_found": ["No press-reported brand deals or awards found","YouTube About page fetch failed (header overflow); not retried","Latest 2026 videos about police and accident are titled only; not verified as real incidents (likely skits)","No other press interviews found"],
+ "searches_run": 4
+}

@@ -1,0 +1,46 @@
+{
+ "id": "NX-671",
+ "name": "Timsy Jain",
+ "reported_minor": false,
+ "identity_note": "Instagram @tims_island (Timsy Jain) matches the roster handle and bio; nettv4u biography names Timsy Jain of Tims Island Vlogs.",
+ "summary": "Timsy Jain runs the couple, parenting and lifestyle account @tims_island (about 505K followers, 1,530 posts) and says her YouTube family is 2.5 million. A biography site says she is married to Niket Jain and the couple have a son born in 2019, and gives Gorakhpur, Uttar Pradesh as her hometown (roster city is Nagpur). These biography details are unconfirmed by press in the digest.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "1992",
+   "detail": "Biography site reports she was born in 1992 and is from Gorakhpur, Uttar Pradesh.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/youtuber/timsy-jain"
+  }
+ ],
+ "family": [
+  {
+   "date": "-",
+   "detail": "Biography site says she is married to Niket Jain and the couple have a son born in 2019; her bio describes 'Couple fun | Parenting' content.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/youtuber/timsy-jain"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @tims_island, about 505K followers, 1,530 posts; bio says YouTube 2.5 million fam.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/tims_island/"
+  }
+ ],
+ "not_found": [
+  "Hometown on biography site (Gorakhpur) differs from roster city (Nagpur); unresolved.",
+  "Full birth date and child's name are not recorded per rules.",
+  "No brand deals or controversies found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "NX-660",
+  "name": "Riya Verma (Bachu)",
+  "reported_minor": false,
+  "identity_note": "The Tribune explicitly identifies Riya Verma as @_bachuuuu, matching the roster; the supplied bio self-identifies Gaming CC @godlike.in.",
+  "summary": "Riya Verma, known as Bachu, makes gaming, acting and lifestyle content. Her previously collected bio identifies a GodLike gaming-content role, and The Tribune confirms the roster handle. A Red Bull activation and Rising Content Creator award are leads with limited verification. No verified paid campaign is added from these search results.",
+  "achievements": [
+    {
+      "date": "2025",
+      "detail": "Sportsdigest search listing names Riya Bachu Verma as Rising Content Creator (Female) at India Gaming Awards Season 4; full page unavailable, so award remains unverified.",
+      "confidence": "Unverified",
+      "checked": "search summary; original page inaccessible",
+      "url": "https://sportsdigest.in/india-gaming-awards-season-4-full-winners/165749/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "background": [
+    {
+      "date": "2025-12-02",
+      "detail": "The Tribune describes @_bachuuuu as an acting, gaming and lifestyle creator.",
+      "confidence": "Likely",
+      "checked": "article read",
+      "url": "https://www.tribuneindia.com/news/trending/kaun-hai-vo-mystery-girls-adorable-reaction-during-virat-kohlis-52nd-century-breaks-internet/",
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "detail": "Previously collected Instagram bio states Streamer and Gaming CC @godlike.in; this verifies her public self-description, not contract terms.",
+      "confidence": "Verified",
+      "checked": "creator bio in supplied research brief",
+      "url": "https://www.instagram.com/_bachuuuu/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [
+    {
+      "date": "-",
+      "detail": "Red Bull India's indexed post tags @_bachuuuu and GodLike in a Dil Se activation; original fetch failed, so this is an unverified promotional lead (B), not proof of paid work.",
+      "confidence": "Unverified",
+      "checked": "brand-post search summary; original inaccessible",
+      "url": "https://www.instagram.com/p/DfWbNtZNS06/",
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Five searches covered handle identity, gaming affiliation, brands, awards and controversy; no substantiated controversy found; not safety clearance.",
+    "GodLike creator-page search snippet listed Bachu but the opened page did not expose that text; no independent current contract claim made.",
+    "Both original Red Bull-related Instagram pages and the award article were inaccessible; no alternate fetches attempted.",
+    "A demo website's skincare case study and namesake students' awards were excluded."
+  ],
+  "searches_run": 5,
+  "research_checked_on": "2026-12-02",
+  "scope": "Public professional research for internal creator pitches; no endorsement of safety.",
+  "searches_run_this_pass": 5,
+  "evidence_rows": 4
+}

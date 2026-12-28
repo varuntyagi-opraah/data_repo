@@ -1,0 +1,61 @@
+{
+ "identity_note": "The search results contain multiple distinct entities named 'Tech Unboxing'. The roster specifies a Mumbai-based creator with IG @- (130k) and YT @techunboxing007 (1.08M). The Facebook result for 'TechUnboxing007' matches the YouTube handle suffix and mentions a Hyundai Bayon drive, which aligns with the tech/auto niche. The website tech-unboxing.in and YouTube channel 'Tech Unboxing Videos' (host Gil Davis) are likely different entities or namesakes and are excluded from specific fact attribution to avoid confusion, though the website is the primary source for the Mumbai-based entity's content style.",
+ "summary": "Tech Unboxing is a tech content creator based in Mumbai with approximately 130,000 Instagram followers and 1,080,000 YouTube subscribers. The creator produces unboxing and review content for electronics and has recently featured automotive technology, such as the Hyundai Bayon.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai.",
+   "confidence": "Likely",
+   "checked": "Roster; machine-extracted (local Qwen), guarded",
+   "url": "https://tech-unboxing.in/"
+  }
+ ],
+ "family": [],
+ "vehicles": [
+  {
+   "date": "2026-11-26",
+   "detail": "Tested the Hyundai Bayon, specifically noting its Dual Curved Panoramic Displays and Generative AI Voice features.",
+   "confidence": "Likely",
+   "checked": "Facebook Post; machine-extracted (local Qwen), guarded",
+   "url": "https://www.facebook.com/TechUnboxing007/"
+  }
+ ],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube channel handle is @techunboxing007 with 1,080,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster; machine-extracted (local Qwen), guarded",
+   "url": "https://www.youtube.com/@techunboxing007"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram account has 130,000 followers.",
+   "confidence": "Likely",
+   "checked": "Roster; machine-extracted (local Qwen), guarded",
+   "url": "https://tech-unboxing.in/"
+  },
+  {
+   "date": "-",
+   "detail": "Facebook page handle is TechUnboxing007.",
+   "confidence": "Likely",
+   "checked": "Facebook; machine-extracted (local Qwen), guarded",
+   "url": "https://www.facebook.com/TechUnboxing007/"
+  }
+ ],
+ "not_found": [
+  "Full name of the creator",
+  "Specific brand partnerships or ambassador roles",
+  "Detailed professional background beyond tech unboxing",
+  "Family details",
+  "Controversies"
+ ],
+ "reported_minor": false,
+ "id": "NX-S-171",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py)"
+}

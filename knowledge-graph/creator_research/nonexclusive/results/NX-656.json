@@ -1,0 +1,60 @@
+{
+ "id": "NX-656",
+ "name": "Kronten",
+ "reported_minor": false,
+ "identity_note": "Esports outlets name GodLike Esports owner Chetan 'Kronten' Chandgude; the roster bio (Founder @godlike.in) for @krontengaming matches.",
+ "summary": "Kronten (Chetan Chandgude, @krontengaming) is a Mumbai gaming creator with about 411K Instagram followers and the owner/founder of GodLike Esports. In November 2026 he was in a public dispute with Team Apex Gaming founder Jonathan Amaral, making allegations on livestreams and saying he had filed an FIR against a TAG manager; Jonathan called the allegations completely wrong. Kronten also said GodLike remains loss-making and dismissed reports of large brand deals.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Esports outlet identifies him as GodLike Esports owner Chetan 'Kronten' Chandgude.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.talkesport.com/mobile-gaming/bgmi/jonathan-responds-kronten-allegations-completely-wrong-godlike/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {
+   "date": "2026-11-12",
+   "detail": "On a livestream Kronten made allegations about Jonathan Amaral (Team Apex Gaming) including ownership and salary claims; Jonathan responded that the allegations were 'completely wrong' without addressing each point.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.talkesport.com/mobile-gaming/bgmi/jonathan-responds-kronten-allegations-completely-wrong-godlike/"
+  },
+  {
+   "date": "2026-11-14",
+   "detail": "Jonathan publicly replied to Kronten's allegations on a livestream; Kronten announced a further livestream.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.sportstiger.com/esports/jonathan-breaks-silence-on-godlike-controversy-calls-krontens-allegations-completely-wrong/"
+  },
+  {
+   "date": "2026-11-16",
+   "detail": "Kronten said he filed an FIR against Madhur Agarwal of Team Apex Gaming, alleging a Rs 2 crore home advance for Jonathan, and played a recorded call; these are his allegations and the outcome is not reported.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.sportstiger.com/esports/kronten-files-fir-against-tag-manager-claims-he-gave-2-crore-to-help-jonathan-buy-a-house/"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-16",
+   "detail": "Kronten said GodLike remains loss-making, offered to share bank statements, and dismissed reports of Rs 100 crore brand deals.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.sportstiger.com/esports/kronten-files-fir-against-tag-manager-claims-he-gave-2-crore-to-help-jonathan-buy-a-house/"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "FIR details have not been made public per talkesport; outcome unknown.",
+  "No awards or press-reported brand campaigns found in the digest.",
+  "@krontenfp is a fan page, not an official account."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

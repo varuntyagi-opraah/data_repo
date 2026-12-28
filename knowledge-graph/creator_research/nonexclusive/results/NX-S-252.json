@@ -1,0 +1,25 @@
+{
+ "id": "NX-S-252", "name": "Mallika Raghvender", "reported_minor": false,
+ "identity_note": "Anchored on the roster YouTube channel @mallikaraghavender (about 1.63M to 1.7M subscribers). Facts below come from the channel's own description and videos listed in the brief. Web searches found no press coverage of her.",
+ "summary": "Mallika Raghavender runs a Telugu YouTube channel of about 1.7M subscribers with fitness, vlog, dance and short-form content. Her channel description lists paid promotions and collaborations, and she also references a separate Telugu fitness channel. Her own videos show a promotional code for The Indus Valley (March 2026), giveaway shorts and marriage anniversary vlogs. No press coverage, awards or controversies were found.",
+ "achievements": [
+  {"date":"-","detail":"YouTube channel at about 1.7M subscribers per channel data in the brief.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mallikaraghavender"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel describes itself as open to paid promotions and collaborations; content is Telugu, with fitness, vlogs and shorts.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mallikaraghavender"}
+ ],
+ "family": [
+  {"date":"2025-02-20","detail":"Posts marriage anniversary vlogs; the spouse appears in her videos and is not named here.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=GHPZgKDwHuo"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2026-03-24","detail":"Own video promotes The Indus Valley 10th Anniversary Sale with discount code MALLIKA12 (paid promotion by the look of it; not stated).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=0w_hGTKr5kg"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Channel description points to a separate Telugu fitness channel (@Fitness_Trainer_Mallika / mallikas_fitness_world).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mallikaraghavender"},
+  {"date":"-","detail":"Channel description also links an Instagram post and a Facebook profile; no Instagram handle confirmed.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@mallikaraghavender"}
+ ],
+ "not_found": ["No press, awards, interviews or controversies found in two searches","A third-party listing mentioned a similarly named fitness/tech Instagram creator at about 387K followers; conflicting details, not attributed","Official Instagram handle not confirmed"],
+ "searches_run": 2
+}

@@ -1,0 +1,28 @@
+{
+  "id": "NX-771",
+  "name": "Sachin Rawat",
+  "reported_minor": false,
+  "identity_note": "The Instagram result exactly matches roster handle @sachin_rawat_16. Science-writer results refer to a different Sachin Rawat in Bangalore.",
+  "summary": "The roster-matched profile describes Sachin Rawat as a YouTuber and mentions a Facebook audience, but it does not identify an official Facebook account.",
+  "achievements": [],
+  "background": [
+    {
+      "date": "-",
+      "detail": "His Instagram bio describes him as a YouTuber.",
+      "confidence": "Verified",
+      "checked": "own profile",
+      "url": "https://www.instagram.com/sachin_rawat_16/"
+    }
+  ],
+  "family": [],
+  "vehicles": [],
+  "brand_press": [],
+  "controversies": [],
+  "news": [],
+  "accounts": [],
+  "not_found": [
+    "Excluded the Bangalore science writer; no official Facebook URL was supplied."
+  ],
+  "searches_run": 0,
+  "method": "digest (script-collected search results and page extracts)"
+}

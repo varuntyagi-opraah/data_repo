@@ -1,0 +1,29 @@
+{
+ "id": "NX-S-395", "name": "SNEHA PRASANNA", "reported_minor": false,
+ "identity_note": "Roster has only the name and 2.5M Instagram followers. Matches the South Indian actress Sneha (born 1981), married to actor Prasanna, whose analytics profile @realactress_sneha shows about 2.6M followers. Match rests on name, profession implied by the 'Prasanna' surname and follower size, so it is probable, not confirmed.",
+ "summary": "Sneha (born 1981) is a Tamil, Telugu and Malayalam film actress, active since 2000, who won a Filmfare Award for Best Supporting Actress (Tamil) for Unnai Ninaithu and the Kalaimamani honour in 2004. She has appeared in ads for Saravana Stores, Horlicks, Aashirvaad and Idhayam Dots, and has judged Dance Jodi Dance since 2016. Her Instagram bio describes her as an actress and entrepreneur, founder of a silk brand. She married actor Prasanna in 2012. No controversies were found.",
+ "achievements": [
+  {"date":"-","detail":"Won Filmfare Award for Best Supporting Actress (Tamil) for Unnai Ninaithu.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sneha_(actress)"},
+  {"date":"2004","detail":"Honoured with the Kalaimamani award.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sneha_(actress)"},
+  {"date":"2008","detail":"Won Vijay Award for Best Actress for Pirivom Santhippom; also Tamil Nadu State Film Awards for Virumbukiren and Pirivom Santhippom.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sneha_(actress)"}
+ ],
+ "background": [
+  {"date":"2000","detail":"Debuted in Malayalam film Ingane Oru Nilapakshi; breakthrough in 2002 with films including Unnai Ninaithu; later Pudhupettai, Pattas, Christopher and a cameo in Mookuthi Amman 2 (2026).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sneha_(actress)"},
+  {"date":"2016","detail":"Judge on Dance Jodi Dance since 2016; earlier hosted Melam Kottu Thali Kattu for two seasons.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sneha_(actress)"},
+  {"date":"-","detail":"Instagram bio (analytics site) lists her as founder of a silk brand, @snehalayaasilks.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/realactress_sneha/instagram"}
+ ],
+ "family": [
+  {"date":"2012","detail":"Married actor Prasanna in Chennai after being paired with him in Achchamundu! Achchamundu! (2009).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sneha_(actress)"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Appeared in commercials for Saravana Stores, Horlicks, Aashirvaad and Idhayam Dots.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Sneha_(actress)"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @realactress_sneha, candidate, not confirmed by the roster. Signals: follower size (about 2.6M) is close to roster 2.5M and bio says actress; single analytics source.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/realactress_sneha/instagram"}
+ ],
+ "not_found": ["Press search for brand ambassador or controversy returned only unrelated Tamannaah Bhatia news","No controversies on Wikipedia","Directory listings gave conflicting reach figures; not used"],
+ "searches_run": 2
+}

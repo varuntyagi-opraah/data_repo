@@ -1,0 +1,78 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "2022-07-06",
+   "detail": "Featured in a Sportskeeda list of 5 Indian social media enthusiasts famous for football content.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "He is an Indian YouTuber who posts informative and unbiased football content.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  },
+  {
+   "date": "-",
+   "detail": "He hosts a podcast called 'Tameez Se'.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  },
+  {
+   "date": "-",
+   "detail": "His content is popular among football fans from India, Nepal, and Bangladesh.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2022-07-06",
+   "detail": "Reported to have over 100k followers on Facebook and 70.9K followers on YouTube.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @yjreviews with 384K followers.",
+   "confidence": "Verified",
+   "checked": "creator's own account; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/yjreviews/"
+  },
+  {
+   "date": "-",
+   "detail": "He is a Real Madrid supporter, though his content remains unbiased.",
+   "confidence": "Likely",
+   "checked": "reputable outlet; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.sportskeeda.com/football/5-indian-social-media-enthusiasts-famous-football-content"
+  }
+ ],
+ "not_found": [
+  "City",
+  "Team",
+  "YouTube subscriber count (current)",
+  "Full name confirmation beyond 'Yash Arora'",
+  "Birth date",
+  "Net worth",
+  "Contact information"
+ ],
+ "reported_minor": false,
+ "id": "NX-982",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

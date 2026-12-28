@@ -1,0 +1,46 @@
+{
+ "id": "NX-426",
+ "name": "Gurleen Kaur Dhanjal",
+ "reported_minor": false,
+ "identity_note": "Instagram handle @leen_kaurr matches the roster (Mumbai, ~272K followers); profile name Gurleen Kaur Dhanjal; Threads uses the same handle. All news headlines concern namesakes.",
+ "summary": "Gurleen Kaur Dhanjal (@leen_kaurr) is a Mumbai-based creator with about 272K Instagram followers. Her bio references 'Playground season 2' and Zee Marathi, and says she is managed by @celebistaan. She also has a Threads account with about 29K followers.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Instagram bio lists 'Playground season 2', indicating participation in that show.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/leen_kaurr/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio lists Mumbai, 'CBC @zeemarathiofficial' and management by @celebistaan.",
+   "confidence": "Verified",
+   "checked": "own bio (search summary)",
+   "url": "https://www.instagram.com/leen_kaurr/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Threads @leen_kaurr (Gurleen Kaur Dhanjal), about 29.3K followers.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@leen_kaurr"
+  }
+ ],
+ "not_found": [
+  "News headlines (LPGA golfer, Patiala student athlete, Parsippany volunteer, IAF officer, AIFF footballer, ACAMS member, Kenya-based creator, TOI pregnancy story) are namesakes and were left out.",
+  "Meaning of 'CBC @zeemarathiofficial' in her bio is unclear; not interpreted.",
+  "No brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

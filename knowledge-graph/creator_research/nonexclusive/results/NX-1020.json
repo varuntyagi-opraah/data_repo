@@ -1,0 +1,27 @@
+{
+ "id": "NX-1020",
+ "name": "Khamarudeen",
+ "reported_minor": false,
+ "identity_note": "Roster links Instagram @kamar__yt and YouTube @kamar_yt (KAMAR YT); facts come from the roster channel's own description and video titles.",
+ "summary": "Khamarudeen runs the Malayalam YouTube channel KAMAR YT (@kamar_yt, about 164K subscribers) and Instagram @kamar__yt (about 32K followers). The channel now presents him as a UGC and brand content creator focused on fashion, skincare and haircare, managed by @grathentertainment. Earlier content included Free Fire gaming giveaways and football (Ronaldo) shorts. He announced a YouTube Silver Play Button in March 2023, calling it the result of three years of work. No press coverage was found.",
+ "achievements": [
+  {"date":"2023-03-05","detail":"Posted a video announcing he received the YouTube Silver Play Button after three years of work.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=hS11Dw4grz4"}
+ ],
+ "background": [
+  {"date":"-","detail":"Channel description calls him a UGC and brand content creator specialising in fashion, skincare and haircare.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@kamar_yt"},
+  {"date":"2022","detail":"Earlier channel content included Free Fire gaming videos and giveaways in Malayalam.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=QM470PAJS78"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Channel description says he is managed by @grathentertainment.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@kamar_yt"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel KAMAR YT (@kamar_yt), on the roster.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@kamar_yt"},
+  {"date":"-","detail":"Instagram @kamar__yt, on the roster.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/kamar__yt/"}
+ ],
+ "not_found": ["Web search for 'Kamar YT' Malayalam YouTuber returned no press, interviews, brand deals or controversies about this creator","The 'UFA special award' short (2024-08-30) is about Ronaldo, not an award to the creator, so it is not recorded","Hometown below state level not found"],
+ "searches_run": 1
+}

@@ -1,0 +1,30 @@
+{
+ "id": "NX-808",
+ "name": "Mohit Theraja",
+ "reported_minor": false,
+ "identity_note": "Roster handle @hii_mohithere matches the Instagram profile, whose display name is spelled 'Mohit Thareja'. A small fan account was excluded.",
+ "summary": "Mohit Thareja (@hii_mohithere; roster spelling Mohit Theraja) is a Delhi-based creator with about 721K Instagram followers. His bio describes him as a 'Punjabi munda' creator who says he makes memories rather than content, and lists management by @creatorsgram.online. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes him as a Punjabi creator and lists management by @creatorsgram.online.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/hii_mohithere/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [
+  "No news coverage, awards, brand partnerships or controversies found in the digest.",
+  "Bio points to a YouTube channel but no URL was in the digest.",
+  "@mohit_theraja_fg_143_ is a fan account and was left out."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

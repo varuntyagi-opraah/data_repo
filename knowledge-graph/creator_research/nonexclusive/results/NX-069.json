@@ -1,0 +1,24 @@
+{
+ "id": "NX-069", "name": "Vartika Jha", "reported_minor": false,
+ "identity_note": "Wikipedia article on dancer/choreographer Vartika Jha links an Instagram account; search results tie the @jhavartika handle to the same dancer with matching bio wording. Born 2000, so adult.",
+ "summary": "Vartika Jha is an Indian dancer, choreographer and actress, born 2000. She was 2nd runner-up on Dance Plus season 4 (2018) and later choreographed winning contestants on India's Best Dancer and DID Super Moms. She appeared in Street Dancer 3D (2020) and in music videos for Arijit Singh and CarryMinati. No brand deals, awards or controversies were found.",
+ "achievements": [
+  {"date":"2018","detail":"2nd runner-up on Star Plus Dance Plus season 4.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Vartika_Jha"},
+  {"date":"2020","detail":"Choreographed the winner of India's Best Dancer season 1 (season 2 winner also credited).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Vartika_Jha"},
+  {"date":"2022","detail":"Her contestant won DID Super Moms season 3.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Vartika_Jha"}
+ ],
+ "background": [
+  {"date":"2000","detail":"Born 2000 per Wikipedia; works as dancer, choreographer and actress. Aggregator sites disagree on city (Mumbai vs Lucknow), so not recorded.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Vartika_Jha"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [],
+ "news": [
+  {"date":"2020","detail":"Appeared as Samaira in the film Street Dancer 3D; also listed as a dancer in Be Happy (2025).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Vartika_Jha"},
+  {"date":"2022-2024","detail":"Music videos: Arijit Singh 'Gaaye Ja' (2022) and 'Eto kiser tara' (2023), CarryMinati 'Jalwa' (2023), Daba Notra 'Dheere Dheere' (2024).","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Vartika_Jha"},
+  {"date":"-","detail":"TV: choreographer on Super Dancer Chapter 4 and India's Best Dancer seasons 3 and 4; guest on Dance Plus 5 and 6, Dance Deewane Juniors, Hip Hop India; captain on DID Li'l Masters 5; contestant on Dance Icon season 2.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Vartika_Jha"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @jhavartika (roster account); Wikipedia also links IMDb and Bollywood Hungama profiles.","confidence":"Likely","checked":"article read","url":"https://en.wikipedia.org/wiki/Vartika_Jha"}
+ ],
+ "not_found": ["No brand ambassador deals, awards beyond show placements, or controversies found in 2 searches and 1 page read.", "No YouTube channel or X account found.", "Follower counts on aggregators conflict; not used."],
+ "searches_run": 2
+}

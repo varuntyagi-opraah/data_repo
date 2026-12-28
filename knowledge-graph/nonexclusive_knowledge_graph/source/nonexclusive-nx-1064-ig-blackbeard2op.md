@@ -1,0 +1,229 @@
+---
+creator_id: "NX-1064"
+creator_name: "Musabzamanop"
+instagram_handle: "@ig_blackbeard2op"
+profile_url: "https://www.instagram.com/ig_blackbeard2op"
+location_city: "New Delhi"
+location_confidence: "Likely"
+roster_instagram_followers_exact: "77807"
+live_instagram_followers_rounded: "about 10K"
+roster_ig_er_percent: "9.7"
+public_contact_bio_only: "musabzamanop@gmail.com"
+content_category: "Likely - Gaming / esports commentary, from content audit, not Verified"
+brand_deal_status: "See Last 30 counts below"
+last30_counts: "A=0, B=1, C=29, total=30, feed POST/REEL only"
+youtube_handle: ""
+youtube_audit: "NOT APPLICABLE"
+youtube_last_30_A: "NOT APPLICABLE"
+youtube_last_30_B: "NOT APPLICABLE"
+youtube_last_30_C: "NOT APPLICABLE"
+exclusive_duplicate: "No - handle not in Exclusive roster"
+roster_type: "Non-Exclusive"
+---
+
+# Creator NX-1064 - Musabzamanop (@ig_blackbeard2op)
+
+## Fact Sheet
+
+- **Name:** Musabzamanop
+- **Instagram:** https://www.instagram.com/ig_blackbeard2op
+- **Live profile followers:** about 10K - Verified, live profile
+- **Roster exact followers:** 77807 - Likely, roster dated 2026-11-16, exact count as listed in roster.
+- **Location (city only):** New Delhi - Confidence: Likely, see Location section.
+- **Public contact (bio only):** musabzamanop@gmail.com
+- **Bio (public, paraphrased):** Gaming and esports creator; bio presents him as a gaming journalist and esports commentator with a business contact email.
+- **Content focus:** Gaming / esports commentary
+- **Deduplication check:** Per the creator list for this batch, overlap = false. Marked: No - handle not in Exclusive roster.
+- **YouTube:** See YouTube section below. No YouTube channel listed in roster. YouTube audit NOT APPLICABLE.
+
+## Performance
+
+- **IG ER (roster):** 9.7 % - Likely, roster field, not recomputed from live data.
+- **Last 30 avg likes (available):** 11177.7 - Verified, own feed posts where like count was returned. Like counts were returned for 30 of 30 posts; others had likes hidden / not returned, so average is partial.
+- **Last 30 avg comments:** 177.6 - Verified, own feed posts
+- **Last 30 engagement proxy:** 14.59% - Likely, (avg available likes + avg comments) / roster followers 77807. Proxy only, not platform-reported ER.
+- **Live-vs-roster follower gap:** Live profile shows about 10K followers, far below roster 77807. Roster may be stale or the handle / account may have changed. The proxy above uses roster followers per method; treat it with caution and do not recompute it from live followers as a verified rate.
+- **Avg IG views:** Not provided in roster (roster Avg IG Views = 0). Do not infer views from likes.
+- **Posting cadence:** 30 feed posts, 2026-11-24 to 2026-11-28
+- **Reel vs Post ratio (Last 30 feed):** 30 Reels : 0 Posts
+- **YouTube (roster):** Subs blank if listed, else blank. See YouTube section for verification status.
+
+### Top 3 posts in Last 30 (by likes, own posts)
+
+- 2026-11-28 - 55000 likes, 500 comments - https://www.instagram.com/reel/DgQVXfDSjS-/ - A male creator in a white shirt provides an enthusiastic Hindi commentary over split-screen footage from the Free Fire World Serie
+- 2026-11-27 - 52000 likes, 310 comments - https://www.instagram.com/reel/DgPyH1uxGMK/ - The video features a male creator speaking directly to camera against a dark marble background, delivering a heartfelt message of 
+- 2026-11-27 - 36000 likes, 470 comments - https://www.instagram.com/reel/DgPNY80ywMO/ - A male creator in a black shirt speaks directly to camera in Hindi, delivering an energetic rallying cry for Indian esports. The o
+
+## Location - City Only
+
+- **location_city:** New Delhi
+- **How decided:** Roster New Delhi, bio no location city field. Likely from roster. IG display is Musab Zaman.
+- **Roster location:** New Delhi (roster field). Roster location alone is Likely, never Verified.
+- **Confidence:** Likely, not Verified, because it rests on roster / bio, not on a live profile city field.
+
+## Content Audit - Last 30 Feed Only - Instagram
+
+Method: Feed POST / REEL only. Highlights / Stories excluded. URLs containing story_media_id or /stories/ are NOT counted. A + B + C = 30.
+
+- **A = Verified Paid:** #ad / paid partnership / sponsored / discount / promo / use-code found in direct view_posts caption check. Count: 0
+- **B = Likely:** Full single-brand demo / review / haul / integration with no disclosure found in direct view_posts check. Count: 1. B is Likely, never Verified paid.
+- **C = Not-sponsored:** No single-brand demo. Background / prop brand visibility, multi-brand content, own-product self-promo, own-music promo, generic comedy/fashion/beauty/gaming content are C. Count: 29
+
+### A-posts
+
+None in Last 30.
+
+### B-posts
+
+- 2026-11-27 - INDIAJOY - https://www.instagram.com/reel/DgP6pVZyHvc/ - The video is a split-screen promotional piece for 'INDIAJOY 2026: India's Creative Revolution!' The top half features a male prese
+
+INDIAJOY 2026 event promotion, co-authored with the event / awards handles, with no #ad / paid partnership / sponsored / use-code token found in the direct view_posts check, so counted B (Likely), not A. The Red Bull hiring post was checked and counted C: it is job / industry news, not a product demo, review, haul or integration.
+
+### Last 30 table
+
+| Date | URL | Brand | Type | Note |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | https://www.instagram.com/reel/DgQbuYfTGsL/ | No single-brand demo | C | A male presenter in a white shirt delivers an enthusiastic, fast-paced Hindi commentary about the 2025 PUBG Mobile Global Champion |
+| 2026-11-28 | https://www.instagram.com/reel/DgQaLQ4TJCM/ | No single-brand demo | C | A male presenter in a white shirt speaks energetically to the camera from an indoor room, reacting to a graphic overlay about Indi |
+| 2026-11-28 | https://www.instagram.com/reel/DgQYtWBSIkY/ | No single-brand demo | C | This is a split-screen video celebrating Indian BGMI esports team Team Soul. The top half features a male commentator in a white s |
+| 2026-11-28 | https://www.instagram.com/reel/DgQVXfDSjS-/ | No single-brand demo | C | A male creator in a white shirt provides an enthusiastic Hindi commentary over split-screen footage from the Free Fire World Serie |
+| 2026-11-27 | https://www.instagram.com/reel/DgP6pVZyHvc/ | INDIAJOY | B | The video is a split-screen promotional piece for 'INDIAJOY 2026: India's Creative Revolution!' The top half features a male prese |
+| 2026-11-27 | https://www.instagram.com/reel/DgPyH1uxGMK/ | No single-brand demo | C | The video features a male creator speaking directly to camera against a dark marble background, delivering a heartfelt message of  |
+| 2026-11-27 | https://www.instagram.com/reel/DgPv5ocyaKe/ | No single-brand demo | C | The video features a male creator speaking directly to camera against a dark wall with gold abstract patterns. He announces that V |
+| 2026-11-27 | https://www.instagram.com/reel/DgPNY80ywMO/ | No single-brand demo | C | A male creator in a black shirt speaks directly to camera in Hindi, delivering an energetic rallying cry for Indian esports. The o |
+| 2026-11-27 | https://www.instagram.com/reel/DgO_stFyBYL/ | No single-brand demo | C | The video uses a split-screen format throughout. On top, a male creator in a black shirt speaks directly to camera in Hindi, argui |
+| 2026-11-27 | https://www.instagram.com/reel/DgN5th_S5rO/ | No single-brand demo | C | The video uses a split-screen format throughout. On top, a male creator speaks in Hindi from what appears to be a bedroom setting, |
+| 2026-11-27 | https://www.instagram.com/reel/DgNwYKXyo-8/ | No single-brand demo | C | A male creator in a white hoodie delivers a Hindi-language recap of PMGC Gauntlet Day 1, with on-screen text reading 'PMGC GAUNTLE |
+| 2026-11-26 | https://www.instagram.com/reel/DgNqKybSBO_/ | No single-brand demo | C | A male creator in a white hoodie speaks directly to camera in Hindi, reacting with excitement to the scale of the PUBG Mobile Glob |
+| 2026-11-26 | https://www.instagram.com/reel/DgNmECkyGF3/ | No single-brand demo | C | This is a split-screen reaction video. The top half features a male creator in a white hoodie speaking energetically in Hindi, whi |
+| 2026-11-26 | https://www.instagram.com/reel/DgNjJV3S2Y-/ | No single-brand demo | C | The video uses a split-screen format. In the top half, a man in a white hoodie speaks enthusiastically from an indoor room, addres |
+| 2026-11-26 | https://www.instagram.com/reel/DgNhvEjxArU/ | No single-brand demo | C | The video features a male creator in a white hoodie speaking directly to camera in Hindi, reacting to and promoting the Free Fire  |
+| 2026-11-26 | https://www.instagram.com/reel/DgNgMfhyzwd/ | No single-brand demo | C | A male creator in a white hoodie speaks directly to camera about Team Soul's status at the PUBG Mobile Global Championship (PMGC), |
+| 2026-11-26 | https://www.instagram.com/reel/DgNdKBaSyx1/ | No single-brand demo | C | A male creator in a white hoodie reacts enthusiastically to Team India's performance at the PUBG Mobile Global Championship (PMGC) |
+| 2026-11-26 | https://www.instagram.com/reel/DgMq7-hy3bR/ | No single-brand demo | C | This is a reaction/commentary video in Hindi about streamer IShowSpeed's marathon playthrough of Grand Theft Auto VI. The top half |
+| 2026-11-26 | https://www.instagram.com/reel/DgMiX92xivM/ | No single-brand demo | C | A male creator in a black shirt speaks directly to camera from a room with posters on the wall, reacting to news that Grand Theft  |
+| 2026-11-26 | https://www.instagram.com/reel/DgMgUuGSW9C/ | No single-brand demo | C | The video uses a split-screen format. On top, a male creator in a black shirt speaks directly to camera in Hindi, asking viewers t |
+| 2026-11-25 | https://www.instagram.com/reel/DgKxzN-RxWQ/ | No single-brand demo | C | A male creator speaks directly to camera in an indoor setting, reacting to a change on the official iQOO India Instagram account ( |
+| 2026-11-25 | https://www.instagram.com/reel/DgKxGrNy1BA/ | No single-brand demo | C | A male creator in a black shirt speaks energetically to the camera from an indoor room, promoting a career opportunity. The video  |
+| 2026-11-25 | https://www.instagram.com/reel/DgKaRIlywHK/ | No single-brand demo | C | A young man with a beard, wearing a beige hoodie, films himself outdoors while walking and talking directly to the camera. An on-s |
+| 2026-11-25 | https://www.instagram.com/reel/DgKZD9AyXrc/ | No single-brand demo | C | A male creator in a light-colored hoodie speaks energetically to the camera from an indoor setting, reacting to news about India's |
+| 2026-11-25 | https://www.instagram.com/reel/DgKXc6MycMT/ | No single-brand demo | C | A male creator speaks directly to the camera in Hindi while a persistent graphic overlay displays an 'INDIA GAME REPORT' comparing |
+| 2026-11-25 | https://www.instagram.com/reel/DgKWXl9S2FB/ | No single-brand demo | C | The video features a single male speaker, identified by on-screen text as Rocky Mamu, delivering a direct-to-camera announcement.  |
+| 2026-11-25 | https://www.instagram.com/reel/DgKVUony1p6/ | No single-brand demo | C | A male creator in a beige hoodie speaks directly to camera with high energy, celebrating an achievement for Indian esports. On-scr |
+| 2026-11-25 | https://www.instagram.com/reel/DgKRajKyGun/ | No single-brand demo | C | The video uses a split-screen format with a male narrator in the top half speaking in Hindi/English, and archival footage of India |
+| 2026-11-24 | https://www.instagram.com/reel/DgIbo_TSTCo/ | No single-brand demo | C | The video is a split-screen hype piece for the PUBG Mobile Global Championship (PMGC) 2026. In the top frame, a male creator in a  |
+| 2026-11-24 | https://www.instagram.com/reel/DgIZrxYyYl4/ | No single-brand demo | C | The video is a split-screen presentation about Indian esports team Team Soul's participation in PMGC 2026. In the top frame, a bea |
+
+## Creator Collabs
+
+- Collabs are listed only when the own post shows another creator / coauthor.
+- **Coauthors in Last 30 (from own-post coauthor field):** indiajoyfestival, aims_awards
+- **Other external creator collabs in Last 30:** See coauthor list above. No brand collab post is claimed from outside Last 30.
+- Management / agency names in bio are not creator collabs.
+
+## Brand History
+
+- **Verified paid deals in Last 30 (Instagram):** 0 A-posts, see above.
+- **Likely single-brand demos in Last 30 (Instagram):** 1 B-posts, see above. Likely, not Verified paid, because no disclosure was found and payment cannot be confirmed from the post alone.
+- **Roster alone is not used as proof of a brand deal.** Roster alone = Likely / Unverified for category, never Verified.
+- **Category from content audit:** Likely, not Verified.
+- **YouTube Historical Paid:** NOT APPLICABLE - see YouTube section. No YouTube paid deal is claimed as Verified.
+
+## YouTube - Full Rule Applied
+
+- **youtube_handle:** (blank in roster)
+- **youtube_audit:** NOT APPLICABLE
+- **youtube_subscribers_live:** UNKNOWN - not applicable / not verified live. Roster subs: (blank).
+- **youtube_total_videos:** UNKNOWN - not verified live
+- **youtube_total_views:** UNKNOWN - not verified live
+- **youtube_channel_created_date:** UNKNOWN - not verified live
+- **youtube_last_30_A:** NOT APPLICABLE - do NOT read as 0
+- **youtube_last_30_B:** NOT APPLICABLE
+- **youtube_last_30_C:** NOT APPLICABLE
+- **youtube_historical_paid_list:** NOT APPLICABLE - no YT paid deal claimed
+
+### Why YT is NOT APPLICABLE
+
+- Roster YouTube field is blank for this creator. No YouTube channel is listed, so no YT audit was attempted and no YT A/B/C counts are claimed.
+- Do NOT use roster subscriber counts as live exact counts. Roster counts are Likely, dated 2026-11-16.
+
+### UNKNOWN / INCOMPLETE log
+
+- **What was checked:** Roster YouTube field and live Instagram profile bio / website fields.
+- **What was searched:** No YouTube channel search was used to invent a channel.
+- **What would be needed to resolve:** A verified YouTube channel link from the creator / manager, then a YouTube Data API call on the verified channel ID to fetch channel statistics + last 30 videos with full descriptions, then A/B/C classification per video.
+
+### YouTube Last 30 table
+
+No table - NOT APPLICABLE. No verified channel videos audited, no YT A/B/C counts claimed.
+
+## Triples (22+)
+
+- (Musabzamanop, has Instagram handle, @ig_blackbeard2op) - Verified - live profile https://www.instagram.com/ig_blackbeard2op
+- (Musabzamanop, has roster Instagram followers, 77807) - Likely - roster exact count as of 2026-11-16, live profile shows about 10K
+- (Musabzamanop, has live Instagram followers, about 10K) - Verified - live profile https://www.instagram.com/ig_blackbeard2op
+- (Musabzamanop, has public bio contact, musabzamanop@gmail.com) - Likely - roster public contact, bio contact not copied verbatim
+- (Musabzamanop, is based in city, New Delhi) - Likely - see Location section
+- (Musabzamanop, creates content about, Gaming / esports commentary) - Likely - content audit of Last 30 feed posts
+- (Musabzamanop, has Last 30 feed Reel count, 30) - Verified - own feed posts, POST/REEL only, Highlights/Stories excluded
+- (Musabzamanop, has Last 30 feed Post count, 0) - Verified - own feed posts
+- (Musabzamanop, has Last 30 average available likes, 11177.7) - Verified - own feed posts where like count was returned, partial
+- (Musabzamanop, has Last 30 average comments, 177.6) - Verified - own feed posts
+- (Musabzamanop, has roster IG engagement rate, 9.7%) - Likely - roster field, not recomputed from live data
+- (Musabzamanop, has Last 30 engagement proxy, 14.59%) - Likely - (avg available likes + avg comments) / roster followers, proxy only
+- (Musabzamanop, has verified paid posts in Last 30 Instagram, 0) - Verified - direct view_posts check for B/A candidates, see A-posts above
+- (Musabzamanop, has Likely undisclosed single-brand demos in Last 30 Instagram, 1) - Likely - content audit, B-posts above
+- (Musabzamanop, has Not-sponsored posts in Last 30 Instagram, 29) - Likely - content audit, C = no single-brand demo
+- (Musabzamanop, is in Non-Exclusive roster, yes) - Likely - roster row for @ig_blackbeard2op
+- (Musabzamanop, is in Exclusive roster, no) - Likely - overlap field false in creator list for this batch, handle not in Exclusive roster
+- (Musabzamanop, has coauthors in Last 30, indiajoyfestival, aims_awards) - Likely - own-post coauthor field
+- (Musabzamanop, has brand-safety disclosure gap, 1 B-post(s) in Last 30, see Brand Safety) - Likely - Brand Safety section matches Last 30 B-posts
+- (Musabzamanop, HAS_YOUTUBE, NO_CHANNEL_LISTED_NOT_APPLICABLE) - Likely - roster YouTube field blank
+- (Musabzamanop, HAS_YOUTUBE_PAID_DEAL, none) - Unverified - NOT APPLICABLE, no YT paid deal claimed
+- (Musabzamanop, has posting cadence, 30 feed posts, 2026-11-24 to 2026-11-28) - Verified - own feed post dates
+- (Musabzamanop, has top Last 30 post, https://www.instagram.com/reel/DgQVXfDSjS-/) - Verified - own post with highest likes in Last 30
+- (Musabzamanop, has roster type, Non-Exclusive) - Likely - roster Type field
+
+## Structured Data (JSON)
+
+```json
+{
+  "creator_id": "NX-1064",
+  "creator_name": "Musabzamanop",
+  "instagram_handle": "@ig_blackbeard2op",
+  "profile_url": "https://www.instagram.com/ig_blackbeard2op",
+  "location_city": "New Delhi",
+  "roster_instagram_followers_exact": 77807,
+  "roster_ig_er_percent": "9.7",
+  "instagram_last_30_A": 0,
+  "instagram_last_30_B": 1,
+  "instagram_last_30_C": 29,
+  "instagram_last_30_total": 30,
+  "youtube_handle": "",
+  "youtube_audit": "NOT APPLICABLE",
+  "youtube_subscribers_live": "UNKNOWN",
+  "youtube_total_videos": "UNKNOWN",
+  "youtube_total_views": "UNKNOWN",
+  "youtube_last_30_A": "NOT APPLICABLE",
+  "youtube_last_30_B": "NOT APPLICABLE",
+  "youtube_last_30_C": "NOT APPLICABLE",
+  "youtube_historical_paid_list": []
+}
+```
+
+## Brand Safety
+
+- 1 B-post(s) in Last 30 - disclosure gap to confirm. Brand Safety matches Last 30: A=0, B=1. Brand Safety matches Last 30: Yes - A=0, B=1.
+- No hate, no explicit sexual content, no graphic violence claimed as Verified - audit summaries only.
+- For B-posts, do not reuse price / quality claims without brand substantiation.
+- Recommendation: Ask creator / manager to confirm in writing whether each B-post was paid, gifted, affiliate, or organic, and to add disclosure if it was paid / gifted / affiliate.
+- YouTube Brand Safety: NOT APPLICABLE - no verified channel audit, no YT disclosure gap claimed.
+
+## Sources (real URLs only)
+
+- Profile (live): https://www.instagram.com/ig_blackbeard2op
+- Roster exact followers / IG ER / YouTube: non-exclusive-roster file dated 2026-11-16, row for @ig_blackbeard2op (local file, not a public URL - values quoted in Fact Sheet with roster date)
+- Last 30 post URLs: see Last 30 table above, all are real Instagram URLs
+- B/A-post view_posts checks: see A/B-post URLs above
+- YouTube: Roster URL (blank in roster) where listed. No YouTube search-result URL is listed as proof of live exact counts because search did not return verified exact live numbers.
+- No web search facts are used for paid claims; all paid / Likely claims come from own-post audit above.

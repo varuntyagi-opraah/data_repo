@@ -1,0 +1,28 @@
+{
+ "id": "NX-720", "name": "Nayani Dixit", "reported_minor": false,
+ "identity_note": "Instagram @nayanidixitt (roster). Bio says Kanpur native, actor, acting and diction coach, TEDx speaker, based in Mumbai; captions reference 'Shadi mein zaroor aana'. A StarsUnfolded biography of actress Nayani Dixit (Kanpur hometown, actor, acting mentor, film Shaadi Mein Zaroor Aana) matches these details, but that page does not link the Instagram handle, so film-career facts are marked Unverified.",
+ "summary": "Nayani Dixit is a Kanpur-born, Mumbai-based actor and Instagram creator (@nayanidixitt, about 172K followers) known for 'Kanpuriya' comedy under the tagline 'Haan hum Kanpur se hain'. Her bio also describes her as a TEDx speaker and acting/diction coach, with a backup account @nayanipersonal. A biography site credits an actress of the same name with roles in Delhi Belly, Queen and Shaadi Mein Zaroor Aana. In November 2026 she posted about a Dadasaheb Phalke award trophy and thanked Kanpur Police in a #saynototroll post.",
+ "achievements": [
+  {"date":"2026-11-20","detail":"Posted about a Dadasaheb Phalke awards trophy ('Trophy courier karwa dena please'); the exact award name and organiser are not stated in the caption.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Df_i_kxtMSO/"},
+  {"date":"-","detail":"Instagram bio describes her as a TEDx speaker.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/nayanidixitt/"},
+  {"date":"2000","detail":"A biography site says an actress Nayani Dixit won Miss Kanpur 2000.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/nayani-dixit/"}
+ ],
+ "background": [
+  {"date":"-","detail":"From Kanpur, now based in Mumbai; makes Kanpuriya comedy and works as actor and acting/diction coach (own bio).","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/nayanidixitt/"},
+  {"date":"-","detail":"Biography site lists BA (Hindi Literature and Psychology) from P.P.N. College, Kanpur University, and acting training at FTII Pune.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/nayani-dixit/"},
+  {"date":"2011-2023","detail":"Biography site credits film roles in Delhi Belly (2011), Queen, Special 26, Shaadi Mein Zaroor Aana (2017), TV shows Rishta.com and Siyaasat, and web series Abhay 2 and United Kacche.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/nayani-dixit/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2018","detail":"A biography site, citing India Today, says she alleged in a 2018 interview that director Vikas Bahl behaved inappropriately with her during the 2014 Queen shoot; she is the person making the allegation, and no outcome is stated. Not checked against the original article.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/nayani-dixit/"}
+ ],
+ "news": [
+  {"date":"2026-11-03","detail":"Thanked Kanpur Police in a post tagged #saynototroll, suggesting a trolling issue she reported (she appears to be the target); details not public in the caption.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfSNXWRSct1/"},
+  {"date":"2026-11-14","detail":"Announced a Kanpur meetup ('Shadi mein zaroor aana').","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfuC4Vyti2L/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Backup Instagram account @nayanipersonal, named in her own bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/nayanipersonal/"}
+ ],
+ "not_found": ["Searches for Kanpur police/trolling news, TEDx talk and award press found nothing; only influencer-directory listings.", "No press-reported brand deals found.", "Original India Today article on the Vikas Bahl allegation not opened (fetch budget).", "Personal details on the biography site (religion, relatives, birthday) deliberately omitted."],
+ "searches_run": 2
+}

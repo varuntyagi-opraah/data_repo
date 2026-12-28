@@ -1,0 +1,29 @@
+{
+ "id": "NX-648",
+ "name": "AS gaming",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi NCR",
+ "instagram": {
+  "handle": "sahilrana",
+  "followers": 3494806,
+  "bio": "Youtube- 30 Million +\nBuilding - @clipx_global"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2025-12-21",
+    "text": "7 years. One dream. Millions of hearts. ❤️ Thank you to every single one of you who has supported me for the last 7 years. I started this jo",
+    "url": "https://www.instagram.com/p/DShqrIIkili/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/sahilrana/",
+  "instagram_followers": 3500000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

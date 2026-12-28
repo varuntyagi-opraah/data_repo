@@ -1,0 +1,22 @@
+{
+ "id": "095", "name": "Subrata", "reported_minor": false,
+ "identity_note": "Press coverage is of 'Gaming Subrata' (Subrata Mondal), a Bengali Free Fire creator. The brief's channel is also Bengali and named Gaming Subrata but its recent videos are Minecraft and car games, and it lists 2.56M subscribers against 1.5-1.8M in older articles. Likely the same person, but not confirmed by a page that names @gamingsubrata. Do not confuse with Sokher Gamer, a separate Bengali channel.",
+ "summary": "Gaming Subrata is reported to be Subrata Mondal, a Bengali gaming YouTuber from Bardhaman, West Bengal, who started his channel in May 2019. Early press coverage described him as the biggest Bengali Free Fire creator, and he also runs a vlogging channel called Subrata. The brief shows 2.56M YouTube subscribers and 193K Instagram followers. No brand deals, awards or controversies were found in the press.",
+ "achievements": [
+  {"date":"-","detail":"Named in a Sportskeeda interview as the biggest Bengali Free Fire creator; he cited reaching 100K subscribers during a live stream as a favourite moment.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/esports/freefire-gaming-subrata-exclusive-interview-ft-best-friend-journey-future-goals-lot"}
+ ],
+ "background": [
+  {"date":"2019-05","detail":"Reportedly started his YouTube channel in May 2019 as a Free Fire streamer after learning creators could earn from videos.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/esports/freefire-gaming-subrata-exclusive-interview-ft-best-friend-journey-future-goals-lot"},
+  {"date":"-","detail":"Real name given as Subrata Mondal, from Bardhaman, West Bengal; grew up in a village. Interview describes him as 21 at the time of writing (undated).","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/esports/freefire-gaming-subrata-exclusive-interview-ft-best-friend-journey-future-goals-lot"},
+  {"date":"-","detail":"Reported to run a second vlogging channel called 'Subrata' (about 600K subscribers at the time) and to be in a Free Fire guild, GyanGamingGG.","confidence":"Unverified","checked":"search summary","url":"https://www.sportskeeda.com/free-fire/gaming-subrata-s-in-game-free-fire-id-stats-country"}
+ ],
+ "family": [
+  {"date":"-","detail":"Family is described only generally (parents' attitude to gaming shifted after his first YouTube earnings); no public relatives named.","confidence":"Likely","checked":"article read","url":"https://sportskeeda.com/esports/freefire-gaming-subrata-exclusive-interview-ft-best-friend-journey-future-goals-lot"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Gaming Subrata (@gamingsubrata) and, per press, a second channel 'Subrata' and a live channel 'Gaming Subrata Live'.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@gamingsubrata"}
+ ],
+ "not_found": ["No brand deals, sponsorships or ambassador roles in press","No controversies or safety issues found","No awards beyond own milestones; no play button articles found","Brief's 'new house/car' video titles are in-game (Minecraft, Car For Sale) so not recorded as real vehicles or family","No page linking the Free Fire press profile directly to @gamingsubrata","No sign of minor status now (21 at time of undated interview)"],
+ "searches_run": 4
+}

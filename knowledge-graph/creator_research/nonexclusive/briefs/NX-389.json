@@ -1,0 +1,29 @@
+{
+ "id": "NX-389",
+ "name": "Sunny Gupta",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "sunny_gupta__",
+  "followers": 155342,
+  "bio": "Sab Shivji Ki Kripa hai 🕉🔱\nActor || Content Creator || Fitness Coach || Civil Engineer"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-10-18",
+    "text": "Kal ka scene yahi hai fir 😭 . . . . . #relatable #sunnygupta #reels #contentcreator",
+    "url": "https://www.instagram.com/p/DeqftI4A1Pb/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/sunny_gupta__/",
+  "instagram_followers": 118000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

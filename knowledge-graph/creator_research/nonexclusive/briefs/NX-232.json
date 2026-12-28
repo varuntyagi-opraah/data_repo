@@ -1,0 +1,36 @@
+{
+ "id": "NX-232",
+ "name": "Islolokayyy",
+ "team": "UNKNOWN",
+ "city_on_roster": "Bangalore",
+ "instagram": {
+  "handle": "islolokayyy",
+  "followers": 19506,
+  "bio": "moj, masti aur khekhekhekhe 😋"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-11-12",
+    "text": "fun game because i won :)",
+    "url": "https://www.instagram.com/p/DfpWIXGPYnG/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2024-05-22",
+    "text": "apologies for the terrible close up bhai lekin zor se bolti to pitjati😭 . . . . . . . . . . . . . . #expensiverestaurant #kombuchaindia",
+    "url": "https://www.instagram.com/p/C7RlcLTpSov/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/islolokayyy/",
+  "instagram_followers": 19000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

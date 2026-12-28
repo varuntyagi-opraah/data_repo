@@ -1,0 +1,28 @@
+{
+ "id": "NX-1051", "name": "Paramvir Jakhar", "reported_minor": false,
+ "identity_note": "Anchored on roster Instagram @typography.studio and YouTube @TypographyStudio (Chandigarh). A Dribbble profile titled 'Paramvir Jakhar | Typography Studio', located in Chandigarh, matches name, studio name and roster city.",
+ "summary": "Paramvir Jakhar is a Chandigarh-based logo and brand identity designer and design educator who posts as Typography Studio (Instagram @typography.studio, about 174k followers; YouTube @TypographyStudio, about 3.9k subscribers per roster). His Instagram bio says he has worked with Mercedes-Benz, the Government of India, ChatGPT and 200+ businesses, and links a second account, @the_logomind. He also keeps a Dribbble portfolio of logo and branding work. No press coverage, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date":"-","detail":"Instagram bio describes him as a brand designer and educator and claims work with Mercedes-Benz, Govt. of India, ChatGPT and 200+ businesses (self-reported; not confirmed by press).","confidence":"Verified","checked":"own post","url":"https://instagram.com/typography.studio"},
+  {"date":"-","detail":"Dribbble profile lists him under Typography Studio in Chandigarh, India, doing brand/graphic and product design, with logo work for real estate, perfume, sports, hotel, law and construction clients.","confidence":"Verified","checked":"own post","url":"https://dribbble.com/paramvirjakhar"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel @TypographyStudio (on roster).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@TypographyStudio"},
+  {"date":"-","detail":"Second Instagram account @the_logomind, linked from his Instagram bio.","confidence":"Verified","checked":"own post","url":"https://instagram.com/typography.studio"},
+  {"date":"-","detail":"Dribbble portfolio 'Paramvir Jakhar | Typography Studio'.","confidence":"Likely","checked":"article read","url":"https://dribbble.com/paramvirjakhar"},
+  {"date":"-","detail":"Fiverr seller profile 'prdesignstudio' reportedly lists Typography Studio, self-employed since Dec 2014; seen in search summary only, not opened.","confidence":"Unverified","checked":"search summary","url":"https://www.fiverr.com/prdesignstudio"}
+ ],
+ "not_found": [
+  "No press articles confirming the Mercedes-Benz, Government of India or ChatGPT work; recorded only as a bio claim.",
+  "No awards, interviews, controversies or news found under the name or studio name.",
+  "Self-reported counts of brands served differ between freelance profiles (200+ vs 300+); not recorded as fact.",
+  "Results for Paramvir Singh, Param Sahib and Parth Jakar are other people."
+ ],
+ "searches_run": 2
+}

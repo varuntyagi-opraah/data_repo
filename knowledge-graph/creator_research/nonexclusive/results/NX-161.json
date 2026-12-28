@@ -1,0 +1,20 @@
+{
+ "id": "NX-161", "name": "Seasa Makhija", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @disha_paryani with the same bio; the profile name is spelled Saesha Makhija there (roster spells it Seasa Makhija).",
+ "summary": "Saesha Makhija (@disha_paryani) is an Instagram creator with about 57K followers covering fashion, travel, humour and motherhood. Her bio describes her as a boy mom and invites paid collaborations. An aggregator lists her location as Mumbai and her category as digital creator. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio lists fashion, travel, humour and motherhood as content themes and states 'Dm for paid collabs'.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/disha_paryani/"},
+  {"date": "-", "detail": "Socialveins lists her location as Mumbai, India, account category Digital creator, and profile languages English and Hindi.", "confidence": "Unverified", "checked": "aggregator page extract", "url": "https://socialveins.com/influencer/instagram/disha_paryani"}
+ ],
+ "family": [
+  {"date": "-", "detail": "Her bio describes her as a 'Boy mom' and her son appears linked from her profile (child not named here).", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/disha_paryani/"}
+ ],
+ "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @disha_paryani, about 57K followers and 906 posts at time of snippet; Socialveins notes a Threads profile under the same handle.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/disha_paryani/"}
+ ],
+ "not_found": ["No news, awards or reported brand campaigns in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

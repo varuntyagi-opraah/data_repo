@@ -1,0 +1,21 @@
+{
+ "id": "NX-853",
+ "name": "Mishraabandanaa",
+ "reported_minor": false,
+ "identity_note": "Instagram search result for @bandanamissra (display name 'Bandana Mishra') matches the roster handle and bio text. No other source in the digest mentions the creator.",
+ "summary": "Bandana Mishra posts on Instagram as @bandanamissra (about 88K followers per the search snippet). Her bio frames the content around empowerment and knowing your rights. The bio names a second account, @beyondordinary.bandana, as an 'alter ego'. The digest had no press coverage, brand reports or interviews.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @bandanamissra (Bandana Mishra) with about 88K followers and 196 posts, bio 'Making you 1% more empowered than yesterday... Do you really know your rights?'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bandanamissra/"},
+  {"date": "-", "detail": "The creator's Instagram bio lists @beyondordinary.bandana as her 'Alter ego' account.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/bandanamissra/"}
+ ],
+ "not_found": ["The digest (7 results, 1 mentioning the creator) had no news, interviews, awards, brand press or controversies.", "Age not reported, so no personal or location details are recorded.", "A collab email in the bio was not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

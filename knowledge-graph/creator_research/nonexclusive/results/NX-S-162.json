@@ -1,0 +1,52 @@
+{
+ "id": "NX-S-162",
+ "name": "Malayalam tech",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube channel @malayalamtechofficial; Instagram @malayalamtechofficial has the same name and about 46K followers, matching the roster figure of 47,200.",
+ "summary": "Malayalam-language tech YouTube channel Malayalam Tech (about 339K subscribers) producing informative technology videos. It has a website malayalamtech.in and an official Instagram @malayalamtechofficial (about 46K followers) that links a personal account @thegeek_boy.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Channel describes itself as making creative, informative and honest technology content in Malayalam.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@MalayalamTechOfficial"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @malayalamtechofficial (about 46K followers) is described as the official handle, matching the roster follower count.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/malayalamtechofficial/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram bio links personal account @thegeek_boy.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/malayalamtechofficial/"
+  },
+  {
+   "date": "-",
+   "detail": "Website malayalamtech.in ('We Create Media').",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://malayalamtech.in/"
+  }
+ ],
+ "not_found": [
+  "Creator's personal name not found in the digest.",
+  "Manorama News technology page is unrelated; left out.",
+  "No brand campaigns or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

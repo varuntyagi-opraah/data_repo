@@ -1,0 +1,13 @@
+{
+ "id": "NX-273", "name": "Sayam Soni", "reported_minor": false,
+ "identity_note": "Instagram @isayamsoni matches the roster handle and bio. A second account @isayamsonii uses the same name and a near-identical bio, so it is recorded as a likely second account, not confirmed by the roster.",
+ "summary": "Sayam Soni (@isayamsoni) is a relatable comedy creator with about 36K Instagram followers, covering student life, family and daily chaos; the roster lists Punjab. A second account, @isayamsonii, with about 32K followers carries a near-identical bio. No press coverage was found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @isayamsoni with about 36K followers and 170 posts; bio describes relatable comedy about student life, family and daily chaos.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/isayamsoni/"},
+  {"date": "-", "detail": "A second Instagram account @isayamsonii (about 32K followers, 79 posts) uses the same name and a near-identical comedy bio; candidate, not confirmed by the roster.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/isayamsonii/"}
+ ],
+ "not_found": ["No press, awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

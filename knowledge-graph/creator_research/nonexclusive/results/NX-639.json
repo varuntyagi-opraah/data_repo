@@ -1,0 +1,19 @@
+{
+ "id": "NX-639", "name": "Aakarsh Chaudhary", "reported_minor": false,
+ "identity_note": "Instagram profile @vivonegamer (display name Aakarsh Chaudhary) and the Linktree vivonegamer match the roster handle.",
+ "summary": "Aakarsh Chaudhary is a gaming creator known as vivonegamer, with about 79K Instagram followers. His bio says he is a content creator at Godlike (@godlike.in), lists Skyesports Streamers Showdown 2022, and mentions 516K YouTube subscribers. His Linktree, created in July 2022, links Discord, Instagram, Facebook, YouTube and Twitter.",
+ "achievements": [
+  {"date": "2022", "detail": "His Instagram bio lists Skyesports Streamers Showdown 2022 with a trophy icon.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vivonegamer/"},
+  {"date": "-", "detail": "His Instagram bio states 516K subscribers on YouTube.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vivonegamer/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio describes him as a content creator (CC) at the gaming organisation @godlike.in.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/vivonegamer/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "2022-07", "detail": "Linktree page vivonegamer, joined July 2022, links Discord, Instagram, Facebook, YouTube Shorts, YouTube and Twitter.", "confidence": "Verified", "checked": "own post", "url": "https://linktr.ee/vivonegamer"}
+ ],
+ "not_found": ["@vivonegame describes itself as a fan account, not an official account, and was left out.", "No news coverage or controversies in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

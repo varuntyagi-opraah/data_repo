@@ -1,0 +1,28 @@
+{
+ "id": "055", "name": "Shivam Grover", "reported_minor": false,
+ "identity_note": "Qoruz profile for shivamgroverofficial quotes the same Instagram bio as the brief. The Tanshi Vlogs link comes from the brief (channel description 'Tanya+Shivam=Tanshi') and the creator's own video titles; no outside page confirms it. Searches for the channel name found only unrelated couples.",
+ "summary": "Shivam Grover is an entertainer who runs seven YouTube channels, the largest in the brief being Tanshi Vlogs (2.14M subscribers), a couple vlog and prank channel he makes with his wife Tanya. His own videos show a Silver Play Button in 2023, a first award in February 2025, and paid ad posts such as Fem bleach in November 2025. Instagram is about 543K followers. No press coverage, controversies or reported brand campaigns were found outside his own posts.",
+ "achievements": [
+  {"date":"2023-06-10","detail":"Posted an unboxing of the YouTube Silver Play Button for Tanshi Vlogs.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=UcRf-QL0oIg"},
+  {"date":"2025-02-05","detail":"Posted about the couple's first award (award name not stated in the title).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=GbZW7Hq4thE"}
+ ],
+ "background": [
+  {"date":"-","detail":"Bio says he is the creator behind 7 YouTube channels; Qoruz lists a personal channel @shivamgrover (about 1.4M subscribers) and gives his base as Delhi, while the roster says Chandigarh.","confidence":"Unverified","checked":"article read","url":"https://qoruz.com/shivamgroverofficial/youtube"},
+  {"date":"2024-10-20","detail":"Posted first vlog from the couple's newly built home and a Diwali video in it; a January 2025 video covers the struggles of building it.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=-Xb4bm9Vp_o"}
+ ],
+ "family": [
+  {"date":"2025-04-28","detail":"Married to Tanya, co-creator of Tanshi Vlogs; the couple posted a 3-year wedding anniversary video, so the wedding was around April 2022.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=GJMlo3zqLpI"},
+  {"date":"2025-04-15","detail":"A Short refers to 14 years of relationship by April 2025.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=TjOitU-ejmQ"}
+ ],
+ "vehicles": [],
+ "brand_press": [
+  {"date":"2025-11-25","detail":"Tagged #Ad in a video for Fem Gold Bleach (campaign #FemShaadiGlow); a second #ad Short on 2025-11-17 about attending a wedding.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=RVVbycva_gg"}
+ ],
+ "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube Tanshi Vlogs (@tanshivlogs), 2.14M subscribers; business email in channel description.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@tanshivlogs"},
+  {"date":"-","detail":"YouTube personal channel @shivamgrover, about 1.4M subscribers per Qoruz.","confidence":"Likely","checked":"article read","url":"https://qoruz.com/shivamgroverofficial/youtube"}
+ ],
+ "not_found": ["No press articles, interviews or biography pages on Shivam Grover or Tanshi Vlogs","No press-reported brand campaigns beyond own #ad posts","No controversies found; prank video titles (accident, stolen car, Dubai police) are staged content, not recorded as incidents","Qoruz brand collaboration data is behind sign-up","Names of the other 5 channels not found","No sign of minor status; married since about 2022"],
+ "searches_run": 4
+}

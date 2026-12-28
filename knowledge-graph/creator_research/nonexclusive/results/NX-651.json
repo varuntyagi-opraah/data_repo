@@ -1,0 +1,13 @@
+{"id":"NX-651","name":"Crow","reported_minor":false,
+"identity_note":"Anchored on Instagram handle @godlcrow (Mumbai). The YouTube channel 'Crow' (@crowbgmi) links to instagram.com/GODLCROW in its description, tying the two. Gold Crow (@goldcrowco) gift shop and @godl__.crow are unrelated.",
+"summary":"Crow (@godlcrow, about 234K Instagram followers, Mumbai) is a gaming creator whose YouTube channel @crowbgmi focuses on BGMI. The YouTube channel links his Instagram and a second channel, @Crowgamingshorts. One video shows him making traditional Kashmiri seviyan for pro gamers as an Eid special. No press coverage was found in the digest.",
+"achievements":[],"background":[],"family":[],"vehicles":[],"brand_press":[],"controversies":[],
+"news":[
+{"date":"-","detail":"YouTube Eid special video in which he made traditional Kashmiri seviyan (seemni) for pro gamers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@crowbgmi"}
+],
+"accounts":[
+{"date":"-","detail":"YouTube channel 'Crow' (@crowbgmi), whose description links instagram.com/GODLCROW.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@crowbgmi"},
+{"date":"-","detail":"Second YouTube channel @Crowgamingshorts, linked from the main channel description.","confidence":"Verified","checked":"own post","url":"https://youtube.com/@Crowgamingshorts"}
+],
+"not_found":["Gold Crow (@goldcrowco) and @godl__.crow Instagram accounts are unrelated; excluded.","Real name, awards, esports team, brand campaigns and controversies not found in the digest."],
+"searches_run":0,"method":"digest (script-collected search results and page extracts)"}

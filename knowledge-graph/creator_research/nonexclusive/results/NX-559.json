@@ -1,0 +1,36 @@
+{
+ "id": "NX-559",
+ "name": "Mohit Dholakia",
+ "reported_minor": false,
+ "identity_note": "Roster handle @mohitdholakiyaa; own Instagram profile matched. Roster YouTube @mohitdholakiya.",
+ "summary": "Mohit Dholakia (@mohitdholakiyaa) is a Gujarati-language creator from Rajkot/Ahmedabad with about 256K Instagram followers and about 302K YouTube subscribers. His bio points followers to @mohittyo_ and lists @jenish_7711 as management.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram bio directs followers to @mohittyo_ and lists @jenish_7711 as management.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/mohitdholakiyaa/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @mohitdholakiya (roster).",
+   "confidence": "Likely",
+   "checked": "roster",
+   "url": "https://www.youtube.com/@mohitdholakiya"
+  }
+ ],
+ "not_found": [
+  "GitHub user mohitdholakia and Instagram @mohitdholakia (software engineer) are namesakes; left out.",
+  "No news, interviews, brand deals or controversies found in digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

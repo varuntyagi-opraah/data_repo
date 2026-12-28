@@ -1,0 +1,37 @@
+{
+ "id": "NX-S-149",
+ "name": "Gaurav Arya",
+ "reported_minor": false,
+ "identity_note": "Roster has no handle (Delhi, 111K). Instagram @gauravaryatv (Gaurav Arya, Delhi, 136K) is a candidate matching name, city and follower size; possible duplicate NX-387 noted but not merged.",
+ "summary": "A candidate account, @gauravaryatv, belongs to a Delhi-based Gaurav Arya who makes relationship and dating humour content (about 136K Instagram followers). This is not confirmed by the roster.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @gauravaryatv, about 136K followers, relationship and dating humour, Delhi, managed by @nocturnnal.in (candidate, not confirmed by the roster).",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/gauravaryatv/"
+  },
+  {
+   "date": "-",
+   "detail": "X account @gauravaryatv describing a content creator, writer and director (candidate, not confirmed by the roster).",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://x.com/gauravaryatv"
+  }
+ ],
+ "not_found": [
+  "Major Gaurav Arya (Retd), Army veteran and commentator, and Goa hotelier Gaurav Arya (NCB/ED case) are namesakes; left out.",
+  "The candidate account was matched only on name, city and audience size; treat with caution.",
+  "Possible duplicate NX-387 (same name)."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

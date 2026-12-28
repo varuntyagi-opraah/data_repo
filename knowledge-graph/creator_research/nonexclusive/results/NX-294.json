@@ -1,0 +1,16 @@
+{
+ "id": "NX-294", "name": "Amisha Rajput", "reported_minor": false,
+ "identity_note": "Search result shows the roster handle @amisharajput_official with the same bio; the profile name there is 'Amisha Verma | Lifestyle Creator'. GitHub user amisharajput and Instagram @amisharajput (0 followers) are not linked and were left out.",
+ "summary": "Amisha Rajput (@amisharajput_official, profile name Amisha Verma) is a Delhi-listed lifestyle, fashion and comedy creator with about 55K Instagram followers. Her bio lists her as CEO of @oahfeo.workspaces and @guardiangirls_hostel. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio lists her content as Lifestyle, Fashion and Comedy and describes her as CEO of @oahfeo.workspaces and CEO of @guardiangirls_hostel.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/amisharajput_official/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @amisharajput_official (profile name Amisha Verma | Lifestyle Creator), about 55K followers and 853 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/amisharajput_official/"}
+ ],
+ "not_found": ["GitHub amisharajput and Instagram @amisharajput are not linked to this creator; left out.", "No news, awards or brand campaigns found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

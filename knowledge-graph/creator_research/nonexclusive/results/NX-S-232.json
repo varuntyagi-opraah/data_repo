@@ -1,0 +1,13 @@
+{
+ "id": "NX-S-232", "name": "Harsh Patel", "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel https://www.youtube.com/@harshpatel16 (title Harsh Patel, about 6.67M subscribers per brief). Searches returned only namesakes and other creators, so nothing from the press was attributed. Channel appears to be an adult creator; the channel description contains a personal-looking string that was not recorded. No duplicate roster rows.",
+ "summary": "Harsh Patel runs a Hindi comedy Shorts channel (@harshpatel16) with roughly 6.0-6.7M subscribers, listed on the roster as agency talent with city Indore. Content is short skits on themes such as weddings, tuition teachers, police and new vehicles. No press coverage, awards, brand campaigns or controversies were found in the searches run. No Instagram handle is on the roster and none could be confirmed.",
+ "achievements": [],
+ "background": [{"date":"-","detail":"Channel posts Hindi comedy Shorts, typically titled with the creator name and hashtags such as #comedy and #harshpatel; recurring skit themes are weddings, tuition teacher and police.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@harshpatel16"}],
+ "family": [],
+ "vehicles": [{"date":"2026-07-25","detail":"Posts videos titled 'New car' and 'New bike' (2025-2026); these are comedy/vlog-style Shorts and it is not clear whether they show vehicles the creator owns.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=snd_LsI47Vc"}],
+ "brand_press": [], "controversies": [], "news": [],
+ "accounts": [{"date":"-","detail":"Main YouTube channel @harshpatel16, about 6.67M subscribers per brief.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@harshpatel16"}],
+ "not_found": ["Searched name+handle+comedy+Indore and name+handle+Instagram: only namesakes (Harsh Rajput, Harsh Beniwal, an Instagram account 'harshpate_l') returned, not attributed.","YouTube about page fetch returned no usable content.","No official Instagram confirmed (needs two independent signals).","No press, awards, brand deals, controversies found."],
+ "searches_run": 2
+}

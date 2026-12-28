@@ -1,0 +1,26 @@
+{
+ "id": "NX-082",
+ "name": "Piush Kumar",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2022-08-07",
+   "detail": "Headline (Legend Officers): Piush Kumar Gupta gets extension as CVO, FCI - Legend Officers",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGb0ZEb3h3aVpRVTdqMVN4Q3kwQ1pLUzFGSjhBMW1GMDBGTExZMGFVeXgxNGh0RGQxTVpkdGtPMTBzVUFmb1VMNGJvd3ZLSFBmTUJCWTFaamhJc05LVG5QdlJOdmstdEtMX2FvRHc2dHRuaEtDdXNZYWdKRQ?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

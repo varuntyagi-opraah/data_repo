@@ -1,0 +1,42 @@
+{
+ "id": "NX-485",
+ "name": "MANSI",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "_mansi_kukreja",
+  "followers": 275147,
+  "bio": "🎥 560k+ Youtube Fam\nBuilding @kanyaaccessories.store \nSkincare• Makeup• Hair\n📍Dehradun| Delhi | Mumbai\n💌 Mansikukreja.work@gmail.com\nMy YouTube👇"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-25",
+    "text": "Did my wedding guest makeup in the car and saved my favourite part for last 💄 The New Maybelline Super Stay Vinyl Ink Mithai Collection is a",
+    "url": "https://www.instagram.com/p/DgKiPlEOE7n/"
+   },
+   {
+    "date": "2026-11-07",
+    "text": "5 different ways to use one moisturiser ✨ My favourite? A dab of highlighter mixed in for that little shoulder glow. Save this for your next",
+    "url": "https://www.instagram.com/p/Dfb1-vkOXXp/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/_mansi_kukreja?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+  "instagram_followers": 277000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-984",
+   "name": "Mansi",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

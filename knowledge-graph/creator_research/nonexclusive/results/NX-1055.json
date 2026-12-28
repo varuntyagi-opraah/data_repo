@@ -1,0 +1,28 @@
+{
+ "id": "NX-1055",
+ "name": "The Think School",
+ "reported_minor": false,
+ "identity_note": "Brand/channel account: Instagram thethinkschool and YouTube @thinkschool (6.63M subs per brief). InsideIIM names Ganesh Prasad S as its face and co-founder; Mumbai base on the roster was not confirmed in press.",
+ "summary": "Think School is an Indian business and geopolitics case-study channel on YouTube (about 6.6M subscribers per brief) with an Instagram account of about 1.4M followers. It also runs the Indian Business Podcast, which has featured founders such as OYO's Ritesh Agarwal and CRED's Kunal Shah. InsideIIM reported it passed 3M subscribers in about two years (June 2023). No press on brand deals, awards or controversies was found.",
+ "achievements": [
+  {"date":"2023-06","detail":"Reached over 3 million YouTube subscribers in about two years, per an InsideIIM podcast episode page.","confidence":"Likely","checked":"article read","url":"https://insideiim.com/story-think-school-indias-knowledge-university"}
+ ],
+ "background": [
+  {"date":"2023-06","detail":"Ganesh Prasad S is described as the face and co-founder of Think School.","confidence":"Likely","checked":"article read","url":"https://insideiim.com/story-think-school-indias-knowledge-university"},
+  {"date":"-","detail":"Channel describes itself as an education start-up doing business and geopolitical case studies plus the Indian Business Podcast.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@thinkschool"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2024-10-03","detail":"Own video titled 'Got scammed by ad agency!' (content not viewed).","confidence":"Verified","checked":"headline only","url":"https://www.youtube.com/watch?v=RaELlvGU_V8"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"YouTube Think School, @thinkschool, about 6.63M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@thinkschool"},
+  {"date":"-","detail":"Instagram thethinkschool (about 1.4M followers); bio also points to @thinkschoolinsights.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/thethinkschool/"},
+  {"date":"-","detail":"Indian Business Podcast on Apple Podcasts and other platforms.","confidence":"Likely","checked":"search summary","url":"https://podcasts.apple.com/in/podcast/indian-business-podcast/id1743247783"}
+ ],
+ "not_found": ["No named brand deals or sponsors in press","No awards or controversies found; videos with 'scam' titles are topic content, not allegations against the channel","Mumbai base and founding date not confirmed","Founder education not found; castbox episode page empty"],
+ "searches_run": 3
+}

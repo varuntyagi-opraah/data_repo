@@ -1,0 +1,16 @@
+{
+ "id": "NX-282", "name": "Santosh", "reported_minor": false,
+ "identity_note": "Search results show the roster handle @acharay_santosh with the same bio. The acharyasantosh.com astrology blog is not clearly linked to this handle and was left out. Possible weak duplicate NX-510 shares only the single-word name and was not merged.",
+ "summary": "Santosh (@acharay_santosh) is a Bangalore-listed Instagram creator with about 55K followers and nearly 880 posts. His bio describes him as an artist doing interviews, invites promotions by DM, and includes a Kannada devotional line. No press coverage was found in the digest.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Bio describes him as 'Artist' with 'interviews' and states 'DM FOR PROMOTIONS'; it includes the Kannada text ರಾಧಾ ಕೃಷ್ಣ.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/acharay_santosh/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @acharay_santosh, about 55K followers and 877 posts at time of snippet.", "confidence": "Verified", "checked": "own profile (search snippet)", "url": "https://www.instagram.com/acharay_santosh/reels/"}
+ ],
+ "not_found": ["acharyasantosh.com (Hindi astrology blog by आचार्य संतोष) not linked to this handle; left out as possible namesake.", "No news, awards or brand campaigns found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

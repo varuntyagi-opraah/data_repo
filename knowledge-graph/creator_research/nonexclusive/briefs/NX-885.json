@@ -1,0 +1,29 @@
+{
+ "id": "NX-885",
+ "name": "Gurleenzworld",
+ "team": "Glam",
+ "city_on_roster": "Chandigarh",
+ "instagram": {
+  "handle": "gurleensworld",
+  "followers": 267539,
+  "bio": "Lifestyle | Beauty | Skincare | Fashion | Tech\nDM For Paid Collaborations"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-10-23",
+    "text": "A wedding lasts a day, but memories last forever. ✨ It all starts with a perfect box. Premium & Fully Customized Wedding Boxes | Diwali & Co",
+    "url": "https://www.instagram.com/p/De1O2djhpmO/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/gurleensworld?stkn=YXA0Njg1NTRkYjdp&utm_source=qr",
+  "instagram_followers": 278561,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

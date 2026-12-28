@@ -1,0 +1,34 @@
+{
+ "id": "NX-668",
+ "name": "Jonathan Gaming",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "ig_jonathangaming",
+  "followers": 4646707,
+  "bio": "Keep Hustling!\n@redbull Athlete"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "incident": [
+   {
+    "date": "2026-04-01",
+    "text": "Bhai ko trust kro because when i say I’ve hacked it , you know I have! 😉 OnePlus Nord 6 reminds me of how it all started and it can be your ",
+    "url": "https://www.instagram.com/p/DWlRyIjEbub/"
+   },
+   {
+    "date": "2025-12-16",
+    "text": "Fast, smooth, and unapologetically bold. #OnePlus15R #poweronlimitsoff",
+    "url": "https://www.instagram.com/p/DSWzVYxkeeq/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/ig_jonathangaming?igsh=M3h6MmFpYmplbGk4",
+  "instagram_followers": 4300000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

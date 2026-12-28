@@ -1,0 +1,24 @@
+{
+ "id": "117", "name": "Nazmeen Sulde", "reported_minor": false,
+ "identity_note": "Web searches (3) returned nothing about this creator. All rows come from her own YouTube video titles listed in the brief (channel @nazmeensulde, Instagram nazmeen.sulde), plus the brief's bio.",
+ "summary": "Nazmeen Sulde is a Mumbai-based comedy and couple-content creator with about 979K Instagram followers and a 1.75M-subscriber YouTube channel that posts mainly Shorts. Her own video titles show she is married, received a YouTube Silver Play Button in October 2023, and bought a Mercedes in September 2023 for a wedding anniversary. No press coverage, brand deals, awards or controversies were found outside her own posts.",
+ "achievements": [
+  {"date":"2023-10-12","detail":"Posted that she received her YouTube Silver Play Button.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=m8O7h0ylzq8"}
+ ],
+ "background": [
+  {"date":"-","detail":"Instagram bio lists Mumbai; content is comedy and couple skits, mostly YouTube Shorts.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@nazmeensulde"}
+ ],
+ "family": [
+  {"date":"2023-09-27","detail":"Posted about her second wedding anniversary, implying marriage in about 2021; her husband appears in her videos (not named here).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=c3_gELx2GoI"},
+  {"date":"2024-05-03","detail":"Posts married-couple comedy content, including a short tagged to a retreat venue (@madvikretreat), possibly a sponsored or hosted post.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=AnzVtn_VQmI"}
+ ],
+ "vehicles": [
+  {"date":"2023-09-27","detail":"Video titled 'We bought a mercedes on our 2 years of anniversary'.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=c3_gELx2GoI"}
+ ],
+ "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"YouTube channel Nazmeen Sulde, 1.75M subscribers.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@nazmeensulde"}
+ ],
+ "not_found": ["No news, press, interviews or biography pages found for the name or handle","No brand deals, awards (beyond Play Button) or controversies found","Two Shorts titled as scams (Dec 2023, Feb 2024) appear to be comedy skits; not recorded as incidents","YouTube about page fetch failed (parse error); not retried","No sign of minor status; she is married"],
+ "searches_run": 3
+}

@@ -1,0 +1,26 @@
+{
+ "id": "NX-048", "name": "Neha Bagga", "reported_minor": false,
+ "identity_note": "Instagram bio names @travelwithrestyneha and a Restyka tag; biography page and Outlook wedding report match the TV actress Neha Bagga who is the travel vlogger with Resty Kamboj.",
+ "summary": "Neha Bagga is a Pahadi TV actor turned travel and lifestyle content creator with about 1.57M Instagram followers. She debuted on Colors TV in Bani - Ishq Da Kalma (2013-14) and later co-ran a travel vlogging brand with husband Resty Kamboj. They married in Shimla in November 2023. No press-reported brand deals were found.",
+ "achievements": [
+  {"date":"2021","detail":"Reported to have received a YouTube Silver Play Button for her self-titled channel.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/neha-bagga/"}
+ ],
+ "background": [
+  {"date":"1991","detail":"Born 1991 (as reported); hometown Chandigarh; studied at Panjab University and holds an MBA.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/neha-bagga/"},
+  {"date":"2013","detail":"TV debut in Bani - Ishq Da Kalma (Colors); later Piya Rangrezz (2015-16), Savitri Devi College & Hospital (2017), Naye Shaadi Ke Siyape (2019), Punjabi film Reejhan (2019).","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/neha-bagga/"}
+ ],
+ "family": [
+  {"date":"2023-11-09","detail":"Married fellow creator Resty Kamboj in Shimla after a September 2023 engagement in Turkey; Instagram post of 2026-11 marks their anniversary.","confidence":"Likely","checked":"search summary","url":"https://www.outlookindia.com/art-entertainment/neha-bagga-ties-knot-with-resty-kamboj-in-a-grand-ceremony-in-shimla-news-330052"}
+ ],
+ "vehicles": [], "brand_press": [],
+ "controversies": [
+  {"date":"2021","detail":"A biography site reports she and co-actor Vipul Roy said they were not paid by the producer of Naye Shaadi Ke Siyape; outcome not found and not confirmed by a news source.","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/neha-bagga/"}
+ ],
+ "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram travel account Travel with Resty Neha (@travelwithrestyneha), linked in her bio.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/nehabagga/"},
+  {"date":"-","detail":"YouTube channels: a self-titled channel and Restynehavlogs (with Resty Kamboj).","confidence":"Unverified","checked":"biography site","url":"https://starsunfolded.com/neha-bagga/"}
+ ],
+ "not_found": ["No brand deals or ambassador roles found in press","Payment dispute not confirmed by any news outlet","No awards beyond reported play button"],
+ "searches_run": 3
+}

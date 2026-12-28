@@ -1,0 +1,64 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Cast in the second season of the Zee Marathi television series 'Playground'.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/leen_kaurr/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Mumbai, India.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/leen_kaurr/"
+  },
+  {
+   "date": "-",
+   "detail": "Managed by the talent agency Celebistaan.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/leen_kaurr/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @leen_kaurr with 272,000 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/leen_kaurr/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads handle @leen_kaurr with 29.3K followers.",
+   "confidence": "Likely",
+   "checked": "Threads profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@leen_kaurr"
+  }
+ ],
+ "not_found": [
+  "Gurleen Kaur (LPGA golfer) - Nameake, different profession and location",
+  "Gurleen Kaur (Patiala student) - Nameake, different context",
+  "Gurleen Kaur (Parsippany volunteer) - Nameake, different location",
+  "Gurleen Kaur (Wrestler) - Nameake, different profession",
+  "Gurleen Kaur (ACAMS member) - Nameake, different profession",
+  "Gurleen Kaur (Kenya history creator) - Nameake, different niche/location",
+  "Gurleen Kaur (Indian Air Force officer) - Nameake, different profession",
+  "Gurleen Kaur (AIFF footballer) - Nameake, different profession"
+ ],
+ "reported_minor": false,
+ "id": "NX-426",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

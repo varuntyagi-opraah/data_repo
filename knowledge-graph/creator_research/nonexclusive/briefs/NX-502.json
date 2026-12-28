@@ -1,0 +1,36 @@
+{
+ "id": "NX-502",
+ "name": "SHANTANU",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "shantanuuuuu",
+  "followers": 18451,
+  "bio": "I make ads."
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-09-04",
+    "text": "Matter serious hogya Bhaag ke shaadi karni ho ya fir spacemaxxing, @amtouristerin Bitbloc gives you depth and so much more! Aur features bhi",
+    "url": "https://www.instagram.com/p/Dc3DNe6AULW/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-09-04",
+    "text": "Matter serious hogya Bhaag ke shaadi karni ho ya fir spacemaxxing, @amtouristerin Bitbloc gives you depth and so much more! Aur features bhi",
+    "url": "https://www.instagram.com/p/Dc3DNe6AULW/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/shantanuuuuu",
+  "instagram_followers": 12200,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

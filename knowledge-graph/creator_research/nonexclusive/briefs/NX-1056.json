@@ -1,0 +1,26 @@
+{
+ "id": "NX-1056",
+ "name": "Scortoonz",
+ "team": "UNKNOWN",
+ "city_on_roster": "Hyderabad",
+ "instagram": {
+  "handle": "scorpix05",
+  "followers": 7041,
+  "bio": "Maybe you’re here for a reason.\nI hope this means something to you.  SHOP MY PICKS 👇"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@scorpix5",
+  "title": "Scorpix",
+  "subscribers": 20,
+  "description": "🎯 Road to 10K subscribers. \n\nMaybe you’re here for a reason.\nI hope this means something to you.\n"
+ },
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/scorpix05?stkn=MWo5NjZjaG9xMDkzMg%3D%3D&utm_source=qr",
+  "instagram_followers": 7095,
+  "youtube_url": "https://youtube.com/@scorpix5?si=UzkaKsOgov1zdAR3",
+  "youtube_subscribers": 20
+ },
+ "possible_duplicate_roster_rows": []
+}

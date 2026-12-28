@@ -1,0 +1,77 @@
+{
+ "id": "NX-479",
+ "name": "MRIDUL",
+ "reported_minor": false,
+ "identity_note": "Roster handle @mridul.meena17 has the Instagram display name 'Mridul Meena™' (actor/producer, Mumbai). Press items name Mridul Meena as an Instagram user and TV-circle figure reportedly dating actress Rishita Kothari; the name and context match but the articles do not cite the handle, so they are marked Likely/Unverified. Economic Times 'Mridul' results are namesakes. Possible duplicate NX-S-376 ('Mridul') is a weak name-only match and was not merged.",
+ "summary": "Mridul Meena (@mridul.meena17) is a Mumbai-based travel and lifestyle creator and actor/producer with about 1M Instagram followers. His bio points to a second account, @mrishu_unplugged, for fun content. In 2026 TV entertainment press reported him as the rumoured boyfriend of TV actress Rishita Kothari, and covered his Instagram responses to gossip around her and to remarks attributed to actor Parth Samthaan. No press-reported brand partnerships were found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes him as a travel and lifestyle creator and actor/producer.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/mridul.meena17/"
+  }
+ ],
+ "family": [
+  {
+   "date": "2026-11-20",
+   "detail": "Times of India reports he is reportedly dating TV actress Rishita Kothari.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/tv/news/hindi/rishita-kotharis-boyfriend-mridul-meena-reacts-to-her-link-up-rumours-with-avinash-mishra-amid-his-fallout-speculation-with-eisha-singh/articleshow/136016181.cms"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [
+  {
+   "date": "2026",
+   "detail": "India Forums headlines report that Parth Samthaan indirectly called Rishita Kothari's rumoured boyfriend Mridul Meena 'worthless', and that Mridul later responded publicly on the Parth Samthaan controversy.",
+   "confidence": "Unverified",
+   "checked": "headline only",
+   "url": "https://www.indiaforums.com/person/mridul-meena_15585/articles"
+  },
+  {
+   "date": "2026",
+   "detail": "India Forums headline reports actor Baseer Ali reacted to unfollowing Mridul Meena amid a controversy around the show Seher Hone Ko Hai.",
+   "confidence": "Unverified",
+   "checked": "headline only",
+   "url": "https://www.indiaforums.com/person/mridul-meena_15585/articles"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-20",
+   "detail": "Reacted on Instagram Stories to link-up rumours about Rishita Kothari and Avinash Mishra, asking media pages not to make assumptions about people's personal lives.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/tv/news/hindi/rishita-kotharis-boyfriend-mridul-meena-reacts-to-her-link-up-rumours-with-avinash-mishra-amid-his-fallout-speculation-with-eisha-singh/articleshow/136016181.cms"
+  },
+  {
+   "date": "2026",
+   "detail": "India Forums headline reports he took a stand for Rishita Kothari ('I Know My Girl') amid blame over the Eisha Singh and Avinash Mishra breakup speculation.",
+   "confidence": "Unverified",
+   "checked": "headline only",
+   "url": "https://www.indiaforums.com/person/mridul-meena_15585/articles"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio points to a second Instagram account, @mrishu_unplugged, for fun content.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/mridul.meena17/"
+  }
+ ],
+ "not_found": [
+  "Press items do not cite the @mridul.meena17 handle directly; identity rests on full name and context.",
+  "Economic Times 'Mridul' topic results (Mridul Anand, Mridul Gupta, Justice Siddharth Mridul etc.) are namesakes.",
+  "No press-reported brand partnerships or awards found.",
+  "YouTube channel not in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

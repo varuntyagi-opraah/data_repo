@@ -1,0 +1,45 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Bangalore.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/malaika_t_vasupal/"
+  },
+  {
+   "date": "-",
+   "detail": "Identified as a photographer or content creator based on bio text '📷'.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/malaika_t_vasupal/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @malaika_t_vasupal with 414K followers and 310 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/malaika_t_vasupal/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel name or subscriber count (bio mentions YouTube but no link/subs provided in digest)",
+  "Full name confirmation beyond 'Malaika Vasupal' (Times of India uses this name, but no specific article text was extracted to verify identity beyond the topic page)",
+  "Specific professional background details (e.g., acting, modeling) beyond the camera emoji in bio",
+  "Details regarding the 'NX-496' duplicate entry"
+ ],
+ "reported_minor": false,
+ "id": "NX-957",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "NX-467",
+ "name": "HS Shastri Astro",
+ "reported_minor": false,
+ "identity_note": "Instagram @shrihsshastri and YouTube @shrihsshastri ('Shri H.S.Shastriji Astrologer') are both on the roster; facts come from their own bios. Web searches returned only other astrologers named Shastri/Sastri (e.g. Sridev Shastri, Sohini Sastri, Vinod Shastri), which are namesakes and not used.",
+ "summary": "Shri H.S. Shastri is a New Delhi-listed astrologer offering astrology, palmistry, vastu, numerology and rudraksha consultations, with about 333K Instagram followers and a small YouTube channel (about 7.6K subscribers). His bios describe him as a gold medallist in astrology (Jyotish Visharad), a winner of national and international awards and a 'celebrity astrologer' with over 3 lakh consultations; none of these claims was independently confirmed. He runs free live astrology sessions on Instagram. No press coverage, brand deals or controversies were found.",
+ "achievements": [
+  {"date": "-", "detail": "Self-described in his YouTube bio as a gold medallist in astrology (Jyotish Visharad) and a winner of national and international awards; awarding bodies not named and not independently confirmed.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@shrihsshastri"},
+  {"date": "-", "detail": "Bios claim 3 lakh+ (YouTube) / 3.4 lakh+ (Instagram) consultations worldwide; self-reported figure.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shrihsshastri"}
+ ],
+ "background": [
+  {"date": "-", "detail": "Offers astrology, palmistry, vastu, numerology and rudraksha consultations, booked via WhatsApp per his bios.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@shrihsshastri"},
+  {"date": "2026-11-14", "detail": "Hosts free live astrology sessions on Instagram (Saturday night live session announced).", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/p/DfubW3ikjMM/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @shrihsshastri, about 333K followers.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shrihsshastri"},
+  {"date": "-", "detail": "YouTube channel 'Shri H.S.Shastriji Astrologer' (@shrihsshastri), about 7.6K subscribers.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@shrihsshastri"}
+ ],
+ "not_found": [
+  "Two searches (name + astrologer award; handle) found no press coverage, interviews, verified awards, brand deals or controversies for H.S. Shastri; results were other astrologers named Shastri/Sastri (namesakes, excluded).",
+  "Award and gold-medal claims could not be matched to any awarding body or news report.",
+  "Full name behind initials 'H.S.' not found."
+ ],
+ "searches_run": 2
+}

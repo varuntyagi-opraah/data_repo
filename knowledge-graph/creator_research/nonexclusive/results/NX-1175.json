@@ -1,0 +1,30 @@
+{
+ "id": "NX-1175",
+ "name": "Sonam",
+ "reported_minor": false,
+ "identity_note": "Instagram search result for @bby_queen_67_ matches the roster handle and bio. Age unknown, so only channel facts are recorded.",
+ "summary": "Sonam runs the Instagram account @bby_queen_67_ with about 358K followers and 923 posts. Her bio says 'DM for paid Promotion'.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @bby_queen_67_, about 358K followers and 923 posts; bio invites paid promotion enquiries.",
+   "confidence": "Verified",
+   "checked": "instagram profile (own bio, via search result)",
+   "url": "https://www.instagram.com/bby_queen_67_/"
+  }
+ ],
+ "not_found": [
+  "All news results refer to actress Sonam Bajwa, a namesake; left out.",
+  "@bby_queen__67_ is a different small account; not attributed.",
+  "Age not known; personal details withheld."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

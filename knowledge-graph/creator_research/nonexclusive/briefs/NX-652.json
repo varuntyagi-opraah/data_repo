@@ -1,0 +1,21 @@
+{
+ "id": "NX-652",
+ "name": "Gaming Guru",
+ "team": "UNKNOWN",
+ "city_on_roster": "Mumbai",
+ "instagram": {
+  "handle": "roastingguru",
+  "followers": 141264,
+  "bio": "Gamer | Vlogger \nContent Creator @godlike.in\nMobile Partner @samsungindia \nFor Collaboration: workforguru@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/roastingguru?igsh=NTV3Z3V2YTA4bWk0",
+  "instagram_followers": 150000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

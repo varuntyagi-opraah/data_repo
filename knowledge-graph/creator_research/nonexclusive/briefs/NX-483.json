@@ -1,0 +1,43 @@
+{
+ "id": "NX-483",
+ "name": "TENZING",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "tenzingwang",
+  "followers": 79147,
+  "bio": "Part time anchor, full time weirdo \nConstantly debating to eat or not to eat🤔\nFood| Fashion| All things Fun Ex @zomato @scoopwhoop\nRep:@gopromoto.in"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-10-01",
+    "text": "Damage was done at @oliveyoung_official but my skins never felt better!!!! [olive young haul, Korean skincare, best skincare products for oi",
+    "url": "https://www.instagram.com/p/Dd-20tVTree/"
+   }
+  ],
+  "family": [
+   {
+    "date": "2026-10-28",
+    "text": "My bestie married her bestie and I still can’t get over it 🥹🥹🥹🥹 love you always sis 💓",
+    "url": "https://www.instagram.com/p/DfCJIRdz5BB/"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2026-09-27",
+    "text": "Back with another cool home finds rec, apologies for the delay I was travelling 🥲🥲😂😂 [cool home finds, Indian homegrown brands, home decor, ",
+    "url": "https://www.instagram.com/p/Dd0llXnzCwr/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/tenzingwang?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+  "instagram_followers": 73100,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

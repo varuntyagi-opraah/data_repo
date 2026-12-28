@@ -1,0 +1,67 @@
+{
+ "id": "NX-186",
+ "name": "Navika Kotia",
+ "reported_minor": false,
+ "identity_note": "Instagram @navika_kotia (Mumbai) matches the roster; Wikipedia and news outlets refer to actress Navika Kotia by full name.",
+ "summary": "Navika Kotia is a Mumbai-based Indian actress in Hindi films and television, on Instagram as @navika_kotia (about 630K followers). She is known for dual roles (Prerna Singhania and Maya Khera) in Star Plus's Yeh Rishta Kya Kehlata Hai and for playing Sridevi's daughter in English Vinglish. She appeared in Kyunki... Saas Maa Bahu Beti Hoti Hai in 2024. She got engaged to entrepreneur Mazen Mody in January 2026; news outlets reported in October 2026 that the engagement was called off.",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Known for dual roles as Prerna Singhania and Maya Khera in Star Plus's Yeh Rishta Kya Kehlata Hai.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Navika_Kotia"
+  },
+  {
+   "date": "-",
+   "detail": "Appeared as Sridevi's daughter in the film English Vinglish.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.bombaytimes.com/entertainment/tv/who-is-navika-kotia-all-about-yeh-rishta-kya-kehlata-hai-actress-s-career-background-personal-life-films-and-more/20647"
+  },
+  {
+   "date": "2024-01",
+   "detail": "Appeared in Kyunki... Saas Maa Bahu Beti Hoti Hai, described as her comeback project.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://timesofindia.indiatimes.com/topic/navika-kotia"
+  }
+ ],
+ "background": [],
+ "family": [
+  {
+   "date": "2026-01-24",
+   "detail": "Got engaged to entrepreneur Mazen Mody in an intimate ceremony in Mumbai after an arranged match.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Navika_Kotia"
+  },
+  {
+   "date": "2026-10",
+   "detail": "News18 reported she called off her engagement to Mazen Mody months before the wedding.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.news18.com/movies/television/navika-kotia-calls-off-engagement-to-mazen-mody-months-before-wedding-hes-now-dating-another-actress-ws-l-10400381.html"
+  }
+ ],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @navika_kotia, about 630K followers, 967 posts; bio tags @nakajijewellers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/navika_kotia/"
+  }
+ ],
+ "not_found": [
+  "Her link to @nakajijewellers (tagged in bio) is not explained in the digest.",
+  "A Maharashtra Times headline mentions a viral comment suggesting cheating; this is not an established fact and was left out.",
+  "No brand deals or controversies involving her found in the digest."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

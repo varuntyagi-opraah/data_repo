@@ -1,0 +1,29 @@
+{
+ "id": "NX-978",
+ "name": "HARSH",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "offsidemennn",
+  "followers": 245268,
+  "bio": "Football Storyteller 🎥\nFor work related queries: offsidemenchannel@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/offsidemennn",
+  "instagram_followers": 240999,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-634",
+   "name": "Harsh",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "She is a National Karate Champion.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/kruzin_singhania_official/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "She works as an Indian film actress, influencer, dancer, and choreographer.",
+   "confidence": "Verified",
+   "checked": "Instagram profile bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/kruzin_singhania_official/"
+  },
+  {
+   "date": "-",
+   "detail": "She is based in Gujarat.",
+   "confidence": "Verified",
+   "checked": "Roster metadata; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/kruzin_singhania_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Her Instagram handle is @kruzin_singhania_official with approximately 335,194 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/kruzin_singhania_official/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Specific film credits or roles",
+  "Detailed career history or timeline",
+  "Brand partnerships or sponsored campaigns",
+  "Controversies or legal issues"
+ ],
+ "reported_minor": false,
+ "id": "NX-098",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

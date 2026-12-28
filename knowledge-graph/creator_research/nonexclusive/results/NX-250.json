@@ -1,0 +1,19 @@
+{
+ "id": "NX-250",
+ "name": "Kranti Bhalerao",
+ "reported_minor": false,
+ "identity_note": "Instagram and Threads accounts @heykrantii carry the name Kranti Bhalerao and match the roster.",
+ "summary": "Kranti Bhalerao (@heykrantii) is a Mumbai-based lifestyle creator with about 52K Instagram followers and around 270 posts. She also has a Threads account under the same handle. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Her Instagram bio describes lifestyle content and gives Mumbai as her location.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/heykrantii/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @heykrantii with about 52K followers and 272 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/heykrantii/"},
+  {"date": "-", "detail": "Threads account @heykrantii.", "confidence": "Verified", "checked": "own post", "url": "https://www.threads.com/@heykrantii"}
+ ],
+ "not_found": ["No press, awards, brand campaigns or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

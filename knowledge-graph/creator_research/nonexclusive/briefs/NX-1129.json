@@ -1,0 +1,29 @@
+{
+ "id": "NX-1129",
+ "name": "Ritika Singh",
+ "team": "OpenAI",
+ "city_on_roster": "Bengaluru",
+ "instagram": {
+  "handle": "rizdev.in",
+  "followers": 188155,
+  "bio": "⚡️SDE2 @ FAANG | BLR 📍\n🥷 AI • Cloud • Coding • System Design\n📧 Collab → rizdevcommunity@gmail.com\nMng By @opraahfx"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/rizdev.in",
+  "instagram_followers": 188228,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-S-303",
+   "name": "Ritik Singh",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "very similar name"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-612",
+ "name": "Kush",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "kussh_25",
+  "followers": 100712,
+  "bio": "Fashion, lifestyle & everything in between\n📍 IDR • HYD • MUM"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-11-19",
+    "text": "Shaadi season calls for more than just one look. Kurta, Jodhpuri or tuxedo what’s your wedding style? The Wedding Edit, only on @myntra #Myn",
+    "url": "https://www.instagram.com/p/Df7jxLvodpg/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/kussh_25?igsh=MWViZTg1eTl5bnI0eg==",
+  "instagram_followers": 113000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

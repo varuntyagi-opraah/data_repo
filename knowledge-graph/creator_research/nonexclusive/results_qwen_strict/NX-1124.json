@@ -1,0 +1,86 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Has approximately 2.7 million followers on Instagram.",
+   "confidence": "Unverified",
+   "checked": "Aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/jodhpur_instan_bhandar"
+  },
+  {
+   "date": "-",
+   "detail": "Has approximately 10,800 subscribers on YouTube.",
+   "confidence": "Unverified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@jodhpurinstanbhandar"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Nagaur, India.",
+   "confidence": "Unverified",
+   "checked": "Aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/jodhpur_instan_bhandar"
+  },
+  {
+   "date": "-",
+   "detail": "Primarily active on Instagram creating Reels, Posts, and Stories.",
+   "confidence": "Unverified",
+   "checked": "Aggregator site; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/jodhpur_instan_bhandar"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {
+   "date": "-",
+   "detail": "Listed as part of the Samsung team.",
+   "confidence": "Unverified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialveins.com/influencer/instagram/jodhpur_instan_bhandar"
+  }
+ ],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026",
+   "detail": "Announced to perform at Rhythm & Raas 2026 – The Garba Night.",
+   "confidence": "Likely",
+   "checked": "Instagram post; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/reel/DMMjixfxRq4/"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @jodhpur_instan_bhandar.",
+   "confidence": "Likely",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://imginn.com/jodhpur_instan_bhandar/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is https://www.youtube.com/@jodhpurinstanbhandar.",
+   "confidence": "Verified",
+   "checked": "YouTube channel; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@jodhpurinstanbhandar"
+  }
+ ],
+ "not_found": [
+  "Full birth date",
+  "Net worth or income",
+  "Phone numbers",
+  "Street addresses",
+  "Private emails",
+  "Vehicle registration numbers",
+  "Private relatives"
+ ],
+ "reported_minor": false,
+ "id": "NX-1124",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

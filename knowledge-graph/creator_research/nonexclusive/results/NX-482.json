@@ -1,0 +1,17 @@
+{
+ "id": "NX-482", "name": "SREYANSH", "reported_minor": false,
+ "identity_note": "The Instagram and Threads accounts @sreyansh_jaiswal match the roster handle and bio. The display name on both is 'Sreeyansh Jaiisswal'. The nettv4u page on assistant director Sreyansh Jain is a namesake and was left out. Possible duplicate roster row NX-787 (Shreyansh) was not merged.",
+ "summary": "Sreeyansh Jaiisswal (@sreyansh_jaiswal) is a fashion, lifestyle and storytelling creator with about 45K Instagram followers and 183 posts. His bio gives Kolkata and Mumbai as locations. He also has a small Threads account. The digest has no press coverage of him.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio reads 'Master of Multitudes' and describes fashion, lifestyle and storytelling content, with Kolkata and Mumbai as locations.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sreyansh_jaiswal/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @sreyansh_jaiswal (display name Sreeyansh Jaiisswal) with about 45K followers and 183 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/sreyansh_jaiswal/"},
+  {"date": "2026", "detail": "Threads account @sreyansh_jaiswal with about 398 followers, describing fashion, lifestyle, grooming and travel content from Kolkata.", "confidence": "Verified", "checked": "search summary", "url": "https://www.threads.com/@sreyansh_jaiswal"}
+ ],
+ "not_found": ["No press, brand campaigns, awards or controversies were found.", "Assistant director Sreyansh Jain (nettv4u) is a namesake and was left out."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

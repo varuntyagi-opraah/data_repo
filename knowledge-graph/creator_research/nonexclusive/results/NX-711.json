@@ -1,0 +1,18 @@
+{
+ "id": "NX-711", "name": "Sushmita", "reported_minor": false,
+ "identity_note": "Instagram @classywings0926 (profile name Sushmita Sah) matches the roster. Results about actress Sushmita Sen are a namesake.",
+ "summary": "Sushmita Sah posts beauty, fashion and lifestyle content on Instagram as @classywings0926 (about 103K followers, about 963 posts) from Delhi. Her bio claims a YouTube following of 600K+ to 700K+ subscribers and lists management by @eleevenmedia. No press coverage, brand deals or controversies were found in the digest.",
+ "achievements": [
+  {"date":"-","detail":"Instagram bio claims a YouTube channel with 600K+ subscribers (a later snapshot says 700K+); channel not in the digest.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/classywings0926/reels/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Instagram bio lists beauty, fashion and lifestyle content, Delhi, and management by @eleevenmedia.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/classywings0926/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"-","detail":"Instagram @classywings0926, about 103K followers and 963-964 posts.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/classywings0926/"}
+ ],
+ "not_found": ["Free Press Journal, NDTV and India TV results concern actress Sushmita Sen; namesake, excluded.","YouTube channel URL not in the digest.","No brand campaigns, awards or controversies found in the digest."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

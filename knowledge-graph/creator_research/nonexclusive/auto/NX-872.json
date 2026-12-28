@@ -1,0 +1,26 @@
+{
+ "id": "NX-872",
+ "name": "Kareena Tekwani",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "2024-10-15",
+   "detail": "Headline (Forbes India): Kareena Tekwani, - Forbes India",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWozT2lIelJWTzBWbHhZai05VjItXzdIbTI5bFFrMlJOLVdiYms0QXI3aWs3S2pTVFdnSndKYXJ5RXpnVjBjQnRtNm41amFVTkFiSGxSR2t4d2g0RUt1LWpWNjA4TnpIVzRfNmtUN1Zfajh0ZEVlZ1NlT3BaVExGTXhHbW55UQ?oc=5"
+  }
+ ],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

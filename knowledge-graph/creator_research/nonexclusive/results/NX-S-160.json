@@ -1,0 +1,28 @@
+{
+ "id": "NX-S-160",
+ "name": "Miss tech",
+ "reported_minor": false,
+ "identity_note": "Anchored on roster YouTube channel @misstech07-u3j ('Misstech07'), whose description links instagram.com/misstech07. A Socialveins directory page for @misstech07 (verified badge, about 6.1 lakh followers, close to the roster's 565K) names the creator Shreya Patidar, matching possible duplicate roster row EX-099 'Shreya Patidar' (same YouTube channel, strong).",
+ "summary": "Miss tech runs the Hindi tech YouTube channel 'Misstech07' (about 243K subscribers) and the Instagram @misstech07 (about 565-610K followers, verified per a directory listing), covering tech, AI and EV products with reviews. A directory profile names the creator Shreya Patidar. The channel has reviewed new hardware such as the Honor 'robot phone' (2026). No press coverage, confirmed brand deals, awards or controversies were found.",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Socialveins directory lists @misstech07 as Shreya Patidar, a verified reel creator with bio 'Tech | AI | EV, Honest Reviews'.", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/misstech07"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [
+  {"date": "-", "detail": "Socialveins lists profile links on @misstech07 to Meshy, Odoo POS, Wondershare MobileTrans, HP OmniBook 3 and Studysolutions; the directory does not confirm these as paid partnerships.", "confidence": "Unverified", "checked": "biography site", "url": "https://socialveins.com/influencer/instagram/misstech07"}
+ ],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "YouTube channel 'Misstech07' (@misstech07-u3j), roster channel.", "confidence": "Verified", "checked": "own post", "url": "https://www.youtube.com/@misstech07-u3j"},
+  {"date": "-", "detail": "Instagram @misstech07, candidate, not confirmed by the roster: linked from the roster YouTube channel description, and a directory lists it as verified with about 610K followers, close to the roster's 565K.", "confidence": "Likely", "checked": "own post", "url": "https://www.instagram.com/misstech07/"}
+ ],
+ "not_found": [
+  "Searched channel/handle with Shreya Patidar, and Shreya Patidar + Indore: no press coverage, interviews, awards or controversies found; no source confirms Indore.",
+  "The 'Most Controversial Honor Robot Phone' video is a product review title, not a controversy involving the creator.",
+  "Other Shreya profiles (@codewithshreya, Shreya Patni, hackster.io users) are namesakes; not used."
+ ],
+ "searches_run": 2
+}

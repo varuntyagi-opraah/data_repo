@@ -1,0 +1,31 @@
+{
+ "id": "NX-967", "name": "SMR", "reported_minor": false,
+ "identity_note": "Roster Instagram nimma_smr (Bengaluru, bio credits @godlike.in) and YouTube @smrgaming (channel titled SMR). Two web searches found no press coverage naming this creator; facts below come only from the creator's own bio, channel description and video titles in the brief. Search hits on GodLike Esports controversies do not name him and were not attributed.",
+ "summary": "SMR is a Kannada-language gamer and content creator from Bengaluru with about 1.09 million Instagram followers and about 577,000 YouTube subscribers. His Instagram bio lists him as a content creator for GodLike (@godlike.in) and invites promotion DMs. His channel focuses on BGMI live streams and vlogs and says streams are 18+ with loud shouting and local slang. No press coverage was found, so brand deals and controversies are not confirmed.",
+ "achievements": [
+  {"date":"2024-06-08","detail":"Posted a vlog from a BGMI awards show in Goa (attendance, not a stated award).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=TJWbwWWTCLI"},
+  {"date":"2026-01-24","detail":"Posted a video titled 'Gaming Awards ... How I joined Godlike' (content not opened).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=Vlyk01_r9ic"},
+  {"date":"2023-06","detail":"Marked a 4-year anniversary of his BGMI live streams in Kannada.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=bCjJsXQRhQk"}
+ ],
+ "background": [
+  {"date":"-","detail":"Bio describes him as gamer and content creator based in Bengaluru.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/nimma_smr/"},
+  {"date":"-","detail":"Channel description says streams are 18+, use local slang and shouting at people in game as entertainment, and that he does not intend to hurt anyone.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@smrgaming"}
+ ],
+ "family": [],
+ "vehicles": [
+  {"date":"2024-03-08","detail":"Posted a new Mahindra Thar purchase short.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=wrk5eB3CyWE"},
+  {"date":"2026-09-01","detail":"Posted a 'My New Car Reveal' video (model not checked).","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=_hObU7OQEiA"}
+ ],
+ "brand_press": [
+  {"date":"-","detail":"Instagram bio lists GodLike (@godlike.in) as his content creator affiliation and says 'DM for Promotions'; no press-reported brand campaign found.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/nimma_smr/"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2026-11-06","detail":"Posted reel and video titled 'BMW Accident'; details not opened, and it is unclear whose car or whether he was involved.","confidence":"Unverified","checked":"headline only","url":"https://www.youtube.com/watch?v=T9hBv5wGPN4"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram nimma_smr and YouTube @smrgaming.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/@smrgaming"}
+ ],
+ "not_found": ["No press articles found on this creator in two searches (English and Kannada).","Video titles calling him 'Controversy King' (2025) were not opened; no controversy details verified.","No press on the BMW accident; GodLike Esports team disputes in search results do not name him."],
+ "searches_run": 2
+}

@@ -1,0 +1,50 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Creator produces entertainment content in the Mari language.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/dharmik_rabari1/"
+  },
+  {
+   "date": "-",
+   "detail": "Based in Gujarat, with the roster specifying the city as Baroda.",
+   "confidence": "Verified",
+   "checked": "Instagram bio and roster; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/dharmik_rabari1/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @dharmik_rabari1 has 339,882 followers and 1,905 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/dharmik_rabari1/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel @dharmik_bhit has 22,200 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@dharmik_bhit"
+  }
+ ],
+ "not_found": [
+  "No specific news articles, brand partnerships, or controversies were found in the provided digest.",
+  "Full name confirmation is limited to the handle and roster name; no reputable external outlet naming the full name was present in the digest."
+ ],
+ "reported_minor": false,
+ "id": "NX-557",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

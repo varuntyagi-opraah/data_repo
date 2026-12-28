@@ -1,0 +1,52 @@
+{
+ "id": "NX-S-341",
+ "name": "Anushka Kaushik",
+ "reported_minor": false,
+ "identity_note": "Roster has no handle (679K followers, Mumbai); matched by name only to actress and digital creator Anushka Kaushik (TVF, Thar, Patna Shuklla). Weak match: no handle confirmed.",
+ "summary": "Anushka Kaushik is reported as an Indian actress and digital creator in Hindi films and web series, from The Viral Fever sketches to OTT and film. Credits include Ghar Waapsi, Thar, Crash Course, Patna Shukla and Garmi. Her match to the roster row is by name only.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "1999",
+   "detail": "Wikipedia says she was born in 1999 and appears in Hindi-language films and web series; a cited headline links her from The Viral Fever to Thar.",
+   "confidence": "Unverified",
+   "checked": "article read",
+   "url": "https://en.wikipedia.org/wiki/Anushka_Kaushik"
+  },
+  {
+   "date": "-",
+   "detail": "TMDB says she was born in Saharanpur and is an actress and digital creator.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.themoviedb.org/person/2707278-anushka-kaushik"
+  },
+  {
+   "date": "-",
+   "detail": "IMDb news lists her projects Ghar Waapsi, Thar and Crash Course.",
+   "confidence": "Unverified",
+   "checked": "search summary",
+   "url": "https://www.imdb.com/name/nm10546370/news/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "-",
+   "detail": "Times of India reports she wrapped shoots for Arbaaz Khan's 'Patna Shukla' and Tigmanshu Dhulia's 'Garmi'.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://timesofindia.indiatimes.com/topic/anushka-kaushik"
+  }
+ ],
+ "accounts": [],
+ "not_found": [
+  "Instagram @_nusshhh__ (35K followers, UGC creator) is a namesake; not recorded.",
+  "Official Instagram not confirmed in the digest.",
+  "Full birth date not recorded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

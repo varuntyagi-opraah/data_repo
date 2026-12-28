@@ -1,0 +1,21 @@
+{
+ "id": "NX-637",
+ "name": "SnowJod",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi",
+ "instagram": {
+  "handle": "snowjodd_",
+  "followers": 7007,
+  "bio": "Gamer\nBMSD FINALS MVP\nEsports Athlete -  \nYouTube - SNOWJOD"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/snowjodd_?igsh=NDV5dmU2bHI0bGlt",
+  "instagram_followers": 7347,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

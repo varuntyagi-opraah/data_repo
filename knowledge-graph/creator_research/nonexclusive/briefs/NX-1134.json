@@ -1,0 +1,39 @@
+{
+ "id": "NX-1134",
+ "name": "Sarthak Sharma",
+ "team": "OpenAI",
+ "city_on_roster": "Bhopal",
+ "instagram": {
+  "handle": "sarthack.sharma",
+  "followers": 47466,
+  "bio": "Making Impact. \nTechnical Educator | Full Stack Developer"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@sarthack.sharma",
+  "title": "Sarthak Sharma",
+  "subscribers": 7620,
+  "description": "I'm Sarthak Sharma. \n\nSo yeah... subscribe. \n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2026-01-16",
+    "text": "Do you like this website or not? 👀👇 [websitereview, awardwebsite, localdesign, indianwebdesign, culturaldesign, uiux, uiuxdesign, uidesign, ",
+    "url": "https://www.instagram.com/p/DTk0ZZpgShQ/"
+   },
+   {
+    "date": "2023-08-27",
+    "text": "Thank you people❤️ . . . . . . [Youtube play button, Sarthak Sharma, Sheryians Coding School] #sarthaksharma #sheryianscodingschool",
+    "url": "https://www.instagram.com/p/Cwc6wLZP7uq/"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/sarthack.sharma/",
+  "instagram_followers": 47635,
+  "youtube_url": "https://www.youtube.com/@sarthack.sharma",
+  "youtube_subscribers": 7590
+ },
+ "possible_duplicate_roster_rows": []
+}

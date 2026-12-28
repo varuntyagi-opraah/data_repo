@@ -1,0 +1,74 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "Acted in the serial 'Yajamana'.",
+   "confidence": "Verified",
+   "checked": "Instagram Bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/madhubyrappa_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Acted in the serial 'Nimma Jhansi'.",
+   "confidence": "Verified",
+   "checked": "Instagram Bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/madhubyrappa_official/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Bangalore.",
+   "confidence": "Verified",
+   "checked": "Roster Data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/madhubyrappa_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Identifies as a Terpsichorean (dancer).",
+   "confidence": "Verified",
+   "checked": "Instagram Bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/madhubyrappa_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Focuses on Fashion and Lifestyle content.",
+   "confidence": "Verified",
+   "checked": "Instagram Bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/madhubyrappa_official/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Main Instagram handle is @madhubyrappa_official with 284,076 followers.",
+   "confidence": "Verified",
+   "checked": "Instagram Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/madhubyrappa_official/"
+  },
+  {
+   "date": "-",
+   "detail": "Personal Instagram handle is @itsmadhubyrappa with 5,931 followers.",
+   "confidence": "Likely",
+   "checked": "Instagram Profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/itsmadhubyrappa/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel details",
+  "Team information",
+  "Specific brand partnerships or ambassador roles",
+  "Full name confirmation beyond 'Madhushree Byrappa' (no middle names or alternate legal names found in digest)"
+ ],
+ "reported_minor": false,
+ "id": "NX-956",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

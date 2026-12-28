@@ -1,0 +1,59 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Chandigarh and works with team CAP.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/techknowbee/"
+  },
+  {
+   "date": "-",
+   "detail": "Describes himself as a 'Certified Gadget Stalker' focusing on gadgets, hacks, tips, and AI.",
+   "confidence": "Verified",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/techknowbee/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle @techknowbee with 247K followers, 208 following, and 271 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/techknowbee/"
+  },
+  {
+   "date": "-",
+   "detail": "Active on Threads with the handle @techknowbee.",
+   "confidence": "Likely",
+   "checked": "Threads profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.threads.com/@techknowbee"
+  },
+  {
+   "date": "-",
+   "detail": "Secondary Instagram handle @techknowbee__ with 14 followers and 0 posts.",
+   "confidence": "Verified",
+   "checked": "Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/techknowbee__/"
+  }
+ ],
+ "not_found": [
+  "YouTube channel name and subscriber count",
+  "Specific brand partnerships or ambassador roles",
+  "Full name of management agency beyond the handle @creatortubemedia",
+  "Age or birth date"
+ ],
+ "reported_minor": false,
+ "id": "NX-1080",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

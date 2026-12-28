@@ -1,0 +1,46 @@
+{
+ "id": "NX-S-157",
+ "name": "Vgyan tech",
+ "team": "UNKNOWN",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "",
+  "followers": 143000,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@vgyan4k",
+  "title": "VGYAN TECH",
+  "subscribers": 486000,
+  "description": "Business Enquiry: vgyanbusiness@gmail.com\nQuality Tech Videos and Honest Tech Reviews in Hindi\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2022-04-22",
+    "text": "YouTube Sent us a Special SILVER PLAY BUTTON 🔥#shorts #vgyan #vgyaan",
+    "url": "https://www.youtube.com/watch?v=QJ_hExgXdqg"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2023-12-17",
+    "text": "SAVE YOUR PC FROM GETTING HACKED 😧#shorts #shorts #pctips #pc #vgyan",
+    "url": "https://www.youtube.com/watch?v=NLBnHH1XBrY"
+   },
+   {
+    "date": "2023-11-21",
+    "text": "⚠️ How To Protect Yourself From ONLINE SCAMS ⚠️ Kaspersky Digital Security Solution",
+    "url": "https://www.youtube.com/watch?v=NsO5r3S0F9k"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 143000,
+  "youtube_url": "https://youtube.com/@vgyan4k?si=8dYCh9SvCJCll95x",
+  "youtube_subscribers": 480000
+ },
+ "possible_duplicate_roster_rows": []
+}

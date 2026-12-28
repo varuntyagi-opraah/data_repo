@@ -1,0 +1,62 @@
+{
+ "id": "001",
+ "name": "Ravi Kumar Rajan",
+ "team": "Gaming",
+ "city_on_roster": "New Delhi",
+ "instagram": {
+  "handle": "thewackyteenn",
+  "followers": 9541,
+  "bio": "Del📍\nThe Version of Me You Don’t See on YouTube ;)\nManaged by @opraah.in\nBiz: workwithwackyteen@gmail.com"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@wackyteen",
+  "title": "The Wacky Teen",
+  "subscribers": 504000,
+  "description": "Game Challenges, Theories and HORROR GAMES (OwO)\nUnfunny Gamer 😋☝\n\nManaged by @opraah.in\n\nFor business inquiries :- workwithwackyteen@gmail.com\n"
+ },
+ "mined_from_own_posts": {
+  "award": [
+   {
+    "date": "2023-09-22",
+    "text": "I Won in STUMBLE GUYS But, I Can Only WIN at LAST POSITION 🤯",
+    "url": "https://www.youtube.com/watch?v=xUtkoS2FX1U"
+   },
+   {
+    "date": "2023-09-08",
+    "text": "I WON my first DRAG RACE in Car For Sale 😁🤯",
+    "url": "https://www.youtube.com/watch?v=BfL8jodA5hg"
+   }
+  ],
+  "family": [
+   {
+    "date": "2024-03-06",
+    "text": "Attending a UP-HARYANVI Shaadi 🎊 (VLOG)",
+    "url": "https://www.youtube.com/watch?v=xu83xlIQa00"
+   },
+   {
+    "date": "2023-04-24",
+    "text": "*Lets Fall Back Into Nostalgia* 😍 || HALO CE *Anniversary* || The Wacky Teen",
+    "url": "https://www.youtube.com/watch?v=igyTNrzAn38"
+   }
+  ],
+  "vehicle": [
+   {
+    "date": "2023-08-11",
+    "text": "My New DUKAN For CARS 🚗🤣 || CAR FOR SALE SIMULATOR",
+    "url": "https://www.youtube.com/watch?v=75baAGJuISk"
+   }
+  ],
+  "incident": [
+   {
+    "date": "2024-10-24",
+    "text": "Granny Remake - POLICE Ending | Extreme Mode💀| Hindi",
+    "url": "https://www.youtube.com/watch?v=iDR7-judDSQ"
+   },
+   {
+    "date": "2024-04-14",
+    "text": "I Accidentally Made a RARE LEGENDARY Pokemon 😈 #3",
+    "url": "https://www.youtube.com/watch?v=Gfo_cIwCEBM"
+   }
+  ]
+ }
+}

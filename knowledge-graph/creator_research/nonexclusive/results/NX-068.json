@@ -1,0 +1,26 @@
+{
+ "id": "NX-068", "name": "Joyita Chatterji", "reported_minor": false,
+ "identity_note": "Variety India lists 'Joyita Chatterjee', influencer focused on luxury travel, in Bigg Boss Bangla 3; this matches the @joyitaa_chatterjee bio (luxury traveller, influencer) and her own Bigg Boss posts in the brief. Roster spelling is Chatterji; the handle and press use Chatterjee. No sign of being a minor.",
+ "summary": "Joyita Chatterjee is a Bengali actor, lifestyle influencer and podcaster known for luxury travel content, managed by Blubox Media per her bio. She is a contestant on Bigg Boss Bangla season 3 (hosted by Sourav Ganguly), per Variety India and her own posts from Aug-Sep 2026. She also posted about receiving an award in November 2026, details not seen. No press-reported brand deals or controversies were found.",
+ "achievements": [
+  {"date":"2026-11-04","detail":"Own post thanks followers for an award or recognition; the award name was not captured.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfUXdZHkf7C/"}
+ ],
+ "background": [
+  {"date":"-","detail":"Described by an aggregator as based in Durgapur, West Bengal; bio says actor, lifestyle influencer, podcaster, luxury traveller.","confidence":"Unverified","checked":"search summary","url":"https://qoruz.com/joyitaa_chatterjee/instagram"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [
+  {"date":"-","detail":"Instagram bio says she is managed by Blubox Media; no press-reported brand deals found.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfUXdZHkf7C/"}
+ ],
+ "controversies": [],
+ "news": [
+  {"date":"2026","detail":"Listed as a Bigg Boss Bangla season 3 contestant, described as a popular influencer focusing on luxury travel; show returns after about a decade, hosted by Sourav Ganguly.","confidence":"Likely","checked":"article read","url":"https://varietyindia.com/bigg-boss-bangla-season-3-from-monami-ghosh-to-durnibar-saha-heres-the-complete-contestant-line-up/"},
+  {"date":"2026-08-31","detail":"Own promo post describes her grand entry into the Bigg Boss house, referring to a 'Sayak controversy' she addressed; the nature of that matter was not found in any article.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DctJzZBMQYB/"},
+  {"date":"2026-09-04","detail":"Own post promotes her daily appearances on Bigg Boss, calling her fearless.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/Dc3KZlCMIxa/"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Instagram @joyitaa_chatterjee.","confidence":"Verified","checked":"own post","url":"https://www.instagram.com/p/DfUXdZHkf7C/"}
+ ],
+ "not_found": ["The 'Sayak controversy' referenced in her own post could not be confirmed in any article; left out of controversies.", "No brand deals, awards detail, YouTube channel, or her Bigg Boss final result found in 3 searches and 1 page read."],
+ "searches_run": 3
+}

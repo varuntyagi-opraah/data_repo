@@ -1,0 +1,26 @@
+{
+ "id": "NX-602",
+ "name": "Mizo",
+ "reported_minor": false,
+ "identity_note": "",
+ "summary": "",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2023-11-09",
+   "detail": "Headline (IWMBuzz): Mizoislive, Payal Gaming & Sharkshe: Indian Gamers Flaunt Fashion In Mirror Selfie - IWMBuzz",
+   "confidence": "Unverified",
+   "checked": "automated news search, headline only; namesakes possible, open the link and confirm identity before use",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRURabDFrTXBaQUJXVzRJTUpweUlRSEFnRF85M2MzckQ5T2lVX1dJQVB3WDZTV0gwNHlGU193b1BCRVdIUHRCNFZyMkNrMWtMMzdPSUJwVHo5R1NNRnZ5QmdJMG9CSkR3alBlQ0l6T2s5anhVcTJRU0p0UkVwcW1zbUJKcWNWbURTMGtBbEswT25XY3g4VGJhQWR0MTg1dlNFNjRBR1RFblNxRnFra2Y5M3c2VGgzaWNxcnIzVg?oc=5"
+  }
+ ],
+ "accounts": [],
+ "not_found": [],
+ "searches_run": 1,
+ "method": "automated (web_auto.py), no LLM"
+}

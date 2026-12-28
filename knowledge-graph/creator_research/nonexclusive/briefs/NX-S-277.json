@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-277",
+ "name": "Chandrus Corner",
+ "team": "UNKNOWN",
+ "city_on_roster": "Chennai",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@chandruscorner",
+  "title": "Chandrus Corner",
+  "subscribers": 914,
+  "description": ""
+ },
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@ChandrusCorner",
+  "youtube_subscribers": 928
+ },
+ "possible_duplicate_roster_rows": []
+}

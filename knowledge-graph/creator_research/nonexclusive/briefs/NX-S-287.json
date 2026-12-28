@@ -1,0 +1,72 @@
+{
+ "id": "NX-S-287",
+ "name": "Shaurya Gupta",
+ "team": "UNKNOWN",
+ "city_on_roster": "Lucknow",
+ "instagram": {
+  "handle": "",
+  "followers": 0,
+  "bio": ""
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@shauryaguptaa_",
+  "title": "Shaurya Gupta",
+  "subscribers": 228000,
+  "description": "Hii buddies\nJaldi se subscribe krdo... \n"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-04-07",
+    "text": "Ab to hogyi😂​⁠​⁠#viral #trending #relatable #shorts #youtube #comedy #shadi #funny #chotabeta",
+    "url": "https://www.youtube.com/watch?v=ArB-Fwg6U4c"
+   },
+   {
+    "date": "2026-03-13",
+    "text": "Tag kro😂#viral #trending #relatable #shorts#youtube #comedy #shadi #funny #muslim #roza #ramzan",
+    "url": "https://www.youtube.com/watch?v=WxDklZpGt9s"
+   },
+   {
+    "date": "2026-01-19",
+    "text": "Ab to hogyi😂​⁠​⁠#viral #trending #relatable #shorts #youtube #comedy #shadi #funny #bestfriend",
+    "url": "https://www.youtube.com/watch?v=qvh6v2674jU"
+   },
+   {
+    "date": "2024-01-02",
+    "text": "Shadi Jaldi Hojani Chaiye😂 #trending #funny #viral #meme #relatable #funny #comedy #funnyvideos",
+    "url": "https://www.youtube.com/watch?v=Aj-ykli1uAw"
+   },
+   {
+    "date": "2023-12-10",
+    "text": "Boys vs girls in shadi😂 #trending #funny #meme #viral #comedy #relatable #funnyvideos",
+    "url": "https://www.youtube.com/watch?v=YeScLYyYGpo"
+   },
+   {
+    "date": "2023-09-18",
+    "text": "Dulha - Dulhan at desi weddings😂 #comedy #relatable #viralcomedy #trending #funny #meme",
+    "url": "https://www.youtube.com/watch?v=ndUtIaxpx8c"
+   },
+   {
+    "date": "2023-02-28",
+    "text": "Shadi mein zaroor ana💀 #viral #comedy #funny #funnyvideo #desi",
+    "url": "https://www.youtube.com/watch?v=qO5i2fi_0ig"
+   }
+  ]
+ },
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "NONE ON ROSTER",
+  "instagram_followers": 0,
+  "youtube_url": "https://www.youtube.com/@shauryaguptaa_",
+  "youtube_subscribers": 221000
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-421",
+   "name": "Shaurya Gupta",
+   "set": "Non-Exclusive",
+   "strength": "probable",
+   "why": "same name"
+  }
+ ]
+}

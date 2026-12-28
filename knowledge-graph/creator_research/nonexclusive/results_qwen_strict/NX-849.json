@@ -1,0 +1,65 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "2026-12",
+   "detail": "Reached 250K+ followers on Instagram.",
+   "confidence": "Likely",
+   "checked": "LinkedIn profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://in.linkedin.com/in/ashishbuilds"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Former employee at Google and Accenture.",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/reel/DgpkZaPIgF8/"
+  },
+  {
+   "date": "-",
+   "detail": "Focuses on digital products, affiliate marketing, apps, and AI.",
+   "confidence": "Likely",
+   "checked": "Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/reel/DgpkZaPIgF8/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {
+   "date": "2026-12",
+   "detail": "Seeking a marketing agency to help take AshishBuilds to 1 million Instagram followers.",
+   "confidence": "Likely",
+   "checked": "LinkedIn profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://in.linkedin.com/in/ashishbuilds"
+  }
+ ],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @ashishbuilds with 265,215 followers.",
+   "confidence": "Likely",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/reel/DgpkZaPIgF8/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel is @ashishbuilds with 5,790 subscribers.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.youtube.com/@ashishbuilds"
+  }
+ ],
+ "not_found": [
+  "Specific team members for the 'Team of Ashish' account are not listed in the digest, only the account name @team_of_ashish is mentioned."
+ ],
+ "reported_minor": false,
+ "id": "NX-849",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NX-748",
+ "name": "Nandu",
+ "reported_minor": false,
+ "identity_note": "Instagram @that_actor_nandu (Hyderabad) matches the roster handle, but the profile shows no name or bio in the digest. Wikipedia pages for Telugu actor Nandu and Malayalam actor Nandu do not mention this handle, so no facts were attributed.",
+ "summary": "Nandu (@that_actor_nandu) is a Hyderabad-based account with about 1M Instagram followers and an empty bio in the digest. The handle suggests an actor, and a Telugu actor named Nandu works in Hyderabad, but the digest does not link that actor to this handle, so his film and personal details were not recorded. No brand deals or controversies were attributed.",
+ "achievements": [],
+ "background": [],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram @that_actor_nandu, about 1M followers and 432-433 posts; no name or bio shown.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/that_actor_nandu/"
+  }
+ ],
+ "not_found": [
+  "Telugu actor Nandu (Wikipedia: Photo, 100% Love, Sawaari; married to Geetha Madhuri; 2017 SIT drug-probe appearance) may be this creator but nothing in the digest links him to @that_actor_nandu; left out.",
+  "Malayalam actor Nandu (Nandalal Krishnamoorthy) is a namesake; excluded."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

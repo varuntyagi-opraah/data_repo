@@ -1,0 +1,17 @@
+{
+ "id": "NX-421", "name": "Shaurya Gupta", "reported_minor": false,
+ "identity_note": "Instagram search result for the roster handle @shauryaguptaa_ matches the roster bio. Motion app names the same handle. Probable duplicate of roster row NX-S-287 (YouTube @shauryaguptaa_, same handle); facts are not merged here. The Jamshedpur commerce-topper headline is about a namesake.",
+ "summary": "Shaurya Gupta (@shauryaguptaa_) is an Instagram creator with about 217K followers and 926 posts. His bio lists Mumbai, Delhi and Lucknow and says he is managed by @tgbtroop. An ad-library aggregator describes his content as relatable comedy sketches about family dynamics, dating and daily social situations. He probably also runs the YouTube channel @shauryaguptaa_ (roster row NX-S-287).",
+ "achievements": [],
+ "background": [
+  {"date": "-", "detail": "Instagram bio says he is managed by @tgbtroop and lists Mumbai, Delhi and Lucknow.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shauryaguptaa_/"},
+  {"date": "-", "detail": "Motion app's creator page says Shaurya Gupta writes and performs relatable comedy sketches about family dynamics, dating and daily social situations.", "confidence": "Unverified", "checked": "article read", "url": "https://motionapp.com/creator/shauryaguptaa/"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram @shauryaguptaa_ with about 217K followers, 347 following and 926 posts.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/shauryaguptaa_/"}
+ ],
+ "not_found": ["A 2026-04-30 Avenue Mail headline about a Shaurya Gupta topping commerce at Rajendra Vidyalaya, Jamshedpur, is about a namesake and was not used.", "Instagram @shauryaguptaa__ and @_.shauryaguptaa._ are similar-name accounts and were not attributed.", "No news, awards, brand press or controversies found."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

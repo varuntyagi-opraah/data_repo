@@ -1,0 +1,18 @@
+{
+ "id": "NX-S-153", "name": "Koushal Monga", "reported_minor": false,
+ "identity_note": "Roster gives 450K Instagram followers (no handle) and 18M YouTube subscribers. Candidate Instagram @koushal_monga shows 473.6K followers and a bio pointing to 19M+ on YouTube and a vlog account, so the sizes on both platforms agree with the roster. Roster lists probable duplicate rows NX-447 and NX-S-329 with the same name; no facts merged.",
+ "summary": "Koushal Monga is a Delhi-based entertainment YouTuber with about 18-19M subscribers (trackers disagree) and a channel started in November 2016 per vidIQ. His candidate Instagram has about 474K followers and he runs a separate vlog account. Press coverage of brand deals, awards or controversies was not found in the limited search.",
+ "achievements": [],
+ "background": [
+  {"date":"2016-11-09","detail":"vidIQ lists the main YouTube channel as started on 9 November 2016.","confidence":"Unverified","checked":"search summary","url":"https://vidiq.com/youtube-stats/channel/@koushalmonga/"},
+  {"date":"2026","detail":"Analytics site lists him in Delhi with Arts & Entertainment, Automotive and Digital Marketing categories.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/koushal_monga/instagram"}
+ ],
+ "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date":"2026","detail":"Instagram @koushal_monga, about 473.6K followers, bio links 19M+ YouTube and vlog account @koushalmongavlogs. Candidate, not confirmed by the roster; size and name agree.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/koushal_monga/instagram"},
+  {"date":"2026","detail":"Main YouTube channel @koushalmonga; subscriber counts vary by tracker (about 18.4M-18.9M).","confidence":"Unverified","checked":"search summary","url":"https://vidiq.com/youtube-stats/channel/@koushalmonga/"},
+  {"date":"2026","detail":"Separate YouTube vlog account @koushalmongavlogs named in the Instagram bio.","confidence":"Unverified","checked":"biography site","url":"https://qoruz.com/koushal_monga/instagram"}
+ ],
+ "not_found": ["No press reports of brand deals, awards, controversies or personal background found","YouTube About page fetch returned only the channel name","Net worth estimates seen on content-farm sites, not recorded"],
+ "searches_run": 2
+}

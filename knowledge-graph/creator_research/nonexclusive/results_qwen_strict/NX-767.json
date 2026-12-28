@@ -1,0 +1,61 @@
+{
+ "identity_note": "",
+ "summary": "",
+ "achievements": [
+  {
+   "date": "-",
+   "detail": "YouTube channel has over 100,000 subscribers.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/verified_defalter_/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Based in Amritsar, Punjab.",
+   "confidence": "Verified",
+   "checked": "Roster data; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/verified_defalter_/"
+  },
+  {
+   "date": "-",
+   "detail": "Managed by the agency Creators Clout.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram bio; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/verified_defalter_/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Instagram handle is @verified_defalter_ with approximately 297,000 followers.",
+   "confidence": "Verified",
+   "checked": "Creator's own Instagram profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://www.instagram.com/verified_defalter_/"
+  },
+  {
+   "date": "-",
+   "detail": "YouTube channel handle is verified_defalter.",
+   "confidence": "Unverified",
+   "checked": "Social Blade profile; machine-extracted (local Qwen), handle-matched, not reviewed",
+   "url": "https://socialblade.com/youtube/handle/verified_defalter"
+  }
+ ],
+ "not_found": [
+  "Full name confirmation beyond handle",
+  "Specific brand partnerships or campaigns",
+  "Net worth or income details",
+  "Family details",
+  "Vehicle details"
+ ],
+ "reported_minor": false,
+ "id": "NX-767",
+ "searches_run": 0,
+ "method": "local Qwen judge over script digest (qwen_judge.py), strict handle-match"
+}

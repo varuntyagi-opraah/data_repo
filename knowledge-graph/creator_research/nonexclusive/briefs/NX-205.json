@@ -1,0 +1,29 @@
+{
+ "id": "NX-205",
+ "name": "Tanisha",
+ "team": "UNKNOWN",
+ "city_on_roster": "Delhi NCR",
+ "instagram": {
+  "handle": "tanishachauhanera",
+  "followers": 12064,
+  "bio": "हँसी बाँटते रहो, खुशियाँ बढ़ाते रहो ❤️\nDm for Collaboration🌸\n💌-chauhantanisha51@gmail.com"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Agency talent",
+  "instagram_url": "https://www.instagram.com/tanishachauhanera/",
+  "instagram_followers": 12000,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": [
+  {
+   "label": "NX-478",
+   "name": "TANISHA",
+   "set": "Non-Exclusive",
+   "strength": "weak",
+   "why": "same single-word name (may be different people)"
+  }
+ ]
+}

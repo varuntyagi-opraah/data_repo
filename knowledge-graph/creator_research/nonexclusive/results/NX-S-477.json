@@ -1,0 +1,67 @@
+{
+ "id": "NX-S-477",
+ "name": "Love Babbar",
+ "reported_minor": false,
+ "identity_note": "Roster YouTube @lovebabbar matches the channel in the digest. CodeHelp's site names Love Babbar as co-creator, and Instagram @lovebabbar1's bio says 'Founder - Codehelp', which gives two matching signals for that account.",
+ "summary": "Love Babbar is a software engineer and coding educator with the YouTube vlog channel @lovebabbar (about 665K subscribers). He is a graduate of NSUT Delhi and founded CodeHelp, a tech-education platform he runs with Lakshay Kumar that offers courses such as the DSA Supreme Batch. His Instagram bio says he is an ex-Amazon and Microsoft engineer who has mentored 1M+ students.",
+ "achievements": [
+  {
+   "date": "2026-11",
+   "detail": "CodeHelp's site says its courses are crafted by Love Babbar and Lakshay Kumar, including the DSA Supreme Batch.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://www.codehelp.in/"
+  }
+ ],
+ "background": [
+  {
+   "date": "-",
+   "detail": "His channel description says he graduated from NSUT, Delhi, and that @lovebabbar is his vlog channel.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@lovebabbar"
+  },
+  {
+   "date": "-",
+   "detail": "CodeHelp's about page describes him as a YouTuber and software engineer known for coding skills.",
+   "confidence": "Likely",
+   "checked": "article read",
+   "url": "https://learn.codehelp.in/aboutus/"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram bio describes him as an ex-Amazon and Microsoft engineer who has mentored 1M+ students.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/lovebabbar1/"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "YouTube vlog channel @lovebabbar, about 665K subscribers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.youtube.com/@lovebabbar"
+  },
+  {
+   "date": "-",
+   "detail": "Instagram @lovebabbar1 (about 161K followers), bio 'Founder - Codehelp'; candidate, not confirmed by the roster.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.instagram.com/lovebabbar1/"
+  }
+ ],
+ "not_found": [
+  "Whalepod's claim that he is US-based conflicts with other sources; not used.",
+  "His main coding YouTube channel (if separate from @lovebabbar) is not in the digest.",
+  "No brand deals or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

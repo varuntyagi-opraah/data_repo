@@ -1,0 +1,21 @@
+{
+ "id": "NX-1139",
+ "name": "Utkarsh",
+ "team": "OpenAI",
+ "city_on_roster": "Gurugram",
+ "instagram": {
+  "handle": "uvichar_",
+  "followers": 800089,
+  "bio": "Ex-Investment banker, now figuring life beyond 9-5 ✌️\nBuilding- @guapd.it"
+ },
+ "youtube": null,
+ "mined_from_own_posts": {},
+ "roster": {
+  "type": "Non-Exclusive",
+  "instagram_url": "https://www.instagram.com/uvichar_?igsh=M29jaG9iOXVzMmIw&utm_source=qr",
+  "instagram_followers": 780321,
+  "youtube_url": "NONE ON ROSTER",
+  "youtube_subscribers": 0
+ },
+ "possible_duplicate_roster_rows": []
+}

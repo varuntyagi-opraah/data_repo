@@ -1,0 +1,26 @@
+{
+ "id": "132",
+ "name": "Sweta",
+ "team": "OpenAI",
+ "city_on_roster": "",
+ "instagram": {
+  "handle": "mitsuhaplays19",
+  "followers": 32676,
+  "bio": "Mitsuha from the world of Minecraft 🌻"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/@mitsuha_gaming",
+  "title": "Mitsuha Gaming",
+  "subscribers": 140000,
+  "description": "WORK IN PROGRESS 🔜\nBusiness mail : mitsuislive1905@gmail.com\n"
+ },
+ "mined_from_own_posts": {
+  "family": [
+   {
+    "date": "2026-03-25",
+    "text": "I Cancelled My Wedding In LAPATA SMP @NizUnfiltered",
+    "url": "https://www.youtube.com/watch?v=YtPKuV9AtHs"
+   }
+  ]
+ }
+}

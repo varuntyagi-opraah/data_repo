@@ -1,0 +1,12 @@
+{
+ "id": "NX-306", "name": "Sagar", "reported_minor": false,
+ "identity_note": "No result shows the main account @sagarfit.04 directly. A secondary Instagram account @sagar_fitness04 names '@sagarfit.04' as its main account and gives Delhi, which matches the roster. Sagar city news pages (Madhya Pradesh) are unrelated. The YouTube channel 'Sagar Fit - Vlogs' is not clearly linked and was left out.",
+ "summary": "Sagar (@sagarfit.04) is a Delhi-based fitness, travel and comedy creator with about 45K Instagram followers per the roster. The digest only shows a secondary Instagram account that points to his main account. No press coverage of him was found.",
+ "achievements": [], "background": [], "family": [], "vehicles": [], "brand_press": [], "controversies": [], "news": [],
+ "accounts": [
+  {"date": "-", "detail": "A secondary Instagram account @sagar_fitness04 (about 685 followers) lists Delhi and names @sagarfit.04 as its main account.", "confidence": "Unverified", "checked": "search summary", "url": "https://www.instagram.com/sagar_fitness04/"}
+ ],
+ "not_found": ["No result for the main profile @sagarfit.04 itself.", "Sagar (Madhya Pradesh) city news pages are unrelated.", "YouTube channel 'Sagar Fit - Vlogs' (@Sagarfit-vlogs) was not clearly linked to this creator and was left out.", "Birthday and Snapchat details in the secondary account snippet and the Gmail address in the roster bio were not recorded."],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

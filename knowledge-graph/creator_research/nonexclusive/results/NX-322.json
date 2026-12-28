@@ -1,0 +1,27 @@
+{
+ "id": "NX-322",
+ "name": "Mradul Arya",
+ "reported_minor": false,
+ "identity_note": "Instagram account @mradullll (display name Mradul Arya) matches the roster handle and bio.",
+ "summary": "Mradul Arya (@mradullll) is a Madhya Pradesh creator who lists Betul and Indore in his bio, with about 83K-108K Instagram followers across snapshots. His bio says his YouTube community has passed 200K. The digest has no press coverage of him.",
+ "achievements": [
+  {"date": "-", "detail": "His Instagram bio refers to a '200k+ YouTube Family'.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mradullll/"}
+ ],
+ "background": [
+  {"date": "-", "detail": "His Instagram bio lists Betul and Indore as locations.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mradullll/"}
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {"date": "-", "detail": "Instagram account @mradullll with between 83K and 108K followers in different snapshots.", "confidence": "Verified", "checked": "own post", "url": "https://www.instagram.com/mradullll/"}
+ ],
+ "not_found": [
+  "The YouTube channel's URL or name does not appear in the digest.",
+  "No press, awards, brand campaigns or controversies were found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}

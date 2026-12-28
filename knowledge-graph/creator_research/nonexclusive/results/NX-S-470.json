@@ -1,0 +1,26 @@
+{
+ "id": "NX-S-470", "name": "DIGRAJ SINGH RAJPUT", "reported_minor": false,
+ "identity_note": "Roster YouTube channel @digrajsinghrajput214 (about 4.4M subscribers, CBSE Class 9/10 teaching). Press releases describe the same educator (Social Science, Next Toppers founder); matched by name and subject.",
+ "summary": "Digraj Singh Rajput is a CBSE Social Science teacher with a YouTube channel of about 4.4M subscribers, and founder/CEO of the Next Toppers ed-tech app. He received a Times Power Icons 2025 Excellence in Education award and an Emerging Educator of Digital Bharat award at the ABP SmartEd Conclave (June 2025); both reports are sponsored press releases. He has posted about the NEET 2024 paper issue and a 2026 CBSE matter. No controversy involving him was found.",
+ "achievements": [
+  {"date":"2025-03-13","detail":"Received Excellence in Education award at Times Power Icons 2025, per his own video.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=fPTh3GZbzTE"},
+  {"date":"2025-06-11","detail":"Reported as given the Emerging Educator of Digital Bharat award by Union Education Minister Dharmendra Pradhan at the ABP SmartEd Conclave; source is a sponsored ANI/VMPL press release.","confidence":"Likely","checked":"article read","url":"https://www.tribuneindia.com/news/business/digraj-singh-rajput-awarded-emerging-educator-of-digital-bharat-by-union-education-minister-dharmendra-pradhan-at-abp-smarted-conclave"},
+  {"date":"2022-03-27","detail":"Silver Play Button (100K subscribers) unboxing video.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=67XP4m7G6OM"},
+  {"date":"2024-05-05","detail":"Gold Play Button unboxing live session.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=K1VIY1UezRg"}
+ ],
+ "background": [
+  {"date":"2019","detail":"Per a personal site (netlify, not confirmed official): began as a private tutor, joined Magnet Brains as Social Science teacher in 2019, worked with Unacademy, and published a Class 10 One Shot Question Bank with Educart.","confidence":"Unverified","checked":"article read","url":"https://digrajsir.netlify.app/about"}
+ ],
+ "family": [], "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [
+  {"date":"2024-06-07","detail":"Posted a video on the NEET 2024 exam issue and student protests.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=-5PSTZyUtZM"},
+  {"date":"2026-05-15","detail":"Posted a video asking CBSE for clarification on an issue affecting students.","confidence":"Verified","checked":"own post","url":"https://www.youtube.com/watch?v=hv2UVTIAzAE"}
+ ],
+ "accounts": [
+  {"date":"-","detail":"Business: founder/CEO of Next Toppers ed-tech app (nexttoppers.com), per sponsored press release.","confidence":"Likely","checked":"article read","url":"https://www.tribuneindia.com/news/business/digraj-singh-rajput-awarded-emerging-educator-of-digital-bharat-by-union-education-minister-dharmendra-pradhan-at-abp-smarted-conclave"}
+ ],
+ "not_found": ["Instagram handle digraj_singh_rajput appears only in one sponsored press release; only one signal, so not recorded as an account","No controversy found for him (a similar-sounding YouTuber Nitish Rajput's lawsuit is unrelated)","No press-reported brand deals","Family and hometown not confirmed (one search summary said Bhopal, unsourced)"],
+ "searches_run": 1
+}

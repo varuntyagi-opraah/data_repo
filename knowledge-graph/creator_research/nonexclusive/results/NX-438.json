@@ -1,0 +1,51 @@
+{
+ "id": "NX-438",
+ "name": "Kajal Paigwar",
+ "reported_minor": false,
+ "identity_note": "Roster handle @kajal_paigwar14._ matches the Instagram profile; the nettv4u biography names @kajal_paigwar14._ as her official account.",
+ "summary": "Kajal Paigwar is a Mumbai (Chembur) based actor and content creator with about 776K Instagram followers. Her bio says her YouTube channel has about 800K subscribers and lists two other personality accounts, @shreddinkajal._ and @kaflo.chaos. A biography site reports she was born in 2002 and is active on YouTube, Instagram, Zili and Facebook. No press coverage was found.",
+ "achievements": [],
+ "background": [
+  {
+   "date": "-",
+   "detail": "Bio describes her as an actor and content creator from Chembur ('Chemburkar'), Mumbai.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kajal_paigwar14._/"
+  },
+  {
+   "date": "2002",
+   "detail": "Biography site reports she was born in 2002 in Mumbai and is active on YouTube, Instagram, Zili and Facebook.",
+   "confidence": "Unverified",
+   "checked": "biography site",
+   "url": "https://nettv4u.com/celebrity/hindi/actress/kajal-paigwar"
+  }
+ ],
+ "family": [],
+ "vehicles": [],
+ "brand_press": [],
+ "controversies": [],
+ "news": [],
+ "accounts": [
+  {
+   "date": "-",
+   "detail": "Bio lists other personality accounts @shreddinkajal._ and @kaflo.chaos and a YouTube channel with 800K subscribers.",
+   "confidence": "Verified",
+   "checked": "own post",
+   "url": "https://www.instagram.com/kajal_paigwar14._/"
+  },
+  {
+   "date": "-",
+   "detail": "Threads account @kajal_paigwar14._ with about 97.5K followers.",
+   "confidence": "Likely",
+   "checked": "search summary",
+   "url": "https://www.threads.com/@kajal_paigwar14._"
+  }
+ ],
+ "not_found": [
+  "YouTube channel URL not in the digest.",
+  "No press coverage, brand partnerships or controversies found."
+ ],
+ "searches_run": 0,
+ "method": "digest (script-collected search results and page extracts)"
+}
