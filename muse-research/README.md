@@ -1,6 +1,39 @@
 # Opraah · Indian creator discovery by category
 
-Give each researcher one prompt. All 53 can search independently using GPT or Muse. Each person searches for **100 to 500 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **14,100 distinct prospects**. The targets are planning estimates based on category breadth. Ten categories target 500, eight target 400, twelve target 300 and twenty-three target 100.
+Give each researcher one prompt. All 85 can search independently using GPT or Muse. Each person searches for **100 to 500 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **27,900 distinct prospects**. The targets are planning estimates based on category breadth. 32 categories target 500, eight target 400, 21 target 300 and 24 target 100.
+
+## Team Side category index
+
+The 26 Team Side labels are included in the search. Use the links below to open the corresponding prompts. Broad subjects have separate searches for distinct types of work. Assign each creator once by the strongest recurring subject in their recent posts. Other is reserved for a documented specialty outside the named categories.
+
+| Team Side | Prompts |
+|---|---|
+| Tech | [Smartphones and gadgets (M54)](M54/prompt.md) · [Software, apps and digital productivity (M78)](M78/prompt.md) |
+| AI | [Tools and practical workflows (M55)](M55/prompt.md) · [Machine learning and developer education (M79)](M79/prompt.md) |
+| Coding | [Programming and software development (M56)](M56/prompt.md) |
+| Wellness | [Mindfulness, sleep and stress management (M57)](M57/prompt.md) · [Mental health and relationships (M85)](M85/prompt.md) |
+| Nutrition | [Nutrition, diet and meal planning (M53)](M53/prompt.md) |
+| Fitness | [Fitness and home workouts (M51)](M51/prompt.md) · [Gym training and bodybuilding (M52)](M52/prompt.md) |
+| Entertainment | [Film, television and pop culture (M58)](M58/prompt.md) · [Creator-led shows and podcasts (M84)](M84/prompt.md) |
+| Comedy | [Sketches, stand-up and characters (M59)](M59/prompt.md) |
+| Rants | [Personal opinions and reaction commentary (M60)](M60/prompt.md) |
+| Satire | [Parody and social commentary (M61)](M61/prompt.md) |
+| Fashion | [Styling and everyday wear (M62)](M62/prompt.md) · [Ethnic, bridal and occasion wear (M81)](M81/prompt.md) |
+| Lifestyle | [Everyday routines and personal interests (M63)](M63/prompt.md) |
+| Beauty | [Makeup and personal care (M64)](M64/prompt.md) · [Haircare and hair styling (M82)](M82/prompt.md) |
+| Skincare | [Routines and product testing (M65)](M65/prompt.md) |
+| Finance | [Personal money and financial literacy (M66)](M66/prompt.md) · [Investment and markets (M83)](M83/prompt.md) |
+| Model | [Professional modelling and portfolios (M67)](M67/prompt.md) |
+| Gaming | [Mobile and esports (M68)](M68/prompt.md) · [PC, console and streaming (M80)](M80/prompt.md) |
+| Infotainment | [Facts and explainers (M69)](M69/prompt.md) |
+| Travel | [Destinations and itinerary planning (M70)](M70/prompt.md) |
+| Vlogging | [Personal and family diaries (M71)](M71/prompt.md) |
+| Video Editing | [Post-production and creator workflows (M72)](M72/prompt.md) |
+| Marketing | [Advertising and growth (M73)](M73/prompt.md) |
+| Pet | [Care, training and companion animals (M74)](M74/prompt.md) |
+| Story Teller | [Original narratives and spoken stories (M75)](M75/prompt.md) |
+| VFX | [Visual effects, animation and CGI (M76)](M76/prompt.md) |
+| Other | [Uncovered creator specialties (M77)](M77/prompt.md) |
 
 ## Assignments
 
@@ -59,11 +92,50 @@ Give each researcher one prompt. All 53 can search independently using GPT or Mu
 | [M51](M51/prompt.md) | Fitness and home workouts | 500 | Opraah_Discovery_M51.xlsx |
 | [M52](M52/prompt.md) | Gym training and bodybuilding | 500 | Opraah_Discovery_M52.xlsx |
 | [M53](M53/prompt.md) | Nutrition, diet and meal planning | 500 | Opraah_Discovery_M53.xlsx |
-| **Total** | **53 categories** | **14,100** | **53 workbooks** |
+| [M54](M54/prompt.md) | Tech · Smartphones and gadgets | 500 | Opraah_Discovery_M54.xlsx |
+| [M55](M55/prompt.md) | AI · Tools and practical workflows | 500 | Opraah_Discovery_M55.xlsx |
+| [M56](M56/prompt.md) | Coding · Programming and software development | 500 | Opraah_Discovery_M56.xlsx |
+| [M57](M57/prompt.md) | Wellness · Mindfulness, sleep and stress management | 500 | Opraah_Discovery_M57.xlsx |
+| [M58](M58/prompt.md) | Entertainment · Film, television and pop culture | 500 | Opraah_Discovery_M58.xlsx |
+| [M59](M59/prompt.md) | Comedy · Sketches, stand-up and characters | 500 | Opraah_Discovery_M59.xlsx |
+| [M60](M60/prompt.md) | Rants · Personal opinions and reaction commentary | 300 | Opraah_Discovery_M60.xlsx |
+| [M61](M61/prompt.md) | Satire · Parody and social commentary | 300 | Opraah_Discovery_M61.xlsx |
+| [M62](M62/prompt.md) | Fashion · Styling and everyday wear | 500 | Opraah_Discovery_M62.xlsx |
+| [M63](M63/prompt.md) | Lifestyle · Everyday routines and personal interests | 500 | Opraah_Discovery_M63.xlsx |
+| [M64](M64/prompt.md) | Beauty · Makeup and personal care | 500 | Opraah_Discovery_M64.xlsx |
+| [M65](M65/prompt.md) | Skincare · Routines and product testing | 500 | Opraah_Discovery_M65.xlsx |
+| [M66](M66/prompt.md) | Finance · Personal money and financial literacy | 500 | Opraah_Discovery_M66.xlsx |
+| [M67](M67/prompt.md) | Model · Professional modelling and portfolios | 300 | Opraah_Discovery_M67.xlsx |
+| [M68](M68/prompt.md) | Gaming · Mobile and esports | 500 | Opraah_Discovery_M68.xlsx |
+| [M69](M69/prompt.md) | Infotainment · Facts and explainers | 500 | Opraah_Discovery_M69.xlsx |
+| [M70](M70/prompt.md) | Travel · Destinations and itinerary planning | 500 | Opraah_Discovery_M70.xlsx |
+| [M71](M71/prompt.md) | Vlogging · Personal and family diaries | 500 | Opraah_Discovery_M71.xlsx |
+| [M72](M72/prompt.md) | Video Editing · Post-production and creator workflows | 300 | Opraah_Discovery_M72.xlsx |
+| [M73](M73/prompt.md) | Marketing · Advertising and growth | 500 | Opraah_Discovery_M73.xlsx |
+| [M74](M74/prompt.md) | Pet · Care, training and companion animals | 300 | Opraah_Discovery_M74.xlsx |
+| [M75](M75/prompt.md) | Story Teller · Original narratives and spoken stories | 500 | Opraah_Discovery_M75.xlsx |
+| [M76](M76/prompt.md) | VFX · Visual effects, animation and CGI | 300 | Opraah_Discovery_M76.xlsx |
+| [M77](M77/prompt.md) | Other · Uncovered creator specialties | 100 | Opraah_Discovery_M77.xlsx |
+| [M78](M78/prompt.md) | Tech · Software, apps and digital productivity | 500 | Opraah_Discovery_M78.xlsx |
+| [M79](M79/prompt.md) | AI · Machine learning and developer education | 300 | Opraah_Discovery_M79.xlsx |
+| [M80](M80/prompt.md) | Gaming · PC, console and streaming | 500 | Opraah_Discovery_M80.xlsx |
+| [M81](M81/prompt.md) | Fashion · Ethnic, bridal and occasion wear | 500 | Opraah_Discovery_M81.xlsx |
+| [M82](M82/prompt.md) | Beauty · Haircare and hair styling | 300 | Opraah_Discovery_M82.xlsx |
+| [M83](M83/prompt.md) | Finance · Investment and markets | 500 | Opraah_Discovery_M83.xlsx |
+| [M84](M84/prompt.md) | Entertainment · Creator-led shows and podcasts | 500 | Opraah_Discovery_M84.xlsx |
+| [M85](M85/prompt.md) | Wellness · Mental health and relationships | 300 | Opraah_Discovery_M85.xlsx |
+| **Total** | **85 categories** | **27,900** | **85 workbooks** |
 
 ## Fitness, gym and nutrition
 
 **Fitness and nutrition routing.** M51 covers general fitness and home workouts. M52 covers gym-based strength training and bodybuilding. M53 covers nutrition, diet and meal planning. Assign mixed profiles by the primary subject of recent posts. Use the lower prompt number for a tie. Screen each creator against the existing rosters. The three searches target 1,500 distinct creators in total. A workout channel that occasionally shares meals belongs in fitness or gym training. A dietitian who occasionally demonstrates exercise belongs in nutrition.
+
+## Distinguish related subjects
+
+- A phone comparison belongs to M54. A software walkthrough belongs to M78. A practical AI assistant demo belongs to M55. Training or evaluating a model belongs to M79. A general programming project belongs to M56.
+- A gym strength programme belongs to M52. A dietitian explaining protein intake belongs to M53. A sleep routine belongs to M57. Mental health education belongs to M85. Clinical treatment belongs to M23.
+- A trip itinerary belongs to M70. An ongoing personal diary belongs to M71. A recurring routine or personal interest belongs to M63. A structured story belongs to M75.
+- A staged comedy sketch belongs to M59. A direct opinion monologue belongs to M60. A parody that critiques a social issue belongs to M61. Use M58 for film and television coverage and M84 for general host-led shows.
 
 ## Search across India in every category
 
@@ -99,7 +171,7 @@ If a language produces too few eligible creators, try alternative spellings, loc
 ## How to run the searches
 
 - Share one numbered Markdown file with each colleague. Ask them to attach it to GPT or Muse and start the category search. The prompt contains its search terms, fit rules, scoring method and workbook format. Researchers can work simultaneously without a reservation step.
-- These categories extend the Team Side list and include dedicated searches for fitness, gym training and nutrition. Exclude Entertainment, Comedy, Rants, Satire, Fashion, Lifestyle, Beauty, Skincare, Finance, Model, Gaming, Infotainment, Tech, AI, Coding, Travel, Vlogging, Video Editing, Marketing, Wellness, Pet, Story Teller and VFX as primary subjects. Treat Other as a catch-all. The content subject determines the category. A chef who films a cooking vlog belongs in cooking when the recipe is the main subject.
+- Screen for existing Opraah creators across every category. Check the current exclusive, non-exclusive, agency and super-exclusive lists. For a mixed profile, use the subject of the recent work. A chef who films a cooking vlog belongs in cooking when the recipe is the main subject.
 - Use the [account screening index](screening-accounts.csv), the latest internal rosters and the [previous prospect list](round-01.csv) to exclude known creators. The previous list is a reference for screening. Each colleague searches for fresh candidates. Keep internal roster files, contacts and research returns private.
 - Check public evidence of Indian identity. Include exact followers and subscribers, their ranges, spoken languages, city, state or union territory, region and professional contact routes where available. Use the same six audience bands across the team, from 10K–under 50K through 5M+. Include a separate below-10K band for strong specialists. Prioritise larger creators without imposing a fixed quota per band.
 - Use the dominant subject of recent original posts to resolve overlaps. For equal counts across two categories, use the lower prompt number. Check aliases, platform IDs and co-hosts across all returns before counting unique creators. Request replacements in the same category for confirmed duplicates. The final count depends on verified identities.
