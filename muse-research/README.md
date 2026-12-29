@@ -1,6 +1,6 @@
 # Opraah · Indian creator discovery by category
 
-Give each researcher one prompt. All 85 can search independently using GPT or Muse. Each person searches for **100 to 500 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **27,900 distinct prospects**. The targets are planning estimates based on category breadth. 32 categories target 500, eight target 400, 21 target 300 and 24 target 100.
+Give each researcher one prompt. All 85 can work independently of each other. Each person uses both GPT Pro and Muse for the same **100 to 500 Indian creators** in the assigned category. Count each identity once in the final union. The team target is **27,900 distinct prospects**. The targets are planning estimates based on category breadth. 32 categories target 500, eight target 400, 21 target 300 and 24 target 100.
 
 ## Team Side category index
 
@@ -124,7 +124,7 @@ The 26 Team Side labels are included in the search. Use the links below to open 
 | [M83](M83/prompt.md) | Finance · Investment and markets | 500 | Opraah_Discovery_M83.xlsx |
 | [M84](M84/prompt.md) | Entertainment · Creator-led shows and podcasts | 500 | Opraah_Discovery_M84.xlsx |
 | [M85](M85/prompt.md) | Wellness · Mental health and relationships | 300 | Opraah_Discovery_M85.xlsx |
-| **Total** | **85 categories** | **27,900** | **85 workbooks** |
+| **Total** | **85 categories** | **27,900** | **85 combined workbooks** |
 
 ## Fitness, gym and nutrition
 
@@ -170,11 +170,21 @@ If a language produces too few eligible creators, try alternative spellings, loc
 
 ## How to run the searches
 
-- Share one numbered Markdown file with each colleague. Ask them to attach it to GPT or Muse and start the category search. The prompt contains its search terms, fit rules, scoring method and workbook format. Researchers can work simultaneously without a reservation step.
+- Share one numbered Markdown file with each colleague. Use it in both sessions. Start with Muse discovery and screening, then share the approved list of five creators with GPT Pro using the same IDs, verified links and cutoff. Run both research passes independently. Check the first five results before scaling up.
 - Screen for existing Opraah creators across every category. Check the current exclusive, non-exclusive, agency and super-exclusive lists. For a mixed profile, use the subject of the recent work. A chef who films a cooking vlog belongs in cooking when the recipe is the main subject.
 - Use the [account screening index](screening-accounts.csv), the latest internal rosters and the [previous prospect list](round-01.csv) to exclude known creators. The previous list is a reference for screening. Each colleague searches for fresh candidates. Keep internal roster files, contacts and research returns private.
 - Check public evidence of Indian identity. Include exact followers and subscribers, their ranges, spoken languages, city, state or union territory, region and professional contact routes where available. Use the same six audience bands across the team, from 10K–under 50K through 5M+. Include a separate below-10K band for strong specialists. Prioritise larger creators without imposing a fixed quota per band.
 - Use the dominant subject of recent original posts to resolve overlaps. For equal counts across two categories, use the lower prompt number. Check aliases, platform IDs and co-hosts across all returns before counting unique creators. Request replacements in the same category for confirmed duplicates. The final count depends on verified identities.
+
+## GPT Pro and Muse research packages
+
+| Role | Research focus | Private handoff for M01 |
+|---|---|---|
+| GPT Pro | Public biography, career, interviews, milestones, collaborations, brands, content history and relationships. | Opraah_Discovery_M01_GPT_Pro.xlsx and Opraah_Discovery_M01_knowledge_graph.zip |
+| Muse | Screening, platform inventory, metrics, audio, highlights, audience, insights, campaigns, content and scores. | Opraah_Discovery_M01.xlsx and Opraah_Discovery_M01_data_knowledge_graph.zip |
+| Opraah coordinator | Union of both graphs and workbooks, with sources, conflicts, coverage and recalculated results. | Opraah_Discovery_M01_union.xlsx and Opraah_Discovery_M01_union.zip |
+
+Use the corresponding category ID for each handoff. Each prompt contains the shared graph keys, workbook schema and union instructions. Share only the approved identity manifest between sessions until both passes are complete. Keep all research outputs private.
 
 ## Muse and authorised platform insights
 
@@ -203,4 +213,4 @@ Exclude confirmed Instagram Trial Reels from the analysis, even if later shared 
 
 Use the new prompt for any incomplete workbook. Recheck existing leads against rosters and previous prospects, replace exclusions and revisit each post for missing metrics. Preserve supported observations and dates. Return a checkpoint if the inventory is unfinished.
 
-Each researcher returns one XLSX with 31 sheets and a ZIP containing Markdown and JSON dossiers for eligible creators. Check the shortlist against the evidence, confirm public business contacts, and review the highest-scoring prospects. Keep excluded and unresolved candidates in Screening. Compare the regional and language breakdowns across batches to identify gaps. Check the Mix tab for the search attempts, targets, actual counts and substitutions. Each batch counts each creator once in the primary-language breakdown and once in the region breakdown. Check each dimension independently.
+Each researcher returns two XLSX files with the same 31-sheet structure and two ZIP archives containing Markdown and JSON dossiers for the same eligible creators. The coordinator combines the records by creator and stable entity IDs, preserves distinct observations and conflicting claims, and recalculates totals and scores once. Keep the original packages and a crosswalk to the final records. Check the shortlist against the evidence, confirm public business contacts, and review the highest-scoring prospects. Keep excluded and unresolved candidates in Screening. Compare the regional and language breakdowns across batches to identify gaps. Check the Mix tab for the search attempts, targets, actual counts and substitutions. Each batch counts each creator once in the primary-language breakdown and once in the region breakdown. Check each dimension independently.
