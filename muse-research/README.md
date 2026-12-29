@@ -194,6 +194,8 @@ Collect every accessible original publication from **January 1, 2026 through the
 | Biography, Timeline, Highlights and the dossier archive | Public background, career milestones, saved Stories, content analysis and evidence-linked knowledge graphs. |
 | Screening and Coverage | Final decisions, roster checks, missing counters, access limits and outstanding research. |
 
+Exclude confirmed Instagram Trial Reels from the analysis, even if later shared with everyone. Keep them in Content and Metrics for audit. Include otherwise eligible public Reels with unknown trial history and report the uncertainty in Coverage. Keep native account-level insights as reported.
+
 Use the new prompt for any incomplete workbook. Recheck existing leads against rosters and previous prospects, replace exclusions and revisit each post for missing metrics. Preserve supported observations and dates. Return a checkpoint if the inventory is unfinished.
 
 Each researcher returns one XLSX with 30 sheets and a ZIP containing Markdown and JSON dossiers for eligible creators. Check the shortlist against the evidence, confirm public business contacts, and review the highest-scoring prospects. Keep excluded and unresolved candidates in Screening. Compare the regional and language breakdowns across batches to identify gaps. Check the Mix tab for the search attempts, targets, actual counts and substitutions. Each batch counts each creator once in the primary-language breakdown and once in the region breakdown. Check each dimension independently.
