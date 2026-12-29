@@ -1,41 +1,41 @@
 # Opraah · Indian creator discovery by category
 
-Give each researcher one prompt. All 50 can search independently using GPT or Muse. Each person finds **100 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **5,000 distinct prospects**.
+Give each researcher one prompt. All 50 can search independently using GPT or Muse. Each person searches for **100 to 500 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **12,600 distinct prospects**. The targets are planning estimates based on category breadth. Seven categories target 500, eight target 400, twelve target 300 and twenty-three target 100.
 
 ## Assignments
 
 | Prompt | Category | Target | Workbook |
 |---|---|---:|---|
-| [M01](M01/prompt.md) | Home cooking and regional recipes | 100 | Opraah_Discovery_M01.xlsx |
-| [M02](M02/prompt.md) | Baking and confectionery | 100 | Opraah_Discovery_M02.xlsx |
-| [M03](M03/prompt.md) | Restaurant and street-food reviews | 100 | Opraah_Discovery_M03.xlsx |
-| [M04](M04/prompt.md) | Interior design and architecture | 100 | Opraah_Discovery_M04.xlsx |
+| [M01](M01/prompt.md) | Home cooking and regional recipes | 500 | Opraah_Discovery_M01.xlsx |
+| [M02](M02/prompt.md) | Baking and confectionery | 300 | Opraah_Discovery_M02.xlsx |
+| [M03](M03/prompt.md) | Restaurant and street-food reviews | 500 | Opraah_Discovery_M03.xlsx |
+| [M04](M04/prompt.md) | Interior design and architecture | 300 | Opraah_Discovery_M04.xlsx |
 | [M05](M05/prompt.md) | Home repair and woodworking | 100 | Opraah_Discovery_M05.xlsx |
-| [M06](M06/prompt.md) | Gardening and horticulture | 100 | Opraah_Discovery_M06.xlsx |
-| [M07](M07/prompt.md) | Agriculture and farm operations | 100 | Opraah_Discovery_M07.xlsx |
-| [M08](M08/prompt.md) | Handicrafts and textile arts | 100 | Opraah_Discovery_M08.xlsx |
-| [M09](M09/prompt.md) | Visual art and illustration | 100 | Opraah_Discovery_M09.xlsx |
-| [M10](M10/prompt.md) | Photography | 100 | Opraah_Discovery_M10.xlsx |
+| [M06](M06/prompt.md) | Gardening and horticulture | 300 | Opraah_Discovery_M06.xlsx |
+| [M07](M07/prompt.md) | Agriculture and farm operations | 400 | Opraah_Discovery_M07.xlsx |
+| [M08](M08/prompt.md) | Handicrafts and textile arts | 300 | Opraah_Discovery_M08.xlsx |
+| [M09](M09/prompt.md) | Visual art and illustration | 400 | Opraah_Discovery_M09.xlsx |
+| [M10](M10/prompt.md) | Photography | 400 | Opraah_Discovery_M10.xlsx |
 | [M11](M11/prompt.md) | Wildlife and conservation | 100 | Opraah_Discovery_M11.xlsx |
-| [M12](M12/prompt.md) | Cars and automotive ownership | 100 | Opraah_Discovery_M12.xlsx |
-| [M13](M13/prompt.md) | Motorcycles and two-wheelers | 100 | Opraah_Discovery_M13.xlsx |
-| [M14](M14/prompt.md) | Cricket | 100 | Opraah_Discovery_M14.xlsx |
-| [M15](M15/prompt.md) | Football | 100 | Opraah_Discovery_M15.xlsx |
-| [M16](M16/prompt.md) | Other competitive sports | 100 | Opraah_Discovery_M16.xlsx |
-| [M17](M17/prompt.md) | School and board education | 100 | Opraah_Discovery_M17.xlsx |
-| [M18](M18/prompt.md) | Competitive exams and admissions | 100 | Opraah_Discovery_M18.xlsx |
-| [M19](M19/prompt.md) | Language teaching | 100 | Opraah_Discovery_M19.xlsx |
-| [M20](M20/prompt.md) | Careers and workplace skills | 100 | Opraah_Discovery_M20.xlsx |
-| [M21](M21/prompt.md) | Entrepreneurship and operations | 100 | Opraah_Discovery_M21.xlsx |
-| [M22](M22/prompt.md) | Law and consumer rights | 100 | Opraah_Discovery_M22.xlsx |
-| [M23](M23/prompt.md) | Medicine and health education | 100 | Opraah_Discovery_M23.xlsx |
-| [M24](M24/prompt.md) | Parenting and child development | 100 | Opraah_Discovery_M24.xlsx |
-| [M25](M25/prompt.md) | Dance and choreography | 100 | Opraah_Discovery_M25.xlsx |
-| [M26](M26/prompt.md) | Music and musicianship | 100 | Opraah_Discovery_M26.xlsx |
-| [M27](M27/prompt.md) | Books and literary criticism | 100 | Opraah_Discovery_M27.xlsx |
+| [M12](M12/prompt.md) | Cars and automotive ownership | 400 | Opraah_Discovery_M12.xlsx |
+| [M13](M13/prompt.md) | Motorcycles and two-wheelers | 400 | Opraah_Discovery_M13.xlsx |
+| [M14](M14/prompt.md) | Cricket | 500 | Opraah_Discovery_M14.xlsx |
+| [M15](M15/prompt.md) | Football | 300 | Opraah_Discovery_M15.xlsx |
+| [M16](M16/prompt.md) | Other competitive sports | 300 | Opraah_Discovery_M16.xlsx |
+| [M17](M17/prompt.md) | School and board education | 500 | Opraah_Discovery_M17.xlsx |
+| [M18](M18/prompt.md) | Competitive exams and admissions | 500 | Opraah_Discovery_M18.xlsx |
+| [M19](M19/prompt.md) | Language teaching | 300 | Opraah_Discovery_M19.xlsx |
+| [M20](M20/prompt.md) | Careers and workplace skills | 400 | Opraah_Discovery_M20.xlsx |
+| [M21](M21/prompt.md) | Entrepreneurship and operations | 300 | Opraah_Discovery_M21.xlsx |
+| [M22](M22/prompt.md) | Law and consumer rights | 300 | Opraah_Discovery_M22.xlsx |
+| [M23](M23/prompt.md) | Medicine and health education | 400 | Opraah_Discovery_M23.xlsx |
+| [M24](M24/prompt.md) | Parenting and child development | 300 | Opraah_Discovery_M24.xlsx |
+| [M25](M25/prompt.md) | Dance and choreography | 500 | Opraah_Discovery_M25.xlsx |
+| [M26](M26/prompt.md) | Music and musicianship | 500 | Opraah_Discovery_M26.xlsx |
+| [M27](M27/prompt.md) | Books and literary criticism | 300 | Opraah_Discovery_M27.xlsx |
 | [M28](M28/prompt.md) | History and cultural heritage | 100 | Opraah_Discovery_M28.xlsx |
 | [M29](M29/prompt.md) | Spirituality and religious education | 100 | Opraah_Discovery_M29.xlsx |
-| [M30](M30/prompt.md) | Real estate and property | 100 | Opraah_Discovery_M30.xlsx |
+| [M30](M30/prompt.md) | Real estate and property | 400 | Opraah_Discovery_M30.xlsx |
 | [M31](M31/prompt.md) | Tea, coffee and beverage craft | 100 | Opraah_Discovery_M31.xlsx |
 | [M32](M32/prompt.md) | Food preservation and fermentation | 100 | Opraah_Discovery_M32.xlsx |
 | [M33](M33/prompt.md) | Fishing and aquaculture | 100 | Opraah_Discovery_M33.xlsx |
@@ -52,11 +52,11 @@ Give each researcher one prompt. All 50 can search independently using GPT or Mu
 | [M44](M44/prompt.md) | Practical science and experiments | 100 | Opraah_Discovery_M44.xlsx |
 | [M45](M45/prompt.md) | Chess and mind sports | 100 | Opraah_Discovery_M45.xlsx |
 | [M46](M46/prompt.md) | Stationery and journaling | 100 | Opraah_Discovery_M46.xlsx |
-| [M47](M47/prompt.md) | Wedding and event planning | 100 | Opraah_Discovery_M47.xlsx |
+| [M47](M47/prompt.md) | Wedding and event planning | 300 | Opraah_Discovery_M47.xlsx |
 | [M48](M48/prompt.md) | Public speaking and debate | 100 | Opraah_Discovery_M48.xlsx |
 | [M49](M49/prompt.md) | Community volunteering and social impact | 100 | Opraah_Discovery_M49.xlsx |
 | [M50](M50/prompt.md) | Collectibles and restoration | 100 | Opraah_Discovery_M50.xlsx |
-| **Total** | **50 categories** | **5,000** | **50 workbooks** |
+| **Total** | **50 categories** | **12,600** | **50 workbooks** |
 
 ## Search across India in every category
 
@@ -76,7 +76,16 @@ The category examples are starting queries. Repeat the search for **every langua
 | Other Indian languages | Odia, Urdu, Bhojpuri, Maithili, Konkani, Kashmiri, Dogri, Sindhi, Rajasthani, Haryanvi, Chhattisgarhi, Tulu and other local languages | Include where available |
 | Northeast India | Assam, Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim and Tripura. Try Assamese, Bodo, Meitei, Khasi, Garo, Mizo, Nagamese, Kokborok, Nepali and relevant local languages | 5 across the region |
 
-Use these numbers as **search goals**, with no cap on any language. The eight named regional-language targets total 20. Northeast India is a separate geographic goal that can overlap any language. Count each person once toward 100. For example, a creator based in Assam who primarily speaks Bengali counts once in the shortlist, once for Bengali and once for Northeast India. Verify a Northeast connection through the creator's documented origin or base. Record which one supports the count.
+Scale these flexible goals to the assigned category. Each prompt shows the full numbers for that assignment.
+
+| Category target | Bengali, Marathi, Gujarati and Punjabi each | Tamil, Malayalam, Kannada and Telugu each | Northeast India across all languages |
+|---:|---:|---:|---:|
+| 100 | 3 | 2 | 5 |
+| 300 | 9 | 6 | 15 |
+| 400 | 12 | 8 | 20 |
+| 500 | 15 | 10 | 25 |
+
+Use these numbers as **search goals**, with no cap on any language. The eight named regional-language targets total 20 per 100. Northeast India is a separate geographic goal that can overlap any language. Count each person once toward the assigned category target. For example, a creator based in Assam who primarily speaks Bengali counts once in the shortlist, once for Bengali and once for Northeast India. Verify a Northeast connection through the creator's documented origin or base. Record which one supports the count.
 
 If a language produces too few eligible creators, try alternative spellings, local cities, related creators and a second platform. Then fill the open places with other Indian-language creators, Hindi, Hinglish or English in the same category. Report the actual mix and any gaps. Missing language evidence or unavailable Muse insights should never block an otherwise qualified creator. Mark unknowns explicitly. Keep the Indian identity and roster checks for every candidate.
 
