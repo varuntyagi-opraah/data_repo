@@ -1,6 +1,6 @@
 # Opraah · Indian creator discovery by category
 
-Give each researcher one prompt. All 50 can search independently using GPT or Muse. Each person searches for **100 to 500 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **12,600 distinct prospects**. The targets are planning estimates based on category breadth. Seven categories target 500, eight target 400, twelve target 300 and twenty-three target 100.
+Give each researcher one prompt. All 53 can search independently using GPT or Muse. Each person searches for **100 to 500 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **14,100 distinct prospects**. The targets are planning estimates based on category breadth. Ten categories target 500, eight target 400, twelve target 300 and twenty-three target 100.
 
 ## Assignments
 
@@ -56,7 +56,14 @@ Give each researcher one prompt. All 50 can search independently using GPT or Mu
 | [M48](M48/prompt.md) | Public speaking and debate | 100 | Opraah_Discovery_M48.xlsx |
 | [M49](M49/prompt.md) | Community volunteering and social impact | 100 | Opraah_Discovery_M49.xlsx |
 | [M50](M50/prompt.md) | Collectibles and restoration | 100 | Opraah_Discovery_M50.xlsx |
-| **Total** | **50 categories** | **12,600** | **50 workbooks** |
+| [M51](M51/prompt.md) | Fitness and home workouts | 500 | Opraah_Discovery_M51.xlsx |
+| [M52](M52/prompt.md) | Gym training and bodybuilding | 500 | Opraah_Discovery_M52.xlsx |
+| [M53](M53/prompt.md) | Nutrition, diet and meal planning | 500 | Opraah_Discovery_M53.xlsx |
+| **Total** | **53 categories** | **14,100** | **53 workbooks** |
+
+## Fitness, gym and nutrition
+
+**Fitness and nutrition routing.** M51 covers general fitness and home workouts. M52 covers gym-based strength training and bodybuilding. M53 covers nutrition, diet and meal planning. Assign mixed profiles by the primary subject of recent posts. Use the lower prompt number for a tie. Screen each creator against the existing rosters. The three searches target 1,500 distinct creators in total. A workout channel that occasionally shares meals belongs in fitness or gym training. A dietitian who occasionally demonstrates exercise belongs in nutrition.
 
 ## Search across India in every category
 
@@ -92,7 +99,7 @@ If a language produces too few eligible creators, try alternative spellings, loc
 ## How to run the searches
 
 - Share one numbered Markdown file with each colleague. Ask them to attach it to GPT or Muse and start the category search. The prompt contains its search terms, fit rules, scoring method and workbook format. Researchers can work simultaneously without a reservation step.
-- These categories extend the Team Side list. Exclude Entertainment, Comedy, Rants, Satire, Fashion, Lifestyle, Beauty, Skincare, Finance, Fitness, Model, Gaming, Infotainment, Tech, AI, Coding, Travel, Vlogging, Video Editing, Marketing, Wellness, Pet, Story Teller, VFX and Nutrition as primary subjects. Treat Other as a catch-all. The content subject determines the category. A chef who films a cooking vlog belongs in cooking when the recipe is the main subject.
+- These categories extend the Team Side list and include dedicated searches for fitness, gym training and nutrition. Exclude Entertainment, Comedy, Rants, Satire, Fashion, Lifestyle, Beauty, Skincare, Finance, Model, Gaming, Infotainment, Tech, AI, Coding, Travel, Vlogging, Video Editing, Marketing, Wellness, Pet, Story Teller and VFX as primary subjects. Treat Other as a catch-all. The content subject determines the category. A chef who films a cooking vlog belongs in cooking when the recipe is the main subject.
 - Use the [account screening index](screening-accounts.csv), the latest internal rosters and the [previous prospect list](round-01.csv) to exclude known creators. The previous list is a reference for screening. Each colleague searches for fresh candidates. Keep internal roster files, contacts and research returns private.
 - Check public evidence of Indian identity. Include exact followers and subscribers, their ranges, spoken languages, city, state or union territory, region and professional contact routes where available. Use the same six audience bands across the team, from 10K–under 50K through 5M+. Include a separate below-10K band for strong specialists. Prioritise larger creators without imposing a fixed quota per band.
 - Use the dominant subject of recent original posts to resolve overlaps. For equal counts across two categories, use the lower prompt number. Check aliases, platform IDs and co-hosts across all returns before counting unique creators. Request replacements in the same category for confirmed duplicates. The final count depends on verified identities.
