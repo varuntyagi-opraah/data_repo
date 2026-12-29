@@ -1,128 +1,30 @@
-# M17 · Round 1 · Automotive and mobility
+# M17 · School and board education
 
-Use GPT or Muse to research **the 100 named prospects below** for potential exclusive representation by Opraah. Begin immediately with the first profile. Each researcher owns a separate list. Use the assigned profile as the starting point, check other linked accounts, and classify each creator by their actual content.
+Use GPT or Muse to **find and research 100 distinct Indian creators in school and board education** for potential exclusive representation by Opraah. Start your own search. Work independently in parallel with the other 29 researchers. Return **Opraah_Discovery_M17.xlsx** and **Opraah_Discovery_M17_dossiers.zip** with one Markdown dossier and matching JSON knowledge graph per eligible creator. Rank the shortlist highest score first.
 
-Return **Opraah_Discovery_M17.xlsx** and **Opraah_Discovery_M17_dossiers.zip**. Rank eligible creators by score, highest first. Include one Markdown and JSON knowledge graph per eligible creator.
+## Your category
 
-## Assigned creators
+- **Scope.** School subject teachers, board exam revision, mathematics, languages as school subjects and science lessons.
+- **Where to search.** Search “class 10 maths Hindi”, “தமிழ் 12th physics”, “Marathi SSC revision” and “CBSE biology teacher”. Follow individual educators from classroom series.
+- **How to decide fit.** Check syllabus, board, class, subject, teaching method and learner level. Route competitive exam channels to M18 and spoken-language instruction to M19.
+- **Where Opraah could help.** Find a study resource or classroom tool for an evidenced lesson series.
 
-The audience column is a historical discovery signal. Verify current Instagram followers or YouTube subscribers and recent activity before scoring. Treat the display name as a public profile label.
+## Search and screen
 
-| Lead ID | Public name | Profile | Prior audience |
-|---|---|---|---:|
-| R01-M17-001 | MR. INDIAN HACKER | [Youtube @MRINDIANHACKER](https://www.youtube.com/@MRINDIANHACKER) | 54,400,000 |
-| R01-M17-002 | Crazy XYZ | [Youtube @CrazyXYZ](https://www.youtube.com/@CrazyXYZ) | 36,000,000 |
-| R01-M17-003 | Faisal Shaikh | [Instagram @mr_faisu_07](https://www.instagram.com/mr_faisu_07) | 33,900,000 |
-| R01-M17-004 | Badshah | [Instagram @badboyshah](https://www.instagram.com/badboyshah) | 17,200,000 |
-| R01-M17-005 | Sumon Stunts | [Youtube @SumonStunts](https://www.youtube.com/@SumonStunts) | 16,000,000 |
-| R01-M17-006 | Piyush Nagar | [Instagram @piyushnagar](https://www.instagram.com/piyushnagar) | 13,000,000 |
-| R01-M17-007 | Ruhul Shorts | [Youtube @Ruhulshorts1](https://www.youtube.com/@Ruhulshorts1) | 12,000,000 |
-| R01-M17-008 | Suvo Stunts | [Youtube @suvostunt](https://www.youtube.com/@suvostunt) | 11,300,000 |
-| R01-M17-009 | Pramods Life | [Youtube @PramodsLife](https://www.youtube.com/@PramodsLife) | 11,000,000 |
-| R01-M17-010 | M50 REDOX | [Youtube @m50redox](https://www.youtube.com/@m50redox) | 8,199,999 |
-| R01-M17-011 | Experiment King | [Youtube @Experiment__King](https://www.youtube.com/@Experiment__King) | 7,400,000 |
-| R01-M17-012 | Mister Ashum | [Youtube @MisterAshum](https://www.youtube.com/@MisterAshum) | 7,100,000 |
-| R01-M17-013 | A1 ADVENTURE | [Youtube @A1ADVENTURE](https://www.youtube.com/@A1ADVENTURE) | 7,090,000 |
-| R01-M17-014 | Sabin Civil Engineering | [Youtube @SabinCivil](https://www.youtube.com/@SabinCivil) | 7,000,000 |
-| R01-M17-015 | Ravi Editor 5 | [Youtube @br44riderr](https://www.youtube.com/@br44riderr) | 5,800,000 |
-| R01-M17-016 | My Country My Ride | [Youtube @MyCountryMyRide](https://www.youtube.com/@MyCountryMyRide) | 5,400,000 |
-| R01-M17-017 | kutty twin throttlers | [Youtube @kuttytwinthrottlers](https://www.youtube.com/@kuttytwinthrottlers) | 5,300,000 |
-| R01-M17-018 | Shamshad Maker | [Youtube @ShamshadMaker](https://www.youtube.com/@ShamshadMaker) | 4,900,000 |
-| R01-M17-019 | Twin Throttlers | [Youtube @TwinThrottlers_TTF](https://www.youtube.com/@TwinThrottlers_TTF) | 4,900,000 |
-| R01-M17-020 | Jatt Prabhjot | [Youtube @jattprabhjot](https://www.youtube.com/@jattprabhjot) | 4,600,000 |
-| R01-M17-021 | MD JCB XPERT | [Youtube @MDJCBXPERT](https://www.youtube.com/@MDJCBXPERT) | 4,300,000 |
-| R01-M17-022 | Beamng Freestyle xz | [Youtube @beamngfreestylexz](https://www.youtube.com/@beamngfreestylexz) | 4,000,000 |
-| R01-M17-023 | ABC STUNT | [Youtube @abc_stunt](https://www.youtube.com/@abc_stunt) | 3,500,000 |
-| R01-M17-024 | Unique Shorts | [Youtube @uniqueshorts47](https://www.youtube.com/@uniqueshorts47) | 3,500,000 |
-| R01-M17-025 | THE MOTOZIP | [Youtube @Themotozip](https://www.youtube.com/@Themotozip) | 2,900,000 |
-| R01-M17-026 | VS Car Crash BeamNGDrive | [Youtube @BeanNG.DriveCarCrash](https://www.youtube.com/@BeanNG.DriveCarCrash) | 2,800,000 |
-| R01-M17-027 | VR Explainer | [Youtube @VRExplainer00](https://www.youtube.com/@VRExplainer00) | 2,700,000 |
-| R01-M17-028 | Sukhbir Skill | [Youtube @SukhbirSkill](https://www.youtube.com/@SukhbirSkill) | 2,600,000 |
-| R01-M17-029 | Master Wheels | [Youtube @MasterWheelsAK](https://www.youtube.com/@MasterWheelsAK) | 2,600,000 |
-| R01-M17-030 | Viking riders | [Youtube @Vikingriders_shorts](https://www.youtube.com/@Vikingriders_shorts) | 2,500,000 |
-| R01-M17-031 | Hokal Gaming | [Youtube @hokalgaming2389](https://www.youtube.com/@hokalgaming2389) | 2,400,000 |
-| R01-M17-032 | AS ke video | [Youtube @ASkevideo](https://www.youtube.com/@ASkevideo) | 2,400,000 |
-| R01-M17-033 | Crazy Bike Fect | [Youtube @Crazybikefect](https://www.youtube.com/@Crazybikefect) | 2,400,000 |
-| R01-M17-034 | Danny pandit | [Instagram @dannyypandit](https://www.instagram.com/dannyypandit) | 2,326,010 |
-| R01-M17-035 | Priyanka Kochhar aka BWG | [Instagram @bikewithgirl](https://www.instagram.com/bikewithgirl) | 2,200,000 |
-| R01-M17-036 | Bike Point By Mintu&Rahul | [Youtube @BikePointByMintuRahul](https://www.youtube.com/@BikePointByMintuRahul) | 2,200,000 |
-| R01-M17-037 | Shp Gopal | [Youtube @_Shp_gopal](https://www.youtube.com/@_Shp_gopal) | 2,200,000 |
-| R01-M17-038 | Rasel Bro24 | [Youtube @Raselbro24](https://www.youtube.com/@Raselbro24) | 2,200,000 |
-| R01-M17-039 | FWS | [Youtube @FUNWITHSCIENCE](https://www.youtube.com/@FUNWITHSCIENCE) | 2,200,000 |
-| R01-M17-040 | Riya Shibu | [Instagram @riyashibu_](https://www.instagram.com/riyashibu_) | 2,200,000 |
-| R01-M17-041 | Chaitanya Vaishnavi | [Instagram @vaishnavi_chaitanya_](https://www.instagram.com/vaishnavi_chaitanya_) | 2,200,000 |
-| R01-M17-042 | Tanmay bhat | [Instagram @tanmaybhat](https://www.instagram.com/tanmaybhat) | 2,122,498 |
-| R01-M17-043 | Gadgets Hub Shorts | [Youtube @gadgetshubshorts16](https://www.youtube.com/@gadgetshubshorts16) | 2,100,000 |
-| R01-M17-044 | Neha Nagar | [Instagram @iamnehanagar](https://www.instagram.com/iamnehanagar) | 2,100,000 |
-| R01-M17-045 | Nithish Rider | [Youtube @nithishrider_NRF](https://www.youtube.com/@nithishrider_NRF) | 2,000,000 |
-| R01-M17-046 | Make Your OWN Creation | [Youtube @MakeYourOWNCreation](https://www.youtube.com/@MakeYourOWNCreation) | 2,000,000 |
-| R01-M17-047 | Mr Dev Creator | [Youtube @MrDevCreators](https://www.youtube.com/@MrDevCreators) | 2,000,000 |
-| R01-M17-048 | Motovlog With Gulshan | [Youtube @MotovlogWithGulshan](https://www.youtube.com/@MotovlogWithGulshan) | 2,000,000 |
-| R01-M17-049 | Raftar king | [Youtube @Raftarking01](https://www.youtube.com/@Raftarking01) | 2,000,000 |
-| R01-M17-050 | NINJA 001 VLOGS | [Youtube @NINJA001VLOGS](https://www.youtube.com/@NINJA001VLOGS) | 1,900,000 |
-| R01-M17-051 | RUHUL CREATOR | [Youtube @ruhulcreator](https://www.youtube.com/@ruhulcreator) | 1,900,000 |
-| R01-M17-052 | ASY cardrive #knowtoday | [Youtube @asycardrive](https://www.youtube.com/@asycardrive) | 1,900,000 |
-| R01-M17-053 | Rohan Travel Stories | [Youtube @rohantravelstories](https://www.youtube.com/@rohantravelstories) | 1,900,000 |
-| R01-M17-054 | Namaste Car | [Youtube @NamasteCar](https://www.youtube.com/@NamasteCar) | 1,800,000 |
-| R01-M17-055 | SKATE ACTION | [Youtube @SKATEACTIONS](https://www.youtube.com/@SKATEACTIONS) | 1,800,000 |
-| R01-M17-056 | MSK | [Youtube @MSKvlogs](https://www.youtube.com/@MSKvlogs) | 1,800,000 |
-| R01-M17-057 | Mana truck vlogs | [Youtube @manatruckvlogs1](https://www.youtube.com/@manatruckvlogs1) | 1,700,000 |
-| R01-M17-058 | Hard Invention | [Youtube @HardInvention](https://www.youtube.com/@HardInvention) | 1,700,000 |
-| R01-M17-059 | Vinods Review - ek kisan mitra | [Youtube @VinodsReview](https://www.youtube.com/@VinodsReview) | 1,600,000 |
-| R01-M17-060 | ss saikumar shorts | [Youtube @sssaikumarshorts](https://www.youtube.com/@sssaikumarshorts) | 1,600,000 |
-| R01-M17-061 | AA comparison | [Youtube @aacomprasion](https://www.youtube.com/@aacomprasion) | 1,600,000 |
-| R01-M17-062 | Beamng Smash | [Youtube @BeamngSmash0](https://www.youtube.com/@BeamngSmash0) | 1,600,000 |
-| R01-M17-063 | Priyanshu Panwar | [Instagram @panwar_brothers_](https://www.instagram.com/panwar_brothers_) | 1,500,000 |
-| R01-M17-064 | Raja Dc | [Youtube @RajaDc77](https://www.youtube.com/@RajaDc77) | 1,500,000 |
-| R01-M17-065 | Cherry Vlogs | [Youtube @CherryVlogsCV](https://www.youtube.com/@CherryVlogsCV) | 1,400,000 |
-| R01-M17-066 | Ankit Malakar Vlogs | [Youtube @ankitmalakarvlogs](https://www.youtube.com/@ankitmalakarvlogs) | 1,400,000 |
-| R01-M17-067 | Janam Pulse | [Youtube @janampulse](https://www.youtube.com/@janampulse) | 1,400,000 |
-| R01-M17-068 | Rajkumar Thapa Magar | [Youtube @rajkumarthapamagar32](https://www.youtube.com/@rajkumarthapamagar32) | 1,400,000 |
-| R01-M17-069 | I Love Travel and Food | [Youtube @ilovetravelandfoodNextlevel](https://www.youtube.com/@ilovetravelandfoodNextlevel) | 1,400,000 |
-| R01-M17-070 | Explore The Unseen 2.0 | [Youtube @ExploreTheUnseen2](https://www.youtube.com/@ExploreTheUnseen2) | 1,300,000 |
-| R01-M17-071 | Tech Creators | [Youtube @TechCreatorsOfficial](https://www.youtube.com/@TechCreatorsOfficial) | 1,300,000 |
-| R01-M17-072 | Rider King01 | [Youtube @RiderKing-xe3hb](https://www.youtube.com/@RiderKing-xe3hb) | 1,300,000 |
-| R01-M17-073 | Video Bhandar विडीयो भंडार | [Youtube @VideoBhandar](https://www.youtube.com/@VideoBhandar) | 1,300,000 |
-| R01-M17-074 | King Indian | [Youtube @KingIndian](https://www.youtube.com/@KingIndian) | 1,300,000 |
-| R01-M17-075 | SUDHIR WORLD | [Youtube @SUDHIRWORLD](https://www.youtube.com/@SUDHIRWORLD) | 1,300,000 |
-| R01-M17-076 | FORTUNER EMPIRE | [Youtube @fortunerempire](https://www.youtube.com/@fortunerempire) | 1,200,000 |
-| R01-M17-077 | Ashish Rawat Chainpura | [Youtube @AshishRawatChainpura](https://www.youtube.com/@AshishRawatChainpura) | 1,200,000 |
-| R01-M17-078 | Birlas Parvai | [Youtube @birlasparvai](https://www.youtube.com/@birlasparvai) | 1,200,000 |
-| R01-M17-079 | MASTER OF GENERAL | [Youtube @masterofgeneral](https://www.youtube.com/@masterofgeneral) | 1,200,000 |
-| R01-M17-080 | The RKV Entertainer | [Youtube @TheRKVEntertainer](https://www.youtube.com/@TheRKVEntertainer) | 1,200,000 |
-| R01-M17-081 | Dragger Z900 | [Youtube @DraggerZ900](https://www.youtube.com/@DraggerZ900) | 1,200,000 |
-| R01-M17-082 | momotaJCB vlog | [Youtube @momotajcbvlog7765](https://www.youtube.com/@momotajcbvlog7765) | 1,100,000 |
-| R01-M17-083 | MOTOGRAPHER BABS | [Instagram @abinbabsabraham](https://www.instagram.com/abinbabsabraham) | 1,100,000 |
-| R01-M17-084 | Suraj Verma | [Youtube @SurajVerma13](https://www.youtube.com/@SurajVerma13) | 1,100,000 |
-| R01-M17-085 | Mechanical Jugadu | [Youtube @MechanicalJugadu](https://www.youtube.com/@MechanicalJugadu) | 1,100,000 |
-| R01-M17-086 | RiderGirl Vishakha | [Youtube @RiderGirlVishakha](https://www.youtube.com/@RiderGirlVishakha) | 1,100,000 |
-| R01-M17-087 | Mr Bumble Bee | [Youtube @mr_bumble_bee](https://www.youtube.com/@mr_bumble_bee) | 1,100,000 |
-| R01-M17-088 | MAHAK KAPOOR | [Instagram @her_garage_yt](https://www.instagram.com/her_garage_yt) | 1,000,000 |
-| R01-M17-089 | Plus Drive  /  Dhruv Chaudhary | [Instagram @plusdrive_155](https://www.instagram.com/plusdrive_155) | 1,000,000 |
-| R01-M17-090 | Aldat Jcb | [Youtube @Aldatjcb88](https://www.youtube.com/@Aldatjcb88) | 1,000,000 |
-| R01-M17-091 | Mehreen Gandhi | [Instagram @mehreengandhi](https://www.instagram.com/mehreengandhi) | 993,000 |
-| R01-M17-092 | NCR Motorcycles | [Youtube @ncrmotorcycles](https://www.youtube.com/@ncrmotorcycles) | 987,000 |
-| R01-M17-093 | D DesignHub | [Youtube @ddesignhub](https://www.youtube.com/@ddesignhub) | 965,000 |
-| R01-M17-094 | Power Racer | [Youtube @PowerRacer](https://www.youtube.com/@PowerRacer) | 962,000 |
-| R01-M17-095 | RoadMade Machine | [Youtube @roadmademachine](https://www.youtube.com/@roadmademachine) | 960,000 |
-| R01-M17-096 | Car Girls India 🇮🇳 | [Instagram @cargirlsindia](https://www.instagram.com/cargirlsindia) | 795,000 |
-| R01-M17-097 | NASEER KHAN | [Instagram @naseer_khan0054](https://www.instagram.com/naseer_khan0054) | 772,000 |
-| R01-M17-098 | GAURAV SHARMA | [Instagram @gauravzone_](https://www.instagram.com/gauravzone_) | 718,000 |
-| R01-M17-099 | ᴅ ᴀ ᴡ ᴏ ᴏ ᴅ ☘ | [Instagram @dawoood.x](https://www.instagram.com/dawoood.x) | 709,000 |
-| R01-M17-100 | Murshid Basheer  /  Adventure motorcyclist | [Instagram @murshid_bandidos](https://www.instagram.com/murshid_bandidos) | 655,000 |
+1. **Discover candidates.** Search Instagram, YouTube, authorised Muse results and public web sources. Start with the queries above, then translate topic terms into local scripts and transliterations. Search by state, city, language, event, professional association and creator collaborations. Look at public speaker lists, original credits and related channels. Keep the query, result URL, search date, pages checked and next search in Coverage. Use current profile evidence to confirm leads. Collect a reserve pool so you can replace ineligible candidates within your category.
+2. **Indian creators only.** Confirm that the creator publicly identifies as Indian or has a reliable public professional biography establishing Indian origin or nationality. Record the specific evidence and source. An Indian audience, local language, name, appearance, location, flag or a single visit alone is insufficient. Hold uncertain identities outside the 100 until verified. Do not request private documents. Record the public city and state or union territory where available, the region of origin, current base and places covered separately. For Indian creators living abroad, record the current country separately. Leave unknown locations blank.
+3. **Language and region.** Review actual speech, captions and on-screen text. Record primary spoken language, supporting languages, dialects and code-switching with example URLs. Distinguish Hindi, English and Hinglish. Search across North, South, East, West, Central and Northeast India, including regional-language creators and smaller cities. Try Hindi, English, Bengali, Marathi, Tamil, Telugu, Kannada, Malayalam, Gujarati, Punjabi, Odia, Assamese and relevant local languages. Use self-described or documented locations. Keep creator geography separate from audience demographics. Report coverage by region and language, including unknowns.
+4. **Audience size.** Capture the latest observed Instagram followers and YouTube subscribers separately, including raw display, numeric count, precision, URL and observation date. Assign each platform its own range. Use the largest verified audience on one account for the shortlist band. Never add platforms. Aim for 10K–under 50K, 50K–under 100K, 100K–under 500K, 500K–under 1M, 1M–under 5M and 5M+ profiles. Prioritise larger creators and include strong regional specialists. These bands guide discovery. A promising creator below 10K may qualify with documented niche reach and a credible pitch. Flag unavailable or ambiguous counts. Use at least one dated, verified audience count to qualify.
+5. **Check content fit.** Review up to 30 recent original posts on the main account, using all available items if fewer. Require an original publication in the last 90 days. Count the primary topic of each item. Select creators whose strongest recurring subject is your category, supported by at least two examples. Use the [30-category guide](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/README.md) to resolve overlaps. For equal primary counts across categories use the lower matching prompt number. If the main topic belongs to Team Side, exclude the candidate. A creator can use a vlog, interview or humorous format to teach your subject. Judge the subject by the content. Exclude repost pages, corporate accounts, fan pages and unidentifiable channels.
+6. **Check existing relationships.** Compare all names, former handles, channel IDs, linked accounts and team members with the latest exclusive, non-exclusive, agency and super-exclusive lists, the [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), the knowledge graph and the [earlier prospect list](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). Use the internal roster name check for records without links. Normalise handles without @, URL parameters or trailing slashes. Preserve YouTube channel ID case. Exclude confirmed matches. Hold name-only collisions for review. A brand collaboration alone does not establish representation. If you lack the latest roster, flag the check for the coordinator. Record the sources, versions and decision.
+7. **Keep one identity per creator.** Use a stable ID such as C01-M17-001. Check aliases, cross-platform links, team members and publicly linked secondary accounts. A duo or creator-led team is one entry. Never reuse an ID. Search the remaining candidates until 100 qualify. Keep excluded and held records in Screening with reasons. Work in groups of five, save checkpoints and report any shortfall. No live claims or reservations are needed.
+8. **Business contact where available.** Check the creator’s public bio, official channel About page, linked website, business enquiry form and publicly identified management. Record a published business email, professional booking number, contact form, official manager or agency and public enquiry URL where supplied. Record the source, date, role and verification status. Use only details explicitly published for professional enquiries. Leave missing values blank, never guess addresses or use personal numbers. For minors, use only an official business or guardian-managed contact route. Keep contact information in the private XLSX. Do not contact anyone or publish the workbook.
 
-## Eligibility and ownership
-
-1. **Check size and activity.** Require at least 500,000 Instagram followers or 500,000 YouTube subscribers on one account, with a dated source and a verified match to the creator. Never add audiences across accounts. Retain the raw displayed count and precision. If rounding could put the count below the threshold, seek a precise source or hold. Require at least one original public post or upload in the last 90 days. Record actual posting frequency. Exclude repost pages, impersonators, corporate pages, news outlets and channels with no identifiable creator. A creator-led team or duo can qualify as one unit. Check all members for roster overlap.
-2. **Establish relevance.** Capture specific evidence of an Indian market connection, such as recurring India-focused content, named domestic campaigns, regional-language series or an authorised audience breakdown. Record why Opraah could add value. Look for a credible opportunity even if the creator already has representation. Record public representation signals and potential conflicts, and leave availability unknown until confirmed. Do not assume a creator is unsigned.
-3. **Resolve identity.** Inspect the profile, bio links, channel About page, cross-linked accounts, public name variants, former handles, stage names, co-hosts and alternate channels. Use a stable YouTube channel ID when available. Match a public handle to a person with first-party links or independent corroboration. Similar names and follower counts alone are weak evidence. Treat a shared account or a renamed page as one identity until resolved.
-4. **Screen against Opraah.** Use the supplied [account index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/screening-accounts.csv), latest exclusive and non-exclusive rosters, agency talent, super-exclusive dossiers and the coordinator's internal name check. Search every handle, channel ID, alias and member. Normalize handles to lowercase, strip @, URL parameters and trailing slashes. Use ig/ and yt/ for handles, yt-id/ for case-sensitive channel IDs, yt-c/, yt-user/ and yt-path/ for legacy links. Check the knowledge graph and Wrapped for additional identity clues. If a roster check requires internal access, mark the check pending and continue with public research. A confirmed roster or existing creator match is excluded. A name collision or uncertain match goes on hold until the coordinator checks it. A brand collaboration alone does not establish roster membership. Record the source versions, match reason, last check and decision in Screening.
-5. **Use the assigned list.** Keep the supplied lead ID for each profile. Check for linked accounts and aliases using the [Round 1 index](https://github.com/varuntyagi-opraah/data_repo/blob/main/muse-research/round-01.csv). If a profile is already represented by Opraah, belongs to another assigned creator, is a brand page or fails eligibility, record the evidence and decision in Screening. For unresolved cases, record the question and continue with the next name. Do not replace or transfer names independently.
-6. **Work in groups of five.** Save a checkpoint after each group and resume from the last completed ID. Keep the original list of 100 in Screening, including excluded and unresolved records. Build the full dossier for every eligible creator. Report any incomplete work by ID.
+**Team Side categories to exclude as the primary subject** include Entertainment, Comedy, Rants, Satire, Fashion, Lifestyle, Beauty, Skincare, Finance, Fitness, Model, Gaming, Infotainment, Tech, AI, Coding, Travel, Vlogging, Video Editing, Marketing, Wellness, Pet, Story Teller, VFX and Nutrition. Use a specific subject for every candidate. Other is a catch-all label.
 
 ## Build a full creator profile
 
-Use the [exclusive creator research example](https://github.com/varuntyagi-opraah/data_repo/blob/main/knowledge-graph/exclusive_knowledge_graph/creators_final/creator-001-ravi-kumar-rajan.md) for structure. Research each new creator independently. Start at the earliest supportable career date and continue to the time of research. Record the run cutoff in IST and observations in UTC. Capture every source's URL or authorised Muse record locator, publisher, publication date, retrieval time, evidence excerpt or relevant timestamp, and confidence.
+Use the [exclusive creator research example](https://github.com/varuntyagi-opraah/data_repo/blob/main/knowledge-graph/exclusive_knowledge_graph/creators_final/creator-001-ravi-kumar-rajan.md) for structure. Research each new creator independently. Use only evidence about that creator. Start at the earliest supportable career date and continue to the time of research. Record the run cutoff in IST and observations in UTC. Capture every source's URL or authorised Muse record locator, publisher, publication date, retrieval time, evidence excerpt or relevant timestamp, and confidence.
 
 ### Identity, birthday and background
 
@@ -130,7 +32,7 @@ Use the [exclusive creator research example](https://github.com/varuntyagi-opraa
 - For an adult creator's **birthday**, look for their own public birthday post, a direct interview or an official biography. Record only the precision explicitly supported. Store day/month and year separately, mark year unknown when only the birthday is public, and keep the source. A celebration date, fan page, appearance or age guess cannot establish a birth date. For conflicting sources, show the conflict and leave the disputed part blank.
 - For **family background**, capture only relevant information the adult creator has publicly shared, such as a family business, upbringing, a parent who inspired their work, a sibling who co-created a channel or a public creative partnership. Describe the connection to their work. Avoid private relatives' names, addresses, schools, phone numbers, private accounts and intimate details. For minors, limit research to public professional work and mark guardian review required. Omit personal birthdays and family dossiers for minors.
 - Build a dated **career timeline**. Find the creator's stated start in content creation, first platform, original format, motivation, first known public post, channel creation date, first breakout, growth phases, niche changes, first evidenced partnership, awards, interviews, ventures, series launches and milestones. Distinguish a channel join date, earliest surviving upload and the creator's own stated start. Cite the strongest evidence and mark approximate dates. Do not treat the earliest accessible post as proof of the start.
-- Record confirmed public business channels, management announcements and portfolio links. Check any official representation statement for its date and scope. Store professional contact page URLs only. Keep private contact details and commercial terms out of the public research.
+- Record confirmed public business channels, management announcements and portfolio links. Check any official representation statement for its date and scope. Keep public business contact details in the private Contacts tab. Use only the public enquiry page URL in the dossier. Keep private contact details and commercial terms out of the research.
 
 ### Content and account research
 
@@ -139,7 +41,7 @@ Use the [exclusive creator research example](https://github.com/varuntyagi-opraa
 - **Audio** includes the exact displayed credit, title, artist, remix/version, native audio link or ID, source and status for each reel or video. Distinguish named music, original audio, unverified attribution and missing credit. Count distinct posts per confirmed track. Report the most-used identified song, the top reel's song and the denominator of inspected items. Use metadata only.
 - **Instagram Story Highlights** require a separate check of the current saved tray. Record displayed collection title, order, profile or collection link, theme, accessible frame count, visible dates, brands, disclosure and examples. Capture public frame evidence when available. Note unknown dates, blocked access or an empty tray. A grid pin is a separate object. Keep career highlights in Timeline and performance highlights in Performance.
 - **Content DNA** should explain what the creator is known for, how the stories open and end, visual identity, editing, humour or teaching style, recurring faces and settings, audience interaction, format mix, posting rhythm and what makes the creator recognisable. Show evidence from at least two different items per recurring pattern. Document recent changes in direction.
-- **Subcategories** use one primary subject and up to two supporting tags per item. For lifestyle, distinguish daily routines, work or student life, solo living, household care, home décor, personal finance, fashion styling, ethnic wear, hauls, GRWM, skincare, fitness, meals, cafés, travel, couple diaries and family routines. Apply equivalent specificity to your assigned area. A café backdrop alone does not make a food reviewer. One sponsored item is a provisional topic. Rank primary subjects by count, then most recent example. Record sample dates, reviewed count, classifiable count, primary count, share of classifiable posts, and two representative post IDs when available. Separate language, format, niche and brand sector.
+- **Subcategories** use one primary subject and up to two supporting tags per item. Use subcategories specific to the assigned subject. Distinguish the main topic from the format and language. One sponsored item is a provisional topic. Rank primary subjects by count, then most recent example. Record sample dates, reviewed count, classifiable count, primary count, share of classifiable posts, and two representative post IDs when available. Separate language, format, niche and brand sector.
 - **Audience and growth** require a stated source, date, segment, coverage and sample basis. Use authorised Muse audience data for age bands, gender, geography, language, follower quality and audience interests when available. Preserve original bins, percentages and whether the panel covers viewers, followers or engaged accounts. Do not infer demographics from faces or comments. Record growth only from comparable dated observations. Distinguish absolute change from percentage change and show the time interval. For comments, summarise recurring questions or reactions without identifying commenters.
 - **Performance** report format-specific counts, median and mean views, likes and comments, and top three items by views and by likes with date, URL, counts, song and topic. Find earliest and latest dates, posting cadence, strongest recurring series and outliers. Use observed counts and eligible denominators. Calculate view-based engagement as 100 × sum(likes + comments) / sum(views) over the same items with all three counters and positive views. Keep platform metrics and snapshots distinct. Show monthly totals only where coverage supports them. Label partial months. Separate current lifetime counters from publication dates. A viral outlier needs comparison with the typical post.
 
@@ -156,7 +58,7 @@ Use this common **opportunity score out of 100**. Document points, evidence and 
 
 | Component | Points and evidence |
 |---|---|
-| Scale / 20 | 10 for 500K to under 1M, 15 for 1M to under 5M, 20 for 5M or more on the largest verified account |
+| Scale / 20 | 1 below 10K, 3 for 10K to under 50K, 5 for 50K to under 100K, 8 for 100K to under 500K, 10 for 500K to under 1M, 15 for 1M to under 5M, 20 for 5M or more on the largest verified account |
 | Typical reach / 20 | Median video views divided by that account's dated audience size. Require at least five comparable videos with observed views. Award 5 at 5%, 10 at 10%, 15 at 20%, 20 at 40% or above. Use the highest threshold met. Show the ratio and sample size. Keep Shorts, long videos and streams separate in Performance. For this score use the most common video format in the sample, breaking ties by most recent publication. |
 | Engagement / 15 | Use the view-based formula above for at least five videos of that same format. Award 5 at 1%, 10 at 3%, 15 at 5% or above. Use the highest threshold met. |
 | Consistency / 10 | 2 points per distinct week with original publishing in the last eight weeks, capped at 10. Use seven-day intervals ending at cutoff. |
@@ -169,13 +71,14 @@ Rank approved creators by total score descending, then number of components with
 
 For every approved identity write `<lead_id>.md` and `<lead_id>.json` from the same evidence. Include YAML front matter with lead ID, public name, aliases, discovery lane, account keys, verified audience size, categories, confidence, score and checked date. Then write a pitch card, short summary, biography, timeline, platforms, detailed content DNA, subcategories, Highlights, Instagram and YouTube audits, audience, brands, collaborations, commercial fit, safety review, unknowns, five practical Q&As, audit counts and numbered sources. Link evidence IDs throughout. Use graph triples with subject, predicate, object, confidence, source ID and observation date. Include entities for the creator, accounts, content, brands, music, collaborators and events. Use stable identifiers and valid JSON with matching entities, relationships, sources and unknowns. Give each Q&A a source-backed answer or an explicit unknown.
 
-Produce an actual XLSX with the following tabs and exact header order. Start **every tab** with `batch_id, lead_id` followed by the fields below. Use M17 for the batch. Keep IDs as text, counts numeric, dates ISO or Excel dates with timezone stated, missing values blank, filters enabled, first rows frozen and URLs clickable. Separate multiple IDs with a vertical bar. Use one observation per source and timestamp. Keep rejected and pending candidates in Screening only.
+Produce an actual XLSX with the following tabs and exact header order. Start **every tab** with `batch_id, lead_id` followed by the fields below. Use M17 for the batch. Keep IDs as text, counts numeric, dates ISO or Excel dates with timezone stated, missing values blank, filters enabled, first rows frozen and URLs clickable. Separate multiple IDs with a vertical bar. Use one observation per source and timestamp. Include screened-out and pending candidates in Screening with reasons. The Creators tab contains the 100 eligible prospects. Keep contact details in the private workbook.
 
 | Tab | Fields after batch_id, lead_id |
 |---|---|
-| Creators | rank, public_name, aliases, primary_platform, primary_account, audience_size, size_observed_at, city_region, languages, niche, subcategories, pitch, management_status, opportunity, review_status, score, evidence_coverage, dossier_file, evidence_ids |
-| Screening | candidate_name, account_keys, profile_url, discovery_source, roster_versions, checks_performed, match_reason, checked_at_utc, claim_status, decision, owner, next_action |
-| Accounts | account_key, platform, handle, channel_id, url, account_role, identity_basis, verified_badge, displayed_audience, audience_count, precision, posts_count, observed_at_utc, evidence_id |
+| Creators | rank, public_name, aliases, primary_platform, primary_account, audience_size, audience_band, instagram_followers, instagram_band, youtube_subscribers, youtube_band, size_observed_at, india_evidence_id, city, state_or_ut, region, current_country, primary_language, other_languages, category, subcategories, pitch, management_status, business_contact_status, opportunity, review_status, score, evidence_coverage, dossier_file, evidence_ids |
+| Screening | candidate_name, account_keys, profile_url, discovery_source, roster_versions, checks_performed, match_reason, checked_at_utc, india_check, category_check, decision, next_action |
+| Accounts | account_key, platform, handle, channel_id, url, account_role, identity_basis, verified_badge, displayed_audience, audience_count, audience_band, precision, posts_count, observed_at_utc, evidence_id |
+| Contacts | contact_type, business_email, public_booking_number, contact_form_url, business_page_url, representative, agency, role, verification_status, checked_at_utc, evidence_id |
 | Biography | field, value, date_precision, confidence, public_basis, evidence_id, status |
 | Timeline | event_date, date_precision, event_type, description, self_reported, confidence, evidence_id |
 | Taxonomy | account_key, category, subcategory, reviewed, classifiable, primary_count, supporting_count, share_pct, sample_start, sample_end, example_ids, rationale, confidence |
@@ -195,10 +98,10 @@ Produce an actual XLSX with the following tabs and exact header order. Start **e
 | Sources | evidence_id, source_type, publisher, url_or_locator, date, retrieved_at_utc, excerpt_or_timestamp, confidence |
 | Coverage | area, account_key, window, eligible_count, inspected_count, last_cursor, status, reason, next_action, checked_at_utc, search_query, source_locator |
 
-Use a distinct evidence ID for each source observation, prefixed with the lead ID. Use the same content IDs in all tabs and graph files. Keep search logs and incomplete coverage in Coverage, with a linked source where available. Use Verified for direct first-party or official evidence, Likely for corroborated interpretations, Unverified for unresolved leads and Unknown for missing facts. Use the Coverage tab for searched sources, unavailable data and outstanding checks. Keep an unknown birthday, start year or audience breakdown explicit. Preserve competing dated observations rather than silently choosing one.
+Use one Contacts row per verified public business route. Record unavailable contact status in Creators when no route is visible. Keep phone numbers as text. Use a distinct evidence ID for each source observation, prefixed with the lead ID. Use the same content IDs in all tabs and graph files. Keep search logs and incomplete coverage in Coverage, with a linked source where available. Use Verified for direct first-party or official evidence, Likely for corroborated interpretations, Unverified for unresolved leads and Unknown for missing facts. Use the Coverage tab for searched sources, unavailable data and outstanding checks. Keep an unknown birthday, start year or audience breakdown explicit. Preserve competing dated observations rather than silently choosing one.
 
 ## Before returning
 
-- Reconcile all 100 assigned IDs against Screening. Approved, excluded and unresolved counts must add up to 100. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
+- Reconcile the 100 eligible IDs against Screening. Report held and excluded candidates separately. Check the Indian identity evidence, current follower bands, category fit and business contact source. For each audience band, primary language and region, report counts and unknowns that reconcile to the shortlist. Recheck current rosters, names and alternate accounts. Deduplicate collaborators, teams, channels and aliases. Verify that every approved ID has a matching dossier, JSON and workbook row.
 - Recalculate each score and check descending order. Verify representative evidence for the top ten and a sample of other creators. Reconcile post counts, audio usage, brand dates and engagement denominators. Check that all evidence IDs resolve and that JSON parses. Reopen the XLSX and archive.
-- Return both files privately with a short summary of approved, rejected, held and excluded counts, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.
+- Return both files privately with a short summary of eligible, held and excluded counts, audience bands, languages, regions, contact availability, top five prospects, biggest evidence gaps, research cutoff and resume point for any unfinished work. If the tool cannot export files, save the structured records in batches and report the exact export limitation. Do not imply that research was completed without evidence.

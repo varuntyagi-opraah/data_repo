@@ -2,9 +2,9 @@
 
 ## Discover new creators with GPT or Muse
 
-The [30 discovery prompts](muse-research/README.md) each contain 100 named Indian creator prospects for potential exclusive representation. Give one prompt to each researcher so all 30 can work in parallel. Each returns a ranked Excel shortlist and Markdown and JSON dossiers for eligible creators.
+The [30 category prompts](muse-research/README.md) give each researcher a different subject outside Team Side’s existing categories. Each colleague searches independently for 100 Indian creators for potential exclusive representation. The team target is 3,000 distinct prospects.
 
-The [Round 1 index](muse-research/round-01.csv) identifies all 3,000 assignments. Use the [account screening index](muse-research/screening-accounts.csv) and current internal rosters to verify identities and eligibility.
+Each workbook covers audience counts and ranges, languages, region, public business contacts where available, content research and scores. Use the [account index](muse-research/screening-accounts.csv), current rosters and [previous prospects](muse-research/round-01.csv) for screening. Keep research returns and business contacts private.
 
 The existing dossiers illustrate the profile depth, including career history, public background, content audits, highlights, brand work and dated sources. The data collections below support identity checks and give researchers examples of how to document evidence.
 
