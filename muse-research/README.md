@@ -182,4 +182,18 @@ Every prompt includes the full collection instructions. Capture the actual profi
 
 ## What to collect
 
-Each researcher returns one XLSX with 26 sheets and a ZIP containing Markdown and JSON dossiers for eligible creators. Check the shortlist against the evidence, confirm public business contacts, and review the highest-scoring prospects. Keep excluded and unresolved candidates in Screening. Compare the regional and language breakdowns across batches to identify gaps. Check the Mix tab for the search attempts, targets, actual counts and substitutions. Each batch counts each creator once in the primary-language breakdown and once in the region breakdown. Check each dimension independently.
+Collect every accessible original publication from **January 1, 2026 through the research cutoff in IST**. Review the latest 30 for screening and scoring, then audit the entire period. Use the [Wrap workbook](../wrapped/2026/opraah_wrap_2026.xlsx), [post evidence](../wrapped/2026/evidence/README.md), [engagement export](../wrapped/2026/app-profile-metrics.csv) and [creator knowledge graph](../knowledge-graph/README.md) as references for the structure.
+
+| Where to look | What the researcher records |
+|---|---|
+| Content | One row per post with views, plays, likes, comments, shares and saves in columns I through N. Include the post URL, date, format, languages, topic, brand and audio. |
+| Metrics | Each counter’s source, timestamp, raw value and availability. |
+| Instagram and YouTube | Platform totals, tracked counts, best month, top content, music, brand history and web highlights. |
+| Monthly and BrandSummary | Monthly publishing and engagement, disclosed brand rankings and coverage. |
+| ProfileSignals, Insights and Audience | Profile badges, permissions, date-filtered results, follower splits, gender, age, locations, interests and languages where available. |
+| Biography, Timeline, Highlights and the dossier archive | Public background, career milestones, saved Stories, content analysis and evidence-linked knowledge graphs. |
+| Screening and Coverage | Final decisions, roster checks, missing counters, access limits and outstanding research. |
+
+Use the new prompt for any incomplete workbook. Recheck existing leads against rosters and previous prospects, replace exclusions and revisit each post for missing metrics. Preserve supported observations and dates. Return a checkpoint if the inventory is unfinished.
+
+Each researcher returns one XLSX with 30 sheets and a ZIP containing Markdown and JSON dossiers for eligible creators. Check the shortlist against the evidence, confirm public business contacts, and review the highest-scoring prospects. Keep excluded and unresolved candidates in Screening. Compare the regional and language breakdowns across batches to identify gaps. Check the Mix tab for the search attempts, targets, actual counts and substitutions. Each batch counts each creator once in the primary-language breakdown and once in the region breakdown. Check each dimension independently.
