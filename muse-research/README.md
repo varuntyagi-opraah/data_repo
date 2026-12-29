@@ -1,6 +1,6 @@
 # Opraah · Indian creator discovery by category
 
-Give each researcher one prompt. All 30 can search independently using GPT or Muse. Each person finds **100 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **3,000 distinct prospects**.
+Give each researcher one prompt. All 50 can search independently using GPT or Muse. Each person finds **100 Indian creators** in the assigned category and returns a ranked workbook and a dossier archive. The team target is **5,000 distinct prospects**.
 
 ## Assignments
 
@@ -36,7 +36,49 @@ Give each researcher one prompt. All 30 can search independently using GPT or Mu
 | [M28](M28/prompt.md) | History and cultural heritage | 100 | Opraah_Discovery_M28.xlsx |
 | [M29](M29/prompt.md) | Spirituality and religious education | 100 | Opraah_Discovery_M29.xlsx |
 | [M30](M30/prompt.md) | Real estate and property | 100 | Opraah_Discovery_M30.xlsx |
-| **Total** | **30 categories** | **3,000** | **30 workbooks** |
+| [M31](M31/prompt.md) | Tea, coffee and beverage craft | 100 | Opraah_Discovery_M31.xlsx |
+| [M32](M32/prompt.md) | Food preservation and fermentation | 100 | Opraah_Discovery_M32.xlsx |
+| [M33](M33/prompt.md) | Fishing and aquaculture | 100 | Opraah_Discovery_M33.xlsx |
+| [M34](M34/prompt.md) | Home organisation and cleaning | 100 | Opraah_Discovery_M34.xlsx |
+| [M35](M35/prompt.md) | Construction and civil engineering | 100 | Opraah_Discovery_M35.xlsx |
+| [M36](M36/prompt.md) | Waste reduction and recycling | 100 | Opraah_Discovery_M36.xlsx |
+| [M37](M37/prompt.md) | Railways and public transport | 100 | Opraah_Discovery_M37.xlsx |
+| [M38](M38/prompt.md) | Aviation and aerospace | 100 | Opraah_Discovery_M38.xlsx |
+| [M39](M39/prompt.md) | Maritime and seafaring careers | 100 | Opraah_Discovery_M39.xlsx |
+| [M40](M40/prompt.md) | Public safety and emergency preparedness | 100 | Opraah_Discovery_M40.xlsx |
+| [M41](M41/prompt.md) | Disability access and inclusive design | 100 | Opraah_Discovery_M41.xlsx |
+| [M42](M42/prompt.md) | Civic services and public administration | 100 | Opraah_Discovery_M42.xlsx |
+| [M43](M43/prompt.md) | Higher education and academic research | 100 | Opraah_Discovery_M43.xlsx |
+| [M44](M44/prompt.md) | Practical science and experiments | 100 | Opraah_Discovery_M44.xlsx |
+| [M45](M45/prompt.md) | Chess and mind sports | 100 | Opraah_Discovery_M45.xlsx |
+| [M46](M46/prompt.md) | Stationery and journaling | 100 | Opraah_Discovery_M46.xlsx |
+| [M47](M47/prompt.md) | Wedding and event planning | 100 | Opraah_Discovery_M47.xlsx |
+| [M48](M48/prompt.md) | Public speaking and debate | 100 | Opraah_Discovery_M48.xlsx |
+| [M49](M49/prompt.md) | Community volunteering and social impact | 100 | Opraah_Discovery_M49.xlsx |
+| [M50](M50/prompt.md) | Collectibles and restoration | 100 | Opraah_Discovery_M50.xlsx |
+| **Total** | **50 categories** | **5,000** | **50 workbooks** |
+
+## Search across India in every category
+
+The category examples are starting queries. Repeat the search for **every language group below** using the local name of your subject, the native script and a Roman-script spelling. Combine the topic with a city, state, local creator term, professional role or recurring format. Try Instagram bios, hashtags and Reels, YouTube titles and channels, Muse filters where available, and credited collaborators. Follow up on promising regional results even when the channel title is in English. Record the query, language, region, platform, candidates found and qualified count.
+
+| Search group | Search terms to adapt to your subject | Flexible target per 100 |
+|---|---|---:|
+| Hindi, Hinglish and English | हिंदी, Hindi, Hinglish, English, India, Hindi tutorial, local city names | Fill the remaining places |
+| Bengali | বাংলা, Bangla, Bengali, Kolkata, Siliguri | 3 |
+| Marathi | मराठी, Marathi, Pune, Nashik, Nagpur | 3 |
+| Tamil | தமிழ், Tamil, Chennai, Madurai, Coimbatore | 2 |
+| Malayalam | മലയാളം, Malayalam, Kerala, Kochi, Kozhikode | 2 |
+| Kannada | ಕನ್ನಡ, Kannada, Bengaluru, Mysuru, Mangaluru | 2 |
+| Telugu | తెలుగు, Telugu, Hyderabad, Vijayawada, Visakhapatnam | 2 |
+| Gujarati | ગુજરાતી, Gujarati, Ahmedabad, Surat, Rajkot | 3 |
+| Punjabi | ਪੰਜਾਬੀ, Punjabi, Ludhiana, Amritsar, Jalandhar | 3 |
+| Other Indian languages | Odia, Urdu, Bhojpuri, Maithili, Konkani, Kashmiri, Dogri, Sindhi, Rajasthani, Haryanvi, Chhattisgarhi, Tulu and other local languages | Include where available |
+| Northeast India | Assam, Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim and Tripura. Try Assamese, Bodo, Meitei, Khasi, Garo, Mizo, Nagamese, Kokborok, Nepali and relevant local languages | 5 across the region |
+
+Use these numbers as **search goals**, with no cap on any language. The eight named regional-language targets total 20. Northeast India is a separate geographic goal that can overlap any language. Count each person once toward 100. For example, a creator based in Assam who primarily speaks Bengali counts once in the shortlist, once for Bengali and once for Northeast India. Verify a Northeast connection through the creator's documented origin or base. Record which one supports the count.
+
+If a language produces too few eligible creators, try alternative spellings, local cities, related creators and a second platform. Then fill the open places with other Indian-language creators, Hindi, Hinglish or English in the same category. Report the actual mix and any gaps. Missing language evidence or unavailable Muse insights should never block an otherwise qualified creator. Mark unknowns explicitly. Keep the Indian identity and roster checks for every candidate.
 
 ## How to run the searches
 
@@ -46,6 +88,10 @@ Give each researcher one prompt. All 30 can search independently using GPT or Mu
 - Check public evidence of Indian identity. Include exact followers and subscribers, their ranges, spoken languages, city, state or union territory, region and professional contact routes where available. Use the same six audience bands across the team, from 10K–under 50K through 5M+. Include a separate below-10K band for strong specialists. Prioritise larger creators without imposing a fixed quota per band.
 - Use the dominant subject of recent original posts to resolve overlaps. For equal counts across two categories, use the lower prompt number. Check aliases, platform IDs and co-hosts across all returns before counting unique creators. Request replacements in the same category for confirmed duplicates. The final count depends on verified identities.
 
+## Muse and authorised platform insights
+
+Every prompt includes the full collection instructions. Capture the actual profile, portfolio, partnership permissions, previous partners, partnership ads, badges, recent posts and all currently accessible metrics. Preserve the observation time, media filter, native definition and reporting dates. Keep 30-day views and interactions separate from 90-day interaction and hook rates. Capture the follower and non-follower split for each metric, daily chart values where readable, and all available demographic breakdowns. Record missing fields in Coverage. Keep otherwise eligible creators when a panel is unavailable.
+
 ## What to collect
 
-Each researcher returns one XLSX with 22 sheets and a ZIP containing Markdown and JSON dossiers for eligible creators. Check the shortlist against the evidence, confirm public business contacts, and review the highest-scoring prospects. Keep excluded and unresolved candidates in Screening. Compare the regional and language breakdowns across batches to identify gaps.
+Each researcher returns one XLSX with 26 sheets and a ZIP containing Markdown and JSON dossiers for eligible creators. Check the shortlist against the evidence, confirm public business contacts, and review the highest-scoring prospects. Keep excluded and unresolved candidates in Screening. Compare the regional and language breakdowns across batches to identify gaps. Check the Mix tab for the search attempts, targets, actual counts and substitutions. Each batch counts each creator once in the primary-language breakdown and once in the region breakdown. Check each dimension independently.
